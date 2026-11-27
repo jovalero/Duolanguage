@@ -1,0 +1,393 @@
+[
+  {
+    "lesson_slug": "u2-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el adjetivo posesivo correspondiente a 'he'.",
+    "content": {
+      "sentence": "This is Martin, and ___ sister is twenty.",
+      "hint": "su (de él)",
+      "options": ["his", "her", "their"]
+    },
+    "answer": "his",
+    "accepted_answers": [],
+    "explanation_md": "Aunque *sister* es femenino, el poseedor es *Martin* (él), por lo tanto usamos **his**.",
+    "grammar": "a1-possessive-adjectives",
+    "vocab": "sister"
+  },
+  {
+    "lesson_slug": "u2-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mis padres están casados.",
+    "content": { "direction": "es-en", "source_text": "Mis padres están casados." },
+    "answer": "My parents are married.",
+    "accepted_answers": [],
+    "explanation_md": "**My** no lleva *-s* en plural (*my parents*), y *estar casado* es **be married**.",
+    "grammar": "a1-possessive-adjectives",
+    "vocab": "married"
+  },
+  {
+    "lesson_slug": "u2-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para presentar a la madre de ella.",
+    "content": {
+      "words": ["teacher", "mother", "Her", "is", "a"],
+      "translation": "La madre de ella es profesora."
+    },
+    "answer": "Her mother is a teacher",
+    "accepted_answers": ["Her mother's a teacher"],
+    "explanation_md": "**Her** indica que la poseedora es *ella* (*she*).",
+    "grammar": "a1-possessive-adjectives",
+    "vocab": "mother"
+  },
+  {
+    "lesson_slug": "u2-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Our father and our brother are in Cordoba.",
+      "options": [
+        "Our father and our brother are in Cordoba.",
+        "Your father and your brother are in Cordoba.",
+        "Their father and their brother are in Cordoba."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Our father and our brother are in Cordoba.",
+    "accepted_answers": [],
+    "explanation_md": "**Our** significa *nuestro / nuestra / nuestros / nuestras*.",
+    "grammar": "a1-possessive-adjectives",
+    "vocab": "father"
+  },
+  {
+    "lesson_slug": "u2-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Their parents are from Italy.",
+      "audio_asset_id": null
+    },
+    "answer": "Their parents are from Italy.",
+    "accepted_answers": [],
+    "explanation_md": "No confundas la pronunciación de **their** (su de ellos) con *they're* (*they are*).",
+    "grammar": "a1-possessive-adjectives",
+    "vocab": "parents"
+  },
+  {
+    "lesson_slug": "u2-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada miembro de la familia con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "mother", "es": "madre" },
+        { "en": "father", "es": "padre" },
+        { "en": "sister", "es": "hermana" },
+        { "en": "brother", "es": "hermano" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario nuclear de la familia.",
+    "grammar": null,
+    "vocab": "brother"
+  },
+
+  {
+    "lesson_slug": "u2-l2",
+    "position": 1,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 's: Leo es el esposo de Clara.",
+    "content": { "direction": "es-en", "source_text": "Leo es el esposo de Clara." },
+    "answer": "Leo is Clara's husband.",
+    "accepted_answers": ["Leo's Clara's husband."],
+    "explanation_md": "Con el genitivo sajón va primero el poseedor (**Clara's**) y luego el sustantivo sin *the* (**husband**).",
+    "grammar": "a1-possessive-s",
+    "vocab": "husband"
+  },
+  {
+    "lesson_slug": "u2-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el posesivo sajón correcto.",
+    "content": {
+      "sentence": "Ana is my ___ best friend.",
+      "hint": "la mejor amiga de mi esposa",
+      "options": ["wife's", "wife", "wives"]
+    },
+    "answer": "wife's",
+    "accepted_answers": [],
+    "explanation_md": "Agregamos **'s** a *wife* para indicar pertenencia o relación: *my wife's best friend*.",
+    "grammar": "a1-possessive-s",
+    "vocab": "wife"
+  },
+  {
+    "lesson_slug": "u2-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por el hijo de alguien.",
+    "content": {
+      "words": ["name", "your", "What", "son's", "is"],
+      "translation": "¿Cuál es el nombre de tu hijo?"
+    },
+    "answer": "What is your son's name",
+    "accepted_answers": ["What's your son's name"],
+    "explanation_md": "**Your son's name** equivale literalmente a *el nombre de tu hijo*.",
+    "grammar": "a1-possessive-s",
+    "vocab": "son"
+  },
+  {
+    "lesson_slug": "u2-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase correcta.",
+    "content": {
+      "audio_text": "Sofia is my brother's daughter.",
+      "options": [
+        "Sofia is my brother's daughter.",
+        "Sofia is my sister's daughter.",
+        "Sofia is my brother's wife."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Sofia is my brother's daughter.",
+    "accepted_answers": [],
+    "explanation_md": "*My brother's daughter* significa *la hija de mi hermano* (mi sobrina).",
+    "grammar": "a1-possessive-s",
+    "vocab": "daughter"
+  },
+  {
+    "lesson_slug": "u2-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "He is Maria's friend.",
+      "audio_asset_id": null
+    },
+    "answer": "He is Maria's friend.",
+    "accepted_answers": ["He's Maria's friend."],
+    "explanation_md": "Recuerda escribir apóstrofo recto en **Maria's**.",
+    "grammar": "a1-possessive-s",
+    "vocab": "friend"
+  },
+  {
+    "lesson_slug": "u2-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada vínculo familiar con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "husband", "es": "esposo" },
+        { "en": "wife", "es": "esposa" },
+        { "en": "son", "es": "hijo" },
+        { "en": "daughter", "es": "hija" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Relaciones conyugales y filiales básicas.",
+    "grammar": null,
+    "vocab": "daughter"
+  },
+
+  {
+    "lesson_slug": "u2-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el verbo correcto para decir la edad en inglés.",
+    "content": {
+      "sentence": "My sister ___ twenty-four years old.",
+      "hint": "¡Cuidado! En inglés no se usa 'have' para la edad.",
+      "options": ["is", "has", "have"]
+    },
+    "answer": "is",
+    "accepted_answers": ["'s"],
+    "explanation_md": "En inglés la edad se expresa siempre con **to be** (*She is 24 years old*), nunca con *has*.",
+    "grammar": "a1-have-possession-age",
+    "vocab": "old"
+  },
+  {
+    "lesson_slug": "u2-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella tiene dos hijos pequeños.",
+    "content": { "direction": "es-en", "source_text": "Ella tiene dos hijos pequeños." },
+    "answer": "She has two young children.",
+    "accepted_answers": ["She's got two young children."],
+    "explanation_md": "Con **she** el verbo *have* cambia a **has**, y el plural irregular de *child* es **children**.",
+    "grammar": "a1-have-possession-age",
+    "vocab": "children"
+  },
+  {
+    "lesson_slug": "u2-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir a un amigo.",
+    "content": {
+      "words": ["tall", "very", "and", "friendly", "He's"],
+      "translation": "Él es muy alto y simpático."
+    },
+    "answer": "He's very tall and friendly",
+    "accepted_answers": ["He's very friendly and tall", "He is very tall and friendly"],
+    "explanation_md": "**Very** intensifica adjetivos como **tall** (alto) y **friendly** (amable/simpático).",
+    "grammar": "a1-have-possession-age",
+    "vocab": "tall"
+  },
+  {
+    "lesson_slug": "u2-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona lo que oyes.",
+    "content": {
+      "audio_text": "We have a young and friendly teacher.",
+      "options": [
+        "We have a young and friendly teacher.",
+        "They have an old and friendly teacher.",
+        "We are young and friendly teachers."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We have a young and friendly teacher.",
+    "accepted_answers": [],
+    "explanation_md": "Con **we** usamos **have** para expresar posesión o relación.",
+    "grammar": "a1-have-possession-age",
+    "vocab": "young"
+  },
+  {
+    "lesson_slug": "u2-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la pregunta sobre la edad.",
+    "content": {
+      "audio_text": "How old are your children?",
+      "audio_asset_id": null
+    },
+    "answer": "How old are your children?",
+    "accepted_answers": ["How old are your children"],
+    "explanation_md": "**How old are...?** es la estructura fija para preguntar edades.",
+    "grammar": "a1-have-possession-age",
+    "vocab": "old"
+  },
+  {
+    "lesson_slug": "u2-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada adjetivo o sustantivo con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "young", "es": "joven" },
+        { "en": "old", "es": "viejo" },
+        { "en": "tall", "es": "alto" },
+        { "en": "friendly", "es": "simpático" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Adjetivos esenciales para describir personas.",
+    "grammar": null,
+    "vocab": "friendly"
+  },
+
+  {
+    "lesson_slug": "u2-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el demostrativo plural para objetos cercanos.",
+    "content": {
+      "sentence": "___ keys here are for my office.",
+      "hint": "plural y cerca ('estas')",
+      "options": ["These", "This", "That"]
+    },
+    "answer": "These",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **these** para sustantivos plurales cercanos (*keys*).",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "keys"
+  },
+  {
+    "lesson_slug": "u2-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esas personas son mis amigos.",
+    "content": { "direction": "es-en", "source_text": "Esas personas son mis amigos." },
+    "answer": "Those people are my friends.",
+    "accepted_answers": [],
+    "explanation_md": "**People** ya es plural (*personas*), por lo que combina con **those** y **are** (nunca *peoples*).",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "people"
+  },
+  {
+    "lesson_slug": "u2-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por un bolso lejano.",
+    "content": {
+      "words": ["bag", "that", "your", "Is"],
+      "translation": "¿Ese es tu bolso?"
+    },
+    "answer": "Is that your bag",
+    "accepted_answers": [],
+    "explanation_md": "**That** señala un objeto singular que está lejos del hablante.",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "bag"
+  },
+  {
+    "lesson_slug": "u2-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige la opción exacta.",
+    "content": {
+      "audio_text": "This phone isn't mine; it's Leo's phone.",
+      "options": [
+        "This phone isn't mine; it's Leo's phone.",
+        "These phones aren't mine; they're Leo's.",
+        "That phone is mine; it isn't Leo's phone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This phone isn't mine; it's Leo's phone.",
+    "accepted_answers": [],
+    "explanation_md": "Combina demostrativo singular cercano (**this phone**) con genitivo sajón (**Leo's phone**).",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "phone"
+  },
+  {
+    "lesson_slug": "u2-l4",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Where are my keys and my bag?",
+      "audio_asset_id": null
+    },
+    "answer": "Where are my keys and my bag?",
+    "accepted_answers": ["Where are my keys and my bag"],
+    "explanation_md": "Como el sujeto compuesto es plural (*my keys and my bag*), usamos **are**.",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "keys"
+  },
+  {
+    "lesson_slug": "u2-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada sustantivo cotidiano con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "phone", "es": "teléfono" },
+        { "en": "bag", "es": "bolso" },
+        { "en": "keys", "es": "llaves" },
+        { "en": "people", "es": "personas" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Objetos personales y plural irregular *people*.",
+    "grammar": "a1-demonstratives-plurals",
+    "vocab": "phone"
+  }
+]

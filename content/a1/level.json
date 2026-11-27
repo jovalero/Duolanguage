@@ -1,12 +1,12 @@
 {
   "language": "en",
   "code": "A1",
-  "title": "Beginner (A1)",
+  "title": "Principiante (MCER A1)",
   "can_do": [
-    "Introduce yourself and others and ask basic personal questions.",
-    "Understand and use familiar everyday expressions and simple phrases.",
-    "Describe daily routines, places in town, family, and basic abilities.",
-    "Interact in a simple way when the other person speaks slowly and clearly."
+    "Presentarse a sí mismo y a otros, pedir y dar información personal básica sobre nacionalidad, edad, familia y ocupación.",
+    "Comprender y utilizar expresiones cotidianas de uso frecuente para ordenar comida, comprar y pedir direcciones simples.",
+    "Describir rutinas diarias, horarios, el hogar, el clima actual y habilidades personales usando oraciones claras.",
+    "Comunicarse de forma elemental sobre experiencias recientes y planes próximos cuando el interlocutor habla despacio y con claridad."
   ],
   "passing_score": 70
 }

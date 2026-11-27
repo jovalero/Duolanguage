@@ -5,6 +5,7 @@ import {
   EXERCISE_TYPES,
   LEVEL_CODES,
   POS_TYPES,
+  normalizeAnswer,
   type ExerciseJson,
   type ExerciseType,
   type GrammarPointJson,
@@ -116,6 +117,14 @@ function readJsonFile<T>(
     });
     return null;
   }
+}
+
+function tokenizeForWordOrder(text: string): string[] {
+  return normalizeAnswer(text)
+    .replace(/[.,!?;:]/g, '')
+    .split(/\s+/)
+    .filter(Boolean)
+    .sort();
 }
 
 export function lintContentDirectory(
@@ -319,13 +328,20 @@ export function lintContentDirectory(
         grammarSlugs.add(gp.slug);
         globalGrammarSlugs.add(gp.slug);
       }
+      if (!Array.isArray(gp.examples) || gp.examples.length === 0) {
+        errors.push({
+          severity: 'error',
+          file: grammarRel,
+          path: `$[${idx}].examples`,
+          message: `Grammar point "${gp.slug}" must include at least 1 example.`,
+        });
+      }
     });
 
-    // 4. Validate vocab.json (no duplicate lemmas, valid pos_type)
+    // 4. Validate vocab.json (no duplicate lemmas, valid pos_type, complete examples)
     const vocabRel = `content/${dirName}/vocab.json`;
     const vocabLemmasExact = new Set<string>();
     const vocabLemmasNormalized = new Set<string>();
-    let missingExamplesCount = 0;
 
     vocabItems.forEach((item, idx) => {
       const trimmedLemma = item.lemma?.trim() ?? '';
@@ -360,23 +376,20 @@ export function lintContentDirectory(
         });
       }
 
-      if (!item.example_en || !item.example_es) {
-        missingExamplesCount += 1;
+      if (!item.example_en?.trim() || !item.example_es?.trim()) {
+        errors.push({
+          severity: 'error',
+          file: vocabRel,
+          path: `$[${idx}]`,
+          message: `Vocab lemma "${item.lemma}" is missing example_en or example_es.`,
+        });
       }
     });
-
-    if (missingExamplesCount > 0) {
-      warnings.push({
-        severity: 'warning',
-        file: vocabRel,
-        path: '$',
-        message: `${missingExamplesCount} vocab item(s) currently have null example_en or example_es.`,
-      });
-    }
 
     // 5. Validate lessons.json (unit_slug, grammar[], vocab[])
     const lessonsRel = `content/${dirName}/lessons.json`;
     const lessonSlugs = new Set<string>();
+    const examLessonSlugs = new Set<string>();
     const unitLessonPos = new Set<string>();
 
     lessons.forEach((lesson, idx) => {
@@ -398,6 +411,9 @@ export function lintContentDirectory(
         }
         lessonSlugs.add(lesson.slug);
         globalLessonSlugs.add(lesson.slug);
+        if (lesson.is_level_exam) {
+          examLessonSlugs.add(lesson.slug);
+        }
       }
 
       if (!unitSlugs.has(lesson.unit_slug)) {
@@ -456,6 +472,8 @@ export function lintContentDirectory(
 
     // 6. Cross-reference exercises against lessons, grammar_points, and vocab
     const lessonExercisePos = new Set<string>();
+    const exerciseCountByLesson = new Map<string, number>();
+
     exercises.forEach((ex, idx) => {
       const exContext = `content/${dirName}/exercises[${idx}] (${ex.lesson_slug}#${ex.position})`;
 
@@ -466,6 +484,18 @@ export function lintContentDirectory(
           path: '$.lesson_slug',
           message: `Exercise references unknown lesson_slug "${ex.lesson_slug}".`,
         });
+      } else if (examLessonSlugs.has(ex.lesson_slug)) {
+        errors.push({
+          severity: 'error',
+          file: exContext,
+          path: '$.lesson_slug',
+          message: `Exam lesson "${ex.lesson_slug}" (is_level_exam: true) uses RPC get_level_exam dynamically and should not have static exercises.`,
+        });
+      } else {
+        exerciseCountByLesson.set(
+          ex.lesson_slug,
+          (exerciseCountByLesson.get(ex.lesson_slug) ?? 0) + 1
+        );
       }
 
       const key = `${ex.lesson_slug}:${ex.position}`;
@@ -497,6 +527,21 @@ export function lintContentDirectory(
         });
       }
     });
+
+    // Verify every non-exam lesson has exercises
+    for (const lesson of lessons) {
+      if (!lesson.is_level_exam) {
+        const count = exerciseCountByLesson.get(lesson.slug) ?? 0;
+        if (count === 0) {
+          errors.push({
+            severity: 'error',
+            file: lessonsRel,
+            path: `lesson:${lesson.slug}`,
+            message: `Non-exam lesson "${lesson.slug}" has 0 exercises across exercises_u*.json.`,
+          });
+        }
+      }
+    }
 
     levels.push({
       dirName,
@@ -541,6 +586,15 @@ function validateExercisesFile(
         file: fileRelPath,
         path: `${base}.prompt`,
         message: 'Exercise prompt must be a non-empty string.',
+      });
+    }
+
+    if (!ex.explanation_md || typeof ex.explanation_md !== 'string') {
+      errors.push({
+        severity: 'error',
+        file: fileRelPath,
+        path: `${base}.explanation_md`,
+        message: 'Exercise explanation_md must be a non-empty string.',
       });
     }
 
@@ -592,14 +646,25 @@ function validateExercisesFile(
       }
     }
 
-    if (ex.type === 'fill_blank' && typeof content.sentence === 'string') {
-      if (!content.sentence.includes('___')) {
+    if (ex.type === 'fill_blank') {
+      if (typeof content.sentence !== 'string' || !content.sentence.includes('___')) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.content.sentence`,
           message: 'fill_blank content.sentence must include "___" placeholder.',
         });
+      }
+      if (Array.isArray(content.options) && typeof ex.answer === 'string') {
+        const normalizedOpts = content.options.map((o) => normalizeAnswer(String(o)));
+        if (!normalizedOpts.includes(normalizeAnswer(ex.answer))) {
+          errors.push({
+            severity: 'error',
+            file: fileRelPath,
+            path: `${base}.content.options`,
+            message: `fill_blank answer "${ex.answer}" is missing from content.options.`,
+          });
+        }
       }
     }
 
@@ -619,6 +684,16 @@ function validateExercisesFile(
           path: `${base}.content.options`,
           message: 'listen_choose requires at least 2 options.',
         });
+      } else if (typeof ex.answer === 'string') {
+        const normalizedOpts = content.options.map((o) => normalizeAnswer(String(o)));
+        if (!normalizedOpts.includes(normalizeAnswer(ex.answer))) {
+          errors.push({
+            severity: 'error',
+            file: fileRelPath,
+            path: `${base}.content.options`,
+            message: `listen_choose answer "${ex.answer}" is missing from content.options.`,
+          });
+        }
       }
     }
 
@@ -641,6 +716,17 @@ function validateExercisesFile(
           path: `${base}.content.words`,
           message: 'word_order requires content.words array with at least 2 tokens.',
         });
+      } else if (typeof ex.answer === 'string') {
+        const wordTokens = tokenizeForWordOrder(content.words.join(' '));
+        const answerTokens = tokenizeForWordOrder(ex.answer);
+        if (wordTokens.join('|') !== answerTokens.join('|')) {
+          errors.push({
+            severity: 'error',
+            file: fileRelPath,
+            path: `${base}.content.words`,
+            message: `word_order tokens [${content.words.join(', ')}] do not match answer "${ex.answer}".`,
+          });
+        }
       }
     }
   });

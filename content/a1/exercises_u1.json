@@ -3,119 +3,113 @@
     "lesson_slug": "u1-l1",
     "position": 1,
     "type": "translate_write",
-    "prompt": "Traduce al ingles: Hola, mi nombre es Ana.",
-    "content": {
-      "direction": "es-en",
-      "source_text": "Hola, mi nombre es Ana."
-    },
-    "answer": "Hello, my name is Ana.",
-    "accepted_answers": [
-      "Hello, my name's Ana.",
-      "Hi, my name is Ana.",
-      "Hi, my name's Ana."
-    ],
-    "explanation_md": "Usamos **my name is** (o la contraccion **my name's**) para decir nuestro nombre.",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "name"
+    "prompt": "Traduce al inglés: Hola, soy Sofía.",
+    "content": { "direction": "es-en", "source_text": "Hola, soy Sofía." },
+    "answer": "Hello, I'm Sofia.",
+    "accepted_answers": ["Hello, I am Sofia.", "Hi, I'm Sofia.", "Hi, I am Sofia.", "Hello, I'm Sofía.", "Hello, I am Sofía."],
+    "explanation_md": "En inglés nunca omitimos el pronombre sujeto **I**: decimos **I'm** (forma natural hablada) o **I am**.",
+    "grammar": "a1-verb-be-affirmative",
+    "vocab": "hello"
   },
   {
     "lesson_slug": "u1-l1",
     "position": 2,
     "type": "fill_blank",
-    "prompt": "Completa la oracion con la forma correcta del verbo 'to be'.",
+    "prompt": "Completa el saludo matutino con la forma correcta de 'to be'.",
     "content": {
-      "sentence": "I ___ happy to meet you.",
-      "hint": "verbo to be para 'I'",
-      "options": ["am", "is", "are"]
+      "sentence": "Good morning! My name ___ Lucas.",
+      "hint": "tercera persona singular (it)",
+      "options": ["is", "am", "are"]
     },
-    "answer": "am",
-    "accepted_answers": ["'m"],
-    "explanation_md": "Con el pronombre **I** siempre usamos **am**.",
+    "answer": "is",
+    "accepted_answers": ["'s"],
+    "explanation_md": "**My name** equivale a tercera persona singular (*it*), por eso lleva **is**.",
     "grammar": "a1-verb-be-affirmative",
-    "vocab": "happy"
+    "vocab": "morning"
   },
   {
     "lesson_slug": "u1-l1",
     "position": 3,
     "type": "word_order",
-    "prompt": "Ordena las palabras para formar una pregunta correcta.",
+    "prompt": "Ordena las palabras para presentar a dos personas.",
     "content": {
-      "words": ["is", "What", "name", "your"],
-      "translation": "Cual es tu nombre?"
+      "words": ["are", "friends", "They", "good"],
+      "translation": "Ellos son buenos amigos."
     },
-    "answer": "What is your name",
-    "accepted_answers": ["What's your name"],
-    "explanation_md": "En preguntas con **what**, colocamos el verbo **is** antes de **your name**.",
-    "grammar": "a1-possessive-adjectives",
+    "answer": "They are good friends",
+    "accepted_answers": ["They're good friends"],
+    "explanation_md": "Con **they** usamos **are**, y el adjetivo (**good**) siempre antecede al sustantivo.",
+    "grammar": "a1-subject-pronouns",
     "vocab": "name"
   },
   {
     "lesson_slug": "u1-l1",
     "position": 4,
     "type": "listen_choose",
-    "prompt": "Escucha el audio y selecciona lo que oyes.",
+    "prompt": "Escucha el saludo y elige la transcripción exacta.",
     "content": {
-      "audio_text": "Good morning, thank you!",
+      "audio_text": "Good afternoon! Welcome to our class.",
       "options": [
-        "Good morning, thank you!",
-        "Goodbye, thank you!",
-        "Good morning, please!"
+        "Good afternoon! Welcome to our class.",
+        "Good evening! Welcome to our class.",
+        "Good morning! Welcome to our class."
       ],
       "audio_asset_id": null
     },
-    "answer": "Good morning, thank you!",
+    "answer": "Good afternoon! Welcome to our class.",
     "accepted_answers": [],
-    "explanation_md": "**Good morning** significa *buenos dias* y **thank you** significa *gracias*.",
-    "grammar": null,
-    "vocab": "morning"
+    "explanation_md": "**Good afternoon** se utiliza desde el mediodía hasta aproximadamente las 18:00.",
+    "grammar": "a1-verb-be-affirmative",
+    "vocab": "afternoon"
   },
   {
     "lesson_slug": "u1-l1",
     "position": 5,
     "type": "dictation",
-    "prompt": "Escucha y escribe exactamente la frase en ingles.",
+    "prompt": "Escucha y escribe la oración en inglés.",
     "content": {
-      "audio_text": "Hello, I am Lucas.",
+      "audio_text": "Good evening, I am Clara.",
       "audio_asset_id": null,
-      "hint": "Saludo + presentacion"
+      "hint": "Saludo nocturno formal + presentación"
     },
-    "answer": "Hello, I am Lucas.",
-    "accepted_answers": ["Hello I am Lucas", "Hello, I'm Lucas."],
-    "explanation_md": "**Hello, I am Lucas** es la forma estandar de saludar y presentarse.",
+    "answer": "Good evening, I am Clara.",
+    "accepted_answers": ["Good evening I am Clara", "Good evening, I'm Clara."],
+    "explanation_md": "Usamos **Good evening** al llegar a un lugar por la noche (mientras que *Good night* es solo para despedirse o ir a dormir).",
     "grammar": "a1-subject-pronouns",
-    "vocab": "hello"
+    "vocab": "evening"
   },
   {
     "lesson_slug": "u1-l1",
     "position": 6,
     "type": "match_pairs",
-    "prompt": "Empareja cada expresion en ingles con su traduccion.",
+    "prompt": "Conecta cada saludo en inglés con su equivalente en español.",
     "content": {
       "pairs": [
         { "en": "hello", "es": "hola" },
-        { "en": "goodbye", "es": "adios" },
-        { "en": "please", "es": "por favor" },
-        { "en": "thank you", "es": "gracias" }
+        { "en": "goodbye", "es": "adiós" },
+        { "en": "morning", "es": "mañana" },
+        { "en": "afternoon", "es": "tarde" }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Estas cuatro expresiones de cortesia son esenciales en cualquier conversacion inicial.",
+    "explanation_md": "Vocabulario esencial para abrir y cerrar conversaciones en cualquier contexto.",
     "grammar": null,
-    "vocab": "thank you"
+    "vocab": "goodbye"
   },
+
   {
     "lesson_slug": "u1-l2",
     "position": 1,
     "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar el origen de alguien.",
+    "prompt": "Ordena las palabras para preguntar de dónde es alguien.",
     "content": {
       "words": ["from", "you", "Where", "are"],
-      "translation": "De donde sos?"
+      "translation": "¿De dónde sos?"
     },
     "answer": "Where are you from",
     "accepted_answers": [],
-    "explanation_md": "La estructura fija para preguntar origen es **Where + are + you + from?**",
+    "explanation_md": "En inglés la preposición **from** se coloca al final de la pregunta: **Where are you from?**",
     "grammar": "a1-verb-be-negative-questions",
     "vocab": "from"
   },
@@ -123,15 +117,15 @@
     "lesson_slug": "u1-l2",
     "position": 2,
     "type": "fill_blank",
-    "prompt": "Completa la respuesta negativa.",
+    "prompt": "Completa la negación correctamente.",
     "content": {
-      "sentence": "She ___ from Brazil; she's from Argentina.",
-      "hint": "is + not (contraccion)",
+      "sentence": "She ___ from Brazil; she's from Colombia.",
+      "hint": "forma negativa de 'is'",
       "options": ["isn't", "aren't", "am not"]
     },
     "answer": "isn't",
     "accepted_answers": ["is not"],
-    "explanation_md": "Con **she** negamos usando **isn't** (*is not*).",
+    "explanation_md": "Para **he / she / it**, la contracción negativa de *to be* es **isn't** (*is not*).",
     "grammar": "a1-verb-be-negative-questions",
     "vocab": "from"
   },
@@ -139,14 +133,11 @@
     "lesson_slug": "u1-l2",
     "position": 3,
     "type": "translate_write",
-    "prompt": "Traduce al ingles: Somos de una ciudad grande.",
-    "content": {
-      "direction": "es-en",
-      "source_text": "Somos de una ciudad grande."
-    },
-    "answer": "We are from a big city.",
-    "accepted_answers": ["We're from a big city."],
-    "explanation_md": "En ingles el adjetivo (**big**) va antes del sustantivo (**city**): *a big city*.",
+    "prompt": "Traduce al inglés: Somos de una ciudad grande.",
+    "content": { "direction": "es-en", "source_text": "Somos de una ciudad grande." },
+    "answer": "We're from a big city.",
+    "accepted_answers": ["We are from a big city."],
+    "explanation_md": "Recuerda colocar el adjetivo (**big**) antes del sustantivo (**city**): *a big city*.",
     "grammar": "a1-verb-be-affirmative",
     "vocab": "city"
   },
@@ -154,50 +145,70 @@
     "lesson_slug": "u1-l2",
     "position": 4,
     "type": "listen_choose",
-    "prompt": "Escucha la pregunta y elige la opcion correcta.",
+    "prompt": "Escucha la pregunta y elige la opción correcta.",
     "content": {
-      "audio_text": "Excuse me, are you from Spain?",
+      "audio_text": "Excuse me, what is your nationality?",
       "options": [
-        "Excuse me, are you from Spain?",
-        "Excuse me, is she from Spain?",
-        "Excuse me, we are from Spain."
+        "Excuse me, what is your nationality?",
+        "Excuse me, where is your country?",
+        "Excuse me, what is your city?"
       ],
       "audio_asset_id": null
     },
-    "answer": "Excuse me, are you from Spain?",
+    "answer": "Excuse me, what is your nationality?",
     "accepted_answers": [],
-    "explanation_md": "**Are you from...?** invierte **you are** para formular una pregunta cerrada.",
+    "explanation_md": "**What is your nationality?** se usa en registros formales o trámites.",
     "grammar": "a1-verb-be-negative-questions",
-    "vocab": "excuse me"
+    "vocab": "nationality"
   },
   {
     "lesson_slug": "u1-l2",
     "position": 5,
     "type": "dictation",
-    "prompt": "Escucha y transcribe la oracion.",
+    "prompt": "Escucha y transcribe la pregunta.",
     "content": {
-      "audio_text": "Argentina is a great country.",
+      "audio_text": "Are they from Argentina?",
       "audio_asset_id": null
     },
-    "answer": "Argentina is a great country.",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **is** porque *Argentina* es tercera persona singular (**it**).",
-    "grammar": "a1-verb-be-affirmative",
+    "answer": "Are they from Argentina?",
+    "accepted_answers": ["Are they from Argentina"],
+    "explanation_md": "Invertimos **they are** a **Are they...?** para formular preguntas cerradas.",
+    "grammar": "a1-verb-be-negative-questions",
     "vocab": "country"
   },
+  {
+    "lesson_slug": "u1-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "country", "es": "país" },
+        { "en": "city", "es": "ciudad" },
+        { "en": "nationality", "es": "nacionalidad" },
+        { "en": "excuse me", "es": "disculpe" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos frecuentes al presentarse o completar formularios internacionales.",
+    "grammar": null,
+    "vocab": "excuse me"
+  },
+
   {
     "lesson_slug": "u1-l3",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Elige el articulo indefinido correcto antes de la profesion.",
+    "prompt": "Selecciona el artículo indefinido adecuado.",
     "content": {
-      "sentence": "My sister is ___ engineer.",
-      "hint": "'engineer' empieza con sonido vocal",
+      "sentence": "Marco is ___ engineer in Milan.",
+      "hint": "'engineer' comienza con sonido vocal",
       "options": ["an", "a", "the"]
     },
     "answer": "an",
     "accepted_answers": [],
-    "explanation_md": "Usamos **an** antes de palabras que comienzan con sonido vocal como *engineer*.",
+    "explanation_md": "Usamos **an** antes de sustantivos singulares que inician con sonido vocal (*an engineer*).",
     "grammar": "a1-indefinite-articles-a-an",
     "vocab": "engineer"
   },
@@ -205,14 +216,11 @@
     "lesson_slug": "u1-l3",
     "position": 2,
     "type": "translate_write",
-    "prompt": "Traduce al ingles: Ella es medica.",
-    "content": {
-      "direction": "es-en",
-      "source_text": "Ella es medica."
-    },
+    "prompt": "Traduce al inglés: Ella es médica.",
+    "content": { "direction": "es-en", "source_text": "Ella es médica." },
     "answer": "She is a doctor.",
     "accepted_answers": ["She's a doctor."],
-    "explanation_md": "Recorda incluir siempre **a** antes de una profesion singular en ingles: *a doctor*.",
+    "explanation_md": "¡Atención! A diferencia del español, en inglés siempre va **a / an** antes de una profesión singular.",
     "grammar": "a1-indefinite-articles-a-an",
     "vocab": "doctor"
   },
@@ -220,100 +228,167 @@
     "lesson_slug": "u1-l3",
     "position": 3,
     "type": "word_order",
-    "prompt": "Ordena las palabras para formar una negacion.",
+    "prompt": "Ordena las palabras para negar una profesión.",
     "content": {
-      "words": ["not", "teacher", "I'm", "a"],
-      "translation": "No soy profesor."
+      "words": ["not", "waiter", "I'm", "a"],
+      "translation": "No soy mozo."
     },
-    "answer": "I'm not a teacher",
-    "accepted_answers": ["I am not a teacher"],
-    "explanation_md": "Con **I**, la negacion contraida es **I'm not** seguida de **a teacher**.",
+    "answer": "I'm not a waiter",
+    "accepted_answers": ["I am not a waiter"],
+    "explanation_md": "Con **I**, la negación contraída es **I'm not** seguida de **a + profesión**.",
     "grammar": "a1-verb-be-negative-questions",
-    "vocab": "teacher"
+    "vocab": "waiter"
   },
   {
     "lesson_slug": "u1-l3",
     "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración correcta.",
+    "content": {
+      "audio_text": "Is he a nurse or a doctor?",
+      "options": [
+        "Is he a nurse or a doctor?",
+        "He is a nurse and a doctor.",
+        "Are you a nurse or a doctor?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Is he a nurse or a doctor?",
+    "accepted_answers": [],
+    "explanation_md": "Observa que repetimos el artículo **a** delante de cada profesión: *a nurse or a doctor*.",
+    "grammar": "a1-indefinite-articles-a-an",
+    "vocab": "nurse"
+  },
+  {
+    "lesson_slug": "u1-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "We aren't teachers; we're students.",
+      "audio_asset_id": null
+    },
+    "answer": "We aren't teachers; we're students.",
+    "accepted_answers": ["We aren't teachers, we're students.", "We are not teachers, we are students.", "We aren't teachers we're students"],
+    "explanation_md": "En plural (*teachers, students*) **no** usamos *a / an*.",
+    "grammar": "a1-verb-be-negative-questions",
+    "vocab": "student"
+  },
+  {
+    "lesson_slug": "u1-l3",
+    "position": 6,
     "type": "match_pairs",
-    "prompt": "Conecta cada profesion o palabra con su significado.",
+    "prompt": "Empareja cada profesión con su traducción.",
     "content": {
       "pairs": [
-        { "en": "student", "es": "estudiante" },
         { "en": "teacher", "es": "profesor" },
-        { "en": "doctor", "es": "medico" },
-        { "en": "engineer", "es": "ingeniero" }
+        { "en": "doctor", "es": "médico" },
+        { "en": "nurse", "es": "enfermero" },
+        { "en": "waiter", "es": "mozo" }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Vocabulario esencial de ocupaciones del nivel A1.",
+    "explanation_md": "Ocupaciones frecuentes del nivel A1.",
     "grammar": "a1-indefinite-articles-a-an",
-    "vocab": "student"
+    "vocab": "teacher"
   },
+
   {
     "lesson_slug": "u1-l4",
     "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con el adjetivo posesivo correcto.",
-    "content": {
-      "sentence": "This is Maria, and ___ passport is on the table.",
-      "hint": "posesivo para 'she'",
-      "options": ["her", "his", "your"]
-    },
-    "answer": "her",
-    "accepted_answers": [],
-    "explanation_md": "Para poseedora femenina (*Maria / she*) usamos **her**.",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "passport"
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Disculpe, ¿usted es el profesor?",
+    "content": { "direction": "es-en", "source_text": "Disculpe, ¿usted es el profesor?" },
+    "answer": "Excuse me, are you the teacher?",
+    "accepted_answers": ["Excuse me are you the teacher"],
+    "explanation_md": "El pronombre **you** sirve tanto para trato informal (*vos/tú*) como formal (*usted*).",
+    "grammar": "a1-verb-be-negative-questions",
+    "vocab": "excuse me"
   },
   {
     "lesson_slug": "u1-l4",
     "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al ingles: Ellos son mis amigos.",
+    "type": "fill_blank",
+    "prompt": "Completa el diálogo en el control de migraciones.",
     "content": {
-      "direction": "es-en",
-      "source_text": "Ellos son mis amigos."
+      "sentence": "Here ___ my passport, please.",
+      "hint": "singular",
+      "options": ["is", "are", "am"]
     },
-    "answer": "They are my friends.",
-    "accepted_answers": ["They're my friends."],
-    "explanation_md": "El posesivo **my** sirve tanto para singular (*my friend*) como plural (*my friends*).",
-    "grammar": "a1-subject-pronouns",
-    "vocab": "friend"
+    "answer": "is",
+    "accepted_answers": ["'s"],
+    "explanation_md": "**Here is...** (*Acá está...*) concuerda en singular con *my passport*.",
+    "grammar": "a1-verb-be-affirmative",
+    "vocab": "passport"
   },
   {
     "lesson_slug": "u1-l4",
     "position": 3,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
+    "type": "word_order",
+    "prompt": "Ordena las palabras para agradecer con cortesía.",
     "content": {
-      "audio_text": "We aren't tired today, we're very happy!",
-      "options": [
-        "We aren't tired today, we're very happy!",
-        "They aren't tired today, they're very happy!",
-        "We are tired today, we aren't happy!"
-      ],
-      "audio_asset_id": null
+      "words": ["much", "you", "Thank", "very"],
+      "translation": "¡Muchas gracias!"
     },
-    "answer": "We aren't tired today, we're very happy!",
+    "answer": "Thank you very much",
     "accepted_answers": [],
-    "explanation_md": "**We aren't** es la contraccion negativa de *we are not*.",
-    "grammar": "a1-verb-be-negative-questions",
-    "vocab": "tired"
+    "explanation_md": "**Thank you very much** es la fórmula estándar para agradecer con énfasis.",
+    "grammar": "a1-subject-pronouns",
+    "vocab": "thank you"
   },
   {
     "lesson_slug": "u1-l4",
     "position": 4,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la pregunta.",
+    "type": "listen_choose",
+    "prompt": "Escucha la frase en recepción y elige lo que oyes.",
     "content": {
-      "audio_text": "Are you happy here?",
+      "audio_text": "Your passport, please. Thank you!",
+      "options": [
+        "Your passport, please. Thank you!",
+        "My passport, please. Goodbye!",
+        "Your nationality, please. Thank you!"
+      ],
       "audio_asset_id": null
     },
-    "answer": "Are you happy here?",
-    "accepted_answers": ["Are you happy here"],
-    "explanation_md": "Invertimos **you are** a **Are you...?** para preguntar.",
-    "grammar": "a1-verb-be-negative-questions",
-    "vocab": "happy"
+    "answer": "Your passport, please. Thank you!",
+    "accepted_answers": [],
+    "explanation_md": "Frase clave en hoteles y aeropuertos al solicitar documentación.",
+    "grammar": null,
+    "vocab": "please"
+  },
+  {
+    "lesson_slug": "u1-l4",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta completa.",
+    "content": {
+      "audio_text": "Is she an engineer from Madrid?",
+      "audio_asset_id": null
+    },
+    "answer": "Is she an engineer from Madrid?",
+    "accepted_answers": ["Is she an engineer from Madrid"],
+    "explanation_md": "Integra inversión interrogativa (**Is she**), artículo (**an engineer**) y origen (**from Madrid**).",
+    "grammar": "a1-indefinite-articles-a-an",
+    "vocab": "engineer"
+  },
+  {
+    "lesson_slug": "u1-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada expresión clave de cortesía y viaje.",
+    "content": {
+      "pairs": [
+        { "en": "passport", "es": "pasaporte" },
+        { "en": "please", "es": "por favor" },
+        { "en": "thank you", "es": "gracias" },
+        { "en": "evening", "es": "noche" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario de la Unidad 1.",
+    "grammar": null,
+    "vocab": "passport"
   }
 ]

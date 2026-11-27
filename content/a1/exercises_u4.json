@@ -1,0 +1,389 @@
+[
+  {
+    "lesson_slug": "u4-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra adecuada para un sustantivo incontable en afirmativo.",
+    "content": {
+      "sentence": "I usually eat ___ bread with butter for breakfast.",
+      "hint": "'bread' es incontable en inglés",
+      "options": ["some", "a", "an"]
+    },
+    "answer": "some",
+    "accepted_answers": [],
+    "explanation_md": "En inglés **bread** es incontable: nunca decimos *a bread*, sino **some bread** (o *a piece of bread*).",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "bread"
+  },
+  {
+    "lesson_slug": "u4-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella come una manzana por la tarde.",
+    "content": { "direction": "es-en", "source_text": "Ella come una manzana por la tarde." },
+    "answer": "She eats an apple in the afternoon.",
+    "accepted_answers": [],
+    "explanation_md": "**Apple** es contable y empieza con sonido vocal, por lo que lleva **an**.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "apple"
+  },
+  {
+    "lesson_slug": "u4-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para ofrecer té con cortesía.",
+    "content": {
+      "words": ["like", "Would", "some", "tea", "you"],
+      "translation": "¿Te gustaría algo de té?"
+    },
+    "answer": "Would you like some tea",
+    "accepted_answers": [],
+    "explanation_md": "En ofrecimientos corteses (**Would you like...?**) usamos **some** en lugar de *any*.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "tea"
+  },
+  {
+    "lesson_slug": "u4-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona lo que oyes.",
+    "content": {
+      "audio_text": "I drink water and black coffee every morning.",
+      "options": [
+        "I drink water and black coffee every morning.",
+        "I drink milk and hot tea every morning.",
+        "I buy bread and fresh milk every morning."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I drink water and black coffee every morning.",
+    "accepted_answers": [],
+    "explanation_md": "Al hablar de sustancias en general (*water, black coffee*), no usamos artículo.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "water"
+  },
+  {
+    "lesson_slug": "u4-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Do you want milk in your coffee?",
+      "audio_asset_id": null
+    },
+    "answer": "Do you want milk in your coffee?",
+    "accepted_answers": ["Do you want milk in your coffee"],
+    "explanation_md": "Tanto **milk** como **coffee** son incontables cuando nos referimos al líquido.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "milk"
+  },
+  {
+    "lesson_slug": "u4-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada alimento o bebida con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "water", "es": "agua" },
+        { "en": "coffee", "es": "café" },
+        { "en": "bread", "es": "pan" },
+        { "en": "apple", "es": "manzana" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario básico de desayuno y merienda.",
+    "grammar": null,
+    "vocab": "coffee"
+  },
+
+  {
+    "lesson_slug": "u4-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa con el cuantificador correcto.",
+    "content": {
+      "sentence": "We don't have ___ cheese for the sandwiches.",
+      "hint": "oración negativa -> any",
+      "options": ["any", "some", "a"]
+    },
+    "answer": "any",
+    "accepted_answers": [],
+    "explanation_md": "En oraciones negativas usamos **any** tanto con sustantivos incontables (*cheese*) como plurales.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "cheese"
+  },
+  {
+    "lesson_slug": "u4-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Tenemos algo de arroz?",
+    "content": { "direction": "es-en", "source_text": "¿Tenemos algo de arroz?" },
+    "answer": "Do we have any rice?",
+    "accepted_answers": ["Do we have any rice"],
+    "explanation_md": "En preguntas abiertas para averiguar disponibilidad usamos **any**: *Do we have any rice?*",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "rice"
+  },
+  {
+    "lesson_slug": "u4-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un almuerzo saludable.",
+    "content": {
+      "words": ["vegetables", "eat", "with", "fish", "They", "fresh"],
+      "translation": "Ellos comen pescado con verduras frescas."
+    },
+    "answer": "They eat fish with fresh vegetables",
+    "accepted_answers": [],
+    "explanation_md": "**Fish** (como comida) es incontable y **vegetables** es contable plural.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "vegetables"
+  },
+  {
+    "lesson_slug": "u4-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "She drinks some orange juice, and he eats chicken.",
+      "options": [
+        "She drinks some orange juice, and he eats chicken.",
+        "She doesn't drink any juice, and he eats fish.",
+        "He drinks some orange juice, and she eats cheese."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She drinks some orange juice, and he eats chicken.",
+    "accepted_answers": [],
+    "explanation_md": "**Some orange juice** ilustra el uso afirmativo de *some* con líquidos.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "juice"
+  },
+  {
+    "lesson_slug": "u4-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "I don't eat any chicken or fish.",
+      "audio_asset_id": null
+    },
+    "answer": "I don't eat any chicken or fish.",
+    "accepted_answers": ["I do not eat any chicken or fish."],
+    "explanation_md": "En negaciones conectamos dos opciones excluyentes con **or** (*chicken or fish*).",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "chicken"
+  },
+  {
+    "lesson_slug": "u4-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada ingrediente con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "cheese", "es": "queso" },
+        { "en": "rice", "es": "arroz" },
+        { "en": "chicken", "es": "pollo" },
+        { "en": "fish", "es": "pescado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Ingredientes habituales de almuerzo y cena.",
+    "grammar": null,
+    "vocab": "fish"
+  },
+
+  {
+    "lesson_slug": "u4-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta según si 'sugar' es contable o incontable.",
+    "content": {
+      "sentence": "How ___ sugar do you put in your coffee?",
+      "hint": "'sugar' es incontable",
+      "options": ["much", "many", "some"]
+    },
+    "answer": "much",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **How much** con sustantivos incontables como *sugar, salt, water, milk*.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "sugar"
+  },
+  {
+    "lesson_slug": "u4-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta con sustantivo plural contable.",
+    "content": {
+      "sentence": "How ___ apples do we need for the pie?",
+      "hint": "'apples' es plural contable",
+      "options": ["many", "much", "any"]
+    },
+    "answer": "many",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **How many** seguido de sustantivos contables en plural (*apples*).",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "apple"
+  },
+  {
+    "lesson_slug": "u4-l3",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo hambre y mucha sed.",
+    "content": { "direction": "es-en", "source_text": "Tengo hambre y mucha sed." },
+    "answer": "I'm hungry and very thirsty.",
+    "accepted_answers": ["I am hungry and very thirsty."],
+    "explanation_md": "¡Falso amigo clásico! En inglés no se dice *I have hunger/thirst*, sino **I am hungry / thirsty** con *to be*.",
+    "grammar": "a1-verb-be-affirmative",
+    "vocab": "hungry"
+  },
+  {
+    "lesson_slug": "u4-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hablar del consumo diario de agua.",
+    "content": {
+      "words": ["water", "much", "drink", "How", "you", "do"],
+      "translation": "¿Cuánta agua tomas?"
+    },
+    "answer": "How much water do you drink",
+    "accepted_answers": [],
+    "explanation_md": "Estructura: **How much + sustantivo incontable + do/does + sujeto + verbo**.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "water"
+  },
+  {
+    "lesson_slug": "u4-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "This rice doesn't need any salt.",
+      "audio_asset_id": null
+    },
+    "answer": "This rice doesn't need any salt.",
+    "accepted_answers": ["This rice does not need any salt."],
+    "explanation_md": "**Rice** toma verbo singular (**doesn't need**) y **salt** va con **any** en negativo.",
+    "grammar": "a1-countable-uncountable-some-any",
+    "vocab": "salt"
+  },
+  {
+    "lesson_slug": "u4-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "sugar", "es": "azúcar" },
+        { "en": "salt", "es": "sal" },
+        { "en": "hungry", "es": "con hambre" },
+        { "en": "thirsty", "es": "con sed" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Condimentos y sensaciones físicas ligadas a las comidas.",
+    "grammar": null,
+    "vocab": "thirsty"
+  },
+
+  {
+    "lesson_slug": "u4-l4",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para pedir el menú con amabilidad.",
+    "content": {
+      "words": ["menu", "have", "Can", "the", "I", "please"],
+      "translation": "¿Me trae el menú, por favor?"
+    },
+    "answer": "Can I have the menu please",
+    "accepted_answers": [],
+    "explanation_md": "**Can I have..., please?** es la expresión más natural para pedir algo a un camarero.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "menu"
+  },
+  {
+    "lesson_slug": "u4-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Quisiera un café, por favor.",
+    "content": { "direction": "es-en", "source_text": "Quisiera un café, por favor." },
+    "answer": "I'd like a coffee, please.",
+    "accepted_answers": ["I would like a coffee, please.", "I'd like a coffee please", "I would like a coffee please"],
+    "explanation_md": "**I'd like** (*I would like*) suena mucho más cortés que *I want* al ordenar. En un café, *a coffee* equivale a *a cup of coffee*.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "coffee"
+  },
+  {
+    "lesson_slug": "u4-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta del mozo en el restaurante.",
+    "content": {
+      "sentence": "Good evening! Are you ready to ___?",
+      "hint": "pedir / ordenar",
+      "options": ["order", "bill", "menu"]
+    },
+    "answer": "order",
+    "accepted_answers": [],
+    "explanation_md": "**Are you ready to order?** significa *¿Están listos para pedir?*",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "order"
+  },
+  {
+    "lesson_slug": "u4-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "This fish is delicious! Can we have the bill, please?",
+      "options": [
+        "This fish is delicious! Can we have the bill, please?",
+        "This chicken is delicious! Can we see the menu, please?",
+        "This bread is delicious! How much is the coffee?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This fish is delicious! Can we have the bill, please?",
+    "accepted_answers": [],
+    "explanation_md": "**The bill** (o *the check* en EE. UU.) es la cuenta al terminar de comer.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "bill"
+  },
+  {
+    "lesson_slug": "u4-l4",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta sobre el total.",
+    "content": {
+      "audio_text": "Excuse me, how much is the bill?",
+      "audio_asset_id": null
+    },
+    "answer": "Excuse me, how much is the bill?",
+    "accepted_answers": ["Excuse me how much is the bill"],
+    "explanation_md": "**How much is...?** también se emplea para preguntar precios o importes.",
+    "grammar": "a1-how-much-how-many-requests",
+    "vocab": "bill"
+  },
+  {
+    "lesson_slug": "u4-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta el vocabulario gastronómico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "menu", "es": "menú" },
+        { "en": "bill", "es": "cuenta" },
+        { "en": "order", "es": "pedir" },
+        { "en": "delicious", "es": "delicioso" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos indispensables para comer afuera.",
+    "grammar": null,
+    "vocab": "delicious"
+  }
+]

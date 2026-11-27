@@ -1,0 +1,390 @@
+[
+  {
+    "lesson_slug": "u7-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la descripción del clima en este preciso momento.",
+    "content": {
+      "sentence": "Take your umbrella because it ___ raining right now!",
+      "hint": "Present Continuous: it + is",
+      "options": ["is", "are", "does"]
+    },
+    "answer": "is",
+    "accepted_answers": ["'s"],
+    "explanation_md": "En inglés los fenómenos climáticos llevan el sujeto obligatorio **it** + **is raining**.",
+    "grammar": "a1-present-continuous",
+    "vocab": "umbrella"
+  },
+  {
+    "lesson_slug": "u7-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hoy está cálido y soleado.",
+    "content": { "direction": "es-en", "source_text": "Hoy está cálido y soleado." },
+    "answer": "It's warm and sunny today.",
+    "accepted_answers": ["It is warm and sunny today.", "Today it's warm and sunny.", "Today it is warm and sunny."],
+    "explanation_md": "Con adjetivos climáticos (*sunny, cloudy, windy, hot, cold, warm*) usamos **It is / It's** (no *It makes*).",
+    "grammar": "a1-verb-be-affirmative",
+    "vocab": "sunny"
+  },
+  {
+    "lesson_slug": "u7-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un día frío y ventoso.",
+    "content": {
+      "words": ["outside", "cold", "and", "windy", "It's"],
+      "translation": "Está frío y ventoso afuera."
+    },
+    "answer": "It's cold and windy outside",
+    "accepted_answers": ["It's windy and cold outside", "It is cold and windy outside"],
+    "explanation_md": "**Outside** (*afuera*) va al final como adverbio de lugar.",
+    "grammar": "a1-present-continuous",
+    "vocab": "windy"
+  },
+  {
+    "lesson_slug": "u7-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The sky is cloudy, so it isn't hot this afternoon.",
+      "options": [
+        "The sky is cloudy, so it isn't hot this afternoon.",
+        "The sky is sunny, and it's very hot this afternoon.",
+        "It is rainy and cold every morning."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The sky is cloudy, so it isn't hot this afternoon.",
+    "accepted_answers": [],
+    "explanation_md": "**Cloudy** (*nublado*) deriva del sustantivo *cloud* (*nube*).",
+    "grammar": "a1-present-continuous",
+    "vocab": "cloudy"
+  },
+  {
+    "lesson_slug": "u7-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "I stay home on rainy days.",
+      "audio_asset_id": null
+    },
+    "answer": "I stay home on rainy days.",
+    "accepted_answers": ["I stay at home on rainy days."],
+    "explanation_md": "Para referirnos a tipos de días en general usamos **on** (*on rainy days*).",
+    "grammar": "a1-prepositions-of-time",
+    "vocab": "rainy"
+  },
+  {
+    "lesson_slug": "u7-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada adjetivo climático con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "sunny", "es": "soleado" },
+        { "en": "cloudy", "es": "nublado" },
+        { "en": "cold", "es": "frío" },
+        { "en": "warm", "es": "cálido" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial del estado del tiempo.",
+    "grammar": null,
+    "vocab": "warm"
+  },
+
+  {
+    "lesson_slug": "u7-l2",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar qué lleva puesto alguien.",
+    "content": {
+      "words": ["wearing", "you", "today", "are", "What"],
+      "translation": "¿Qué llevas puesto hoy?"
+    },
+    "answer": "What are you wearing today",
+    "accepted_answers": [],
+    "explanation_md": "En inglés para describir la ropa que alguien tiene puesta ahora mismo siempre usamos Present Continuous: **wearing**.",
+    "grammar": "a1-present-continuous",
+    "vocab": "wear"
+  },
+  {
+    "lesson_slug": "u7-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en Present Continuous.",
+    "content": {
+      "sentence": "He is ___ a warm jacket because it's cold.",
+      "hint": "wear + -ing",
+      "options": ["wearing", "wears", "wear"]
+    },
+    "answer": "wearing",
+    "accepted_answers": [],
+    "explanation_md": "Después de *am / is / are* en Present Continuous el verbo lleva **-ing**: *is wearing*.",
+    "grammar": "a1-present-continuous",
+    "vocab": "jacket"
+  },
+  {
+    "lesson_slug": "u7-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella lleva puesto un vestido rojo.",
+    "content": { "direction": "es-en", "source_text": "Ella lleva puesto un vestido rojo." },
+    "answer": "She's wearing a red dress.",
+    "accepted_answers": ["She is wearing a red dress."],
+    "explanation_md": "El color (**red**) se ubica antes de la prenda (**dress**): *a red dress*.",
+    "grammar": "a1-present-continuous",
+    "vocab": "dress"
+  },
+  {
+    "lesson_slug": "u7-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "I'm wearing jeans, a white shirt, and black shoes.",
+      "options": [
+        "I'm wearing jeans, a white shirt, and black shoes.",
+        "He's buying jeans, a blue jacket, and brown shoes.",
+        "I'm not wearing a shirt or black shoes."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'm wearing jeans, a white shirt, and black shoes.",
+    "accepted_answers": [],
+    "explanation_md": "Prendas plurales como **jeans** y **shoes** no llevan artículo *a*, a diferencia de *a white shirt*.",
+    "grammar": "a1-present-continuous",
+    "vocab": "shirt"
+  },
+  {
+    "lesson_slug": "u7-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración negativa.",
+    "content": {
+      "audio_text": "They aren't wearing jackets today.",
+      "audio_asset_id": null
+    },
+    "answer": "They aren't wearing jackets today.",
+    "accepted_answers": ["They are not wearing jackets today."],
+    "explanation_md": "Negación en Present Continuous: **aren't + verbo-ing**.",
+    "grammar": "a1-present-continuous",
+    "vocab": "jacket"
+  },
+  {
+    "lesson_slug": "u7-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada prenda de vestir con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "shirt", "es": "camisa" },
+        { "en": "jacket", "es": "campera" },
+        { "en": "shoes", "es": "zapatos" },
+        { "en": "dress", "es": "vestido" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Indumentaria cotidiana esencial.",
+    "grammar": null,
+    "vocab": "shoes"
+  },
+
+  {
+    "lesson_slug": "u7-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo verbal correcto para un hábito frecuente ('usually').",
+    "content": {
+      "sentence": "I usually ___ jeans to work on Fridays.",
+      "hint": "hábito -> Present Simple",
+      "options": ["wear", "am wearing", "wearing"]
+    },
+    "answer": "wear",
+    "accepted_answers": [],
+    "explanation_md": "Marcadores de hábito como **usually** o *on Fridays* piden **Present Simple** (**wear**).",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "jeans"
+  },
+  {
+    "lesson_slug": "u7-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Ahora completa la segunda parte contrastando con lo que ocurre 'today'.",
+    "content": {
+      "sentence": "She usually wears jeans, but today she ___ wearing a dress.",
+      "hint": "acción temporal hoy -> Present Continuous",
+      "options": ["is", "does", "has"]
+    },
+    "answer": "is",
+    "accepted_answers": ["'s"],
+    "explanation_md": "**Today / right now** marcan una excepción en curso, por lo que usamos **is wearing**.",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "dress"
+  },
+  {
+    "lesson_slug": "u7-l3",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estoy comprando un regalo para mi madre.",
+    "content": { "direction": "es-en", "source_text": "Estoy comprando un regalo para mi madre." },
+    "answer": "I'm buying a gift for my mother.",
+    "accepted_answers": ["I am buying a gift for my mother.", "I'm buying a present for my mother.", "I am buying a present for my mother."],
+    "explanation_md": "**Am/is/are + buying** indica una compra en proceso ahora mismo.",
+    "grammar": "a1-present-continuous",
+    "vocab": "buy"
+  },
+  {
+    "lesson_slug": "u7-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar qué está comprando él.",
+    "content": {
+      "words": ["buying", "he", "now", "What", "is"],
+      "translation": "¿Qué está comprando él ahora?"
+    },
+    "answer": "What is he buying now",
+    "accepted_answers": [],
+    "explanation_md": "**Now** confirma que se trata de una acción en progreso (**What is he buying**).",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "buy"
+  },
+  {
+    "lesson_slug": "u7-l3",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "He doesn't usually carry an umbrella, but it's raining now.",
+      "options": [
+        "He doesn't usually carry an umbrella, but it's raining now.",
+        "He isn't carrying an umbrella because it's sunny now.",
+        "He always carries an umbrella when it's cloudy."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He doesn't usually carry an umbrella, but it's raining now.",
+    "accepted_answers": [],
+    "explanation_md": "Excelente contraste entre rutina negativa (**doesn't usually carry**) y momento actual (**it's raining now**).",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "umbrella"
+  },
+  {
+    "lesson_slug": "u7-l3",
+    "position": 6,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "We usually work, but today we're resting.",
+      "audio_asset_id": null
+    },
+    "answer": "We usually work, but today we're resting.",
+    "accepted_answers": ["We usually work, but today we are resting."],
+    "explanation_md": "Contraste directo: **we usually work** (rutina) vs. **today we're resting** (hoy).",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "wear"
+  },
+
+  {
+    "lesson_slug": "u7-l4",
+    "position": 1,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cuánto cuestan estos zapatos?",
+    "content": { "direction": "es-en", "source_text": "¿Cuánto cuestan estos zapatos?" },
+    "answer": "How much are these shoes?",
+    "accepted_answers": ["How much do these shoes cost?"],
+    "explanation_md": "Con sustantivos plurales (*these shoes*) preguntamos el precio usando **How much are...?**",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "shoes"
+  },
+  {
+    "lesson_slug": "u7-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la consulta al vendedor en una tienda de ropa.",
+    "content": {
+      "sentence": "Excuse me, do you have this shirt in a medium ___?",
+      "hint": "talle",
+      "options": ["size", "price", "pay"]
+    },
+    "answer": "size",
+    "accepted_answers": [],
+    "explanation_md": "**In a small / medium / large size** (o *in my size*) se usa para pedir talles.",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "size"
+  },
+  {
+    "lesson_slug": "u7-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar cómo pagar.",
+    "content": {
+      "words": ["card", "pay", "by", "I", "Can"],
+      "translation": "¿Puedo pagar con tarjeta?"
+    },
+    "answer": "Can I pay by card",
+    "accepted_answers": [],
+    "explanation_md": "En inglés decimos **pay by card** (con tarjeta) e **in cash** (en efectivo).",
+    "grammar": "a1-can-ability",
+    "vocab": "pay"
+  },
+  {
+    "lesson_slug": "u7-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige la opción exacta.",
+    "content": {
+      "audio_text": "That jacket is too expensive, but this shirt is cheap.",
+      "options": [
+        "That jacket is too expensive, but this shirt is cheap.",
+        "This jacket is very cheap, and that shirt is expensive.",
+        "Those shoes are too small, and the price is high."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "That jacket is too expensive, but this shirt is cheap.",
+    "accepted_answers": [],
+    "explanation_md": "**Too expensive** significa *demasiado caro* (más de lo deseado).",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "expensive"
+  },
+  {
+    "lesson_slug": "u7-l4",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "The price of these jeans is very good.",
+      "audio_asset_id": null
+    },
+    "answer": "The price of these jeans is very good.",
+    "accepted_answers": [],
+    "explanation_md": "El núcleo del sujeto es singular (**The price**), por eso el verbo es **is**.",
+    "grammar": "a1-present-simple-vs-continuous",
+    "vocab": "price"
+  },
+  {
+    "lesson_slug": "u7-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona el vocabulario comercial con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "buy", "es": "comprar" },
+        { "en": "pay", "es": "pagar" },
+        { "en": "cheap", "es": "barato" },
+        { "en": "expensive", "es": "caro" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para ir de compras.",
+    "grammar": null,
+    "vocab": "cheap"
+  }
+]

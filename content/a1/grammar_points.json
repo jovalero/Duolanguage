@@ -2,77 +2,203 @@
   {
     "slug": "a1-subject-pronouns",
     "title": "Subject Pronouns (I, you, he, she, it, we, they)",
-    "explanation_md": "En ingles las oraciones siempre llevan un pronombre sujeto explicito antes del verbo: **I** (yo), **you** (vos/tu/ustedes), **he** (el), **she** (ella), **it** (eso/cosa/animal), **we** (nosotros), **they** (ellos/ellas).",
+    "explanation_md": "En inglés el sujeto **nunca se omite** antes del verbo conjugado:\n- **I** (yo — siempre en mayúscula)\n- **you** (vos / tú / usted / ustedes)\n- **he** (él), **she** (ella), **it** (ello: un objeto, lugar, clima o animal)\n- **we** (nosotros/as), **they** (ellos/as, para personas o cosas en plural).",
     "examples": [
       { "en": "I am from Argentina.", "es": "Soy de Argentina." },
-      { "en": "She is a doctor.", "es": "Ella es medica." },
-      { "en": "They are my friends.", "es": "Ellos son mis amigos." }
+      { "en": "It is a great city.", "es": "Es una gran ciudad." },
+      { "en": "They are students.", "es": "Ellos son estudiantes." }
     ]
   },
   {
     "slug": "a1-verb-be-affirmative",
     "title": "Verb 'to be' — Affirmative & Contractions",
-    "explanation_md": "El verbo **to be** equivale a *ser* o *estar*. Se conjuga como **I am (I'm)**, **you/we/they are (you're, we're, they're)** y **he/she/it is (he's, she's, it's)**.",
+    "explanation_md": "El verbo **to be** equivale tanto a *ser* como a *estar*:\n- **I am** (`I'm`)\n- **you / we / they are** (`you're`, `we're`, `they're`)\n- **he / she / it is** (`he's`, `she's`, `it's`)\n\nEn el inglés hablado y cotidiano las contracciones son la forma más natural.",
     "examples": [
-      { "en": "I'm a student.", "es": "Soy estudiante." },
-      { "en": "He's very tired today.", "es": "El esta muy cansado hoy." },
-      { "en": "We're in Buenos Aires.", "es": "Estamos en Buenos Aires." }
+      { "en": "I'm happy to meet you.", "es": "Estoy feliz de conocerte." },
+      { "en": "She's a nurse in Madrid.", "es": "Ella es enfermera en Madrid." },
+      { "en": "We're from Uruguay.", "es": "Somos de Uruguay." }
     ]
   },
   {
     "slug": "a1-verb-be-negative-questions",
-    "title": "Verb 'to be' — Negative & Questions",
-    "explanation_md": "Para negar agregamos **not** despues del verbo (**am not**, **isn't**, **aren't**). Para preguntar invertimos el orden: **Are you...?** / **Is she...?** / **Where are you from?**",
+    "title": "Verb 'to be' — Negatives & Questions",
+    "explanation_md": "- **Negación:** colocamos **not** después del verbo: `I'm not`, `isn't` (*is not*), `aren't` (*are not*).\n- **Preguntas:** invertimos el orden verbo + sujeto: **Are you...?** / **Is he...?** / **Where are they from?**\n- En respuestas cortas afirmativas **no** se contrae: *Yes, I am* (nunca *Yes, I'm*).",
     "examples": [
-      { "en": "I'm not a teacher.", "es": "No soy profesor." },
-      { "en": "Are you from Spain?", "es": "Sos de Espana?" },
-      { "en": "Where is she from?", "es": "De donde es ella?" }
+      { "en": "He isn't a waiter; he's a doctor.", "es": "Él no es mozo; es médico." },
+      { "en": "Are you from Mexico?", "es": "¿Sos de México?" },
+      { "en": "Where is your teacher from?", "es": "¿De dónde es tu profesor?" }
     ]
   },
   {
     "slug": "a1-indefinite-articles-a-an",
-    "title": "Indefinite Articles (a / an) with Jobs",
-    "explanation_md": "En ingles siempre usamos **a** o **an** antes de una profesion en singular. Usamos **a** antes de sonido consonante (*a teacher*, *a doctor*) y **an** antes de sonido vocal (*an engineer*, *an artist*).",
+    "title": "Indefinite Articles (a / an) with Professions",
+    "explanation_md": "A diferencia del español (*Soy médico*), en inglés **es obligatorio** usar **a** o **an** antes de una profesión en singular:\n- **a** antes de **sonido consonante**: *a doctor, a teacher, a university* (`/juː/`).\n- **an** antes de **sonido vocal**: *an engineer, an apple, an hour* (`h` muda).",
     "examples": [
-      { "en": "She is a teacher.", "es": "Ella es profesora." },
-      { "en": "He is an engineer.", "es": "El es ingeniero." }
+      { "en": "My sister is an engineer.", "es": "Mi hermana es ingeniera." },
+      { "en": "I'm a student.", "es": "Soy estudiante." }
     ]
   },
   {
     "slug": "a1-possessive-adjectives",
-    "title": "Possessive Adjectives (my, your, his, her, our, their)",
-    "explanation_md": "Los adjetivos posesivos indican pertenencia y no cambian entre singular y plural: **my** (mi/mis), **your** (tu/tus), **his** (su de el), **her** (su de ella), **our** (nuestro/a), **their** (su de ellos).",
+    "title": "Possessive Adjectives (my, your, his, her, its, our, their)",
+    "explanation_md": "Indican posesión y **no varían en plural** (*my bag / my bags*). Atención a la tercera persona: concuerda con el **poseedor**, no con el objeto poseído:\n- **his** = su (de él)\n- **her** = su (de ella)\n- **their** = su (de ellos/as).",
     "examples": [
-      { "en": "My name is Lucas.", "es": "Mi nombre es Lucas." },
-      { "en": "What is your name?", "es": "Cual es tu nombre?" },
-      { "en": "Her passport is here.", "es": "Su pasaporte esta aca." }
+      { "en": "This is Tom, and his sister is Ana.", "es": "Este es Tom y su hermana es Ana." },
+      { "en": "Where are my keys?", "es": "¿Dónde están mis llaves?" },
+      { "en": "Our parents are very friendly.", "es": "Nuestros padres son muy amables." }
+    ]
+  },
+  {
+    "slug": "a1-possessive-s",
+    "title": "Possessive 's (Saxon Genitive)",
+    "explanation_md": "Para expresar pertenencia o parentesco entre personas usamos **poseedor + `'s` + sustantivo** (sin artículo *the* delante del segundo sustantivo):\n- Singular: **Sofia's phone** (*el teléfono de Sofía*).\n- Plural terminado en `-s`: solo agregamos apóstrofo: **my parents' house** (*la casa de mis padres*).",
+    "examples": [
+      { "en": "Lucas is Maria's husband.", "es": "Lucas es el esposo de María." },
+      { "en": "Where is your brother's bag?", "es": "¿Dónde está el bolso de tu hermano?" }
+    ]
+  },
+  {
+    "slug": "a1-have-possession-age",
+    "title": "Have / Has for Possession & 'to be' for Age",
+    "explanation_md": "- **Posesión y familia:** usamos **have** con *I / you / we / they* y **has** con *he / she / it* (*She has two children*).\n- **Edad (¡cuidado con el falso amigo!):** en inglés la edad se expresa con **to be**, nunca con *have*: **I am twenty-five years old** o simplemente **I'm twenty-five**.",
+    "examples": [
+      { "en": "She has a young son.", "es": "Ella tiene un hijo pequeño." },
+      { "en": "My father is fifty years old.", "es": "Mi padre tiene cincuenta años." }
+    ]
+  },
+  {
+    "slug": "a1-demonstratives-plurals",
+    "title": "Demonstratives (this, that, these, those) & Irregular Plurals",
+    "explanation_md": "- **Cerca:** `this` (singular) / `these` (plural).\n- **Lejos:** `that` (singular) / `those` (plural).\n- **Plurales irregulares clave en A1:** `child -> children`, `person -> people` (*people are*, siempre plural), `man -> men`, `woman -> women`.",
+    "examples": [
+      { "en": "These keys are mine.", "es": "Estas llaves son mías." },
+      { "en": "Those people are my friends.", "es": "Esas personas son mis amigos." }
     ]
   },
   {
     "slug": "a1-present-simple-affirmative",
-    "title": "Present Simple — Affirmative",
-    "explanation_md": "Usamos el **Present Simple** para habitos, rutinas y hechos permanentes. Con **he / she / it** agregamos **-s** o **-es** al verbo.",
+    "title": "Present Simple — Affirmative & 3rd Person (-s / -es / -ies)",
+    "explanation_md": "Expresa hábitos y rutinas. Con **he / she / it** el verbo lleva terminación especial:\n- Regla general: **+s** (*works, sleeps, starts*).\n- Terminados en `-ch, -sh, -s, -x, -o`: **+es** (*finishes, watches, goes, does*).\n- Consonante + `-y`: cambia a **-ies** (*study -> studies*). Irregular: *have -> has*.",
     "examples": [
-      { "en": "I speak Spanish and English.", "es": "Hablo espanol e ingles." },
-      { "en": "She lives in Madrid.", "es": "Ella vive en Madrid." }
+      { "en": "I wake up early every day.", "es": "Me despierto temprano todos los días." },
+      { "en": "She studies English and finishes at six.", "es": "Ella estudia inglés y termina a las seis." }
+    ]
+  },
+  {
+    "slug": "a1-present-simple-neg-questions",
+    "title": "Present Simple — Negatives & Questions (do / does)",
+    "explanation_md": "Usamos el auxiliar **do** (*I/you/we/they*) y **does** (*he/she/it*). Cuando aparece **does** o **doesn't**, el verbo principal vuelve a su **forma base sin `-s`**:\n- Negativo: `I don't work` / `He doesn't work` (nunca *doesn't works*).\n- Pregunta: `Do you study?` / `What time does she get up?`",
+    "examples": [
+      { "en": "He doesn't eat breakfast early.", "es": "Él no desayuna temprano." },
+      { "en": "Do you work on the weekend?", "es": "¿Trabajas el fin de semana?" }
+    ]
+  },
+  {
+    "slug": "a1-adverbs-of-frequency",
+    "title": "Adverbs of Frequency & Word Order",
+    "explanation_md": "De 100% a 0%: **always** > **usually** > **often** > **sometimes** > **never**.\n- Van **antes** del verbo común: *I usually have coffee.*\n- Van **después** del verbo **to be**: *She is always on time.*\n- Con **never** el verbo va en afirmativo (en inglés no se usa doble negación: *I never sleep late*).",
+    "examples": [
+      { "en": "We usually have dinner at nine.", "es": "Usualmente cenamos a las nueve." },
+      { "en": "He is never late for work.", "es": "Él nunca llega tarde al trabajo." }
+    ]
+  },
+  {
+    "slug": "a1-prepositions-of-time",
+    "title": "Prepositions of Time (at, on, in)",
+    "explanation_md": "- **at** + horas exactas y momentos puntuales: *at 7:30, at noon, at night*.\n- **on** + días de la semana y fechas: *on Monday, on Fridays, on May 5th*.\n- **in** + partes del día, meses y estaciones: *in the morning, in the afternoon, in July*.",
+    "examples": [
+      { "en": "Classes start at eight in the morning.", "es": "Las clases empiezan a las ocho de la mañana." },
+      { "en": "I don't work on Sundays.", "es": "No trabajo los domingos." }
+    ]
+  },
+  {
+    "slug": "a1-countable-uncountable-some-any",
+    "title": "Countable & Uncountable Nouns (a/an, some, any)",
+    "explanation_md": "- **Contables:** tienen singular y plural (*an apple / two apples*).\n- **Incontables:** líquidos, granos y conceptos que no se cuentan por unidad (*water, coffee, milk, bread, rice, sugar, cheese*); llevan verbo en singular y **nunca** usan *a/an*.\n- **some** en afirmativas y ofrecimientos (*Would you like some tea?*); **any** en negativas y preguntas abiertas.",
+    "examples": [
+      { "en": "I'd like some bread and cheese.", "es": "Quisiera algo de pan y queso." },
+      { "en": "We don't have any milk.", "es": "No tenemos nada de leche." }
+    ]
+  },
+  {
+    "slug": "a1-how-much-how-many-requests",
+    "title": "How much / How many & Ordering Politely",
+    "explanation_md": "- **How many + sustantivo plural contable:** *How many apples do we have?*\n- **How much + sustantivo incontable (o precios):** *How much sugar do you want?* / *How much is the bill?*\n- **Para pedir en un café/restaurante:** evita *I want*; usa **I'd like...** (*I would like*) o **Can I have..., please?**",
+    "examples": [
+      { "en": "Can I have the menu, please?", "es": "¿Me trae el menú, por favor?" },
+      { "en": "How much water do you drink every day?", "es": "¿Cuánta agua tomas todos los días?" }
     ]
   },
   {
     "slug": "a1-there-is-there-are",
-    "title": "There is / There are",
-    "explanation_md": "Usamos **there is** para indicar existencia en singular y **there are** para plural.",
+    "title": "There is / There are (Existence)",
+    "explanation_md": "En español decimos *hay* tanto en singular como en plural, pero en inglés distinguimos:\n- **Singular / Incontable:** `There is` (`There's`) / `There isn't` / `Is there...?`\n- **Plural:** `There are` / `There aren't` / `Are there...?`",
     "examples": [
-      { "en": "There is a cafe near here.", "es": "Hay una cafeteria cerca de aca." },
-      { "en": "There are two bedrooms in my house.", "es": "Hay dos habitaciones en mi casa." }
+      { "en": "There is a supermarket near my apartment.", "es": "Hay un supermercado cerca de mi departamento." },
+      { "en": "Are there two bathrooms in the house?", "es": "¿Hay dos baños en la casa?" }
+    ]
+  },
+  {
+    "slug": "a1-prepositions-of-place-imperatives",
+    "title": "Prepositions of Place & Imperatives for Directions",
+    "explanation_md": "- **Ubicación:** `in` (dentro de), `on` (sobre una superficie), `under` (debajo de), `next to` (al lado de), `between` (entre dos), `opposite` (enfrente de).\n- **Imperativos para direcciones:** usamos el verbo base sin sujeto: **Go straight**, **Turn left**, **Turn right**, **Don't cross**.",
+    "examples": [
+      { "en": "The pharmacy is next to the bank.", "es": "La farmacia está al lado del banco." },
+      { "en": "Turn right at the station.", "es": "Dobla a la derecha en la estación." }
     ]
   },
   {
     "slug": "a1-can-ability",
-    "title": "Modal 'can / can't' for Ability",
-    "explanation_md": "Usamos **can** + verbo base (sin *to*) para expresar habilidad o posibilidad, y **can't** (*cannot*) para la forma negativa.",
+    "title": "Modal 'can / can't' for Ability & Requests",
+    "explanation_md": "**can** es un verbo modal invariable (no lleva `-s` con *he/she/it*) y va seguido directamente del **verbo base sin `to`**:\n- Afirmativo: `She can swim.` (nunca *can swims* ni *can to swim*).\n- Negativo: `I can't drive.` (*cannot*).\n- Pregunta: `Can you play the guitar?`",
     "examples": [
-      { "en": "I can swim very well.", "es": "Se nadar muy bien." },
-      { "en": "He can't speak French.", "es": "El no sabe hablar frances." }
+      { "en": "My brother can cook delicious food.", "es": "Mi hermano sabe cocinar comida deliciosa." },
+      { "en": "Can you ride a bike?", "es": "¿Sabes andar en bicicleta?" }
+    ]
+  },
+  {
+    "slug": "a1-like-love-hate-ing",
+    "title": "Preferences: like, love, enjoy & hate + -ing",
+    "explanation_md": "Después de verbos de gusto general (**like, love, enjoy, don't mind, hate**) usamos el verbo con terminación **-ing** o un sustantivo:\n- Ortografía `-ing`: *read -> reading*, *dance -> dancing* (cae la `-e`), *run -> running* y *swim -> swimming* (dobla consonante en CVC).",
+    "examples": [
+      { "en": "I love listening to music.", "es": "Me encanta escuchar música." },
+      { "en": "She hates waking up early.", "es": "Ella odia despertarse temprano." }
+    ]
+  },
+  {
+    "slug": "a1-present-continuous",
+    "title": "Present Continuous (am / is / are + verb-ing)",
+    "explanation_md": "Describe acciones que ocurren **en este preciso momento** o lo que alguien lleva puesto (**wearing**):\n- Estructura: **sujeto + am/is/are + verbo-ing**.\n- Negativo e interrogativo: `It isn't raining now.` / `What are you wearing?`",
+    "examples": [
+      { "en": "Take an umbrella; it's raining!", "es": "Lleva un paraguas; ¡está lloviendo!" },
+      { "en": "He is wearing a blue jacket.", "es": "Él lleva puesta una campera azul." }
+    ]
+  },
+  {
+    "slug": "a1-present-simple-vs-continuous",
+    "title": "Present Simple vs. Present Continuous",
+    "explanation_md": "- **Present Simple** = hábitos y verdades generales (*every day, usually, on Mondays*): *I usually wear jeans.*\n- **Present Continuous** = acción en progreso ahora (*right now, today, at the moment, look!*): *Today I'm wearing a dress.*\n- Verbos de estado (*need, want, know, like*) no suelen ir en `-ing`.",
+    "examples": [
+      { "en": "She usually drinks tea, but today she's drinking coffee.", "es": "Ella usualmente toma té, pero hoy está tomando café." },
+      { "en": "I need a medium size.", "es": "Necesito un talle mediano." }
+    ]
+  },
+  {
+    "slug": "a1-past-simple-was-were",
+    "title": "Past of 'to be' (was / were)",
+    "explanation_md": "Para hablar de estados, lugares o clima en el pasado (*yesterday, last night, last weekend*):\n- **I / he / she / it** -> **was** / **wasn't**.\n- **you / we / they** -> **were** / **weren't**.\n- Preguntas: `Were you at the hotel yesterday?` — `Yes, I was.`",
+    "examples": [
+      { "en": "Yesterday was very cold and windy.", "es": "Ayer estuvo muy frío y ventoso." },
+      { "en": "We were tired last night.", "es": "Estábamos cansados anoche." }
+    ]
+  },
+  {
+    "slug": "a1-going-to-plans",
+    "title": "Future Plans with 'be going to'",
+    "explanation_md": "Para planes e intenciones futuras ya decididas (*tomorrow, tonight, next week*) usamos:\n**sujeto + am / is / are + going to + verbo base**.\n- Negativo: `I'm not going to work tomorrow.`\n- Pregunta: `Are you going to visit London next week?`",
+    "examples": [
+      { "en": "We're going to travel by train tomorrow.", "es": "Vamos a viajar en tren mañana." },
+      { "en": "Is she going to study tonight?", "es": "¿Ella va a estudiar esta noche?" }
     ]
   }
 ]

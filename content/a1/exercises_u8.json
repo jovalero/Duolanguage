@@ -1,0 +1,491 @@
+[
+  {
+    "lesson_slug": "u8-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el pasado correcto de 'to be' para 'we'.",
+    "content": {
+      "sentence": "We ___ very tired after work last night.",
+      "hint": "you / we / they -> were",
+      "options": ["were", "was", "are"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "En pasado (*last night*), **you / we / they** toman siempre **were**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "last night"
+  },
+  {
+    "lesson_slug": "u8-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El hotel estaba muy limpio y cómodo.",
+    "content": { "direction": "es-en", "source_text": "El hotel estaba muy limpio y cómodo." },
+    "answer": "The hotel was very clean and comfortable.",
+    "accepted_answers": [],
+    "explanation_md": "Para singular (**The hotel** = *it*), el pasado de *is* es **was**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "hotel"
+  },
+  {
+    "lesson_slug": "u8-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar dónde estuvo alguien ayer.",
+    "content": {
+      "words": ["yesterday", "you", "Where", "were"],
+      "translation": "¿Dónde estuviste ayer?"
+    },
+    "answer": "Where were you yesterday",
+    "accepted_answers": [],
+    "explanation_md": "Con **you** siempre usamos **were**, incluso cuando nos referimos a una sola persona.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "yesterday"
+  },
+  {
+    "lesson_slug": "u8-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "She was very happy at her birthday dinner yesterday.",
+      "options": [
+        "She was very happy at her birthday dinner yesterday.",
+        "She wasn't happy at work yesterday morning.",
+        "They were very happy at the hotel last night."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She was very happy at her birthday dinner yesterday.",
+    "accepted_answers": [],
+    "explanation_md": "**She was** equivale tanto a *ella fue* como a *ella estuvo / estaba*.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "happy"
+  },
+  {
+    "lesson_slug": "u8-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "I wasn't tired last night.",
+      "audio_asset_id": null
+    },
+    "answer": "I wasn't tired last night.",
+    "accepted_answers": ["I was not tired last night."],
+    "explanation_md": "**Wasn't** es la contracción negativa de *was not* para *I / he / she / it*.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "tired"
+  },
+  {
+    "lesson_slug": "u8-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada expresión de tiempo o estado con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "yesterday", "es": "ayer" },
+        { "en": "last night", "es": "anoche" },
+        { "en": "hotel", "es": "hotel" },
+        { "en": "tired", "es": "cansado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Palabras frecuentes al relatar experiencias recientes.",
+    "grammar": null,
+    "vocab": "yesterday"
+  },
+
+  {
+    "lesson_slug": "u8-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa en pasado.",
+    "content": {
+      "sentence": "Fortunately, our train ___ late yesterday.",
+      "hint": "singular negativo -> wasn't",
+      "options": ["wasn't", "weren't", "didn't"]
+    },
+    "answer": "wasn't",
+    "accepted_answers": ["was not"],
+    "explanation_md": "*Be late* usa el verbo *to be*, por lo que en pasado negamos con **wasn't** (nunca *didn't late*).",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "train"
+  },
+  {
+    "lesson_slug": "u8-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estuvimos en el aeropuerto temprano.",
+    "content": { "direction": "es-en", "source_text": "Estuvimos en el aeropuerto temprano." },
+    "answer": "We were at the airport early.",
+    "accepted_answers": [],
+    "explanation_md": "Con lugares específicos de tránsito como **the airport** o *the station* usamos **at**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "airport"
+  },
+  {
+    "lesson_slug": "u8-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar cómo estuvieron las vacaciones.",
+    "content": {
+      "words": ["vacation", "How", "your", "was"],
+      "translation": "¿Cómo estuvieron tus vacaciones?"
+    },
+    "answer": "How was your vacation",
+    "accepted_answers": [],
+    "explanation_md": "En inglés **vacation** se usa en singular, por lo que concuerda con **was**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "vacation"
+  },
+  {
+    "lesson_slug": "u8-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "The bus tickets weren't expensive at all.",
+      "options": [
+        "The bus tickets weren't expensive at all.",
+        "The train ticket was very expensive.",
+        "The buses weren't near the airport."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The bus tickets weren't expensive at all.",
+    "accepted_answers": [],
+    "explanation_md": "Como **tickets** es plural, el pasado negativo es **weren't**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "ticket"
+  },
+  {
+    "lesson_slug": "u8-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta.",
+    "content": {
+      "audio_text": "Were they on the bus at eight?",
+      "audio_asset_id": null
+    },
+    "answer": "Were they on the bus at eight?",
+    "accepted_answers": ["Were they on the bus at 8?", "Were they on the bus at eight"],
+    "explanation_md": "Con medios de transporte público grandes usamos **on** (*on the bus, on the train, on the plane*).",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "bus"
+  },
+  {
+    "lesson_slug": "u8-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona el vocabulario de viajes con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "vacation", "es": "vacaciones" },
+        { "en": "airport", "es": "aeropuerto" },
+        { "en": "train", "es": "tren" },
+        { "en": "ticket", "es": "pasaje" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave de transporte y turismo.",
+    "grammar": null,
+    "vocab": "vacation"
+  },
+
+  {
+    "lesson_slug": "u8-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el plan futuro con 'be going to'.",
+    "content": {
+      "sentence": "I am ___ to visit my parents tomorrow.",
+      "hint": "am + going + to + verbo",
+      "options": ["going", "go", "goes"]
+    },
+    "answer": "going",
+    "accepted_answers": [],
+    "explanation_md": "La estructura de futuro cercano es **am / is / are + going to + verbo base**.",
+    "grammar": "a1-going-to-plans",
+    "vocab": "visit"
+  },
+  {
+    "lesson_slug": "u8-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Vamos a viajar en tren la semana que viene.",
+    "content": { "direction": "es-en", "source_text": "Vamos a viajar en tren la semana que viene." },
+    "answer": "We're going to travel by train next week.",
+    "accepted_answers": ["We are going to travel by train next week."],
+    "explanation_md": "**Next week** no lleva artículo *the* en inglés (*next week*, nunca *the next week*).",
+    "grammar": "a1-going-to-plans",
+    "vocab": "travel"
+  },
+  {
+    "lesson_slug": "u8-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar los planes de esta noche.",
+    "content": {
+      "words": ["tonight", "cook", "to", "going", "you", "Are"],
+      "translation": "¿Vas a cocinar esta noche?"
+    },
+    "answer": "Are you going to cook tonight",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas invertimos el verbo *to be* al comienzo: **Are you going to...?**",
+    "grammar": "a1-going-to-plans",
+    "vocab": "tonight"
+  },
+  {
+    "lesson_slug": "u8-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "She isn't going to work tomorrow; she's on vacation.",
+      "options": [
+        "She isn't going to work tomorrow; she's on vacation.",
+        "She is going to start her new job tomorrow.",
+        "He wasn't at work yesterday because he was sick."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She isn't going to work tomorrow; she's on vacation.",
+    "accepted_answers": [],
+    "explanation_md": "**Isn't going to work** niega un plan futuro.",
+    "grammar": "a1-going-to-plans",
+    "vocab": "tomorrow"
+  },
+  {
+    "lesson_slug": "u8-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "They're going to visit Rome next week.",
+      "audio_asset_id": null
+    },
+    "answer": "They're going to visit Rome next week.",
+    "accepted_answers": ["They are going to visit Rome next week."],
+    "explanation_md": "En inglés *visit* es transitivo directo: **visit Rome** / **visit my friends** (sin *a*).",
+    "grammar": "a1-going-to-plans",
+    "vocab": "next week"
+  },
+  {
+    "lesson_slug": "u8-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja las expresiones futuras con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "tomorrow", "es": "mañana" },
+        { "en": "tonight", "es": "esta noche" },
+        { "en": "next week", "es": "la semana que viene" },
+        { "en": "travel", "es": "viajar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Marcadores temporales esenciales para hablar de planes.",
+    "grammar": null,
+    "vocab": "tomorrow"
+  },
+
+  {
+    "lesson_slug": "u8-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el verbo adecuado según el marcador 'yesterday'.",
+    "content": {
+      "sentence": "Yesterday ___ cold, but today is warm and sunny.",
+      "hint": "pasado singular",
+      "options": ["was", "is", "going"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "Contrastamos el pasado (**Yesterday was**) con el presente (**today is**).",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "today"
+  },
+  {
+    "lesson_slug": "u8-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Voy a aprender un nuevo idioma.",
+    "content": { "direction": "es-en", "source_text": "Voy a aprender un nuevo idioma." },
+    "answer": "I'm going to learn a new language.",
+    "accepted_answers": ["I am going to learn a new language."],
+    "explanation_md": "**I'm going to learn** expresa una meta o intención personal decidida.",
+    "grammar": "a1-going-to-plans",
+    "vocab": "learn"
+  },
+  {
+    "lesson_slug": "u8-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir el inglés.",
+    "content": {
+      "words": ["useful", "is", "language", "English", "a"],
+      "translation": "El inglés es un idioma útil."
+    },
+    "answer": "English is a useful language",
+    "accepted_answers": [],
+    "explanation_md": "¡Nota fonética clave! *Useful* comienza con sonido consonántico `/juː/`, por eso lleva **a** (*a useful language*), no *an*.",
+    "grammar": "a1-indefinite-articles-a-an",
+    "vocab": "language"
+  },
+  {
+    "lesson_slug": "u8-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la secuencia temporal y elige la opción exacta.",
+    "content": {
+      "audio_text": "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
+      "options": [
+        "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
+        "Yesterday I was in London, today I'm in Rome, and tomorrow I'm going to Madrid.",
+        "Today I'm in Madrid, and next week I'm going to travel to Paris."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
+    "accepted_answers": [],
+    "explanation_md": "Síntesis perfecta de pasado (**was**), presente (**I'm**) y futuro con plan (**I'm going to visit**).",
+    "grammar": "a1-going-to-plans",
+    "vocab": "visit"
+  },
+  {
+    "lesson_slug": "u8-l4",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Today we're studying for tomorrow's class.",
+      "audio_asset_id": null
+    },
+    "answer": "Today we're studying for tomorrow's class.",
+    "accepted_answers": ["Today we are studying for tomorrow's class."],
+    "explanation_md": "**Tomorrow's class** usa `'s` temporal (*la clase de mañana*).",
+    "grammar": "a1-present-continuous",
+    "vocab": "today"
+  },
+  {
+    "lesson_slug": "u8-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta la línea de tiempo y aprendizaje con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "yesterday", "es": "ayer" },
+        { "en": "today", "es": "hoy" },
+        { "en": "learn", "es": "aprender" },
+        { "en": "language", "es": "idioma" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Repaso léxico temporal.",
+    "grammar": null,
+    "vocab": "language"
+  },
+
+  {
+    "lesson_slug": "u8-l5",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar si estás listo para el examen.",
+    "content": {
+      "words": ["exam", "ready", "for", "you", "the", "Are"],
+      "translation": "¿Estás listo para el examen?"
+    },
+    "answer": "Are you ready for the exam",
+    "accepted_answers": [],
+    "explanation_md": "El adjetivo **ready** va acompañado de la preposición **for** delante de sustantivos (*ready for the exam*).",
+    "grammar": "a1-verb-be-negative-questions",
+    "vocab": "ready"
+  },
+  {
+    "lesson_slug": "u8-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Repaso integrador: elige el auxiliar correcto en Present Simple.",
+    "content": {
+      "sentence": "Where ___ your brother live and work?",
+      "hint": "your brother = he",
+      "options": ["does", "do", "is"]
+    },
+    "answer": "does",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos de acción (*live, work*) y tercera persona singular (*your brother*), el auxiliar interrogativo es **does**.",
+    "grammar": "a1-present-simple-neg-questions",
+    "vocab": "work"
+  },
+  {
+    "lesson_slug": "u8-l5",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El examen de inglés no fue difícil.",
+    "content": { "direction": "es-en", "source_text": "El examen de inglés no fue difícil." },
+    "answer": "The English exam wasn't difficult.",
+    "accepted_answers": ["The English exam was not difficult.", "The English exam wasn't hard."],
+    "explanation_md": "**The English exam** (modificador delante del sustantivo) + **wasn't difficult**.",
+    "grammar": "a1-past-simple-was-were",
+    "vocab": "exam"
+  },
+  {
+    "lesson_slug": "u8-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "I can introduce myself, order food, and talk about my plans!",
+      "options": [
+        "I can introduce myself, order food, and talk about my plans!",
+        "I can't introduce myself or order coffee yet.",
+        "We're going to start Unit One next week."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I can introduce myself, order food, and talk about my plans!",
+    "accepted_answers": [],
+    "explanation_md": "Resume los principales objetivos comunicativos alcanzados en todo el nivel A1.",
+    "grammar": "a1-can-ability",
+    "vocab": "order"
+  },
+  {
+    "lesson_slug": "u8-l5",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración final de preparación.",
+    "content": {
+      "audio_text": "We're ready, and we're going to pass the exam!",
+      "audio_asset_id": null
+    },
+    "answer": "We're ready, and we're going to pass the exam!",
+    "accepted_answers": ["We are ready, and we are going to pass the exam!", "We're ready and we're going to pass the exam"],
+    "explanation_md": "**Pass an exam** significa *aprobar un examen* (mientras que *take an exam* es *rendirlo*).",
+    "grammar": "a1-going-to-plans",
+    "vocab": "exam"
+  },
+  {
+    "lesson_slug": "u8-l5",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta los conceptos clave finales del nivel A1.",
+    "content": {
+      "pairs": [
+        { "en": "ready", "es": "listo" },
+        { "en": "exam", "es": "examen" },
+        { "en": "ticket", "es": "pasaje" },
+        { "en": "visit", "es": "visitar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Último repaso completado! Ya puedes avanzar a `u8-l6` para rendir la certificación A1.",
+    "grammar": null,
+    "vocab": "ready"
+  }
+]
