@@ -1,0 +1,30 @@
+{
+  "name": "duolanguage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "English learning platform (CEFR A1 to C1) — Expo Mobile, Next.js Serverless, and Supabase",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint:content": "tsx scripts/lint-content.ts",
+    "seed": "tsx scripts/seed.ts",
+    "seed:dry-run": "tsx scripts/seed.ts --dry-run",
+    "test": "tsx --test packages/shared/src/answer.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.119.2",
+    "dotenv": "18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

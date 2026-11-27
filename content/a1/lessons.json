@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "u1-l1",
+    "unit_slug": "a1-u1-greetings-introductions",
+    "position": 1,
+    "title": "Hello & First Introductions",
+    "intro_md": "Aprende a saludar, decir tu nombre y presentarte con **I am / I'm** y **my / your**.",
+    "is_level_exam": false,
+    "grammar": ["a1-subject-pronouns", "a1-verb-be-affirmative", "a1-possessive-adjectives"],
+    "vocab": ["hello", "goodbye", "morning", "name", "please", "thank you"]
+  },
+  {
+    "slug": "u1-l2",
+    "unit_slug": "a1-u1-greetings-introductions",
+    "position": 2,
+    "title": "Where Are You From?",
+    "intro_md": "Pregunta y responde sobre el pais o la ciudad de origen usando **Are you from...?** y **Where is... from?**",
+    "is_level_exam": false,
+    "grammar": ["a1-verb-be-affirmative", "a1-verb-be-negative-questions"],
+    "vocab": ["from", "country", "city", "excuse me"]
+  },
+  {
+    "slug": "u1-l3",
+    "unit_slug": "a1-u1-greetings-introductions",
+    "position": 3,
+    "title": "Jobs & Professions",
+    "intro_md": "Habla de profesiones en singular usando los articulos **a** y **an** junto con el verbo **to be**.",
+    "is_level_exam": false,
+    "grammar": ["a1-indefinite-articles-a-an", "a1-verb-be-affirmative"],
+    "vocab": ["student", "teacher", "doctor", "engineer"]
+  },
+  {
+    "slug": "u1-l4",
+    "unit_slug": "a1-u1-greetings-introductions",
+    "position": 4,
+    "title": "How Are You Today?",
+    "intro_md": "Describe como te sentis y presenta a tus amigos combinando preguntas y negaciones con **to be**.",
+    "is_level_exam": false,
+    "grammar": ["a1-verb-be-negative-questions", "a1-possessive-adjectives"],
+    "vocab": ["friend", "happy", "tired", "passport"]
+  },
+  {
+    "slug": "u8-l6",
+    "unit_slug": "a1-u8-review-final-exam",
+    "position": 6,
+    "title": "A1 Final Certification Exam",
+    "intro_md": "Evaluacion integradora del nivel **A1**. Selecciona preguntas aleatorias de todas las unidades.",
+    "is_level_exam": true,
+    "grammar": [
+      "a1-subject-pronouns",
+      "a1-verb-be-affirmative",
+      "a1-verb-be-negative-questions",
+      "a1-indefinite-articles-a-an",
+      "a1-possessive-adjectives"
+    ],
+    "vocab": []
+  }
+]

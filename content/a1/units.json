@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "a1-u1-greetings-introductions",
+    "position": 1,
+    "title": "Greetings and Introductions",
+    "description": "Say hello, introduce yourself, ask where people are from, and talk about jobs."
+  },
+  {
+    "slug": "a1-u2-family-friends",
+    "position": 2,
+    "title": "Family and Friends",
+    "description": "Talk about family members, relationships, ages, and personal possessions."
+  },
+  {
+    "slug": "a1-u3-daily-routines",
+    "position": 3,
+    "title": "Daily Routines",
+    "description": "Describe everyday habits, times of day, and days of the week."
+  },
+  {
+    "slug": "a1-u4-food-drinks",
+    "position": 4,
+    "title": "Food and Drinks",
+    "description": "Order in a cafe, express likes and dislikes, and count everyday items."
+  },
+  {
+    "slug": "a1-u5-home-places",
+    "position": 5,
+    "title": "Home and Places in Town",
+    "description": "Describe rooms, furniture, neighborhoods, and ask for simple directions."
+  },
+  {
+    "slug": "a1-u6-free-time-abilities",
+    "position": 6,
+    "title": "Free Time and Abilities",
+    "description": "Talk about hobbies, sports, and what you can or cannot do."
+  },
+  {
+    "slug": "a1-u7-weather-shopping",
+    "position": 7,
+    "title": "Weather, Clothes, and Shopping",
+    "description": "Describe what is happening right now, ask prices, and talk about clothes."
+  },
+  {
+    "slug": "a1-u8-review-final-exam",
+    "position": 8,
+    "title": "A1 Review and Final Exam",
+    "description": "Consolidate core A1 grammar and vocabulary and pass the A1 certification exam."
+  }
+]

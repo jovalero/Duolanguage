@@ -1,0 +1,6 @@
+{
+  "name": "@duolanguage/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js (App Router) serverless API & Admin panel on Vercel — Phase 5"
+}

@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "code": "A1",
+  "title": "Beginner (A1)",
+  "can_do": [
+    "Introduce yourself and others and ask basic personal questions.",
+    "Understand and use familiar everyday expressions and simple phrases.",
+    "Describe daily routines, places in town, family, and basic abilities.",
+    "Interact in a simple way when the other person speaks slowly and clearly."
+  ],
+  "passing_score": 70
+}

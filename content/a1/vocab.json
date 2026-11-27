@@ -1,0 +1,182 @@
+[
+  {
+    "lemma": "hello",
+    "translation": "hola",
+    "pos_type": "interjection",
+    "example_en": "Hello! Nice to meet you.",
+    "example_es": "Hola! Mucho gusto.",
+    "frequency_rank": 120,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "goodbye",
+    "translation": "adios / chau",
+    "pos_type": "interjection",
+    "example_en": "Goodbye! See you tomorrow.",
+    "example_es": "Chau! Nos vemos manana.",
+    "frequency_rank": 310,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "morning",
+    "translation": "manana (parte del dia)",
+    "pos_type": "noun",
+    "example_en": "Good morning, everyone!",
+    "example_es": "Buenos dias a todos!",
+    "frequency_rank": 180,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "name",
+    "translation": "nombre",
+    "pos_type": "noun",
+    "example_en": "My name is Sofia.",
+    "example_es": "Mi nombre es Sofia.",
+    "frequency_rank": 85,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "student",
+    "translation": "estudiante",
+    "pos_type": "noun",
+    "example_en": "I'm a student at the university.",
+    "example_es": "Soy estudiante en la universidad.",
+    "frequency_rank": 210,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "teacher",
+    "translation": "profesor / profesora",
+    "pos_type": "noun",
+    "example_en": "Our English teacher is very friendly.",
+    "example_es": "Nuestra profesora de ingles es muy amable.",
+    "frequency_rank": 240,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "doctor",
+    "translation": "medico / medica",
+    "pos_type": "noun",
+    "example_en": "She's a doctor in Cordoba.",
+    "example_es": "Ella es medica en Cordoba.",
+    "frequency_rank": 265,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "engineer",
+    "translation": "ingeniero / ingeniera",
+    "pos_type": "noun",
+    "example_en": "My brother is an engineer.",
+    "example_es": "Mi hermano es ingeniero.",
+    "frequency_rank": 490,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "from",
+    "translation": "de / desde",
+    "pos_type": "preposition",
+    "example_en": "Where are you from?",
+    "example_es": "De donde sos?",
+    "frequency_rank": 26,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "country",
+    "translation": "pais",
+    "pos_type": "noun",
+    "example_en": "Argentina is a beautiful country.",
+    "example_es": "Argentina es un pais hermoso.",
+    "frequency_rank": 165,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "city",
+    "translation": "ciudad",
+    "pos_type": "noun",
+    "example_en": "Buenos Aires is a big city.",
+    "example_es": "Buenos Aires es una ciudad grande.",
+    "frequency_rank": 175,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "friend",
+    "translation": "amigo / amiga",
+    "pos_type": "noun",
+    "example_en": "He is my best friend.",
+    "example_es": "El es mi mejor amigo.",
+    "frequency_rank": 150,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "happy",
+    "translation": "feliz / contento",
+    "pos_type": "adjective",
+    "example_en": "We're very happy to be here.",
+    "example_es": "Estamos muy contentos de estar aca.",
+    "frequency_rank": 295,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "tired",
+    "translation": "cansado / cansada",
+    "pos_type": "adjective",
+    "example_en": "I'm tired after work.",
+    "example_es": "Estoy cansado despues del trabajo.",
+    "frequency_rank": 410,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "please",
+    "translation": "por favor",
+    "pos_type": "interjection",
+    "example_en": "One coffee, please.",
+    "example_es": "Un cafe, por favor.",
+    "frequency_rank": 190,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "thank you",
+    "translation": "gracias",
+    "pos_type": "phrase",
+    "example_en": "Thank you very much!",
+    "example_es": "Muchas gracias!",
+    "frequency_rank": 130,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "excuse me",
+    "translation": "disculpe / permiso",
+    "pos_type": "phrase",
+    "example_en": "Excuse me, are you Maria?",
+    "example_es": "Disculpe, sos Maria?",
+    "frequency_rank": 350,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "passport",
+    "translation": "pasaporte",
+    "pos_type": "noun",
+    "example_en": "Here is my passport.",
+    "example_es": "Aca esta mi pasaporte.",
+    "frequency_rank": 620,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "speak",
+    "translation": "hablar",
+    "pos_type": "verb",
+    "example_en": "Do you speak English?",
+    "example_es": "Hablas ingles?",
+    "frequency_rank": 225,
+    "audio_asset_id": null
+  },
+  {
+    "lemma": "live",
+    "translation": "vivir",
+    "pos_type": "verb",
+    "example_en": "They live in London.",
+    "example_es": "Ellos viven en Londres.",
+    "frequency_rank": 140,
+    "audio_asset_id": null
+  }
+]

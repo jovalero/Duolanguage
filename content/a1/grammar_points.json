@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "a1-subject-pronouns",
+    "title": "Subject Pronouns (I, you, he, she, it, we, they)",
+    "explanation_md": "En ingles las oraciones siempre llevan un pronombre sujeto explicito antes del verbo: **I** (yo), **you** (vos/tu/ustedes), **he** (el), **she** (ella), **it** (eso/cosa/animal), **we** (nosotros), **they** (ellos/ellas).",
+    "examples": [
+      { "en": "I am from Argentina.", "es": "Soy de Argentina." },
+      { "en": "She is a doctor.", "es": "Ella es medica." },
+      { "en": "They are my friends.", "es": "Ellos son mis amigos." }
+    ]
+  },
+  {
+    "slug": "a1-verb-be-affirmative",
+    "title": "Verb 'to be' — Affirmative & Contractions",
+    "explanation_md": "El verbo **to be** equivale a *ser* o *estar*. Se conjuga como **I am (I'm)**, **you/we/they are (you're, we're, they're)** y **he/she/it is (he's, she's, it's)**.",
+    "examples": [
+      { "en": "I'm a student.", "es": "Soy estudiante." },
+      { "en": "He's very tired today.", "es": "El esta muy cansado hoy." },
+      { "en": "We're in Buenos Aires.", "es": "Estamos en Buenos Aires." }
+    ]
+  },
+  {
+    "slug": "a1-verb-be-negative-questions",
+    "title": "Verb 'to be' — Negative & Questions",
+    "explanation_md": "Para negar agregamos **not** despues del verbo (**am not**, **isn't**, **aren't**). Para preguntar invertimos el orden: **Are you...?** / **Is she...?** / **Where are you from?**",
+    "examples": [
+      { "en": "I'm not a teacher.", "es": "No soy profesor." },
+      { "en": "Are you from Spain?", "es": "Sos de Espana?" },
+      { "en": "Where is she from?", "es": "De donde es ella?" }
+    ]
+  },
+  {
+    "slug": "a1-indefinite-articles-a-an",
+    "title": "Indefinite Articles (a / an) with Jobs",
+    "explanation_md": "En ingles siempre usamos **a** o **an** antes de una profesion en singular. Usamos **a** antes de sonido consonante (*a teacher*, *a doctor*) y **an** antes de sonido vocal (*an engineer*, *an artist*).",
+    "examples": [
+      { "en": "She is a teacher.", "es": "Ella es profesora." },
+      { "en": "He is an engineer.", "es": "El es ingeniero." }
+    ]
+  },
+  {
+    "slug": "a1-possessive-adjectives",
+    "title": "Possessive Adjectives (my, your, his, her, our, their)",
+    "explanation_md": "Los adjetivos posesivos indican pertenencia y no cambian entre singular y plural: **my** (mi/mis), **your** (tu/tus), **his** (su de el), **her** (su de ella), **our** (nuestro/a), **their** (su de ellos).",
+    "examples": [
+      { "en": "My name is Lucas.", "es": "Mi nombre es Lucas." },
+      { "en": "What is your name?", "es": "Cual es tu nombre?" },
+      { "en": "Her passport is here.", "es": "Su pasaporte esta aca." }
+    ]
+  },
+  {
+    "slug": "a1-present-simple-affirmative",
+    "title": "Present Simple — Affirmative",
+    "explanation_md": "Usamos el **Present Simple** para habitos, rutinas y hechos permanentes. Con **he / she / it** agregamos **-s** o **-es** al verbo.",
+    "examples": [
+      { "en": "I speak Spanish and English.", "es": "Hablo espanol e ingles." },
+      { "en": "She lives in Madrid.", "es": "Ella vive en Madrid." }
+    ]
+  },
+  {
+    "slug": "a1-there-is-there-are",
+    "title": "There is / There are",
+    "explanation_md": "Usamos **there is** para indicar existencia en singular y **there are** para plural.",
+    "examples": [
+      { "en": "There is a cafe near here.", "es": "Hay una cafeteria cerca de aca." },
+      { "en": "There are two bedrooms in my house.", "es": "Hay dos habitaciones en mi casa." }
+    ]
+  },
+  {
+    "slug": "a1-can-ability",
+    "title": "Modal 'can / can't' for Ability",
+    "explanation_md": "Usamos **can** + verbo base (sin *to*) para expresar habilidad o posibilidad, y **can't** (*cannot*) para la forma negativa.",
+    "examples": [
+      { "en": "I can swim very well.", "es": "Se nadar muy bien." },
+      { "en": "He can't speak French.", "es": "El no sabe hablar frances." }
+    ]
+  }
+]
