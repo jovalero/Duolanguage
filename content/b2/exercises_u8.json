@@ -1,0 +1,283 @@
+[
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para indicar un recuerdo vívido del pasado.",
+    "content": {
+      "sentence": "I vividly remember ___ my first conference talk in Valparaiso ten years ago.",
+      "hint": "recuerdo de una vivencia ya ocurrida",
+      "options": ["giving", "to give", "give", "given"]
+    },
+    "answer": "giving",
+    "accepted_answers": [],
+    "explanation_md": "**Remember + verbo-ing** evoca una acción pasada que guardamos en la memoria; *remember to give* significaría acordarse de una obligación pendiente.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "convince"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe comunicando una mala noticia formal con la palabra clave en mayúsculas (comienza con 'We regret...'):",
+    "content": {
+      "original_sentence": "Unfortunately, we must tell passengers that Flight 402 has been postponed.",
+      "keyword": "INFORM"
+    },
+    "answer": "We regret to inform passengers that Flight 402 has been postponed.",
+    "accepted_answers": [],
+    "explanation_md": "**Regret + to inform / to say / to announce** se utiliza en anuncios formales antes de dar una noticia desfavorable.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "postpone"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un cambio hacia una etapa nueva de la carrera.",
+    "content": {
+      "words": ["finishing", "neuroscience", "went", "on", "pursue", "After", "medicine", "she", "to"],
+      "translation": "Tras terminar medicina, ella pasó a dedicarse a la neurociencia."
+    },
+    "answer": "After finishing medicine she went on to pursue neuroscience",
+    "accepted_answers": ["She went on to pursue neuroscience after finishing medicine"],
+    "explanation_md": "**Go on + to + infinitivo** (**went on to pursue**) indica dar el paso hacia una actividad nueva, mientras que *go on + -ing* significa seguir haciendo lo mismo.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "pursue"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo técnico y elige la oración exacta.",
+    "content": {
+      "audio_text": "If you can't convince the client by email, try calling her directly, and don't hesitate to ask for feedback.",
+      "options": [
+        "If you can't convince the client by email, try calling her directly, and don't hesitate to ask for feedback.",
+        "If you can't convince the client by email, stop to call a taxi, and hesitate asking for feedback.",
+        "Since you convinced the client by email, forget calling her directly."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If you can't convince the client by email, try calling her directly, and don't hesitate to ask for feedback.",
+    "accepted_answers": [],
+    "explanation_md": "**Try + -ing** (*try calling*) sugiere probar un método alternativo para ver si da resultado; **hesitate** siempre lleva **to + infinitivo**.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "hesitate"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada contraste de gerundio vs. infinitivo con su sentido exacto.",
+    "content": {
+      "pairs": [
+        { "en": "stop smoking", "es": "abandonar el hábito de fumar" },
+        { "en": "stop to smoke", "es": "detenerse con el fin de fumar" },
+        { "en": "forget locking the door", "es": "olvidar el recuerdo de haber cerrado" },
+        { "en": "forget to lock the door", "es": "olvidarse de cerrar la puerta" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Este contraste semántico es uno de los pilares de precisión léxico-gramatical del nivel B2.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "postpone"
+  },
+
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige la negación dentro de la cláusula de participio inicial.",
+    "content": {
+      "incorrect_sentence": "Wanting not to bring up a painful memory, Martin changed the topic politely.",
+      "hint": "En las cláusulas de participio, 'Not' se coloca al principio, ANTES del participio."
+    },
+    "answer": "Not wanting to bring up a painful memory, Martin changed the topic politely.",
+    "accepted_answers": [],
+    "explanation_md": "Para negar cualquier cláusula de participio anteponemos **Not** al participio: **Not wanting...** / **Not having seen...**",
+    "grammar": "b2-participle-clauses",
+    "vocab": "bring up"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce usando participio perfecto: Habiendo reconocido el error, el comité pidió disculpas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Habiendo reconocido el error, el comité pidió disculpas."
+    },
+    "answer": "Having acknowledged the mistake, the committee apologized.",
+    "accepted_answers": [
+      "Having acknowledged the error, the committee apologized.",
+      "Having acknowledged the mistake, the committee apologised.",
+      "Having acknowledged the error, the committee apologised."
+    ],
+    "explanation_md": "**Having + participio** (**Having acknowledged**) remarca que el reconocimiento del error concluyó antes de la disculpa pública.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "acknowledge"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Condensa la cláusula causal en una cláusula de participio usando la palabra clave en mayúsculas (comienza con 'Being...'):",
+    "content": {
+      "original_sentence": "Because she was unwilling to compromise her ethics, Nadia resigned immediately.",
+      "keyword": "UNWILLING"
+    },
+    "answer": "Being unwilling to compromise her ethics, Nadia resigned immediately.",
+    "accepted_answers": [
+      "Unwilling to compromise her ethics, Nadia resigned immediately."
+    ],
+    "explanation_md": "Como ambas cláusulas comparten el sujeto **Nadia**, podemos reducir *Because she was unwilling...* a **Being unwilling...** (o directamente **Unwilling...**).",
+    "grammar": "b2-participle-clauses",
+    "vocab": "unwilling"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración encabezada por un participio perfecto.",
+    "content": {
+      "audio_text": "Having shown deep commitment for years, Leo was appointed director.",
+      "audio_asset_id": null,
+      "hint": "Having shown + sustantivo abstracto + for years, ..."
+    },
+    "answer": "Having shown deep commitment for years, Leo was appointed director.",
+    "accepted_answers": [],
+    "explanation_md": "Nota que **Leo** es sujeto tanto de *Having shown* (activo) como de *was appointed* (pasivo), por lo que no hay *dangling participle*.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "commitment"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona el complemento correcto tras 'regret' para lamentar algo dicho ayer.",
+    "content": {
+      "sentence": "Honestly, I regret ___ that sensitive budget issue during yesterday's dinner.",
+      "hint": "arrepentimiento sobre una acción pasada",
+      "options": ["bringing up", "to bring up", "bring up", "brought up"]
+    },
+    "answer": "bringing up",
+    "accepted_answers": ["having brought up"],
+    "explanation_md": "Cuando nos arrepentimos de un hecho pasado, **regret** exige **verbo-ing** (**bringing up**) o **having + participio**.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "bring up"
+  },
+
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reseña sobre la reapertura de un observatorio costero y responde.",
+    "content": {
+      "passage_md": "**Built** on a jagged granite cliff in 1904, the Cape Faro Observatory offers **stunning** views of the Southern Ocean. **Severely damaged** by coastal storms a decade ago, the dome stood empty while local volunteers **struggled** to raise funds. **Determined** to save the landmark, marine educator Irene Vega spoke **on behalf of** schools across the province and **tried launching** a crowdfunding campaign. **Having reached** its goal in just six weeks, the foundation hired heritage masons. Visitors never **forget stepping** onto the glass balcony at dusk — just **remember to book** a pass online before driving up the winding coast road.",
+      "questions": [
+        {
+          "prompt": "What does the past participle clause 'Severely damaged by coastal storms...' replace?",
+          "options": [
+            "A passive clause: 'Because / After it had been severely damaged by coastal storms...'",
+            "An active future clause: 'When the dome will damage storms...'",
+            "A wish about the present weather."
+          ],
+          "answer": "A passive clause: 'Because / After it had been severely damaged by coastal storms...'"
+        },
+        {
+          "prompt": "How did Irene Vega raise the money needed for restoration?",
+          "options": [
+            "She experimented with a crowdfunding campaign on behalf of local schools.",
+            "She sold the observatory to a private hotel chain.",
+            "She postponed the project for another ten years."
+          ],
+          "answer": "She experimented with a crowdfunding campaign on behalf of local schools."
+        },
+        {
+          "prompt": "Why does the last sentence contrast 'forget stepping' with 'remember to book'?",
+          "options": [
+            "'Forget stepping' refers to a lasting memory, whereas 'remember to book' is a prior task.",
+            "Both expressions refer to things visitors already did in 1904.",
+            "'Remember to book' means recalling a childhood trip."
+          ],
+          "answer": "'Forget stepping' refers to a lasting memory, whereas 'remember to book' is a prior task."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto muestra cómo las cláusulas de participio pasado (**Built...**, **Severely damaged...**, **Determined...**) aportan densidad informativa y elegancia.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "stunning"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el participio inicial pasivo mal construido con '-ing'.",
+    "content": {
+      "incorrect_sentence": "Designing by a renowned Uruguayan architect, the museum attracts thousands of visitors.",
+      "hint": "El museo no diseña; FUE diseñado (sentido pasivo)."
+    },
+    "answer": "Designed by a renowned Uruguayan architect, the museum attracts thousands of visitors.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el sujeto principal (*the museum*) **recibe** la acción, la cláusula debe iniciar con el **participio pasado** (**Designed by...**), nunca con *-ing* activo.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "stunning"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con cláusula adjetiva/participial inicial.",
+    "content": {
+      "words": ["shift", "from", "went", "home", "straight", "Exhausted", "the", "doctors", "the"],
+      "translation": "Agotados por el turno, los médicos se fueron directo a casa."
+    },
+    "answer": "Exhausted from the shift the doctors went straight home",
+    "accepted_answers": [],
+    "explanation_md": "**Exhausted from the shift** funciona como cláusula reducida causal (*Because they were exhausted...*) referida a **the doctors**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "exhausted"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Condensa la presentación oficial usando una cláusula de participio con la expresión clave en mayúsculas (comienza con 'Speaking...'):",
+    "content": {
+      "original_sentence": "Elena spoke on behalf of all interns and thanked the mentors warmly.",
+      "keyword": "BEHALF"
+    },
+    "answer": "Speaking on behalf of all interns, Elena thanked the mentors warmly.",
+    "accepted_answers": [],
+    "explanation_md": "Dos acciones simultáneas del mismo sujeto (*Elena*) se fusionan con **Speaking on behalf of..., Elena thanked...**",
+    "grammar": "b2-participle-clauses",
+    "vocab": "on behalf of"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una breve semblanza o relato inspirador (80–140 palabras) sobre alguien que superó un desafío profesional, artístico o deportivo: utiliza al menos dos cláusulas de participio (activo, pasivo o perfecto) y dos verbos con cambio de sentido entre gerundio e infinitivo.",
+    "content": {
+      "rubric_focus": [
+        "Uso correcto de al menos dos cláusulas de participio sin errores de sujeto colgante",
+        "Precisión en al menos dos contrastes gerundio/infinitivo (remember, forget, stop, try, go on, regret)",
+        "Vocabulario B2 (determined, struggle, commitment, pursue, exhausted, convince)",
+        "Fluidez narrativa y concisión sintáctica"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Born in a small coastal town, rower Mateo Silva still remembers training in icy waters before dawn. At nineteen, injured during a national qualifier, he struggled to stay optimistic and nearly stopped competing altogether. However, determined not to give up, he tried changing his recovery routine and slowly rebuilt his strength. Having regained top form two seasons later, he went on to pursue an Olympic medal on behalf of his country. Today he never forgets to thank the local coach who convinced him that true commitment shines brightest in hard times."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La muestra entrelaza **Born in...**, **injured during...**, **determined not to...**, **Having regained...** junto con **remembers training**, **stopped competing**, **tried changing**, **went on to pursue** y **forgets to thank**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "determined"
+  }
+]

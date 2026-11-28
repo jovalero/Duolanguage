@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "c1-u1-negative-restrictive-inversion",
+    "position": 1,
+    "title": "Inversión Negativa y Restrictiva",
+    "description": "Domina la inversión sujeto-auxiliar tras adverbiales negativos y restrictivos ('Never have I', 'Little did they know', 'Only after', 'No sooner... than') en registros formales y persuasivos."
+  },
+  {
+    "slug": "c1-u2-conditional-inversion",
+    "position": 2,
+    "title": "Inversión Condicional y Escenarios Críticos",
+    "description": "Formula hipótesis ejecutivas, cláusulas contractuales y contrafactuales sin 'if' mediante 'Should you require', 'Were we to' y 'Had it not been for'."
+  },
+  {
+    "slug": "c1-u3-subjunctive-mandative",
+    "position": 3,
+    "title": "Subjuntivo Mandativo y Fórmulas Jurídico-Formales",
+    "description": "Emplea con exactitud el subjuntivo mandativo ('insist that he be', 'it is imperative that... not be'), conectores preventivos con 'lest' y expresiones fosilizadas de alto registro."
+  },
+  {
+    "slug": "c1-u4-hedging-epistemic-nuance",
+    "position": 4,
+    "title": "Atenuación (Hedging) y Matiz Epistémico",
+    "description": "Calibra el grado de certeza en textos académicos y corporativos evitando afirmaciones absolutas mediante mitigadores léxicos, modales epistémicos y marcos cautelares."
+  },
+  {
+    "slug": "c1-u5-nominalization-cohesion",
+    "position": 5,
+    "title": "Nominalización y Cohesión de Alto Registro",
+    "description": "Transforma cláusulas verbales en sintagmas nominales densos y articula argumentos complejos con adverbios cohesivos formales ('whereby', 'thereby', 'hitherto', 'henceforth')."
+  },
+  {
+    "slug": "c1-u6-clefting-fronting",
+    "position": 6,
+    "title": "Oraciones Hendidas Avanzadas y Anteposición Enfática",
+    "description": "Dirige el foco informativo mediante hendidas inferenciales, estructuras con 'What / All' y anteposición de predicados ('Such was the magnitude...', 'Central to this debate is...')."
+  },
+  {
+    "slug": "c1-u7-participle-absolute-clauses",
+    "position": 7,
+    "title": "Cláusulas de Participio y Construcciones Absolutas",
+    "description": "Condensa relaciones causales, temporales y circunstanciales mediante participios compuestos/pasivos y cláusulas absolutas nominativas o introducidas por 'with'."
+  },
+  {
+    "slug": "c1-u8-ellipsis-substitution",
+    "position": 8,
+    "title": "Elipsis, Sustitución y Compresión Discursiva",
+    "description": "Elimina redundancias con proformas verbales y clausales ('do so', 'if so', 'if not'), infinitivos reducidos y elipsis comparativa o situacional propia del nivel C1."
+  },
+  {
+    "slug": "c1-u9-concession-contrast",
+    "position": 9,
+    "title": "Concesión Sofisticada y Contraste Analítico",
+    "description": "Contrasta tesis opuestas con 'albeit', 'notwithstanding', 'whereas', 'inasmuch as' y concesivas invertidas ('Much as I admire...', 'Compelling though the data may be')."
+  },
+  {
+    "slug": "c1-u10-idioms-metaphorical-phrasals",
+    "position": 10,
+    "title": "Expresiones Idiomáticas y Phrasal Verbs Metafóricos",
+    "description": "Incorpora verbos fraseales abstractos ('stem from', 'hinge on', 'weed out', 'boil down to') y modismos estratégicos en debates profesionales y ensayos críticos."
+  },
+  {
+    "slug": "c1-u11-evidential-distancing",
+    "position": 11,
+    "title": "Estructuras Evidenciales y Distanciamiento",
+    "description": "Atribuye afirmaciones no verificadas sin comprometer la voz autoral mediante pasivas reportativas complejas ('is alleged to have...') y adverbios evidenciales ('purportedly', 'ostensibly')."
+  },
+  {
+    "slug": "c1-u12-rhetoric-register-exam",
+    "position": 12,
+    "title": "Retórica, Modulación de Registro y Examen Final C1",
+    "description": "Domina el paralelismo retórico, la antítesis, la lítote ('far from straightforward'), los cambios estratégicos de registro y rinde el examen certificador de nivel C1."
+  }
+]

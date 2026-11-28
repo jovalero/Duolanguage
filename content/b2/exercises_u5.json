@@ -1,0 +1,291 @@
+[
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el modal pasado que expresa imposibilidad lógica ante pruebas contundentes.",
+    "content": {
+      "sentence": "Julian ___ signed that receipt at noon; flight logs prove he was mid-air over the Atlantic!",
+      "hint": "certeza negativa (~95% imposible)",
+      "options": ["can't have", "mustn't have", "shouldn't have", "needn't have"]
+    },
+    "answer": "can't have",
+    "accepted_answers": ["couldn't have"],
+    "explanation_md": "Para deducir que algo fue **lógicamente imposible** en el pasado usamos **can't have** o **couldn't have + participio** (nunca *mustn't have*).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "evidence"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la deducción afirmativa usando la palabra clave en mayúsculas (comienza con 'The thieves...'):",
+    "content": {
+      "original_sentence": "Judging by the clues, I'm almost certain the thieves disabled the alarm from inside.",
+      "keyword": "MUST"
+    },
+    "answer": "The thieves must have disabled the alarm from inside.",
+    "accepted_answers": [
+      "Judging by the clues, the thieves must have disabled the alarm from inside."
+    ],
+    "explanation_md": "*I'm almost certain + Past Simple* se transforma en **must have + participio** (**must have disabled**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "clues"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una hipótesis plausible sobre el pasado.",
+    "content": {
+      "words": ["explanation", "plausible", "sounded", "so", "have", "might", "truth", "told", "she", "the", "Her"],
+      "translation": "Su explicación sonaba creíble, así que ella podría haber dicho la verdad."
+    },
+    "answer": "Her explanation sounded plausible so she might have told the truth",
+    "accepted_answers": [],
+    "explanation_md": "**Might have told** expresa una posibilidad abierta cuando las pistas son creíbles (**plausible**) pero no definitivas.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "plausible"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe forense y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Given the fresh tire tracks, detectives couldn't rule out a second vehicle.",
+      "options": [
+        "Given the fresh tire tracks, detectives couldn't rule out a second vehicle.",
+        "Given the fresh tire tracks, detectives had ruled out a second vehicle.",
+        "Without any fresh tire tracks, detectives must rule out a second vehicle."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Given the fresh tire tracks, detectives couldn't rule out a second vehicle.",
+    "accepted_answers": [],
+    "explanation_md": "**Rule out** (*descartar*) es un phrasal verb indispensable al evaluar hipótesis y evidencias.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "rule out"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de investigación y deducción con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "evidence", "es": "evidencia o pruebas" },
+        { "en": "clues", "es": "pistas o indicios" },
+        { "en": "plausible", "es": "plausible o creíble" },
+        { "en": "rule out", "es": "descartar una hipótesis" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para fundamentar deducciones con modales perfectos.",
+    "grammar": null,
+    "vocab": "evidence"
+  },
+
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura del verbo modal perfecto en esta hipótesis.",
+    "content": {
+      "incorrect_sentence": "The external contractor might overlooked that security flaw during Friday's check.",
+      "hint": "Después de un modal referido al pasado falta el auxiliar perfecto antes del participio."
+    },
+    "answer": "The external contractor might have overlooked that security flaw during Friday's check.",
+    "accepted_answers": [
+      "The external contractor may have overlooked that security flaw during Friday's check.",
+      "The external contractor could have overlooked that security flaw during Friday's check."
+    ],
+    "explanation_md": "Un modal nunca va seguido directamente de un verbo en pasado (*might overlooked*); la forma correcta es **might + have + participio** (**might have overlooked**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "overlook"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Es imposible que ella haya filtrado el informe a propósito.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es imposible que ella haya filtrado el informe a propósito."
+    },
+    "answer": "She can't have leaked the report deliberately.",
+    "accepted_answers": [
+      "She couldn't have leaked the report deliberately.",
+      "She cannot have leaked the report deliberately.",
+      "She can't have deliberately leaked the report.",
+      "She can't have leaked the report on purpose."
+    ],
+    "explanation_md": "En inglés natural, *Es imposible que haya hecho X* se expresa de forma concisa con **She can't / couldn't have + participio**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "leak"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando incertidumbre pasada con la palabra clave en mayúsculas (comienza con 'They...'):",
+    "content": {
+      "original_sentence": "Perhaps they misunderstood the venue change because nobody sent a map.",
+      "keyword": "MAY"
+    },
+    "answer": "They may have misunderstood the venue change because nobody sent a map.",
+    "accepted_answers": [
+      "They may have misunderstood the venue change since nobody sent a map."
+    ],
+    "explanation_md": "*Perhaps + Past Simple* se reescribe con **may / might / could have + participio** (**may have misunderstood**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "misunderstand"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la deducción sobre el error contable.",
+    "content": {
+      "audio_text": "Whoever altered those figures must have done so deliberately.",
+      "audio_asset_id": null,
+      "hint": "Whoever + Past Simple ... must have done so + adverbio"
+    },
+    "answer": "Whoever altered those figures must have done so deliberately.",
+    "accepted_answers": [],
+    "explanation_md": "**Must have done so** evita repetir el verbo anterior (*altered those figures*) con gran elegancia estilística.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "deliberately"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa con la forma continua de deducción pasada.",
+    "content": {
+      "sentence": "He didn't hear the doorbell; he ___ noise-canceling headphones.",
+      "hint": "deducción lógica sobre una acción en progreso en ese momento",
+      "options": ["must have been wearing", "can't wear", "should wear", "must wear"]
+    },
+    "answer": "must have been wearing",
+    "accepted_answers": [],
+    "explanation_md": "También podemos combinar modales de deducción con aspecto continuo: **must have been + verbo-ing** para una acción en curso en aquel instante.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "overlook"
+  },
+
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la revisión interna tras un incidente en un evento corporativo y responde.",
+    "content": {
+      "passage_md": "Last Thursday's product demo nearly turned into a fiasco, and several lessons stand out. First, our coordinator **needn't have booked** fifty extra hotel rooms, because most international guests chose to join online — that hasty **assumption** cost thousands. Meanwhile, we **didn't need to hire** external translators since our Madrid colleagues handled the Q&A effortlessly, saving part of the budget. More seriously, the tech lead **should have double-checked** the Wi-Fi bandwidth instead of trusting the venue's brochure; streaming uncompressed video on an untested network was **reckless**. Before **jumping to conclusions** and blaming junior staff, directors themselves ought to be held **accountable**.",
+      "questions": [
+        {
+          "prompt": "Did the coordinator actually book the fifty extra hotel rooms?",
+          "options": [
+            "Yes, she booked them, even though they turned out to be unnecessary.",
+            "No, she realized in time that guests would join online.",
+            "No, Madrid colleagues canceled them weeks earlier."
+          ],
+          "answer": "Yes, she booked them, even though they turned out to be unnecessary."
+        },
+        {
+          "prompt": "Did the company hire external translators?",
+          "options": [
+            "No, it wasn't necessary, so they didn't hire them.",
+            "Yes, they hired them in vain and lost money.",
+            "Yes, because nobody spoke Spanish."
+          ],
+          "answer": "No, it wasn't necessary, so they didn't hire them."
+        },
+        {
+          "prompt": "What criticism is aimed at the tech lead?",
+          "options": [
+            "He failed to verify the venue's Wi-Fi bandwidth beforehand.",
+            "He refused to let international guests join online.",
+            "He booked too many hotel rooms without permission."
+          ],
+          "answer": "He failed to verify the venue's Wi-Fi bandwidth beforehand."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa la diferencia crucial: **needn't have booked** (se reservaron en vano) frente a **didn't need to hire** (no hizo falta, así que no se contrataron).",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "double-check"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el modal para indicar que compramos un paraguas en vano porque nunca llovió.",
+    "content": {
+      "incorrect_sentence": "We mustn't have bought an expensive umbrella because not a single drop of rain fell.",
+      "hint": "'Mustn't' indica prohibición presente; para algo hecho sin necesidad en el pasado usa 'needn't have'."
+    },
+    "answer": "We needn't have bought an expensive umbrella because not a single drop of rain fell.",
+    "accepted_answers": [
+      "We didn't have to buy an expensive umbrella, though we did, because not a single drop of rain fell."
+    ],
+    "explanation_md": "Para expresar que una acción **se hizo pero resultó innecesaria**, la estructura exacta es **needn't have + participio** (**needn't have bought**).",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "assumption"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reprochar una acusación precipitada.",
+    "content": {
+      "words": ["conclusions", "shouldn't", "jumped", "evidence", "to", "without", "have", "You"],
+      "translation": "No deberías haber sacado conclusiones precipitadas sin pruebas."
+    },
+    "answer": "You shouldn't have jumped to conclusions without evidence",
+    "accepted_answers": [],
+    "explanation_md": "**Shouldn't have + participio** evalúa críticamente un error de juicio cometido en el pasado.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "jump to conclusions"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando crítica pasada equivalente a 'should have' con la palabra clave en mayúsculas (comienza con 'The auditors...'):",
+    "content": {
+      "original_sentence": "It was a mistake for the auditors not to double-check those reckless assumptions.",
+      "keyword": "OUGHT"
+    },
+    "answer": "The auditors ought to have double-checked those reckless assumptions.",
+    "accepted_answers": [],
+    "explanation_md": "**Ought to have + participio** es el equivalente formal de *should have + participio* (¡no olvides la preposición **to** después de *ought*!).",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "reckless"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta una evaluación breve post-incidente (80–140 palabras) sobre un malentendido laboral, un viaje mal planificado o un misterio cotidiano resuelto: incluye al menos dos deducciones pasadas y dos críticas o acciones hechas en vano.",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de modales de deducción pasada (must have, can't have, might have)",
+        "Uso correcto de modales de evaluación/necesidad (should/ought to have, needn't have)",
+        "Vocabulario B2 (overlook, assumption, jump to conclusions, double-check, evidence, plausible)",
+        "Coherencia lógica entre pistas y conclusiones"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "When our client failed to join Monday's pitch, several colleagues immediately jumped to conclusions and worried we had lost the contract. However, she can't have canceled deliberately because she had sent enthusiastic notes the night before. As we soon discovered, our coordinator must have overlooked the time-zone difference between Buenos Aires and Madrid! Frankly, we ought to have double-checked the calendar invite before sending it. Moreover, I needn't have stayed up until two in the morning translating extra slides into German, as everyone on the panel spoke fluent English anyway."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La muestra combina **can't have canceled**, **must have overlooked**, **ought to have double-checked** y **needn't have stayed up** con total precisión.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "accountable"
+  }
+]

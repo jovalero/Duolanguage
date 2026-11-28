@@ -1,0 +1,296 @@
+[
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por una experiencia de vida.",
+    "content": {
+      "words": ["ever", "abroad", "you", "Have", "lived"],
+      "translation": "¿Alguna vez has vivido en el extranjero?"
+    },
+    "answer": "Have you ever lived abroad",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de Present Perfect colocamos **ever** antes del participio pasado: **Have you ever lived...?** (y *abroad* no lleva preposición).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "abroad"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa con la forma correcta del Present Perfect de 'climb'.",
+    "content": {
+      "sentence": "My sister ___ climbed two mountains in Patagonia.",
+      "hint": "auxiliar para tercera persona singular",
+      "options": ["has", "have", "is"]
+    },
+    "answer": "has",
+    "accepted_answers": ["'s"],
+    "explanation_md": "Con **he / she / it** formamos el Present Perfect usando **has + participio pasado** (*has climbed*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "climb"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez has probado comida tailandesa?",
+    "content": { "direction": "es-en", "source_text": "¿Alguna vez has probado comida tailandesa?" },
+    "answer": "Have you ever tried Thai food?",
+    "accepted_answers": ["Have you ever tried Thai food"],
+    "explanation_md": "**try** cambia la `-y` a **-ied** en su participio pasado (**tried**), y los gentilicios (*Thai*) van con mayúscula.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "try"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Has your brother ever climbed a high mountain?",
+      "options": [
+        "Has your brother ever climbed a high mountain?",
+        "Did your brother climb that mountain yesterday?",
+        "Have your brothers ever lived near a mountain?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Has your brother ever climbed a high mountain?",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **Has** porque el sujeto es **your brother** (*he*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "mountain"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta.",
+    "content": {
+      "audio_text": "Have you ever traveled alone?",
+      "audio_asset_id": null
+    },
+    "answer": "Have you ever traveled alone?",
+    "accepted_answers": ["Have you ever travelled alone?", "Have you ever traveled alone", "Have you ever travelled alone"],
+    "explanation_md": "Aceptamos tanto ortografía americana (**traveled**) como británica (**travelled**).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "ever"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "ever", "es": "alguna vez" },
+        { "en": "abroad", "es": "en el extranjero" },
+        { "en": "climb", "es": "escalar" },
+        { "en": "try", "es": "probar / intentar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Palabras esenciales para abrir conversaciones sobre vivencias personales.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "ever"
+  },
+
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el participio pasado irregular de 'win'.",
+    "content": {
+      "sentence": "She has ___ a national prize for her novel.",
+      "hint": "win - won - won",
+      "options": ["won", "win", "winned"]
+    },
+    "answer": "won",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **win** es irregular: tanto su pasado simple como su participio pasado son **won**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "win"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nunca he visto un desierto.",
+    "content": { "direction": "es-en", "source_text": "Nunca he visto un desierto." },
+    "answer": "I've never seen a desert.",
+    "accepted_answers": ["I have never seen a desert."],
+    "explanation_md": "Con **never** el auxiliar va en afirmativo (**I've never seen**, nunca *I haven't never seen*), y el participio de *see* es **seen**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "desert"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar una experiencia que nunca ocurrió.",
+    "content": {
+      "words": ["been", "never", "He", "has", "concert", "to", "a"],
+      "translation": "Él nunca ha ido a un concierto."
+    },
+    "answer": "He has never been to a concert",
+    "accepted_answers": ["He's never been to a concert"],
+    "explanation_md": "En Present Perfect usamos **been to** (*ha ido / ha estado en*) para lugares o eventos a los que asistimos.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "concert"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "We've gone camping near the river many times.",
+      "options": [
+        "We've gone camping near the river many times.",
+        "We never go camping in winter.",
+        "We won a camping trip last month."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We've gone camping near the river many times.",
+    "accepted_answers": [],
+    "explanation_md": "La expresión **go camping** se conjuga en Present Perfect como **have gone camping**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "camping"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "They have never won a prize.",
+      "audio_asset_id": null
+    },
+    "answer": "They have never won a prize.",
+    "accepted_answers": ["They've never won a prize.", "They have never won a prize"],
+    "explanation_md": "**never** se ubica siempre entre **have / has** y el participio pasado.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "prize"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada sustantivo o verbo con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "win", "es": "ganar" },
+        { "en": "prize", "es": "premio" },
+        { "en": "concert", "es": "concierto" },
+        { "en": "desert", "es": "desierto" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente para describir logros y aventuras.",
+    "grammar": null,
+    "vocab": "prize"
+  },
+
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo verbal correcto según la referencia temporal.",
+    "content": {
+      "sentence": "I've visited that island twice; the first time ___ in 2021.",
+      "hint": "'in 2021' es una fecha cerrada en el pasado",
+      "options": ["was", "has been", "is"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "La primera parte usa Present Perfect (**I've visited... twice**), pero al especificar **in 2021** cambiamos obligatoriamente a **Past Simple** (**was**).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "island"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: He nadado en el océano dos veces.",
+    "content": { "direction": "es-en", "source_text": "He nadado en el océano dos veces." },
+    "answer": "I've swum in the ocean twice.",
+    "accepted_answers": ["I have swum in the ocean twice."],
+    "explanation_md": "**swim** cambia de vocal en sus tres formas (`swim - swam - swum`), y *dos veces* se dice **twice** (no *two times*).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "twice"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar cuántas veces ocurrió algo.",
+    "content": {
+      "words": ["only", "She", "met", "once", "him", "has"],
+      "translation": "Ella solo lo ha visto una vez."
+    },
+    "answer": "She has only met him once",
+    "accepted_answers": ["She's only met him once"],
+    "explanation_md": "**once** (*una vez*) y **twice** (*dos veces*) se ubican al final de la cláusula.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "once"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el diálogo breve y marca lo que oyes.",
+    "content": {
+      "audio_text": "Sailing across the ocean was an amazing experience.",
+      "options": [
+        "Sailing across the ocean was an amazing experience.",
+        "Swimming near the island is a dangerous experience.",
+        "Flying over the ocean has been my dream."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Sailing across the ocean was an amazing experience.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **experience** se refiere a una vivencia específica es contable: *an amazing experience*.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "experience"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe las dos oraciones contrastadas.",
+    "content": {
+      "audio_text": "I've been to Peru once. I went in May.",
+      "audio_asset_id": null,
+      "hint": "Present Perfect para la experiencia + Past Simple para el mes"
+    },
+    "answer": "I've been to Peru once. I went in May.",
+    "accepted_answers": ["I have been to Peru once. I went in May.", "I've been to Peru once, I went in May."],
+    "explanation_md": "Contraste clásico de nivel A2: **I've been** (experiencia general) vs. **I went in May** (momento específico).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "ocean"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada palabra con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "ocean", "es": "océano" },
+        { "en": "island", "es": "isla" },
+        { "en": "once", "es": "una vez" },
+        { "en": "twice", "es": "dos veces" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario de la Unidad 4 sobre experiencias de vida.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "island"
+  }
+]

@@ -1,0 +1,289 @@
+[
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el conector concesivo que concuerda sintácticamente con una frase nominal.",
+    "content": {
+      "sentence": "___ several logistical drawbacks, the pilot program proved highly beneficial for rural clinics.",
+      "hint": "va seguido directamente del sustantivo 'several logistical drawbacks'",
+      "options": ["Despite", "Although", "Even though", "Despite of"]
+    },
+    "answer": "Despite",
+    "accepted_answers": ["In spite of"],
+    "explanation_md": "Ante un sustantivo o frase nominal usamos la preposición **Despite** (jamás *Despite of*) o **In spite of**; *Although* exigiría sujeto + verbo.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "despite"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Transforma la oración concesiva usando la expresión clave en mayúsculas sin alterar el significado (comienza con 'In spite...'):",
+    "content": {
+      "original_sentence": "Although the solar desalination plant was expensive, engineers proved it was feasible.",
+      "keyword": "FACT"
+    },
+    "answer": "In spite of the fact that the solar desalination plant was expensive, engineers proved it was feasible.",
+    "accepted_answers": [
+      "In spite of the fact that the solar desalination plant was expensive, engineers proved that it was feasible."
+    ],
+    "explanation_md": "Para conservar una cláusula completa (*sujeto + verbo*) después de **In spite of** o **Despite**, insertamos el puente **the fact that**.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "feasible"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una concesión con gerundio.",
+    "content": {
+      "words": ["drawbacks", "minor", "having", "beneficial", "plan", "is", "the", "Despite"],
+      "translation": "A pesar de tener inconvenientes menores, el plan es beneficioso."
+    },
+    "answer": "Despite having minor drawbacks the plan is beneficial",
+    "accepted_answers": ["The plan is beneficial despite having minor drawbacks"],
+    "explanation_md": "**Despite + verbo-ing** (**Despite having...**) es una construcción limpia y académica cuando ambas partes comparten el mismo sujeto.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "drawback"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el balance de políticas públicas y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Even though initial funding was scarce, the mentoring scheme proved beneficial.",
+      "options": [
+        "Even though initial funding was scarce, the mentoring scheme proved beneficial.",
+        "Despite initial funding was scarce, the mentoring scheme proved beneficial.",
+        "Even though initial funding was generous, the mentoring scheme wasn't feasible."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Even though initial funding was scarce, the mentoring scheme proved beneficial.",
+    "accepted_answers": [],
+    "explanation_md": "**Even though** refuerza el contraste de *although* y va seguido de cláusula completa (*initial funding was scarce*).",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "beneficial"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de evaluación argumentativa con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "despite", "es": "a pesar de" },
+        { "en": "drawback", "es": "desventaja o inconveniente" },
+        { "en": "beneficial", "es": "beneficioso o provechoso" },
+        { "en": "feasible", "es": "factible o viable" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro piezas esenciales para evaluar pros y contras en ensayos tipo Cambridge B2 First.",
+    "grammar": null,
+    "vocab": "feasible"
+  },
+
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error frecuente con la preposición 'despite'.",
+    "content": {
+      "incorrect_sentence": "Despite of the initial skepticism, its long-term advantages clearly outweigh the costs.",
+      "hint": "Nunca combines 'Despite' con 'of'."
+    },
+    "answer": "Despite the initial skepticism, its long-term advantages clearly outweigh the costs.",
+    "accepted_answers": [
+      "In spite of the initial skepticism, its long-term advantages clearly outweigh the costs."
+    ],
+    "explanation_md": "Usa **Despite** (sin *of*) o **In spite of** (tres palabras); *Despite of* es uno de los errores más penalizados en exámenes B2.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "outweigh"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando contraste formal: Los trenes urbanos reducen las emisiones, mientras que las autopistas fomentan el tráfico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los trenes urbanos reducen las emisiones, mientras que las autopistas fomentan el tráfico."
+    },
+    "answer": "Urban trains reduce emissions, whereas highways encourage traffic.",
+    "accepted_answers": [
+      "Urban trains cut emissions, whereas highways encourage traffic.",
+      "Urban trains reduce emissions, while highways encourage traffic.",
+      "City trains reduce emissions, whereas motorways encourage traffic."
+    ],
+    "explanation_md": "**Whereas** (o **while**) contrasta directamente dos realidades opuestas dentro de una misma oración compuesta, precedido por coma.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "whereas"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe conectando las dos oraciones con el marcador adverbial en mayúsculas tras punto y coma (comienza con 'The transition...'):",
+    "content": {
+      "original_sentence": "Although the transition requires patience, its benefits outweigh any temporary disruption.",
+      "keyword": "NEVERTHELESS"
+    },
+    "answer": "The transition requires patience; nevertheless, its benefits outweigh any temporary disruption.",
+    "accepted_answers": [
+      "The transition requires patience. Nevertheless, its benefits outweigh any temporary disruption."
+    ],
+    "explanation_md": "A diferencia de *although*, **nevertheless** es un adverbio conector: cierra la primera cláusula con punto o `;` y va seguido de coma.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "nevertheless"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con conector aditivo formal.",
+    "content": {
+      "audio_text": "The platform is free for public schools; furthermore, it works offline.",
+      "audio_asset_id": null,
+      "hint": "Punto y coma + 'furthermore,' + cláusula"
+    },
+    "answer": "The platform is free for public schools; furthermore, it works offline.",
+    "accepted_answers": [
+      "The platform is free for public schools. Furthermore, it works offline."
+    ],
+    "explanation_md": "**Furthermore** (*además / es más*) añade un argumento de peso que refuerza la misma conclusión.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "furthermore"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona el conector que contrasta dos perfiles distintos dentro de la misma frase.",
+    "content": {
+      "sentence": "Senior staff favored gradual updates, ___ younger engineers pushed for a complete redesign.",
+      "hint": "significa 'mientras que' entre dos cláusulas paralelas",
+      "options": ["whereas", "despite", "furthermore", "in spite of"]
+    },
+    "answer": "whereas",
+    "accepted_answers": ["while"],
+    "explanation_md": "**Whereas** opone de manera equilibrada dos sujetos con posturas diferentes (*Senior staff ... whereas younger engineers...*).",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "whereas"
+  },
+
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo argumentativo sobre educación financiera obligatoria y responde.",
+    "content": {
+      "passage_md": "Making personal finance a **compulsory** high-school subject remains surprisingly **controversial**. Critics argue that timetables are already overloaded, **whereas** supporters point out that young adults face complex credit and tax choices the day they graduate. **Despite** valid concerns about teacher training, there is **widespread** agreement that ignoring money management carries a heavy social cost. **Furthermore**, pilot programs in several countries show that students who study budgeting early avoid predatory loans later in life; **nevertheless**, reformers must **take** regional inequalities **into account**. Ultimately, a sensible **compromise** — integrating practical finance modules into existing math and civics courses — offers benefits that clearly **outweigh** the administrative effort.",
+      "questions": [
+        {
+          "prompt": "Why do critics oppose making personal finance a separate compulsory subject?",
+          "options": [
+            "They claim school timetables are already overloaded.",
+            "They believe teenagers already understand tax law thoroughly.",
+            "They think math and civics should be abolished."
+          ],
+          "answer": "They claim school timetables are already overloaded."
+        },
+        {
+          "prompt": "Beware of the false friend! What does 'a sensible compromise' mean in the conclusion?",
+          "options": [
+            "A reasonable mutual agreement where each side adapts slightly.",
+            "A sensitive personal promise to work harder.",
+            "A compulsory exam on accounting."
+          ],
+          "answer": "A reasonable mutual agreement where each side adapts slightly."
+        },
+        {
+          "prompt": "How does the author structure the argument across the paragraph?",
+          "options": [
+            "By contrasting both sides, acknowledging drawbacks, and proposing a balanced synthesis.",
+            "By ignoring all counterarguments and demanding immediate punishment.",
+            "By narrating a fictional childhood story in past continuous."
+          ],
+          "answer": "By contrasting both sides, acknowledging drawbacks, and proposing a balanced synthesis."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Atención al doble falso amigo en *a sensible compromise*: **sensible** = *sensato/razonable* y **compromise** = *acuerdo mutuo con concesiones* (para *compromiso/dedicación* usamos **commitment**).",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "compromise"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el falso amigo clásico de hispanohablantes en este cierre de negociación.",
+    "content": {
+      "incorrect_sentence": "Although the schedule was controversial, unions and directors reached a fair commitment where both sides yielded slightly.",
+      "hint": "Cuando dos partes ceden un poco para llegar a un 'acuerdo intermedio', la palabra exacta no es 'commitment'."
+    },
+    "answer": "Although the schedule was controversial, unions and directors reached a fair compromise where both sides yielded slightly.",
+    "accepted_answers": [],
+    "explanation_md": "**Reach a compromise** significa *llegar a un acuerdo cediendo ambas partes*, mientras que *commitment* significa *dedicación u obligación asumida*.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "compromise"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para exigir que se contemplen todos los factores.",
+    "content": {
+      "words": ["account", "into", "must", "take", "concerns", "widespread", "Planners", "these"],
+      "translation": "Los planificadores deben tener en cuenta estas preocupaciones generalizadas."
+    },
+    "answer": "Planners must take these widespread concerns into account",
+    "accepted_answers": ["Planners must take into account these widespread concerns"],
+    "explanation_md": "La locución **take [something] into account** (o **take into account [something]**) es clave en ensayos formales B2.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "take into account"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe contrastando con 'Despite' y la palabra clave en mayúsculas (comienza con 'Despite...'):",
+    "content": {
+      "original_sentence": "Even though the helmet law was controversial at first, it soon gained widespread support.",
+      "keyword": "BEING"
+    },
+    "answer": "Despite being controversial at first, the helmet law soon gained widespread support.",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto (*the helmet law*) coincide en ambas cláusulas, reducimos *Even though it was controversial* a **Despite being controversial**.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "controversial"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un mini-ensayo argumentativo de nivel B2 (80–140 palabras) evaluando ventajas y desventajas de una medida actual (por ejemplo: prohibir autos en el centro histórico, semana laboral de cuatro días o pasantías obligatorias universitarias) y cierra con una conclusión equilibrada.",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de conectores de concesión y contraste (despite / in spite of, although, whereas, nevertheless, furthermore)",
+        "Integración natural de al menos otra estructura B2 del curso (cleft sentence, condicional, pasiva impersonal o cláusula de participio)",
+        "Vocabulario académico B2 (controversial, drawback, beneficial, outweigh, feasible, take into account, compromise)",
+        "Registro formal objetivo y cierre fundamentado"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Restricting private cars in historic city centers remains a controversial proposal. Shopkeepers worry that fewer drivers might hurt sales, whereas urban planners point out that pedestrian streets attract far more visitors overall. Despite having logistical drawbacks at first, car-free zones have proved beneficial for air quality and public health across dozens of cities. Furthermore, it is estimated that noise levels drop by nearly half within months. Nevertheless, authorities must take elderly residents and delivery schedules into account; otherwise, resentment grows. What works best is a sensible compromise: keeping avenues open to electric shuttles while prioritizing safe space for people."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Síntesis digna de certificación B2: integra **whereas**, **Despite having**, **Furthermore**, **It is estimated that**, **Nevertheless**, **take ... into account**, **otherwise** y **What works best is a sensible compromise**.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "compulsory"
+  }
+]

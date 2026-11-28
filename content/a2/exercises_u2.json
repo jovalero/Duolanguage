@@ -1,0 +1,297 @@
+[
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la comparación con la forma correcta de 'noisy'.",
+    "content": {
+      "sentence": "Main avenues are ___ than side streets.",
+      "hint": "adjetivo terminado en consonante + y",
+      "options": ["noisier", "more noisy", "noisiest"]
+    },
+    "answer": "noisier",
+    "accepted_answers": [],
+    "explanation_md": "En adjetivos de dos sílabas terminados en `-y` (**noisy**), cambiamos la `-y` por **-ier**: **noisier than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "noisy"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El subte es más rápido que el colectivo.",
+    "content": { "direction": "es-en", "source_text": "El subte es más rápido que el colectivo." },
+    "answer": "The subway is faster than the bus.",
+    "accepted_answers": ["The metro is faster than the bus.", "The underground is faster than the bus."],
+    "explanation_md": "**fast** es de una sílaba: agregamos **-er + than** (nunca *more fast*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "subway"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para comparar un adjetivo largo.",
+    "content": {
+      "words": ["more", "Cycling", "walking", "dangerous", "than", "is"],
+      "translation": "Andar en bici es más peligroso que caminar."
+    },
+    "answer": "Cycling is more dangerous than walking",
+    "accepted_answers": [],
+    "explanation_md": "Con adjetivos de tres sílabas como **dangerous**, formamos el comparativo con **more + adjetivo + than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "dangerous"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la comparación y elige la opción exacta.",
+    "content": {
+      "audio_text": "This park is quieter and safer during the day.",
+      "options": [
+        "This park is quieter and safer during the day.",
+        "This park is quiet and safe at night.",
+        "That park is noisier and more dangerous today."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This park is quieter and safer during the day.",
+    "accepted_answers": [],
+    "explanation_md": "**quiet -> quieter** y **safe -> safer** (solo agrega `-r` porque ya termina en `-e`).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "safe"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración comparativa.",
+    "content": {
+      "audio_text": "Small towns are quieter than big cities.",
+      "audio_asset_id": null
+    },
+    "answer": "Small towns are quieter than big cities.",
+    "accepted_answers": ["Small towns are quieter than big cities"],
+    "explanation_md": "Recuerda usar **than** (con *a*) en comparaciones, y no confundirlo con *then* (*entonces*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "quiet"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra urbana con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "quiet", "es": "tranquilo / silencioso" },
+        { "en": "noisy", "es": "ruidoso" },
+        { "en": "safe", "es": "seguro" },
+        { "en": "subway", "es": "subte / metro" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Adjetivos opuestos esenciales para describir calles y medios de transporte.",
+    "grammar": null,
+    "vocab": "quiet"
+  },
+
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el comparativo irregular de 'bad'.",
+    "content": {
+      "sentence": "Friday traffic is ___ than Monday traffic.",
+      "hint": "comparativo irregular de 'bad'",
+      "options": ["worse", "badder", "worst"]
+    },
+    "answer": "worse",
+    "accepted_answers": [],
+    "explanation_md": "El comparativo de **bad** es irregular: **worse than** (*peor que*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "traffic"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar desigualdad con 'as ... as'.",
+    "content": {
+      "words": ["as", "crowded", "isn't", "Sunday", "as", "Tuesday"],
+      "translation": "El domingo no es tan concurrido como el martes."
+    },
+    "answer": "Sunday isn't as crowded as Tuesday",
+    "accepted_answers": ["Sunday is not as crowded as Tuesday"],
+    "explanation_md": "Entre **as ... as** el adjetivo siempre va en su **forma base** (**as crowded as**).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "crowded"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nuestro barrio nuevo es más moderno.",
+    "content": { "direction": "es-en", "source_text": "Nuestro barrio nuevo es más moderno." },
+    "answer": "Our new neighborhood is more modern.",
+    "accepted_answers": ["Our new neighbourhood is more modern."],
+    "explanation_md": "Con **modern** usamos **more modern** (no *moderner*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "neighborhood"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "The new bridge is wider than the old one.",
+      "options": [
+        "The new bridge is wider than the old one.",
+        "The old bridge is as wide as the new one.",
+        "The new bridge is higher than the building."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The new bridge is wider than the old one.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **one** para evitar repetir el sustantivo contable singular (*bridge*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "bridge"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "Public transport here is better than before.",
+      "audio_asset_id": null,
+      "hint": "Comparativo irregular de 'good'"
+    },
+    "answer": "Public transport here is better than before.",
+    "accepted_answers": ["Public transport here is better than before"],
+    "explanation_md": "**good** cambia de forma irregular a **better** (*mejor*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "modern"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término urbano con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "crowded", "es": "concurrido" },
+        { "en": "modern", "es": "moderno" },
+        { "en": "traffic", "es": "tránsito" },
+        { "en": "bridge", "es": "puente" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para describir infraestructura y movimiento en la ciudad.",
+    "grammar": null,
+    "vocab": "crowded"
+  },
+
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma superlativa correcta de 'popular'.",
+    "content": {
+      "sentence": "Plaza Dorrego is ___ square among tourists.",
+      "hint": "superlativo de adjetivo largo",
+      "options": ["the most popular", "most popular", "the popularest"]
+    },
+    "answer": "the most popular",
+    "accepted_answers": [],
+    "explanation_md": "El superlativo de un adjetivo largo lleva siempre **the most + adjetivo**: **the most popular**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "square"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ese es el edificio más alto de la ciudad.",
+    "content": { "direction": "es-en", "source_text": "Ese es el edificio más alto de la ciudad." },
+    "answer": "That is the tallest building in the city.",
+    "accepted_answers": ["That's the tallest building in the city."],
+    "explanation_md": "¡Atención! Después de un superlativo con lugares usamos **in** (*in the city*), nunca *of the city*.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "building"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por el mejor café del centro.",
+    "content": {
+      "words": ["best", "cafe", "is", "What", "downtown", "the"],
+      "translation": "¿Cuál es el mejor café en el centro?"
+    },
+    "answer": "What is the best cafe downtown",
+    "accepted_answers": [],
+    "explanation_md": "**the best** es el superlativo irregular de *good*, y **downtown** funciona como adverbio sin preposición (*downtown*, no *in downtown*).",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "downtown"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la opinión sobre el hotel y marca lo que oyes.",
+    "content": {
+      "audio_text": "These are the most comfortable beds in the hotel.",
+      "options": [
+        "These are the most comfortable beds in the hotel.",
+        "These beds are more comfortable than my bed.",
+        "This is the cheapest room in the hotel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "These are the most comfortable beds in the hotel.",
+    "accepted_answers": [],
+    "explanation_md": "**comfortable** es un adjetivo largo, por lo que forma el superlativo con **the most comfortable**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "comfortable"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración superlativa.",
+    "content": {
+      "audio_text": "January is the hottest month here.",
+      "audio_asset_id": null,
+      "hint": "'hot' dobla la consonante final: hottest"
+    },
+    "answer": "January is the hottest month here.",
+    "accepted_answers": ["January is the hottest month here"],
+    "explanation_md": "En monosílabos consonante-vocal-consonante (**hot, big**), doblamos la última consonante: **the hottest**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "popular"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "building", "es": "edificio" },
+        { "en": "square", "es": "plaza" },
+        { "en": "comfortable", "es": "cómodo" },
+        { "en": "popular", "es": "popular" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario de la Unidad 2 sobre vida en la ciudad.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "building"
+  }
+]

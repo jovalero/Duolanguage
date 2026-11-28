@@ -1,0 +1,296 @@
+[
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración formal con la estructura invertida correcta tras el adverbial negativo.",
+    "content": {
+      "sentence": "Under no circumstances ___ external consultants access unredacted clinical records.",
+      "hint": "auxiliar modal antes del sujeto",
+      "options": ["should", "they should", "do should", "must to"]
+    },
+    "answer": "should",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Under no circumstances** en posición inicial es obligatoria la inversión sujeto-auxiliar: **should external consultants access**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "under no circumstances"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado exacto y usando la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "The analysts had no idea how deeply the liquidity crisis ran.",
+      "keyword": "LITTLE"
+    },
+    "answer": "Little did the analysts fathom how deeply the liquidity crisis ran.",
+    "accepted_answers": [
+      "Little did the analysts realize how deeply the liquidity crisis ran.",
+      "Little did the analysts know how deeply the liquidity crisis ran."
+    ],
+    "explanation_md": "**Little** con valor negativo inicial (*Poco sabían / imaginaban*) exige el auxiliar **did** seguido del sujeto y el verbo en forma base (**fathom / realize / know**).",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "fathom"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error de orden sintáctico tras el adverbio de frecuencia negativa.",
+    "content": {
+      "incorrect_sentence": "Seldom regulators have subjected a merger to such intense scrutiny.",
+      "hint": "Coloca el auxiliar 'have' inmediatamente después de 'Seldom'."
+    },
+    "answer": "Seldom have regulators subjected a merger to such intense scrutiny.",
+    "accepted_answers": [],
+    "explanation_md": "Con **Seldom** al inicio de la cláusula invertimos el auxiliar del Present Perfect: **Seldom have regulators subjected...**",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "scrutiny"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una advertencia enfática en registro ejecutivo.",
+    "content": {
+      "words": ["is", "means", "By", "dispute", "no", "this", "resolved"],
+      "translation": "De ningún modo está resuelta esta disputa."
+    },
+    "answer": "By no means is this dispute resolved.",
+    "accepted_answers": ["By no means is this dispute resolved"],
+    "explanation_md": "La locución **By no means** fuerza la anteposición del verbo copulativo **is** delante del sujeto **this dispute**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "by no means"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la intervención parlamentaria y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Seldom have independent auditors encountered such opaque bookkeeping.",
+      "options": [
+        "Seldom have independent auditors encountered such opaque bookkeeping.",
+        "Seldom independent auditors have encountered such opaque bookkeeping.",
+        "Seldom did independent auditors have encountered such opaque bookkeeping."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Seldom have independent auditors encountered such opaque bookkeeping.",
+    "accepted_answers": [],
+    "explanation_md": "En Present Perfect invertido tras **Seldom**, el auxiliar **have** precede directamente al sujeto plural.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "seldom"
+  },
+
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Transforma la oración empleando inversión correlativa con la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Immediately after the minister announced the tariff hike, currency markets plunged.",
+      "keyword": "SOONER"
+    },
+    "answer": "No sooner had the minister announced the tariff hike than currency markets plunged.",
+    "accepted_answers": [
+      "No sooner had the minister announced the tariff hike than the currency markets plunged."
+    ],
+    "explanation_md": "La correlativa **No sooner + had + sujeto + participio** se enlaza obligatoriamente con **than** (nunca *when*).",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "repercussion"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión restrictiva en la cláusula principal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Solo después de la auditoría reconocieron los ingenieros las deficiencias del sistema."
+    },
+    "answer": "Only after the audit did the engineers acknowledge the shortcomings of the system.",
+    "accepted_answers": [
+      "Only after the audit did engineers acknowledge the shortcomings of the system.",
+      "Only after the audit did the engineers acknowledge the system's shortcomings.",
+      "Only after the audit did engineers acknowledge the system's shortcomings."
+    ],
+    "explanation_md": "Tras **Only after + sintagma nominal / cláusula**, la inversión ocurre en el verbo principal: **did (the) engineers acknowledge**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "shortcoming"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 3,
+    "type": "reading_comprehension",
+    "prompt": "Lee el extracto de un informe sobre supervisión bancaria y responde las preguntas de comprensión.",
+    "content": {
+      "passage_md": "Seldom in modern monetary history have central banks confronted such an intricate dilemma. Scarcely had supply-side bottlenecks begun to ease when sovereign debt yields surged across emerging economies, triggering unprecedented capital flight. Only when three mid-sized lenders required emergency liquidity did policymakers concede that stress-test models suffered from structural shortcomings. Not only had those simulations underestimated interest-rate volatility, but they had also ignored cross-border contagion.",
+      "questions": [
+        {
+          "prompt": "What prompted policymakers to admit that their stress-test models were flawed?",
+          "options": [
+            "Three mid-sized banks needing emergency liquidity",
+            "The gradual easing of supply-side bottlenecks",
+            "A voluntary audit requested by emerging economies"
+          ],
+          "answer": "Three mid-sized banks needing emergency liquidity"
+        },
+        {
+          "prompt": "What happened almost immediately after supply-chain bottlenecks started to subside?",
+          "options": [
+            "Sovereign debt yields spiked and capital fled",
+            "Central banks abolished cross-border regulations",
+            "Interest-rate volatility fell to historic lows"
+          ],
+          "answer": "Sovereign debt yields spiked and capital fled"
+        },
+        {
+          "prompt": "Which dual flaw is identified in the stress-test simulations?",
+          "options": [
+            "Underestimating rate volatility and overlooking cross-border contagion",
+            "Overstating inflation and restricting sovereign lending",
+            "Ignoring supply bottlenecks while overfunding mid-sized banks"
+          ],
+          "answer": "Underestimating rate volatility and overlooking cross-border contagion"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje articula **Seldom**, **Scarcely... when**, **Only when... did** y **Not only... but also** para encadenar causas y puntos de quiebre macroeconómicos.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "unprecedented"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha con atención y transcribe la oración completa respetando la puntuación.",
+    "content": {
+      "audio_text": "Scarcely had the truce taken effect when fresh skirmishes erupted.",
+      "audio_asset_id": null,
+      "hint": "Scarcely + had + sujeto + participio + when"
+    },
+    "answer": "Scarcely had the truce taken effect when fresh skirmishes erupted.",
+    "accepted_answers": ["Scarcely had the truce taken effect when fresh skirmishes erupted"],
+    "explanation_md": "A diferencia de *No sooner... than*, **Scarcely / Hardly / Barely** forman pareja correlativa con **when**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "scarcely"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada expresión de nivel C1 con su equivalente preciso en español.",
+    "content": {
+      "pairs": [
+        { "en": "unprecedented", "es": "sin precedentes" },
+        { "en": "shortcoming", "es": "deficiencia" },
+        { "en": "repercussion", "es": "repercusión" },
+        { "en": "scarcely", "es": "apenas" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico esencial de informes analíticos frecuentemente combinado con estructuras de inversión.",
+    "grammar": null,
+    "vocab": "repercussion"
+  },
+
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Detecta y corrige el error de doble inversión en la oración con 'Only when'.",
+    "content": {
+      "incorrect_sentence": "Only when did complacency jeopardize safety the board issued an unequivocal warning.",
+      "hint": "No inviertas dentro de la cláusula de 'when'; invierte el verbo de la cláusula principal ('did the board issue')."
+    },
+    "answer": "Only when complacency jeopardized safety did the board issue an unequivocal warning.",
+    "accepted_answers": [],
+    "explanation_md": "En las estructuras con **Only when**, la cláusula subordinada mantiene el orden normal (**complacency jeopardized**) y la cláusula matriz invierte (**did the board issue**).",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "complacency"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración enfatizando ambos elementos mediante inversión inicial con la palabra clave.",
+    "content": {
+      "original_sentence": "The leak jeopardized ongoing negotiations and undermined public trust.",
+      "keyword": "ONLY"
+    },
+    "answer": "Not only did the leak jeopardize ongoing negotiations, but it also undermined public trust.",
+    "accepted_answers": [
+      "Not only did the leak jeopardize ongoing negotiations but it also undermined public trust."
+    ],
+    "explanation_md": "**Not only** inicial exige inversión auxiliar (**did the leak jeopardize**), mientras la segunda cláusula conserva el orden sujeto-verbo.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "jeopardize"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la continuación que respeta las reglas de inversión tras 'Not in vain'.",
+    "content": {
+      "sentence": "Not in vain ___ for unequivocal statutory protections.",
+      "hint": "auxiliar de pasado + sujeto + verbo base",
+      "options": [
+        "did the coalition campaign",
+        "the coalition campaigned",
+        "campaigned the coalition",
+        "did the coalition campaigned"
+      ]
+    },
+    "answer": "did the coalition campaign",
+    "accepted_answers": [],
+    "explanation_md": "**Not in vain** (*No en vano*) actúa como adverbial negativo frontal y requiere **did + sujeto + infinitivo sin to**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "in vain"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando inversión negativa formal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En ningún momento dio el comité una respuesta inequívoca."
+    },
+    "answer": "At no time did the committee give an unequivocal response.",
+    "accepted_answers": [
+      "At no time did the committee provide an unequivocal response.",
+      "At no time did the committee give an unequivocal answer.",
+      "At no point did the committee give an unequivocal response."
+    ],
+    "explanation_md": "**At no time / At no point** al inicio exige **did + sujeto + verbo base**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "unequivocal"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un memorando ejecutivo (120-200 palabras) dirigido al consejo de administración analizando por qué el exceso de confianza tras un año récord puso en riesgo la ciberseguridad corporativa. Incluye al menos dos inversiones negativas o restrictivas.",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de al menos dos estructuras de inversión (p. ej. Seldom, Under no circumstances, Only after, Little did...)",
+        "Registro ejecutivo formal sin contracciones coloquiales",
+        "Incorporación pertinente de vocabulario C1 (complacency, scrutiny, jeopardize, shortcoming)"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "MEMORANDUM TO THE BOARD OF DIRECTORS\n\nSeldom has our organization celebrated stronger revenue growth than in the preceding fiscal year; however, by no means should financial success breed operational complacency. Little did senior management suspect last autumn that outdated authentication protocols would jeopardize client archives and invite intense regulatory scrutiny.\n\nOnly after external penetration testers simulated a ransomware breach did our technology division uncover critical shortcomings in third-party vendor access. Scarcely had their preliminary audit concluded when two unauthorized login attempts were intercepted on legacy servers.\n\nUnder no circumstances can we permit short-term cost cutting to compromise data integrity. Going forward, not only must quarterly security audits become mandatory across all subsidiaries, but executive bonuses should also reflect unequivocal compliance benchmarks."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Un memorando C1 eficaz combina inversión enfática controlada con léxico institucional preciso y párrafos temáticamente nítidos.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "complacency"
+  }
+]

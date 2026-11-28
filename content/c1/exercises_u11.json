@@ -1,0 +1,290 @@
+[
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Reescribe la imputación periodística usando pasiva reportativa personal e infinitivo perfecto con la palabra clave.",
+    "content": {
+      "original_sentence": "Prosecutors allege that the former treasurer embezzled twelve million euros prior to resigning.",
+      "keyword": "ALLEGED"
+    },
+    "answer": "The former treasurer is alleged to have embezzled twelve million euros prior to resigning.",
+    "accepted_answers": [],
+    "explanation_md": "Como la malversación ocurrió **antes** del reporte actual, usamos **is alleged + to have + participio** (**to have embezzled**).",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "embezzle"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el infinitivo perfecto pasivo tras 'appear'.",
+    "content": {
+      "sentence": "Several clinical logs appear ___ fabricated months before the inspection.",
+      "hint": "infinitivo perfecto en voz pasiva",
+      "options": ["to have been", "to be been", "having been", "that were"]
+    },
+    "answer": "to have been",
+    "accepted_answers": [],
+    "explanation_md": "*Logs* recibe la acción en un momento previo, por lo que **appear** exige **to have been + participio** (*fabricated*).",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "fabricate"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo del infinitivo para reflejar una acción anterior al rumor actual.",
+    "content": {
+      "incorrect_sentence": "Three shipping conglomerates are rumoured to engage in price collusion back in 2019.",
+      "hint": "El marcador 'back in 2019' exige infinitivo perfecto ('to have engaged')."
+    },
+    "answer": "Three shipping conglomerates are rumoured to have engaged in price collusion back in 2019.",
+    "accepted_answers": [
+      "Three shipping conglomerates are rumored to have engaged in price collusion back in 2019."
+    ],
+    "explanation_md": "Ante referencias pasadas cerradas (*back in 2019*), el infinitivo simple *to engage* es incorrecto; debe usarse **to have engaged**.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "collusion"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando pasiva reportativa ('is thought to have failed to disclose').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se cree que el candidato omitió declarar donaciones extranjeras."
+    },
+    "answer": "The candidate is thought to have failed to disclose foreign donations.",
+    "accepted_answers": [
+      "The candidate is believed to have failed to disclose foreign donations."
+    ],
+    "explanation_md": "**Is thought / believed to have failed to disclose** mantiene el distanciamiento probatorio exigido en prensa anglosajona.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "disclose"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el boletín judicial y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Two subcontractors are understood to have disclosed evidence of cartel collusion.",
+      "options": [
+        "Two subcontractors are understood to have disclosed evidence of cartel collusion.",
+        "Two subcontractors are understood having disclosed evidence of cartel collusion.",
+        "Two subcontractors understand to have disclosed evidence of cartel collusion."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Two subcontractors are understood to have disclosed evidence of cartel collusion.",
+    "accepted_answers": [],
+    "explanation_md": "**Are understood to have + participio** es una fórmula clásica del periodismo institucional británico y estadounidense.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "collusion"
+  },
+
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adverbio evidencial que indica un pretexto oficial que encubre otro motivo real.",
+    "content": {
+      "sentence": "The agency reorganized regional offices ___ to improve service, yet cut oversight budgets.",
+      "hint": "'aparentemente / bajo el pretexto oficial de'",
+      "options": ["ostensibly", "allegedly", "hitherto", "likewise"]
+    },
+    "answer": "ostensibly",
+    "accepted_answers": [],
+    "explanation_md": "**Ostensibly** introduce el propósito declarado públicamente cuando el contexto posterior (*yet...*) revela una intención distinta.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "ostensibly"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar escepticismo sobre la autenticidad de un documento.",
+    "content": {
+      "words": ["examined", "Historians", "letters", "by", "purportedly", "signed", "Bolivar"],
+      "translation": "Los historiadores examinaron cartas supuestamente firmadas por Bolívar."
+    },
+    "answer": "Historians examined letters purportedly signed by Bolivar.",
+    "accepted_answers": ["Historians examined letters purportedly signed by Bolivar"],
+    "explanation_md": "**Purportedly** cuestiona si algo es realmente lo que pretende ser (*purportedly signed / written / independent*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "purportedly"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reformula manteniendo la cautela legal mediante el adverbio correspondiente a la palabra clave.",
+    "content": {
+      "original_sentence": "According to unverified police filings, the broker routed bribes through shell accounts.",
+      "keyword": "ALLEGEDLY"
+    },
+    "answer": "The broker allegedly routed bribes through shell accounts.",
+    "accepted_answers": [
+      "Allegedly, the broker routed bribes through shell accounts."
+    ],
+    "explanation_md": "**Allegedly** protege al redactor frente a demandas por difamación cuando existe una acusación aún no juzgada.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "allegedly"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre derecho probatorio.",
+    "content": {
+      "audio_text": "Appellate judges dismissed the testimony because it rested on hearsay.",
+      "audio_asset_id": null,
+      "hint": "Termina con el sustantivo jurídico 'hearsay'"
+    },
+    "answer": "Appellate judges dismissed the testimony because it rested on hearsay.",
+    "accepted_answers": ["Appellate judges dismissed the testimony because it rested on hearsay"],
+    "explanation_md": "**Hearsay** (*testimonio de oídas / rumores*) es incontable y nunca lleva artículo indefinido *a*.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "hearsay"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de distanciamiento probatorio con su matiz exacto en español.",
+    "content": {
+      "pairs": [
+        { "en": "allegedly", "es": "presuntamente" },
+        { "en": "purportedly", "es": "según se pretende" },
+        { "en": "ostensibly", "es": "bajo el pretexto aparente de" },
+        { "en": "hearsay", "es": "testimonio de oídas" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Dominar la tríada *allegedly / purportedly / ostensibly* distingue de inmediato a un usuario C1.",
+    "grammar": null,
+    "vocab": "purportedly"
+  },
+
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica sobre ética periodística y retractaciones editoriales y contesta las preguntas.",
+    "content": {
+      "passage_md": "Investigative newsrooms operate on a razor-thin line between public accountability and premature accusation. Last spring, a financial daily published leaked memos purportedly originating from an energy regulator's private server, alleging systemic collusion in pipeline tenders. Within weeks, forensic metadata analysis revealed that two crucial annexes appeared to have been fabricated by a commercial rival rather than an internal whistleblower. Having failed to corroborate those unsubstantiated files through independent sources, the editors issued an unequivocal front-page retraction. The episode underscored a timeless principle: journalistic impartiality requires subjecting welcome leaks to the same scrutiny as official denials.",
+      "questions": [
+        {
+          "prompt": "What did forensic metadata analysis uncover about the leaked memos?",
+          "options": [
+            "Two key annexes appeared to have been fabricated by a commercial rival",
+            "An internal whistleblower had encrypted the energy regulator's server",
+            "Pipeline tenders had been cancelled three years prior"
+          ],
+          "answer": "Two key annexes appeared to have been fabricated by a commercial rival"
+        },
+        {
+          "prompt": "Why did the financial daily have to publish a front-page retraction?",
+          "options": [
+            "Its editors had failed to corroborate unsubstantiated files independently",
+            "Courts banned all reporting on energy infrastructure",
+            "The regulator disclosed that pipeline tenders were private"
+          ],
+          "answer": "Its editors had failed to corroborate unsubstantiated files independently"
+        },
+        {
+          "prompt": "What broader lesson does the author draw regarding journalistic impartiality?",
+          "options": [
+            "Leaks that align with a story require as much scrutiny as official denials",
+            "Newsrooms should never accept documents from whistleblowers",
+            "Metadata analysis can replace human source verification entirely"
+          ],
+          "answer": "Leaks that align with a story require as much scrutiny as official denials"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje contrasta lo pretendido (*purportedly originating*) con el hallazgo forense (*appeared to have been fabricated*) y el deber de rigor (*unsubstantiated*, *retraction*, *impartiality*).",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "retraction"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la construcción híbrida incorrecta en la pasiva reportativa impersonal.",
+    "content": {
+      "incorrect_sentence": "It is purported the whistleblower to have handed encrypted drives to prosecutors.",
+      "hint": "Elige entre 'It is purported that the whistleblower handed...' o 'The whistleblower is purported to have handed...'."
+    },
+    "answer": "The whistleblower is purported to have handed encrypted drives to prosecutors.",
+    "accepted_answers": [
+      "It is purported that the whistleblower handed encrypted drives to prosecutors."
+    ],
+    "explanation_md": "No deben cruzarse el patrón impersonal (**It is V-ed that + cláusula**) y el personal (**Sujeto + is V-ed + to-infinitivo**).",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "whistleblower"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe deslindando responsabilidad editorial mediante el adjetivo en mayúsculas.",
+    "content": {
+      "original_sentence": "The ombudsman refused to publish rumours that lacked any supporting evidence.",
+      "keyword": "UNSUBSTANTIATED"
+    },
+    "answer": "The ombudsman refused to publish unsubstantiated rumours.",
+    "accepted_answers": [
+      "The ombudsman refused to publish unsubstantiated rumors.",
+      "The ombudsman refused to publish unsubstantiated allegations."
+    ],
+    "explanation_md": "**Unsubstantiated rumours / claims / allegations** condensa *lacking supporting evidence* en un solo modificador culto.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "unsubstantiated"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'impartiality' y 'retraction'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Para preservar su imparcialidad, el periódico publicó una retractación inmediata."
+    },
+    "answer": "To preserve its impartiality, the newspaper published an immediate retraction.",
+    "accepted_answers": [
+      "To safeguard its impartiality, the newspaper issued an immediate retraction.",
+      "To preserve its impartiality, the newspaper issued an immediate retraction."
+    ],
+    "explanation_md": "**Issue / publish a retraction** y **preserve / safeguard impartiality** son colocaciones periodísticas y jurídicas exactas.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "impartiality"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un informe preliminar de cumplimiento o nota periodística neutral (120-200 palabras) sobre una investigación en curso acerca de presuntas irregularidades en licitaciones municipales, dejando claro qué está probado y qué no. Usa al menos dos pasivas reportativas con infinitivo perfecto y dos adverbios evidenciales ('allegedly', 'purportedly', 'ostensibly').",
+    "content": {
+      "rubric_focus": [
+        "Dominio de pasivas reportativas personales ('is alleged to have...', 'appear to have been...')",
+        "Distinción semántica precisa entre 'allegedly', 'purportedly' y 'ostensibly'",
+        "Tono rigurosamente imparcial que separa hechos confirmados de alegaciones no corroboradas"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "PRELIMINARY COMPLIANCE BRIEF: MUNICIPAL TRANSIT TENDERS\n\nOn Tuesday, regional auditors opened a formal inquiry into three paving contracts awarded last fiscal year. Two procurement officers are alleged to have disclosed confidential reserve prices to a favoured bidder prior to auction closure.\n\nInvestigators are currently examining invoices purportedly issued by an independent engineering consultancy; however, tax registries indicate that the firm was established ostensibly to provide landscaping advice and lacked certified civil engineers. Furthermore, bid timestamps appear to have been altered retroactively on municipal servers.\n\nTo safeguard institutional impartiality, city council has suspended payments pending forensic verification while stressing that all unsubstantiated hearsay must be excluded from disciplinary proceedings. Statutory protections remain in place for the internal whistleblower whose disclosures prompted the review."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto ejemplifica el estándar C1 de distanciamiento probatorio: ni condena de antemano ni oculta los indicios bajo investigación.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "whistleblower"
+  }
+]

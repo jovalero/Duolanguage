@@ -1,0 +1,291 @@
+[
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Nominaliza la cláusula verbal subordinada manteniendo el significado exacto con la palabra clave.",
+    "content": {
+      "original_sentence": "Because unregulated short-term rentals proliferated rapidly, long-term tenants were priced out.",
+      "keyword": "PROLIFERATION"
+    },
+    "answer": "The rapid proliferation of unregulated short-term rentals priced out long-term tenants.",
+    "accepted_answers": [
+      "The rapid proliferation of unregulated short-term rentals led to long-term tenants being priced out."
+    ],
+    "explanation_md": "Transformamos *Because X proliferated rapidly* en el sintagma nominal denso **The rapid proliferation of X** como sujeto directo.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "proliferation"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración analítica con la nominalización adecuada.",
+    "content": {
+      "sentence": "Accelerating technological ___ forces hospitals to replace diagnostic scanners every five years.",
+      "hint": "sustantivo derivado de 'obsolete'",
+      "options": ["obsolescence", "attrition", "reciprocity", "brevity"]
+    },
+    "answer": "obsolescence",
+    "accepted_answers": [],
+    "explanation_md": "**Technological / planned obsolescence** condensa el proceso por el cual los equipos quedan rápidamente anticuados.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "obsolescence"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando sintagmas nominales formales.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El comité subestimó las ramificaciones fiscales de las disparidades salariales."
+    },
+    "answer": "The committee underestimated the fiscal ramifications of wage disparities.",
+    "accepted_answers": [
+      "The committee underestimated the fiscal ramifications of salary disparities.",
+      "The committee underestimated the fiscal ramifications of the wage disparities."
+    ],
+    "explanation_md": "**Fiscal ramifications** y **wage disparities** ejemplifican la concisión conceptual propia de informes económicos C1.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "ramification"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el diagnóstico de recursos humanos y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "High staff attrition reflects growing disparity between workload and career progression.",
+      "options": [
+        "High staff attrition reflects growing disparity between workload and career progression.",
+        "High staff obsolescence reflects growing proliferation between workload and career progression.",
+        "High staff attrition reflects growing disparity among workload and career progression."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "High staff attrition reflects growing disparity between workload and career progression.",
+    "accepted_answers": [],
+    "explanation_md": "**Staff attrition** (*desgaste/rotación de personal*) y **disparity between X and Y** son colocaciones precisas de gestión.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "attrition"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada sustantivo abstracto de alto registro con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "proliferation", "es": "proliferación" },
+        { "en": "disparity", "es": "disparidad" },
+        { "en": "obsolescence", "es": "obsolescencia" },
+        { "en": "attrition", "es": "desgaste de personal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos esenciales para elevar textos descriptivos a prosa analítica nominalizada.",
+    "grammar": null,
+    "vocab": "disparity"
+  },
+
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adverbio relativo formal que introduce el mecanismo institucional.",
+    "content": {
+      "sentence": "Both ministries signed an accord ___ academic credentials will be mutually recognized.",
+      "hint": "significa 'mediante el cual'",
+      "options": ["whereby", "thereby", "hitherto", "whereas"]
+    },
+    "answer": "whereby",
+    "accepted_answers": [],
+    "explanation_md": "**Whereby** introduce una cláusula finita que explica el funcionamiento de un *accord, system, scheme* o *framework*.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "whereby"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'whereby' y 'thereby' ante una cláusula de gerundio consecutiva.",
+    "content": {
+      "incorrect_sentence": "The port automated container customs, whereby reducing turnaround times by forty percent.",
+      "hint": "Ante '-ing' para expresar consecuencia directa ('logrando así') usamos 'thereby', no 'whereby'."
+    },
+    "answer": "The port automated container customs, thereby reducing turnaround times by forty percent.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby + -ing** expresa el resultado directo de la acción anterior; **whereby** exige sujeto + verbo conjugado.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "thereby"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Sustituye la expresión temporal subrayada en sentido usando el adverbio culto indicado.",
+    "content": {
+      "original_sentence": "Spectroscopy revealed microbial species that had been unknown up until this point.",
+      "keyword": "HITHERTO"
+    },
+    "answer": "Spectroscopy revealed hitherto unknown microbial species.",
+    "accepted_answers": [
+      "Spectroscopy revealed microbial species that had hitherto been unknown."
+    ],
+    "explanation_md": "**Hitherto** (*hasta ahora / hasta entonces*) antecede con gran concisión a participios y adjetivos como *unknown, neglected* o *overlooked*.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "hitherto"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para redactar una disposición administrativa formal.",
+    "content": {
+      "words": ["exemptions", "apply", "shall", "aforementioned", "Henceforth", "to", "charities"],
+      "translation": "En lo sucesivo, las exenciones se aplicarán a las entidades benéficas antes mencionadas."
+    },
+    "answer": "Henceforth, exemptions shall apply to aforementioned charities.",
+    "accepted_answers": ["Henceforth exemptions shall apply to aforementioned charities"],
+    "explanation_md": "**Henceforth** abre disposiciones prospectivas, mientras **aforementioned** remite con precisión anafórica a entidades ya citadas.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "henceforth"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración jurídica completa.",
+    "content": {
+      "audio_text": "All aforementioned licences shall henceforth be renewed through a unified portal.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'aforementioned' y 'henceforth'"
+    },
+    "answer": "All aforementioned licences shall henceforth be renewed through a unified portal.",
+    "accepted_answers": [
+      "All aforementioned licenses shall henceforth be renewed through a unified portal.",
+      "All aforementioned licences shall henceforth be renewed through a unified portal"
+    ],
+    "explanation_md": "Tanto la grafía británica *licences* como la estadounidense *licenses* son válidas en este registro normativo.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "aforementioned"
+  },
+
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis sobre regulación urbana del agua y responde las preguntas.",
+    "content": {
+      "passage_md": "For decades, fragmented municipal tariffs failed to reflect seasonal scarcity, thereby encouraging wasteful industrial extraction across semi-arid basins. Worse still, the proliferation of unlicensed boreholes exacerbated aquifer depletion and widened cost disparities between rural cooperatives and metropolitan utilities. Last month, legislators enacted an integrated basin framework whereby extraction quotas will henceforth adjust automatically to reservoir levels, while revenue from excess-use surcharges will help ameliorate rural infrastructure deficits hitherto neglected by state budgets.",
+      "questions": [
+        {
+          "prompt": "What unintentional effect did fragmented municipal tariffs produce?",
+          "options": [
+            "They encouraged wasteful industrial water extraction",
+            "They forced metropolitan utilities into immediate bankruptcy",
+            "They eliminated all unlicensed boreholes across rural basins"
+          ],
+          "answer": "They encouraged wasteful industrial water extraction"
+        },
+        {
+          "prompt": "How will extraction quotas operate under the new regulatory framework?",
+          "options": [
+            "They will adjust automatically according to reservoir levels",
+            "They will remain frozen for a ten-year transition period",
+            "They will apply exclusively to small rural cooperatives"
+          ],
+          "answer": "They will adjust automatically according to reservoir levels"
+        },
+        {
+          "prompt": "How will revenue from excess-use surcharges be allocated?",
+          "options": [
+            "To ameliorate previously neglected rural infrastructure deficits",
+            "To subsidize industrial boreholes in metropolitan zones",
+            "To compensate utilities for technological obsolescence"
+          ],
+          "answer": "To ameliorate previously neglected rural infrastructure deficits"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo la nominalización (*proliferation, depletion, disparities*) y los conectores (*thereby, whereby, henceforth, hitherto*) condensan un complejo diseño de política hídrica.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "framework"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Transforma al estilo nominalizado de nivel C1 usando el verbo analítico indicado.",
+    "content": {
+      "original_sentence": "Because credit rules were tightened abruptly, small exporters' cash-flow problems got much worse.",
+      "keyword": "EXACERBATED"
+    },
+    "answer": "The abrupt tightening of credit rules exacerbated small exporters' cash-flow problems.",
+    "accepted_answers": [
+      "Abrupt tightening of credit rules exacerbated small exporters' cash-flow problems."
+    ],
+    "explanation_md": "Nominalizamos *credit rules were tightened abruptly* en **The abrupt tightening of credit rules** y sustituimos *got much worse* por **exacerbated**.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "exacerbate"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'thereby' como si fuera una conjunción con verbo conjugado.",
+    "content": {
+      "incorrect_sentence": "Targeted tax credits lowered childcare costs, thereby they ameliorated female labor attrition.",
+      "hint": "Elimina el pronombre sujeto y convierte el verbo a participio presente ('-ing')."
+    },
+    "answer": "Targeted tax credits lowered childcare costs, thereby ameliorating female labor attrition.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby** es un adverbio, no una conjunción coordinante; tras coma enlaza directamente con participio **ameliorating**.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "ameliorate"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés combinando 'framework', 'whereby' y 'ameliorate'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Diseñaron un marco mediante el cual las subvenciones alivian las disparidades regionales."
+    },
+    "answer": "They designed a framework whereby grants ameliorate regional disparities.",
+    "accepted_answers": [
+      "They devised a framework whereby subsidies ameliorate regional disparities.",
+      "They designed a framework whereby subsidies ameliorate regional disparities."
+    ],
+    "explanation_md": "**A framework whereby + sujeto + verbo** articula mecanismos institucionales con elegancia y economía verbal.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "ameliorate"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un informe diagnóstico formal (120-200 palabras) sobre las causas de la alta rotación de jóvenes profesionales en un hospital o empresa tecnológica y el nuevo marco propuesto para revertirla. Emplea nominalización densa y al menos dos adverbios cohesivos ('whereby', 'thereby', 'hitherto', 'henceforth').",
+    "content": {
+      "rubric_focus": [
+        "Sustitución de cláusulas conversacionales por sintagmas nominales densos (proliferation, attrition, disparity, ramifications)",
+        "Uso sintácticamente exacto de al menos dos adverbios cohesivos formales (whereby, thereby, hitherto, henceforth)",
+        "Objetividad e impersonalidad propias de un informe CAE C1"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "DIAGNOSTIC REPORT ON JUNIOR CLINICAL STAFF RETENTION\n\nOver the past three years, the rapid proliferation of unpaid administrative duties has accelerated junior staff attrition across surgical and emergency wards, thereby jeopardizing long-term continuity of patient care. Anonymized exit interviews indicate that regional compensation disparities alone do not account for these departures; equally consequential has been the absence of structured clinical mentorship hitherto overlooked by senior hospital leadership, alongside the technological obsolescence of legacy charting software.\n\nTo ameliorate these operational pressures and forestall further talent loss, human resources has drafted an integrated career framework whereby newly qualified clinicians will henceforth receive six protected research hours weekly alongside automated transcription tools. Implementing the aforementioned scheduling and software reforms will cut clerical overload by thirty-five percent, thereby restoring bedside clinical focus without exacerbating long-term payroll ramifications."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El informe modelo exhibe alta densidad léxica nominalizada y encadena causas y soluciones mediante *thereby*, *hitherto*, *whereby* y *henceforth*.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "attrition"
+  }
+]

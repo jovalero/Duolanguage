@@ -1,0 +1,291 @@
+[
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el tiempo verbal que describe una actividad en pleno desarrollo en un momento futuro puntual.",
+    "content": {
+      "sentence": "This time next Tuesday, our engineers ___ cutting-edge solar panels in the Atacama Desert.",
+      "hint": "acción en progreso en un punto específico del futuro",
+      "options": ["will be testing", "will have tested", "test", "have been testing"]
+    },
+    "answer": "will be testing",
+    "accepted_answers": ["'ll be testing"],
+    "explanation_md": "Con expresiones como **This time next Tuesday**, usamos **Future Continuous** (**will be testing**) para retratar una acción en curso en ese instante.",
+    "grammar": "b2-future-continuous",
+    "vocab": "cutting-edge"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la consulta para que suene mucho más cortés y diplomática usando la palabra clave en mayúsculas (comienza con 'Will...'):",
+    "content": {
+      "original_sentence": "Do you plan to use the conference room at four o'clock, or is it free?",
+      "keyword": "BE"
+    },
+    "answer": "Will you be using the conference room at four o'clock?",
+    "accepted_answers": [
+      "Will you be using the conference room at four o'clock, or is it free?"
+    ],
+    "explanation_md": "**Will you be + -ing?** pregunta con tacto sobre los planes ya previstos del interlocutor sin sonar invasivo.",
+    "grammar": "b2-future-continuous",
+    "vocab": "pace"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para proyectar una tendencia tecnológica en curso.",
+    "content": {
+      "words": ["soon", "be", "routine", "handling", "will", "tasks", "Automation"],
+      "translation": "La automatización pronto estará gestionando tareas rutinarias."
+    },
+    "answer": "Automation will soon be handling routine tasks",
+    "accepted_answers": ["Soon automation will be handling routine tasks"],
+    "explanation_md": "El adverbio **soon** se coloca naturalmente entre **will** y **be + verbo-ing** (**will soon be handling**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "automation"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el pronóstico económico y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "According to the latest forecast, logistics firms will be expanding at a steady pace.",
+      "options": [
+        "According to the latest forecast, logistics firms will be expanding at a steady pace.",
+        "According to the latest forecast, logistics firms had expanded at a reckless pace.",
+        "Contrary to the latest forecast, logistics firms won't expand at any pace."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "According to the latest forecast, logistics firms will be expanding at a steady pace.",
+    "accepted_answers": [],
+    "explanation_md": "**Will be expanding** presenta una tendencia futura prevista como parte natural del pronóstico (**forecast**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "forecast"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de innovación y proyecciones con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "forecast", "es": "pronóstico o previsión" },
+        { "en": "automation", "es": "automatización" },
+        { "en": "pace", "es": "ritmo o velocidad" },
+        { "en": "cutting-edge", "es": "de vanguardia" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico frecuente en presentaciones ejecutivas y artículos sobre el futuro del trabajo.",
+    "grammar": null,
+    "vocab": "forecast"
+  },
+
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la cláusula temporal subordinada acompañada de Future Perfect.",
+    "content": {
+      "incorrect_sentence": "By the time the deadline will arrive on Friday, we will have implemented every fix.",
+      "hint": "En cláusulas de tiempo introducidas por 'By the time', nunca uses 'will'."
+    },
+    "answer": "By the time the deadline arrives on Friday, we will have implemented every fix.",
+    "accepted_answers": [
+      "By the time the deadline arrives on Friday, we'll have implemented every fix."
+    ],
+    "explanation_md": "Tras conectores temporales como **by the time, when, before, as soon as**, el inglés usa **Present Simple** (**arrives**) con valor futuro.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "deadline"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Para 2032, la ciudad habrá eliminado gradualmente las calderas de carbón.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Para 2032, la ciudad habrá eliminado gradualmente las calderas de carbón."
+    },
+    "answer": "By 2032, the city will have phased out coal boilers.",
+    "accepted_answers": [
+      "By 2032 the city will have phased out coal boilers.",
+      "By 2032, the city'll have phased out coal boilers."
+    ],
+    "explanation_md": "Para expresar *para [año/fecha]* como límite máximo usamos **By** (no *For*) + **Future Perfect** (**will have phased out**).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "phase out"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe proyectando la meta cumplida con la palabra clave en mayúsculas (comienza con 'By December, our startup...'):",
+    "content": {
+      "original_sentence": "Our startup expects to reach a major milestone before December.",
+      "keyword": "HAVE"
+    },
+    "answer": "By December, our startup will have reached a major milestone.",
+    "accepted_answers": [
+      "By December our startup will have reached a major milestone."
+    ],
+    "explanation_md": "*Before December* + logro completado se expresa con **By December, ... will have reached**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "milestone"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la pregunta en Future Perfect.",
+    "content": {
+      "audio_text": "Will hospitals have implemented the new protocol by March?",
+      "audio_asset_id": null,
+      "hint": "Pregunta cerrada: Will + sujeto + have + participio"
+    },
+    "answer": "Will hospitals have implemented the new protocol by March?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas con **Future Perfect**, invertimos **Will + sujeto** seguido de **have + participio** (**have implemented**).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "implement"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición adecuada para indicar fecha tope con Future Perfect.",
+    "content": {
+      "sentence": "___ the end of this quarter, we will have trained over two hundred technicians.",
+      "hint": "significa 'para / antes de que llegue'",
+      "options": ["By", "Until", "During", "Since"]
+    },
+    "answer": "By",
+    "accepted_answers": [],
+    "explanation_md": "**By** marca el límite temporal antes del cual queda culminada la acción; *until* indica continuidad hasta un punto, no finalización puntual.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "milestone"
+  },
+
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis sobre la transición energética hacia 2035 y responde.",
+    "content": {
+      "passage_md": "Energy analysts agree that the global **transition** is accelerating. Within ten years, **renewable** sources **will have surpassed** fossil fuels in electricity generation across most regions, and petrol-only vans **will have become** largely **obsolete** in major city centers. Meanwhile, millions of households **will be generating** their own rooftop power and selling surplus energy back to smart grids. Take Dr. Lin's research team in Copenhagen: by next autumn, they **will have been developing** offshore wind turbines for twenty consecutive years. Although upgrading infrastructure is expensive today, clean grids **will be saving** municipalities billions **in the long run**.",
+      "questions": [
+        {
+          "prompt": "What will have happened within ten years according to analysts?",
+          "options": [
+            "Renewable sources will have overtaken fossil fuels in most power grids.",
+            "Smart grids will have become completely obsolete.",
+            "Households will have stopped generating rooftop solar power."
+          ],
+          "answer": "Renewable sources will have overtaken fossil fuels in most power grids."
+        },
+        {
+          "prompt": "Why does the author write 'they will have been developing... for twenty consecutive years'?",
+          "options": [
+            "To highlight the cumulative duration of an ongoing activity up to next autumn.",
+            "To show that Dr. Lin's team quit researching wind power twenty years ago.",
+            "To describe a brief action that hasn't started yet."
+          ],
+          "answer": "To highlight the cumulative duration of an ongoing activity up to next autumn."
+        },
+        {
+          "prompt": "What does 'in the long run' mean in the final sentence?",
+          "options": [
+            "Over an extended period of time in the future.",
+            "During a marathon race.",
+            "Before yesterday's deadline."
+          ],
+          "answer": "Over an extended period of time in the future."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El artículo integra **will have surpassed** (hito cumplido), **will be generating** (tendencia en curso) y **will have been developing** (duración acumulada).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "renewable"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para expresar cuánto tiempo acumulado llevarás trabajando allí en junio.",
+    "content": {
+      "incorrect_sentence": "By next June, I will be working at this laboratory for ten years.",
+      "hint": "Con 'By next June' + 'for ten years' necesitas medir duración acumulada hasta un punto futuro."
+    },
+    "answer": "By next June, I will have been working at this laboratory for ten years.",
+    "accepted_answers": [
+      "By next June, I'll have been working at this laboratory for ten years.",
+      "By next June, I will have worked at this laboratory for ten years."
+    ],
+    "explanation_md": "Cuando combinamos un hito futuro (**By next June**) con una duración (**for ten years**), usamos **Future Perfect Continuous** (**will have been working**).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "transition"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para predecir qué quedará anticuado.",
+    "content": {
+      "words": ["passwords", "become", "Traditional", "obsolete", "soon", "have", "will"],
+      "translation": "Las contraseñas tradicionales pronto se habrán vuelto obsoletas."
+    },
+    "answer": "Traditional passwords will soon have become obsolete",
+    "accepted_answers": ["Soon traditional passwords will have become obsolete"],
+    "explanation_md": "Con verbos de cambio de estado como *become*, usamos **Future Perfect Simple** (**will have become**), no la forma continua.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "obsolete"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando la duración acumulada en octubre con la palabra clave en mayúsculas (comienza con 'By October, Sofia...'):",
+    "content": {
+      "original_sentence": "In October, it will be five years since Sofia started leading the transition team.",
+      "keyword": "BEEN"
+    },
+    "answer": "By October, Sofia will have been leading the transition team for five years.",
+    "accepted_answers": [
+      "In October, Sofia will have been leading the transition team for five years."
+    ],
+    "explanation_md": "**Will have been leading ... for five years** condensa cuántos años ininterrumpidos cumplirá Sofía al llegar octubre.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "in the long run"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una columna de visión a diez años (80–140 palabras) sobre cómo cambiará tu profesión, tu ciudad o la educación para 2036: describe qué estará haciendo la gente día a día, qué metas se habrán cumplido y cuánto tiempo llevarás tú desarrollando alguna habilidad.",
+    "content": {
+      "rubric_focus": [
+        "Contraste claro entre Future Continuous (will be doing), Future Perfect (will have done) y Future Perfect Continuous (will have been doing)",
+        "Uso correcto de 'by', 'within' o 'by the time + Present Simple'",
+        "Vocabulario B2 (milestone, phase out, obsolete, cutting-edge, surpass, in the long run)",
+        "Organización lógica y convincente"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "By 2036, urban mobility in my city will have undergone a remarkable transition. Municipal authorities will have phased out noisy diesel buses, and electric trams will have surpassed private cars on major avenues. Every morning, commuters will be using unified smart passes across trains, ferries, and shared bikes at a seamless pace. By the time that milestone arrives, many paper ticket machines will have become completely obsolete. On a personal level, by 2036 I will have been practicing English and working in sustainable architecture for over a decade, helping neighborhoods save energy in the long run."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Excelente despliegue de **will have undergone / phased out / surpassed / become**, **will be using** y **will have been practicing**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "surpass"
+  }
+]

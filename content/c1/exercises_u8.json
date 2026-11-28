@@ -1,0 +1,286 @@
+[
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sustituyendo el predicado previo mediante la proforma formal adecuada.",
+    "content": {
+      "sentence": "Management promised to streamline procurement rules, and ___ reduced vendor delays by half.",
+      "hint": "gerundio sustitutivo formal ('hacerlo')",
+      "options": ["doing so", "doing it so", "making so", "so doing it"]
+    },
+    "answer": "doing so",
+    "accepted_answers": [],
+    "explanation_md": "**Doing so** retoma todo el predicado *streamline procurement rules* con registro ejecutivo limpio.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "streamline"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Evita la repetición léxica empleando la proforma adverbial indicada en mayúsculas.",
+    "content": {
+      "original_sentence": "Zurich tightened capital buffers in March, and Vienna is expected to tighten capital buffers too.",
+      "keyword": "LIKEWISE"
+    },
+    "answer": "Zurich tightened capital buffers in March, and Vienna is expected to do likewise.",
+    "accepted_answers": [],
+    "explanation_md": "**Do likewise** (*hacer lo propio / actuar del mismo modo*) evita repetir el verbo y su complemento directo.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "likewise"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la sustitución clausal negativa con 'appear'.",
+    "content": {
+      "incorrect_sentence": "Did all delegates concur with the draft? Preliminary tallies appear no.",
+      "hint": "La proforma clausal negativa en inglés es 'not', nunca 'no'."
+    },
+    "answer": "Did all delegates concur with the draft? Preliminary tallies appear not.",
+    "accepted_answers": [],
+    "explanation_md": "Tras verbos epistémicos como *appear, seem, assume, suspect* o *hope*, sustituimos una cláusula negativa con **not** (*appear not*), nunca con *no*.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "concur"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando sustitución condicional ('if not') y el verbo 'reiterate'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Comprueba si todos coincidieron; de no ser así, reitera nuestras condiciones."
+    },
+    "answer": "Check whether everyone concurred; if not, reiterate our terms.",
+    "accepted_answers": [
+      "Verify whether everyone concurred; if not, reiterate our conditions.",
+      "Check if everyone concurred; if not, reiterate our conditions."
+    ],
+    "explanation_md": "**If not** comprime toda una cláusula condicional negativa (*if everyone did not concur*) en dos palabras.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "reiterate"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el intercambio en directorio y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The chair reiterated the ethics code, and rightly so, given recent audits.",
+      "options": [
+        "The chair reiterated the ethics code, and rightly so, given recent audits.",
+        "The chair reiterated the ethics code, and rightly it, given recent audits.",
+        "The chair reiterated the ethics code, and so rightly did, given recent audits."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The chair reiterated the ethics code, and rightly so, given recent audits.",
+    "accepted_answers": [],
+    "explanation_md": "**And rightly so** (*y con toda razón*) es una proforma evaluativa de altísima naturalidad en nivel C1.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "reiterate"
+  },
+
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el infinitivo reducido incompleto cuando el verbo elidido es 'to be'.",
+    "content": {
+      "incorrect_sentence": "The briefing was far more succinct than previous drafts had tended to.",
+      "hint": "Cuando el verbo omitido es copulativo ('be'), debe conservarse 'to be'."
+    },
+    "answer": "The briefing was far more succinct than previous drafts had tended to be.",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos léxicos basta `to` (*promised to*), pero cuando el predicado antecedente tiene **be** (*was succinct*), es obligatorio retener **to be**.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "succinct"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras combinando inversión y elipsis matizadora con 'Seldom, if ever'.",
+    "content": {
+      "words": ["prose", "clarity", "does", "achieve", "verbose", "Seldom", "if", "ever"],
+      "translation": "Rara vez, si es que alguna, la prosa verborrágica alcanza claridad."
+    },
+    "answer": "Seldom, if ever, does verbose prose achieve clarity.",
+    "accepted_answers": ["Seldom if ever does verbose prose achieve clarity"],
+    "explanation_md": "**Seldom, if ever** combina una subordinada condicional elíptica parentética con inversión sujeto-auxiliar (**does verbose prose achieve**).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "seldom if ever"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con la cláusula reducida sin sujeto ni verbo 'be'.",
+    "content": {
+      "sentence": "Counsel excised redundant definitions ___ applicable under the new statute.",
+      "hint": "conjunción + adjetivo (elipsis de 'they were')",
+      "options": ["where", "which", "that", "thereby"]
+    },
+    "answer": "where",
+    "accepted_answers": [],
+    "explanation_md": "En prosa técnica y legal elidimos *sujeto + be* tras **where / when / if / unless** + adjetivo o participio (**where applicable**, **if necessary**).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "redundant"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa con elipsis cuantitativa.",
+    "content": {
+      "audio_text": "Verbose disclaimers offer consumers little, if any, practical protection.",
+      "audio_asset_id": null,
+      "hint": "Incluye el inciso elíptico 'if any'"
+    },
+    "answer": "Verbose disclaimers offer consumers little, if any, practical protection.",
+    "accepted_answers": ["Verbose disclaimers offer consumers little if any practical protection"],
+    "explanation_md": "**Little, if any** (*escaso, por no decir nulo*) funciona con sustantivos incontables; con contables plurales usamos *few, if any*.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "verbose"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Empareja cada adjetivo o locución de estilo discursivo con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "succinct", "es": "sucinto" },
+        { "en": "redundant", "es": "superfluo" },
+        { "en": "verbose", "es": "verborrágico" },
+        { "en": "seldom if ever", "es": "rara vez, si es que alguna" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Conceptos cardinales para evaluar y perfeccionar la concisión en escritura avanzada.",
+    "grammar": null,
+    "vocab": "succinct"
+  },
+
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo editorial sobre redacción legislativa moderna y contesta las preguntas.",
+    "content": {
+      "passage_md": "For centuries, legal drafters equated authority with length, piling archaic synonyms onto clauses already replete with caveats. Seldom, if ever, did such verbose statutes help ordinary citizens understand their obligations; if anything, they bred costly litigation over implicit ambiguities. In recent decades, Nordic parliaments have moved to streamline legislative prose, and Commonwealth jurisdictions have gradually begun to do likewise. Critics feared that pursuing brevity might sacrifice doctrinal precision, yet empirical reviews suggest not. Clearer syntax strengthens public compliance; by the same token, reciprocal transparency between state agencies and taxpayers reduces administrative friction.",
+      "questions": [
+        {
+          "prompt": "What effect did overly verbose statutes actually have according to the text?",
+          "options": [
+            "They generated costly litigation over implicit ambiguities",
+            "They helped ordinary citizens grasp their duties effortlessly",
+            "They eliminated the need for judicial interpretation"
+          ],
+          "answer": "They generated costly litigation over implicit ambiguities"
+        },
+        {
+          "prompt": "What does 'suggest not' replace in the sentence 'yet empirical reviews suggest not'?",
+          "options": [
+            "That pursuing brevity sacrifices doctrinal precision",
+            "That Commonwealth jurisdictions have streamlined statutes",
+            "That Nordic parliaments value reciprocal transparency"
+          ],
+          "answer": "That pursuing brevity sacrifices doctrinal precision"
+        },
+        {
+          "prompt": "How does 'by the same token' connect the final two ideas?",
+          "options": [
+            "It introduces a parallel, logically symmetrical benefit of clarity and transparency",
+            "It retracts the claim that clearer syntax improves compliance",
+            "It contrasts ancient statutes with medieval guild charters"
+          ],
+          "answer": "It introduces a parallel, logically symmetrical benefit of clarity and transparency"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa la maestría cohesiva de *Seldom, if ever*, *if anything*, *do likewise*, *suggest not* y *by the same token*.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "brevity"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Conecta ambas cláusulas expresando simetría lógica mediante la locución indicada.",
+    "content": {
+      "original_sentence": "Tariff waivers require mutual trust, and for the exact same reason they demand strict reciprocity.",
+      "keyword": "TOKEN"
+    },
+    "answer": "Tariff waivers require mutual trust, and by the same token they demand strict reciprocity.",
+    "accepted_answers": [
+      "Tariff waivers require mutual trust; by the same token, they demand strict reciprocity."
+    ],
+    "explanation_md": "**By the same token** (*por la misma razón / en virtud del mismo principio*) articula corolarios simétricos en ensayos C1.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "by the same token"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adjetivo que describe normas tácitas no formuladas expresamente.",
+    "content": {
+      "sentence": "Cross-cultural negotiations often stumble over ___ assumptions that neither side states aloud.",
+      "hint": "opuesto a 'explicit'",
+      "options": ["implicit", "succinct", "stringent", "impending"]
+    },
+    "answer": "implicit",
+    "accepted_answers": [],
+    "explanation_md": "**Implicit assumptions / norms** designa presupuestos subyacentes no verbalizados.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "implicit"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando infinitivo reducido ('to') y sustantivo 'brevity'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Quería acortar el informe en aras de la brevedad, pero no tuvo tiempo de hacerlo."
+    },
+    "answer": "She wanted to shorten the report for the sake of brevity, but had no time to.",
+    "accepted_answers": [
+      "She wanted to shorten the report for the sake of brevity, but she had no time to.",
+      "He wanted to shorten the report for the sake of brevity, but had no time to.",
+      "She wanted to shorten the report for the sake of brevity, but had no time to do so."
+    ],
+    "explanation_md": "**For the sake of brevity** y el infinitivo reducido final (**time to** / **time to do so**) evitan repetir *shorten the report*.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "brevity"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una guía interna de estilo ejecutivo (120-200 palabras) aconsejando a analistas recién incorporados cómo redactar informes claros y concisos. Incluye al menos tres recursos de sustitución o elipsis ('do so / likewise', 'if so / if not', 'seldom, if ever', infinitivo reducido o 'where necessary').",
+    "content": {
+      "rubric_focus": [
+        "Aplicación deliberada y natural de sustitución ('do so', 'likewise', 'if so / if not') y elipsis ('where necessary', 'seldom, if ever')",
+        "Coherencia entre la recomendación de concisión y la propia prosa del texto",
+        "Uso preciso del vocabulario de la unidad (brevity, succinct, redundant, verbose, streamline)"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "EXECUTIVE BRIEFING STYLE GUIDELINES\n\nSenior decision-makers read dozens of policy briefs weekly; seldom, if ever, do verbose drafts receive their undivided attention. For the sake of brevity, every memorandum should state its core recommendation in the opening paragraph, and supporting appendices must do likewise.\n\nBefore submitting a draft, ask whether any background section merely repeats public data; if so, excise it immediately, and if not, streamline its phrasing where possible. Many junior analysts hesitate to cut technical jargon even when urged to, fearing that succinct prose may appear superficial. Experience suggests not: precision stems from structural clarity rather than redundant qualifiers.\n\nBy the same token, avoid leaving risk thresholds implicit. State assumptions plainly, quantify trade-offs, and omit ornamental filler wherever applicable."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto predica con el ejemplo: emplea *seldom, if ever*, *do likewise*, *if so / if not*, *where possible*, *urged to*, *suggests not* y *wherever applicable*.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "reciprocity"
+  }
+]

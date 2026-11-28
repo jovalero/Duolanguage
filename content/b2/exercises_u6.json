@@ -1,0 +1,287 @@
+[
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con distancia periodística impersonal.",
+    "content": {
+      "sentence": "___ that the airline will announce three new transatlantic routes next week.",
+      "hint": "pasiva impersonal con 'rumor'",
+      "options": ["It is rumored", "There is rumored", "People rumored", "It rumors"]
+    },
+    "answer": "It is rumored",
+    "accepted_answers": ["It's rumored"],
+    "explanation_md": "La pasiva impersonal periodística se construye con **It + is/was + participio + that...** (**It is rumored that...**).",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "rumor"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe en voz pasiva impersonal usando la palabra clave en mayúsculas (comienza con 'It...'):",
+    "content": {
+      "original_sentence": "Analysts estimate that cybercrime costs global retailers billions every year.",
+      "keyword": "ESTIMATED"
+    },
+    "answer": "It is estimated that cybercrime costs global retailers billions every year.",
+    "accepted_answers": [
+      "It's estimated that cybercrime costs global retailers billions every year."
+    ],
+    "explanation_md": "Sustituimos *Analysts estimate that...* por **It is estimated that...** cuando importa más el dato que el agente exacto.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "estimate"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reportar una acusación no probada.",
+    "content": {
+      "words": ["claimed", "is", "that", "firm", "tax", "evaded", "It", "the", "rules"],
+      "translation": "Se afirma que la firma evadió normas impositivas."
+    },
+    "answer": "It is claimed that the firm evaded tax rules",
+    "accepted_answers": [],
+    "explanation_md": "**It is claimed that...** permite citar denuncias o versiones manteniendo neutralidad editorial.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "claim"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el boletín informativo y elige la oración exacta.",
+    "content": {
+      "audio_text": "The former treasurer allegedly diverted charitable funds into private accounts.",
+      "options": [
+        "The former treasurer allegedly diverted charitable funds into private accounts.",
+        "The former treasurer definitely donated private funds to charitable accounts.",
+        "The former treasurer is alleged to donate private funds every month."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The former treasurer allegedly diverted charitable funds into private accounts.",
+    "accepted_answers": [],
+    "explanation_md": "**Allegedly** (*presuntamente*) protege legalmente al medio cuando aún no existe sentencia firme.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "allegedly"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de lenguaje periodístico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "rumor", "es": "rumor no confirmado" },
+        { "en": "allegedly", "es": "presuntamente" },
+        { "en": "claim", "es": "afirmar o sostener" },
+        { "en": "estimate", "es": "estimar aproximadamente" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos indispensables para reportar hechos con rigor en ensayos y artículos B2.",
+    "grammar": null,
+    "vocab": "rumor"
+  },
+
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el infinitivo para reflejar que el robo ocurrió ANTES del reporte actual.",
+    "content": {
+      "incorrect_sentence": "The hackers are believed to steal over ten thousand passwords last winter.",
+      "hint": "'Last winter' es pasado respecto de 'are believed'; usa el infinitivo perfecto."
+    },
+    "answer": "The hackers are believed to have stolen over ten thousand passwords last winter.",
+    "accepted_answers": [],
+    "explanation_md": "En la pasiva personal, cuando la acción reportada ocurrió **antes** (*last winter*), usamos **to have + participio** (**to have stolen**).",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "verify"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés con pasiva de sujeto adelantado: Se dice que esta periodista es sumamente confiable.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se dice que esta periodista es sumamente confiable."
+    },
+    "answer": "This journalist is said to be highly reliable.",
+    "accepted_answers": [
+      "This journalist is said to be extremely reliable.",
+      "This reporter is said to be highly reliable.",
+      "This reporter is said to be extremely reliable."
+    ],
+    "explanation_md": "Adelantamos el sujeto (**This journalist**) + **is said** + **to be** (estado simultáneo al presente).",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "reliable"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe usando pasiva personal con la palabra clave en mayúsculas (comienza con 'The broadcaster's coverage...'):",
+    "content": {
+      "original_sentence": "Critics report that the broadcaster's coverage was heavily biased during the campaign.",
+      "keyword": "BEEN"
+    },
+    "answer": "The broadcaster's coverage is reported to have been heavily biased during the campaign.",
+    "accepted_answers": [],
+    "explanation_md": "Como *was heavily biased* es anterior al reporte presente (*is reported*), transformamos *was* en **to have been**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "biased"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con pasiva reportada.",
+    "content": {
+      "audio_text": "Two witnesses are thought to have verified the leaked audio.",
+      "audio_asset_id": null,
+      "hint": "are thought + infinitivo perfecto"
+    },
+    "answer": "Two witnesses are thought to have verified the leaked audio.",
+    "accepted_answers": [],
+    "explanation_md": "**Are thought to have verified** condensa *It is thought that two witnesses verified...* en una estructura concisa y académica.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "coverage"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona la forma continua del infinitivo para una negociación que ocurre ahora mismo.",
+    "content": {
+      "sentence": "The Prime Minister is reported ___ emergency talks in Brussels right now.",
+      "hint": "acción simultánea en progreso tras 'is reported'",
+      "options": ["to be holding", "holding", "that holds", "have held"]
+    },
+    "answer": "to be holding",
+    "accepted_answers": [],
+    "explanation_md": "Para acciones **en progreso ahora mismo** en pasiva personal usamos el infinitivo continuo: **to be + verbo-ing** (**to be holding**).",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "coverage"
+  },
+
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo sobre restauración de edificios antiguos y responde.",
+    "content": {
+      "passage_md": "Restoring a nineteenth-century bakery into a modern studio is rarely straightforward. Before signing the deed, Sofia and Tomas **had the foundation inspected** by a structural engineer and **got an independent valuation done** to avoid overpaying. Once work began, they painted the upper bedrooms themselves to save money, but they **had the entire roof renovated** by licensed specialists. Meanwhile, for their cafe downstairs, they decided to **outsource** accounting and **had a local carpenter build** **tailor-made** oak shelves. **It is estimated that** professional inspections saved them nearly twenty thousand euros in hidden damp repairs.",
+      "questions": [
+        {
+          "prompt": "Which task did Sofia and Tomas do with their own hands?",
+          "options": [
+            "They painted the upper bedrooms themselves.",
+            "They inspected the structural foundation.",
+            "They renovated the entire roof without help."
+          ],
+          "answer": "They painted the upper bedrooms themselves."
+        },
+        {
+          "prompt": "Why does the text say they 'had the entire roof renovated'?",
+          "options": [
+            "Because they hired licensed specialists to carry out the roof work for them.",
+            "Because someone damaged their roof against their will.",
+            "Because they had already finished the roof years before buying the bakery."
+          ],
+          "answer": "Because they hired licensed specialists to carry out the roof work for them."
+        },
+        {
+          "prompt": "Notice 'had a local carpenter build': what form follows 'have + person'?",
+          "options": [
+            "The bare infinitive without 'to' ('build').",
+            "The gerund ('building').",
+            "A 'that' clause in past perfect."
+          ],
+          "answer": "The bare infinitive without 'to' ('build')."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto distingue con claridad lo hecho por uno mismo (*painted ... themselves*) frente a la causativa pasiva (**had the roof renovated**) y activa (**had a carpenter build**).",
+    "grammar": "b2-causative-have-get",
+    "vocab": "renovate"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el orden y la forma verbal en esta estructura causativa.",
+    "content": {
+      "incorrect_sentence": "We are going to have inspected the gas pipes before winter starts.",
+      "hint": "En la causativa 'have + objeto + participio', el objeto va ENTRE 'have' y el participio."
+    },
+    "answer": "We are going to have the gas pipes inspected before winter starts.",
+    "accepted_answers": [
+      "We're going to have the gas pipes inspected before winter starts."
+    ],
+    "explanation_md": "El orden estricto es **have + objeto (`the gas pipes`) + participio (`inspected`)**; *have inspected the pipes* significaría que nosotros mismos las hemos inspeccionado.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "inspect"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un servicio encargado a medida.",
+    "content": {
+      "words": ["tailor-made", "got", "suit", "for", "altered", "her", "wedding", "She", "the"],
+      "translation": "Ella hizo ajustar su traje hecho a medida para la boda."
+    },
+    "answer": "She got her tailor-made suit altered for the wedding",
+    "accepted_answers": [],
+    "explanation_md": "**Get + objeto + participio pasado** (**got her tailor-made suit altered**) es la variante conversacional natural de *have something done*.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "tailor-made"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la estructura causativa con la palabra clave en mayúsculas (comienza con 'We had...'):",
+    "content": {
+      "original_sentence": "A certified appraiser prepared a property valuation for us last week.",
+      "keyword": "DONE"
+    },
+    "answer": "We had a property valuation done last week.",
+    "accepted_answers": [
+      "We had a property valuation done by a certified appraiser last week."
+    ],
+    "explanation_md": "Transformamos un servicio contratado en **We had + objeto (`a property valuation`) + participio (`done`)**.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "valuation"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una nota informativa breve (80–140 palabras) sobre la remodelación o modernización de un espacio público, teatro, biblioteca o empresa local: incluye rumores o estimaciones de prensa en pasiva y servicios profesionales encargados mediante estructuras causativas.",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de pasiva impersonal y/o personal (It is estimated that..., is said to...)",
+        "Al menos dos estructuras causativas correctas (have/get something done, have someone do)",
+        "Vocabulario B2 (renovate, inspect, valuation, reliable, rumor, estimate, outsource)",
+        "Estilo periodístico o institucional fluido"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Our neighborhood's historic library is finally reopening next month after a major transformation. It is estimated that the city invested over half a million dollars in the project, and the building is said to have kept its original stained-glass dome intact. Before construction started, directors had the roof beams inspected by heritage specialists and got the acoustic panels replaced throughout the reading hall. Rather than managing online catalogs internally, the board decided to outsource cloud hosting and had local designers create tailor-made study booths. Despite early rumors of delays, reliable sources confirm everything is ready."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El modelo combina **It is estimated that...**, **is said to have kept**, **had the roof beams inspected**, **got the acoustic panels replaced** y **had local designers create**.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "outsource"
+  }
+]

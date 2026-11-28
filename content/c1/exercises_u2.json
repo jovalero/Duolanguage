@@ -1,0 +1,286 @@
+[
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el condicional contrafactual invertido respetando la posición de la negación.",
+    "content": {
+      "sentence": "___ the treasury not intervened overnight, three regional banks would have faced insolvency.",
+      "hint": "tercer condicional invertido sin 'if'",
+      "options": ["Had", "Hadn't", "Were", "Should"]
+    },
+    "answer": "Had",
+    "accepted_answers": [],
+    "explanation_md": "En la inversión del Past Perfect nunca se contrae *Hadn't*; se escribe **Had + sujeto + not + participio**.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "insolvency"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración sin alterar su sentido utilizando la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "Without that unexpected patent windfall, the biotech startup would have collapsed.",
+      "keyword": "BEEN"
+    },
+    "answer": "Had it not been for that unexpected patent windfall, the biotech startup would have collapsed.",
+    "accepted_answers": [
+      "If it had not been for that unexpected patent windfall, the biotech startup would have collapsed."
+    ],
+    "explanation_md": "**Had it not been for + sintagma nominal** expresa con máxima formalidad una condición indispensable en el pasado.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "windfall"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical en la estructura condicional invertida negativa.",
+    "content": {
+      "incorrect_sentence": "Hadn't the negotiators averted a walkout, port operations would remain paralyzed today.",
+      "hint": "Deshaz la contracción y ubica 'not' tras el sujeto."
+    },
+    "answer": "Had the negotiators not averted a walkout, port operations would remain paralyzed today.",
+    "accepted_answers": [],
+    "explanation_md": "En condicionales mixtos y terceros condicionales invertidos, **not** va obligatoriamente después del sujeto: **Had the negotiators not averted...**",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "avert"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando la locución preposicional concisa 'But for'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "De no haber sido por su rápida mediación, no habríamos evitado la insolvencia."
+    },
+    "answer": "But for her swift mediation, we would not have averted insolvency.",
+    "accepted_answers": [
+      "But for his swift mediation, we would not have averted insolvency.",
+      "But for their swift mediation, we would not have averted insolvency.",
+      "But for her rapid mediation, we wouldn't have averted insolvency."
+    ],
+    "explanation_md": "**But for + sintagma nominal** condensa *Had it not been for* cuando va seguido de una apódosis con *would have + participio*.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "but for"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis retrospectivo y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Had it not been for emergency bridge financing, the carrier would have declared insolvency.",
+      "options": [
+        "Had it not been for emergency bridge financing, the carrier would have declared insolvency.",
+        "Were it not been for emergency bridge financing, the carrier would have declared insolvency.",
+        "Had not it been for emergency bridge financing, the carrier would have declared insolvency."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Had it not been for emergency bridge financing, the carrier would have declared insolvency.",
+    "accepted_answers": [],
+    "explanation_md": "La fórmula fija de pasado contrafactual es **Had it not been for** + sustantivo.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "insolvency"
+  },
+
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Transforma la hipótesis a segundo condicional invertido formal usando la palabra clave.",
+    "content": {
+      "original_sentence": "If the municipality delayed grid maintenance any further, blackouts would become detrimental to hospitals.",
+      "keyword": "WERE"
+    },
+    "answer": "Were the municipality to delay grid maintenance any further, blackouts would become detrimental to hospitals.",
+    "accepted_answers": [],
+    "explanation_md": "Para verbos distintos de *be* en segundo condicional invertido empleamos **Were + sujeto + to + infinitivo**.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "detrimental"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para redactar una cláusula contractual preventiva con 'Should'.",
+    "content": {
+      "words": ["arise", "contingency", "counsel", "notify", "Should", "any", "immediately"],
+      "translation": "En caso de que surja cualquier contingencia, notifique a asesoría letrada de inmediato."
+    },
+    "answer": "Should any contingency arise, notify counsel immediately.",
+    "accepted_answers": ["Should any contingency arise notify counsel immediately"],
+    "explanation_md": "**Should + sujeto + verbo base** (*arise*, sin *-s*) sustituye a *If any contingency arises* en contratos y cartas ejecutivas.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "contingency"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la opción que expresa una condición contrafactual en el presente.",
+    "content": {
+      "sentence": "___ it not for state credit guarantees, the shipyard's finances would be far more precarious.",
+      "hint": "equivalente presente de 'Had it not been for'",
+      "options": ["Were", "Had", "Should", "Would"]
+    },
+    "answer": "Were",
+    "accepted_answers": [],
+    "explanation_md": "**Were it not for** expresa *De no ser por* respecto de una situación vigente en el presente.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "precarious"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración condicional formal completa.",
+    "content": {
+      "audio_text": "Were customs to expedite inspections, delays would drop in the foreseeable future.",
+      "audio_asset_id": null,
+      "hint": "Were + sujeto + to + infinitivo"
+    },
+    "answer": "Were customs to expedite inspections, delays would drop in the foreseeable future.",
+    "accepted_answers": ["Were customs to expedite inspections delays would drop in the foreseeable future"],
+    "explanation_md": "**Were customs to expedite** proyecta una hipótesis tentativa pero diplomáticamente viable.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "expedite"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de gestión de riesgos con su traducción exacta.",
+    "content": {
+      "pairs": [
+        { "en": "contingency", "es": "contingencia" },
+        { "en": "expedite", "es": "agilizar" },
+        { "en": "detrimental", "es": "perjudicial" },
+        { "en": "foreseeable", "es": "previsible" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Colocaciones habituales: *unforeseen contingency, expedite approval, detrimental impact, foreseeable future*.",
+    "grammar": null,
+    "vocab": "foreseeable"
+  },
+
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el dictamen de viabilidad de un consorcio energético y responde las preguntas.",
+    "content": {
+      "passage_md": "Long-term viability of the offshore wind corridor remains contingent on transmission reform. Should regional regulators fail to expedite grid permits before Q4, capital costs will escalate sharply. Conversely, were the ministry to underwrite sovereign risk guarantees, institutional pension funds would step in to mitigate currency exposure. Looking back at Phase I, had engineers not built modular substations to forestall storm damage, last winter's cyclone would have crippled coastal supply for months.",
+      "questions": [
+        {
+          "prompt": "What condition must be met to prevent capital costs from rising sharply?",
+          "options": [
+            "Regional regulators must expedite grid permits before Q4",
+            "Pension funds must absorb all storm-damage liabilities",
+            "Coastal substations must be dismantled before winter"
+          ],
+          "answer": "Regional regulators must expedite grid permits before Q4"
+        },
+        {
+          "prompt": "How could the ministry attract institutional pension funds?",
+          "options": [
+            "By underwriting sovereign risk guarantees",
+            "By cancelling Phase I modular substations",
+            "By raising domestic electricity tariffs immediately"
+          ],
+          "answer": "By underwriting sovereign risk guarantees"
+        },
+        {
+          "prompt": "What prevented last winter's cyclone from paralyzing coastal supply?",
+          "options": [
+            "Engineers had constructed modular substations beforehand",
+            "The cyclone changed course before hitting offshore turbines",
+            "Emergency fuel imports replaced wind power for months"
+          ],
+          "answer": "Engineers had constructed modular substations beforehand"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste tripartito entre **Should... fail** (riesgo real futuro), **were... to underwrite** (hipótesis negociable) y **had engineers not built** (pasado contrafactual).",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "viability"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error verbal tras 'Should' en esta cláusula de cumplimiento.",
+    "content": {
+      "incorrect_sentence": "Should the borrower defaults on any installment, the guarantee becomes void.",
+      "hint": "'Should' es un auxiliar modal y exige infinitivo sin '-s'."
+    },
+    "answer": "Should the borrower default on any installment, the guarantee becomes void.",
+    "accepted_answers": [],
+    "explanation_md": "Al invertir con **Should**, el verbo principal va siempre en infinitivo desnudo (**default**), incluso con sujeto en tercera persona singular.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "contingent on"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando condición estricta mediante la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Continued funding depends entirely on our ability to mitigate carbon leakage.",
+      "keyword": "CONTINGENT"
+    },
+    "answer": "Continued funding is entirely contingent on our ability to mitigate carbon leakage.",
+    "accepted_answers": [
+      "Continued funding remains entirely contingent on our ability to mitigate carbon leakage."
+    ],
+    "explanation_md": "**be contingent on / upon** equivale en registro formal a *depend strictly on*.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "mitigate"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando inversión condicional con 'Were... to'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si el banco central actuara ahora, prevendría una crisis cambiaria."
+    },
+    "answer": "Were the central bank to act now, it would forestall a currency crisis.",
+    "accepted_answers": [
+      "Were the central bank to act now, it would avert a currency crisis."
+    ],
+    "explanation_md": "**Were + sujeto + to + infinitivo** eleva el registro de una recomendación hipotética estratégica.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "forestall"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una nota de evaluación de riesgos (120-200 palabras) para un comité de inversiones sobre la expansión de una red ferroviaria de carga. Emplea inversiones con 'Should', 'Were... to' y 'Had... (not)'.",
+    "content": {
+      "rubric_focus": [
+        "Dominio contrastivo de Should (futuro posible), Were... to (segundo condicional) y Had... (tercer condicional)",
+        "Precisión léxica en vocabulario financiero y operativo (viability, mitigate, contingency, contingent on)",
+        "Cohesión lógica entre lecciones pasadas y proyecciones futuras"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "RISK ASSESSMENT BRIEF: NORTHERN FREIGHT CORRIDOR\n\nCommercial viability of Phase II remains strictly contingent on timely customs harmonization across border terminals. Should steel prices surge above current projections in the foreseeable future, our dedicated contingency reserve will absorb initial capital overruns without jeopardizing senior debt service.\n\nNevertheless, regulatory governance risks warrant heightened caution. Were the transport ministry to postpone electrification subsidies beyond next spring, operating margins would narrow to precarious levels within two quarters. Conversely, were regional authorities to expedite environmental permitting, institutional co-investors could mitigate refinancing costs and forestall liquidity bottlenecks significantly.\n\nExperience from Phase I underscores the value of early hedging: had our procurement team not locked in fixed-rate locomotive contracts two years ago, inflationary pressures would have proved detrimental to the entire consortium and triggered potential insolvency among smaller subcontractors. We therefore recommend conditional approval subject to binding quarterly liquidity reviews."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Combinar los tres planos temporales de la inversión condicional demuestra control sintáctico pleno de nivel C1.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "forestall"
+  }
+]

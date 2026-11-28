@@ -1,0 +1,292 @@
+[
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el consejo de salud con la estructura correcta.",
+    "content": {
+      "sentence": "You have a high fever; you ___ stay in bed today.",
+      "hint": "modal para dar consejo afirmativo",
+      "options": ["should", "should to", "shoulds"]
+    },
+    "answer": "should",
+    "accepted_answers": [],
+    "explanation_md": "**should** es invariable y va seguido directamente del verbo base sin *to*: **you should stay**.",
+    "grammar": "a2-should-advice",
+    "vocab": "fever"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo dolor de cabeza y debería descansar.",
+    "content": { "direction": "es-en", "source_text": "Tengo dolor de cabeza y debería descansar." },
+    "answer": "I have a headache and I should rest.",
+    "accepted_answers": ["I have a headache and should rest.", "I've got a headache and I should rest."],
+    "explanation_md": "En inglés los síntomas como **headache, fever** y **cough** llevan artículo indefinido **a**: *have a headache*.",
+    "grammar": "a2-should-advice",
+    "vocab": "headache"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para desaconsejar una acción.",
+    "content": {
+      "words": ["shouldn't", "outside", "You", "go", "tonight"],
+      "translation": "No deberías salir afuera esta noche."
+    },
+    "answer": "You shouldn't go outside tonight",
+    "accepted_answers": ["You should not go outside tonight"],
+    "explanation_md": "Para consejos en negativo usamos **shouldn't** (*should not*) + **verbo base**.",
+    "grammar": "a2-should-advice",
+    "vocab": "rest"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo en la farmacia y elige la opción correcta.",
+    "content": {
+      "audio_text": "Take this cough medicine after dinner.",
+      "options": [
+        "Take this cough medicine after dinner.",
+        "Take this headache medicine before breakfast.",
+        "Don't take any medicine tonight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Take this cough medicine after dinner.",
+    "accepted_answers": [],
+    "explanation_md": "En **cough** (`gh` suena `/f/`: `/kɒf/`), **cough medicine** significa jarabe o remedio para la tos.",
+    "grammar": "a2-should-advice",
+    "vocab": "cough"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la recomendación.",
+    "content": {
+      "audio_text": "She should drink warm water and rest.",
+      "audio_asset_id": null
+    },
+    "answer": "She should drink warm water and rest.",
+    "accepted_answers": ["She should drink warm water and rest"],
+    "explanation_md": "Con **she** el modal **should** tampoco lleva `-s`, y ambos verbos (*drink, rest*) van en forma base.",
+    "grammar": "a2-should-advice",
+    "vocab": "medicine"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término de salud con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "headache", "es": "dolor de cabeza" },
+        { "en": "fever", "es": "fiebre" },
+        { "en": "cough", "es": "tos" },
+        { "en": "medicine", "es": "medicamento" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Síntomas básicos para explicarle cómo te sientes a un médico o farmacéutico.",
+    "grammar": null,
+    "vocab": "medicine"
+  },
+
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para pedir consejo sobre un turno médico.",
+    "content": {
+      "words": ["an", "make", "Should", "appointment", "I", "today"],
+      "translation": "¿Debería pedir un turno hoy?"
+    },
+    "answer": "Should I make an appointment today",
+    "accepted_answers": [],
+    "explanation_md": "Invertimos **Should + sujeto + verbo** para pedir opinión, y usamos la colocación **make an appointment** (*pedir un turno*).",
+    "grammar": "a2-should-advice",
+    "vocab": "appointment"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre hábitos saludables.",
+    "content": {
+      "sentence": "To stay healthy, my doctor says I ___ exercise regularly.",
+      "hint": "recomendación médica",
+      "options": ["should", "has to", "mustn't"]
+    },
+    "answer": "should",
+    "accepted_answers": [],
+    "explanation_md": "**should** expresa una recomendación positiva (*debería hacer ejercicio regularmente*).",
+    "grammar": "a2-should-advice",
+    "vocab": "exercise"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Él tiene dolor de garganta.",
+    "content": { "direction": "es-en", "source_text": "Él tiene dolor de garganta." },
+    "answer": "He has a sore throat.",
+    "accepted_answers": ["He's got a sore throat."],
+    "explanation_md": "Recuerda incluir el artículo indefinido **a** en la expresión fija **have a sore throat**.",
+    "grammar": "a2-should-advice",
+    "vocab": "sore throat"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha lo que dice el paciente y elige la opción exacta.",
+    "content": {
+      "audio_text": "I have a bad stomachache after lunch.",
+      "options": [
+        "I have a bad stomachache after lunch.",
+        "I have a sore throat every morning.",
+        "I had a doctor appointment after lunch."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I have a bad stomachache after lunch.",
+    "accepted_answers": [],
+    "explanation_md": "En **stomachache** ambas `ch` se pronuncian como `/k/`: `/ˈstʌmək.eɪk/`.",
+    "grammar": "a2-should-advice",
+    "vocab": "stomachache"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el consejo completo.",
+    "content": {
+      "audio_text": "You should eat healthy food every day.",
+      "audio_asset_id": null
+    },
+    "answer": "You should eat healthy food every day.",
+    "accepted_answers": ["You should eat healthy food every day"],
+    "explanation_md": "**healthy** es el adjetivo (*saludable*), mientras que *health* es el sustantivo (*salud*).",
+    "grammar": "a2-should-advice",
+    "vocab": "healthy"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada expresión con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "stomachache", "es": "dolor de estómago" },
+        { "en": "sore throat", "es": "dolor de garganta" },
+        { "en": "appointment", "es": "turno / cita" },
+        { "en": "healthy", "es": "saludable" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones frecuentes en consultas médicas y conversaciones sobre bienestar.",
+    "grammar": null,
+    "vocab": "healthy"
+  },
+
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la opción que expresa prohibición estricta.",
+    "content": {
+      "sentence": "Visitors ___ use loud phones in the clinic; it's against the rules.",
+      "hint": "prohibido por reglamento",
+      "options": ["mustn't", "don't have to", "doesn't have to"]
+    },
+    "answer": "mustn't",
+    "accepted_answers": ["must not"],
+    "explanation_md": "**mustn't** indica que algo está prohibido, mientras que *don't have to* significa que es opcional.",
+    "grammar": "a2-have-to-must",
+    "vocab": "rule"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración que expresa ausencia de necesidad.",
+    "content": {
+      "sentence": "Tomorrow is a holiday, so she ___ wake up early.",
+      "hint": "tercera persona singular negativa de 'have to'",
+      "options": ["doesn't have to", "mustn't", "don't have to"]
+    },
+    "answer": "doesn't have to",
+    "accepted_answers": ["does not have to"],
+    "explanation_md": "Con **she** negamos la obligación usando **doesn't have to** (*no tiene necesidad de levantarse temprano*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "relax"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tienes que mostrar una receta médica.",
+    "content": { "direction": "es-en", "source_text": "Tienes que mostrar una receta médica." },
+    "answer": "You have to show a prescription.",
+    "accepted_answers": ["You must show a prescription."],
+    "explanation_md": "**prescription** es la receta médica (¡cuidado con el falso amigo *recipe*, que es una receta de cocina!).",
+    "grammar": "a2-have-to-must",
+    "vocab": "prescription"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar si algo es obligatorio.",
+    "content": {
+      "words": ["have", "we", "Do", "pay", "to", "now"],
+      "translation": "¿Tenemos que pagar ahora?"
+    },
+    "answer": "Do we have to pay now",
+    "accepted_answers": [],
+    "explanation_md": "**have to** forma preguntas con el auxiliar **Do / Does**: **Do we have to...?**",
+    "grammar": "a2-have-to-must",
+    "vocab": "rule"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario y marca la opción correcta.",
+    "content": {
+      "audio_text": "My neck hurts when I have too much stress.",
+      "options": [
+        "My neck hurts when I have too much stress.",
+        "My back hurt because I didn't relax.",
+        "My knees hurt when I run downtown."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My neck hurts when I have too much stress.",
+    "accepted_answers": [],
+    "explanation_md": "**My neck** es singular (*it*), por eso el verbo **hurt** lleva `-s`: **My neck hurts** (*Me duele el cuello*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "hurt"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 6,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "You should relax to reduce stress.",
+      "audio_asset_id": null
+    },
+    "answer": "You should relax to reduce stress.",
+    "accepted_answers": ["You should relax to reduce stress"],
+    "explanation_md": "Combina recomendación con **should relax** y vocabulario de bienestar (**stress**).",
+    "grammar": "a2-should-advice",
+    "vocab": "stress"
+  }
+]

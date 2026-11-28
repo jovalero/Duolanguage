@@ -1,0 +1,291 @@
+[
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre un estado en el pasado.",
+    "content": {
+      "sentence": "My grandparents ___ have a small farm in the countryside.",
+      "hint": "Con verbos de estado como 'have' usamos 'used to', no 'would'",
+      "options": ["used to", "would", "use to"]
+    },
+    "answer": "used to",
+    "accepted_answers": [],
+    "explanation_md": "Para **estados o posesiones** en el pasado (*be, have, live, know*) solo es válido **used to**, nunca *would*.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "countryside"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre hábitos de la infancia.",
+    "content": {
+      "words": ["use", "Did", "to", "you", "collect", "stickers"],
+      "translation": "¿Solías coleccionar figuritas?"
+    },
+    "answer": "Did you use to collect stickers",
+    "accepted_answers": [],
+    "explanation_md": "Con el auxiliar **Did**, el verbo vuelve a su forma base sin *-d*: **Did you use to...?**",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "childhood"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error ortográfico tras el auxiliar negativo.",
+    "content": {
+      "incorrect_sentence": "I didn't used to drink black coffee, but now I love it.",
+      "hint": "Revisa cómo se escribe 'used' después de 'didn't'."
+    },
+    "answer": "I didn't use to drink black coffee, but now I love it.",
+    "accepted_answers": ["I did not use to drink black coffee, but now I love it."],
+    "explanation_md": "Después de **didn't** siempre escribimos **use to** (sin *-d* final).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "habit"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ese olor siempre me hace acordar a mi infancia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ese olor siempre me hace acordar a mi infancia."
+    },
+    "answer": "That smell always reminds me of my childhood.",
+    "accepted_answers": ["That scent always reminds me of my childhood."],
+    "explanation_md": "La colocación exacta en inglés es **remind somebody of something** (*hacer acordar algo a alguien*).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "remind"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el recuerdo familiar y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "On rainy Sundays, my father would bake homemade bread for us.",
+      "options": [
+        "On rainy Sundays, my father would bake homemade bread for us.",
+        "On sunny Sundays, my father used to buy homemade bread for us.",
+        "On rainy Mondays, my mother would make vegetable soup for us."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "On rainy Sundays, my father would bake homemade bread for us.",
+    "accepted_answers": [],
+    "explanation_md": "**Would + verbo base** (*would bake*) evoca acciones repetidas y nostálgicas del pasado.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "memory"
+  },
+
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta después de 'be used to'.",
+    "content": {
+      "sentence": "After two years in Amsterdam, Carla is used to ___ everywhere.",
+      "hint": "Aquí 'to' es una preposición, no parte del infinitivo",
+      "options": ["cycling", "cycle", "cycled"]
+    },
+    "answer": "cycling",
+    "accepted_answers": [],
+    "explanation_md": "En **be used to** (*estar acostumbrado a*), *to* funciona como preposición y exige un sustantivo o **verbo con -ing** (**cycling**).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "lifestyle"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe manteniendo el sentido y usando la palabra clave.",
+    "content": {
+      "original_sentence": "Waking up at six doesn't feel strange to me anymore.",
+      "keyword": "used"
+    },
+    "answer": "I am used to waking up at six now.",
+    "accepted_answers": [
+      "I'm used to waking up at six now.",
+      "I am used to waking up at six.",
+      "I'm used to waking up at six."
+    ],
+    "explanation_md": "Cuando algo ya nos resulta familiar usamos **am/is/are used to + -ing** (*waking up*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "nowadays"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "When we moved, it was hard to get used to the noisy neighborhood.",
+      "audio_asset_id": null,
+      "hint": "Pasado + 'get used to' + frase nominal"
+    },
+    "answer": "When we moved, it was hard to get used to the noisy neighborhood.",
+    "accepted_answers": ["When we moved it was hard to get used to the noisy neighborhood."],
+    "explanation_md": "**Get used to** expresa el proceso de adaptación y puede ir seguido directamente de un sustantivo (*the noisy neighborhood*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "neighborhood"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra sobre cambios de vida con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "neighborhood", "es": "barrio" },
+        { "en": "nowadays", "es": "hoy en día" },
+        { "en": "lifestyle", "es": "estilo de vida" },
+        { "en": "move", "es": "mudarse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave para comparar cómo vivíamos antes con cómo vivimos hoy.",
+    "grammar": null,
+    "vocab": "move"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés (atención al hábito presente): Hoy en día suelo trabajar desde casa los viernes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hoy en día suelo trabajar desde casa los viernes."
+    },
+    "answer": "Nowadays, I usually work from home on Fridays.",
+    "accepted_answers": [
+      "Nowadays I usually work from home on Fridays.",
+      "I usually work from home on Fridays nowadays."
+    ],
+    "explanation_md": "¡Trampa clásica! *Suelo hacer* en presente se dice **I usually do**, **nunca** *I use to do* (*used to* existe solo para el pasado).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "nowadays"
+  },
+
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la columna de Valentina sobre independizarse y responde las preguntas.",
+    "content": {
+      "passage_md": "Moving out of my parents' house last year changed my daily **routine** completely. Before that, I **used to** rely on my mom to remind me about bills, and we **would** always have dinner together at nine. During my first month living alone, cooking for one person felt strange, and I wasn't **used to** coming back to a silent apartment. However, I **gradually** adapted. Nowadays, I enjoy planning my weekly meals, and managing my own budget has made me much more **independent**.",
+      "questions": [
+        {
+          "prompt": "What did Valentina use to do when she lived with her parents?",
+          "options": [
+            "She had dinner with her family at nine and relied on her mom for bill reminders",
+            "She cooked every meal alone in a silent apartment",
+            "She managed the entire household budget by herself"
+          ],
+          "answer": "She had dinner with her family at nine and relied on her mom for bill reminders"
+        },
+        {
+          "prompt": "What was difficult for her during the first month on her own?",
+          "options": [
+            "Cooking for one person and returning to a quiet apartment",
+            "Finding a supermarket in her new neighborhood",
+            "Waking up early to catch the train"
+          ],
+          "answer": "Cooking for one person and returning to a quiet apartment"
+        },
+        {
+          "prompt": "How does she feel about living alone now?",
+          "options": [
+            "She has adapted and feels much more independent",
+            "She regrets moving out and wants to return home",
+            "She still hates planning her weekly meals"
+          ],
+          "answer": "She has adapted and feels much more independent"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto muestra en acción la diferencia entre **used to rely** (pasado), **wasn't used to coming** (falta de costumbre) y el presente con **nowadays**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "independent"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal después de 'getting used to'.",
+    "content": {
+      "incorrect_sentence": "He is gradually getting used to speak English on the phone.",
+      "hint": "Después de 'get used to', el verbo no va en infinitivo."
+    },
+    "answer": "He is gradually getting used to speaking English on the phone.",
+    "accepted_answers": ["He's gradually getting used to speaking English on the phone."],
+    "explanation_md": "Tanto **be used to** como **get used to** van seguidos de **-ing**: **getting used to speaking**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "gradually"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Transforma la oración usando la palabra clave.",
+    "content": {
+      "original_sentence": "Ten years ago, there was a cinema on this corner, but not anymore.",
+      "keyword": "used"
+    },
+    "answer": "There used to be a cinema on this corner.",
+    "accepted_answers": [
+      "There used to be a cinema on this corner ten years ago."
+    ],
+    "explanation_md": "**There used to be** (*solía haber / antes había*) es muy natural para describir cómo cambiaron los lugares.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "adapt"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige la oración que oyes.",
+    "content": {
+      "audio_text": "It took me a few weeks to adapt to the new routine.",
+      "options": [
+        "It took me a few weeks to adapt to the new routine.",
+        "It took me a few months to adopt a new lifestyle.",
+        "It takes me a few days to adapt to a new schedule."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It took me a few weeks to adapt to the new routine.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el patrón **adapt to something** (*adaptarse a algo*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "routine"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un texto breve (50–90 palabras) comparando cómo era tu vida hace cinco o diez años con tu vida hoy. Usa 'used to' (afirmativo o negativo), 'nowadays' y una estructura con 'be used to' o 'get used to + -ing'.",
+    "content": {
+      "rubric_focus": [
+        "Uso correcto de 'used to / didn't use to + verbo base'",
+        "Uso correcto de 'be/get used to + -ing' o sustantivo",
+        "Contraste temporal claro con el presente ('nowadays', 'now')",
+        "Cohesión y vocabulario de rutinas y cambios"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "Five years ago, my daily life was very different. I used to study late at night, and I didn't use to exercise regularly. When I started my first full-time job, getting up at six was tough at first, but I gradually got used to waking up early. Nowadays, I follow a healthier routine, cook my own lunches, and feel much more organized and independent."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Contrastaste el pasado con **used to / didn't use to** y la adaptación con **got used to + -ing**.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "adapt"
+  }
+]

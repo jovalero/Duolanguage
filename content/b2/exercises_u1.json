@@ -1,0 +1,298 @@
+[
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma que enfatiza la actividad continua durante todo el trimestre.",
+    "content": {
+      "sentence": "Elena ___ three client accounts since January, and she urgently needs an assistant.",
+      "hint": "acción sostenida que continúa hasta hoy",
+      "options": ["has been juggling", "juggled", "is juggle", "had juggled"]
+    },
+    "answer": "has been juggling",
+    "accepted_answers": [],
+    "explanation_md": "Con **since January** y énfasis en el esfuerzo sostenido hasta el presente, usamos **Present Perfect Continuous** (**has been juggling**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "juggle"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado usando la palabra clave en mayúsculas (comienza con 'Our team...'):",
+    "content": {
+      "original_sentence": "Our team started managing this heavy workload four months ago, and we still do.",
+      "keyword": "BEEN"
+    },
+    "answer": "Our team has been managing this heavy workload for four months.",
+    "accepted_answers": [
+      "Our team's been managing this heavy workload for four months.",
+      "Our team have been managing this heavy workload for four months."
+    ],
+    "explanation_md": "Para expresar que una acción comenzó hace cuatro meses y sigue en curso, transformamos *started ... ago* en **has been + -ing + for four months**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "workload"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un resultado cuantificable completado hoy.",
+    "content": {
+      "words": ["already", "six", "have", "candidates", "We", "interviewed", "today"],
+      "translation": "Ya hemos entrevistado a seis candidatos hoy."
+    },
+    "answer": "We have already interviewed six candidates today",
+    "accepted_answers": ["Today we have already interviewed six candidates"],
+    "explanation_md": "Al mencionar una **cantidad exacta cerrada** (*six candidates*), corresponde **Present Perfect Simple** (**have interviewed**), nunca la forma continua.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "overwhelmed"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre bienestar laboral y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Ignoring early signs of burnout has left half the staff feeling overwhelmed.",
+      "options": [
+        "Ignoring early signs of burnout has left half the staff feeling overwhelmed.",
+        "Ignoring early signs of burnout had left all the staff feeling overwhelmed.",
+        "Noticing early signs of burnout has kept half the staff from feeling overwhelmed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Ignoring early signs of burnout has left half the staff feeling overwhelmed.",
+    "accepted_answers": [],
+    "explanation_md": "**Has left** conecta una negligencia reciente con su impacto actual sobre el equipo (**feeling overwhelmed**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "burnout"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término laboral de nivel B2 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "burnout", "es": "agotamiento laboral extremo" },
+        { "en": "juggle", "es": "compaginar varias tareas" },
+        { "en": "workload", "es": "carga de trabajo" },
+        { "en": "overwhelmed", "es": "abrumado o desbordado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Dominar este léxico te permite describir presión profesional con naturalidad en entornos internacionales.",
+    "grammar": null,
+    "vocab": "burnout"
+  },
+
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico de interferencia del español en esta oración.",
+    "content": {
+      "incorrect_sentence": "How long do you cope with these constant schedule changes?",
+      "hint": "Para preguntar cuánto tiempo lleva ocurriendo algo hasta hoy, no uses Present Simple."
+    },
+    "answer": "How long have you been coping with these constant schedule changes?",
+    "accepted_answers": [
+      "How long have you coped with these constant schedule changes?"
+    ],
+    "explanation_md": "Con **How long...?** referido a una situación que empezó en el pasado y continúa ahora, el inglés exige **have you been coping** (no *do you cope*).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "cope with"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Las noches sin dormir le han pasado factura a su concentración.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las noches sin dormir le han pasado factura a su concentración."
+    },
+    "answer": "Sleepless nights have taken a toll on his concentration.",
+    "accepted_answers": [
+      "Sleepless nights have taken a toll on her concentration.",
+      "The sleepless nights have taken a toll on his concentration.",
+      "The sleepless nights have taken a toll on her concentration."
+    ],
+    "explanation_md": "La expresión idiomática **take a toll on** (*pasar factura a / hacer mella en*) se usa en **Present Perfect** (**have taken a toll on**) para resaltar el efecto presente.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "take a toll on"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave en mayúsculas sin cambiar su forma (comienza con 'I have...'):",
+    "content": {
+      "original_sentence": "Staying updated with all the new industry regulations has been difficult for me lately.",
+      "keyword": "KEEPING"
+    },
+    "answer": "I have had trouble keeping up with all the new industry regulations lately.",
+    "accepted_answers": [
+      "I have struggled keeping up with all the new industry regulations lately.",
+      "I have been having difficulty keeping up with all the new industry regulations lately.",
+      "I have had difficulty keeping up with all the new industry regulations lately."
+    ],
+    "explanation_md": "El phrasal verb **keep up with** (*mantenerse al día con*) adopta la forma **keeping up with** tras expresiones como *have trouble / difficulty*.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "keep up with"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Our support team has consistently met every target this year.",
+      "audio_asset_id": null,
+      "hint": "Present Perfect Simple + adverbio 'consistently'"
+    },
+    "answer": "Our support team has consistently met every target this year.",
+    "accepted_answers": [
+      "Our support team have consistently met every target this year."
+    ],
+    "explanation_md": "El adverbio **consistently** suele ubicarse entre el auxiliar **has/have** y el participio pasado (**met**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "consistently"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona la opción que explica la evidencia física actual.",
+    "content": {
+      "sentence": "Your eyes are really red — ___ at spreadsheets without a break again?",
+      "hint": "actividad reciente con señal visible ahora",
+      "options": ["have you been staring", "do you stare", "are you stared", "did you staring"]
+    },
+    "answer": "have you been staring",
+    "accepted_answers": [],
+    "explanation_md": "Cuando deducimos una actividad reciente a partir de un efecto visible inmediato (*Your eyes are really red*), usamos **have you been + -ing**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "cope with"
+  },
+
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo sobre cultura laboral híbrida y responde las preguntas.",
+    "content": {
+      "passage_md": "Over the past three years, companies across Europe **have been rethinking** how productivity is measured. Rather than counting hours spent at a desk, progressive managers are now **assessing** concrete output and team well-being. At first, several senior executives were **reluctant** to trust remote schedules, fearing communication would suffer. However, internal surveys show there **has been a clear shift** in employee **mindset**: workers who enjoy flexible hours have **consistently** reported lower stress and higher retention. Today, many boards **are seeing** hybrid models not as a temporary perk, but as the only **sustainable** way to attract talent without triggering widespread burnout.",
+      "questions": [
+        {
+          "prompt": "Why were some senior executives initially hesitant about hybrid schedules?",
+          "options": [
+            "They worried team communication might deteriorate.",
+            "They had already lost half their clients.",
+            "They thought office rent was too affordable."
+          ],
+          "answer": "They worried team communication might deteriorate."
+        },
+        {
+          "prompt": "What have internal surveys revealed about employees with flexible hours?",
+          "options": [
+            "They report reduced stress and stay longer at the company.",
+            "They are being reluctant to use digital tools.",
+            "They have stopped meeting their quarterly targets."
+          ],
+          "answer": "They report reduced stress and stay longer at the company."
+        },
+        {
+          "prompt": "Why does the author use 'have been rethinking' in the opening sentence?",
+          "options": [
+            "To emphasize an ongoing transformation extending up to the present.",
+            "To describe a brief event that ended three years ago.",
+            "To express regret about an impossible past."
+          ],
+          "answer": "To emphasize an ongoing transformation extending up to the present."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto contrasta procesos continuos (**have been rethinking**, **are assessing**) con resultados comprobados (**has been a clear shift**, **have consistently reported**).",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "sustainable"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto del aspecto continuo con un verbo estático de opinión.",
+    "content": {
+      "incorrect_sentence": "I am thinking that a four-day week is sustainable, so we are thinking of running a pilot.",
+      "hint": "Cuando 'think' expresa opinión personal fija ('creo que...'), no puede ir en '-ing'."
+    },
+    "answer": "I think that a four-day week is sustainable, so we are thinking of running a pilot.",
+    "accepted_answers": [
+      "I think a four-day week is sustainable, so we are thinking of running a pilot.",
+      "I think that a four-day week is sustainable, so we're thinking of running a pilot.",
+      "I think a four-day week is sustainable, so we're thinking of running a pilot."
+    ],
+    "explanation_md": "**I think (that)...** expresa una creencia estática; en cambio, **are thinking of + -ing** es dinámico porque significa *evaluar o considerar un plan*.",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "sustainable"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un comportamiento inusual en este momento.",
+    "content": {
+      "words": ["unusually", "reluctant", "is", "today", "being", "director", "The"],
+      "translation": "El director se está mostrando inusualmente reticente hoy."
+    },
+    "answer": "The director is being unusually reluctant today",
+    "accepted_answers": ["Today the director is being unusually reluctant"],
+    "explanation_md": "Usamos **is being + adjetivo** para señalar cómo **está actuando** alguien de forma temporal hoy, a diferencia de *is reluctant* (carácter permanente).",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "reluctant"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave en mayúsculas para expresar una reunión agendada (comienza con 'The HR manager...'):",
+    "content": {
+      "original_sentence": "The HR manager has a meeting scheduled with external consultants tomorrow morning.",
+      "keyword": "SEEING"
+    },
+    "answer": "The HR manager is seeing external consultants tomorrow morning.",
+    "accepted_answers": [
+      "The HR manager's seeing external consultants tomorrow morning."
+    ],
+    "explanation_md": "Aunque *see* como percepción visual es estático, **be seeing someone** es dinámico cuando significa *reunirse o tener cita con alguien*.",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "assess"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un breve informe de bienestar laboral (80–140 palabras) para Recursos Humanos describiendo cómo ha evolucionado la carga de trabajo de tu área en los últimos meses y qué cambio de mentalidad propones para lograr un ritmo sostenible.",
+    "content": {
+      "rubric_focus": [
+        "Contraste preciso entre Present Perfect Continuous (procesos) y Present Perfect Simple (logros)",
+        "Uso correcto de al menos un verbo con matiz estático/dinámico (think, see, have, be)",
+        "Inclusión natural de vocabulario B2 (workload, burnout, sustainable, mindset, cope with)",
+        "Tono profesional claro y cohesionado"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Over the last six months, our product team has been juggling an unusually heavy workload while launching three regional updates. Although we have consistently met every deadline so far, working late evenings has begun to take a toll on morale, and several colleagues are feeling overwhelmed. Frankly, I think our current pace is no longer sustainable, so leadership is thinking of restructuring weekly priorities. To prevent burnout, we need a genuine shift in mindset: instead of rewarding constant availability, managers should assess realistic capacity before assigning new tasks. Introducing quiet focus mornings would help everyone cope with complex projects far more effectively."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Un buen informe B2 alterna **has been juggling** (proceso sostenido), **have consistently met** (resultado concreto) e **I think / is thinking of** (contraste estático-dinámico).",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "mindset"
+  }
+]

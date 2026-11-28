@@ -1,0 +1,293 @@
+[
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula estatutaria con la forma correcta del subjuntivo mandativo.",
+    "content": {
+      "sentence": "Article 9 stipulates that every external auditor ___ appointed by an independent panel.",
+      "hint": "forma invariable del subjuntivo de 'to be'",
+      "options": ["be", "is", "was", "would be"]
+    },
+    "answer": "be",
+    "accepted_answers": [],
+    "explanation_md": "Tras **stipulate that**, el inglés formal exige el infinitivo desnudo invariable: **be appointed**.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "stipulate"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la negación del subjuntivo mandativo.",
+    "content": {
+      "incorrect_sentence": "It is paramount that legislative oversight doesn't be weakened during the transition.",
+      "hint": "El subjuntivo mandativo se niega anteponiendo 'not' sin auxiliar 'do/does'."
+    },
+    "answer": "It is paramount that legislative oversight not be weakened during the transition.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca se usa *doesn't / don't / didn't* en el subjuntivo mandativo: escribimos **not + verbo base** (**not be weakened**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "paramount"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe en registro jurídico-institucional usando el subjuntivo mandativo y la palabra clave.",
+    "content": {
+      "original_sentence": "It is absolutely essential for the spokesperson to disclose all lobbying meetings immediately.",
+      "keyword": "IMPERATIVE"
+    },
+    "answer": "It is imperative that the spokesperson disclose all lobbying meetings immediately.",
+    "accepted_answers": [
+      "It is absolutely imperative that the spokesperson disclose all lobbying meetings immediately."
+    ],
+    "explanation_md": "**It is imperative that + sujeto + verbo base sin '-s'** (**disclose**, no *discloses*) transforma *for X to V* en estilo C1 formal.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "imperative"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar una exigencia regulatoria en subjuntivo.",
+    "content": {
+      "words": ["mandates", "subsidiary", "law", "that", "file", "Federal", "reports", "each"],
+      "translation": "La ley federal exige que cada filial presente informes."
+    },
+    "answer": "Federal law mandates that each subsidiary file reports.",
+    "accepted_answers": ["Federal law mandates that each subsidiary file reports"],
+    "explanation_md": "Aunque **each subsidiary** es singular, tras **mandates that** el verbo va sin `-s`: **file**.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "mandate"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el dictamen de la comisión ética y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The committee demanded that the director recuse himself from judicial oversight.",
+      "options": [
+        "The committee demanded that the director recuse himself from judicial oversight.",
+        "The committee demanded that the director recused himself from judicial oversight.",
+        "The committee demanded the director to recuse himself from judicial oversight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The committee demanded that the director recuse himself from judicial oversight.",
+    "accepted_answers": [],
+    "explanation_md": "**Demand** no admite *demand someone to do*; requiere **demand that + sujeto + subjuntivo base** (*recuse*), incluso cuando *demanded* está en pasado.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "oversight"
+  },
+
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Transforma la oración preventiva empleando la conjunción culta indicada.",
+    "content": {
+      "original_sentence": "Diplomats withheld the draft communique so that premature leaks would not derail the talks.",
+      "keyword": "LEST"
+    },
+    "answer": "Diplomats withheld the draft communique lest premature leaks derail the talks.",
+    "accepted_answers": [
+      "Diplomats withheld the draft communique lest premature leaks should derail the talks."
+    ],
+    "explanation_md": "**Lest** ya incorpora el sentido negativo (*para evitar que*), por lo que va seguido de oración afirmativa en subjuntivo base (**derail**) o con **should**.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "lest"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la fórmula concesiva fosilizada que conecta ambas oraciones.",
+    "content": {
+      "sentence": "Critics claim the timeline was overly ambitious. ___, the laboratory delivered verified results on schedule.",
+      "hint": "equivalente formal de 'Sea como fuere'",
+      "options": [
+        "Be that as it may",
+        "Be it as that may",
+        "As that may be it",
+        "May that be as it"
+      ]
+    },
+    "answer": "Be that as it may",
+    "accepted_answers": [],
+    "explanation_md": "**Be that as it may** (*Sea como fuere*) conserva una inversión histórica de subjuntivo para conceder un punto y pasar al argumento decisivo.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "be that as it may"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando 'Suffice it to say that' y el subjuntivo con 'adjourn'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Baste decir que el juez ordenó que el tribunal levantara la sesión."
+    },
+    "answer": "Suffice it to say that the judge ordered that the court adjourn.",
+    "accepted_answers": [
+      "Suffice it to say, the judge ordered that the court adjourn.",
+      "Suffice it to say that the judge mandated that the court adjourn."
+    ],
+    "explanation_md": "Combinamos la fórmula **Suffice it to say (that)** con el subjuntivo mandativo **that the court adjourn**.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "suffice it to say"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la cláusula parlamentaria.",
+    "content": {
+      "audio_text": "The speaker moved that the senate adjourn lest tensions escalate further.",
+      "audio_asset_id": null,
+      "hint": "Doble subjuntivo: tras 'moved that' y tras 'lest'"
+    },
+    "answer": "The speaker moved that the senate adjourn lest tensions escalate further.",
+    "accepted_answers": ["The speaker moved that the senate adjourn lest tensions escalate further"],
+    "explanation_md": "En lenguaje parlamentario, **move that** (*proponer formalmente que*) y **lest** rigen ambos subjuntivo presente.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "adjourn"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término o locución jurídico-formal con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "lest", "es": "para evitar que" },
+        { "en": "suffice it to say", "es": "baste decir" },
+        { "en": "be that as it may", "es": "sea como fuere" },
+        { "en": "adjourn", "es": "levantar la sesión" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones de altísimo rendimiento en textos jurídicos, ensayos C1 y comprensión lectora avanzada.",
+    "grammar": null,
+    "vocab": "lest"
+  },
+
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el extracto de un código de gobernanza corporativa y responde las preguntas.",
+    "content": {
+      "passage_md": "While rapid expansion remains a legitimate executive prerogative, corporate history warns against unchecked discretion. Accordingly, Section 14 mandates that every cross-border acquisition exceeding fifty million euros be vetted by an independent risk committee, lest short-term enthusiasm blind leadership to regulatory liabilities. Critics have argued that such stringent compliance procedures slow deal-making. Be that as it may, institutional shareholders insist that management abide by every disclosure rule without exception.",
+      "questions": [
+        {
+          "prompt": "What does Section 14 require for major cross-border acquisitions?",
+          "options": [
+            "Vetting by an independent risk committee",
+            "Approval through a public national referendum",
+            "Automatic suspension of executive prerogatives for two years"
+          ],
+          "answer": "Vetting by an independent risk committee"
+        },
+        {
+          "prompt": "Why was this safeguard introduced according to the text?",
+          "options": [
+            "To prevent short-term enthusiasm from obscuring regulatory liabilities",
+            "To eliminate cross-border acquisitions altogether",
+            "To replace institutional shareholders with state regulators"
+          ],
+          "answer": "To prevent short-term enthusiasm from obscuring regulatory liabilities"
+        },
+        {
+          "prompt": "How do institutional shareholders respond to complaints that the rules slow deal-making?",
+          "options": [
+            "They acknowledge the criticism yet insist on strict compliance",
+            "They propose relaxing disclosure thresholds to eighty million euros",
+            "They allow executives to waive rules at their own discretion"
+          ],
+          "answer": "They acknowledge the criticism yet insist on strict compliance"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "**Be that as it may** introduce el contrapunto de los accionistas sin negar que el proceso sea más lento, reafirmando el mandato **insist that management abide by**.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "compliance"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical tras la conjunción 'lest'.",
+    "content": {
+      "incorrect_sentence": "Counsel advised extreme caution lest the tribunal construes silence as admission.",
+      "hint": "Elimina la desinencia '-s' de tercera persona tras 'lest'."
+    },
+    "answer": "Counsel advised extreme caution lest the tribunal construe silence as admission.",
+    "accepted_answers": [
+      "Counsel advised extreme caution lest the tribunal should construe silence as admission."
+    ],
+    "explanation_md": "**Lest** exige subjuntivo invariable (**construe**) o **should construe**, nunca presente de indicativo (*construes*).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "prerogative"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Transforma la oración usando 'insist' con subjuntivo mandativo y la palabra clave.",
+    "content": {
+      "original_sentence": "Regulators said every operator had to follow stringent emissions limits strictly.",
+      "keyword": "ABIDE"
+    },
+    "answer": "Regulators insisted that every operator abide by stringent emissions limits.",
+    "accepted_answers": [
+      "Regulators insisted that every operator strictly abide by stringent emissions limits."
+    ],
+    "explanation_md": "**Insist that + sujeto + abide by** combina el subjuntivo mandativo con el verbo preposicional de cumplimiento normativo.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "abide by"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adjetivo que completa con precisión la colocación regulatoria.",
+    "content": {
+      "sentence": "Biomedical repositories operate under ___ ethical compliance standards.",
+      "hint": "significa 'estricto / riguroso'",
+      "options": ["stringent", "tenuous", "colloquial", "verbose"]
+    },
+    "answer": "stringent",
+    "accepted_answers": [],
+    "explanation_md": "**Stringent standards / controls / criteria** es la colocación canónica en inglés jurídico y científico.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "stringent"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta una propuesta formal de reforma estatutaria (120-200 palabras) para una fundación internacional recomendando controles anticorrupción más estrictos. Usa al menos dos subjuntivos mandativos y una cláusula con 'lest' o fórmula subjuntiva.",
+    "content": {
+      "rubric_focus": [
+        "Aplicación impecable del subjuntivo mandativo afirmativo y negativo (be / not be / verbo base)",
+        "Inclusión natural de 'lest', 'be that as it may' o 'suffice it to say'",
+        "Tono propositivo e institucional propio de una propuesta CAE C1"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "PROPOSAL FOR STATUTORY GOVERNANCE REFORM\n\nRecent expansion into thirteen regional chapters requires that our foundation modernize its internal oversight mechanisms. Suffice it to say that informal trust alone can no longer safeguard donor confidence.\n\nFirst, we propose that the charter stipulate that every procurement contract above twenty thousand dollars be awarded through competitive bidding. Furthermore, it is imperative that board trustees not hold equity in any shortlisted vendor, lest perceived conflicts of interest tarnish our institutional credibility.\n\nSome regional directors contend that stringent compliance rules may delay emergency relief grants. Be that as it may, transparent fast-track protocols can preserve agility while ensuring that every chapter abide by uniform ethical standards. Adopting these amendments will protect both our humanitarian mission and our legal standing."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Las propuestas C1 destacan cuando las recomendaciones se formulan con subjuntivo mandativo (*propose that... stipulate*, *imperative that... not hold*).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "stringent"
+  }
+]

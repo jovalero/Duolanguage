@@ -1,0 +1,291 @@
+[
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula relativa con el pronombre de posesión adecuado.",
+    "content": {
+      "sentence": "That's the neighbor ___ dog barked all night during the storm.",
+      "hint": "Equivale a 'cuyo / cuya' (posesión)",
+      "options": ["whose", "who", "which"]
+    },
+    "answer": "whose",
+    "accepted_answers": [],
+    "explanation_md": "**Whose** indica posesión (*cuyo perro*) y va siempre seguido directamente de un sustantivo sin artículo (**whose dog**).",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "whose"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la oración combinando 'look forward to' con '-ing'.",
+    "content": {
+      "words": ["am", "I", "looking", "forward", "to", "meeting", "your", "friends"],
+      "translation": "Tengo muchas ganas de conocer a tus amigos."
+    },
+    "answer": "I am looking forward to meeting your friends",
+    "accepted_answers": ["I'm looking forward to meeting your friends"],
+    "explanation_md": "En **look forward to**, la palabra *to* es preposición, por lo que el verbo que sigue lleva **-ing** (**meeting**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "look forward to"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo prohibido después de coma (Non-Defining Relative Clause).",
+    "content": {
+      "incorrect_sentence": "My cousin, that is fluent in Japanese, works as a translator.",
+      "hint": "En cláusulas explicativas entre comas nunca podemos usar 'that'."
+    },
+    "answer": "My cousin, who is fluent in Japanese, works as a translator.",
+    "accepted_answers": [],
+    "explanation_md": "En **Non-Defining Relative Clauses** (entre comas) usamos **who** para personas y **which** para cosas, **jamás `that`**.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "fluent"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Me llevo bien con la vecina que vive en el piso de arriba.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Me llevo bien con la vecina que vive en el piso de arriba."
+    },
+    "answer": "I get along with the neighbor who lives upstairs.",
+    "accepted_answers": [
+      "I get along with the neighbor that lives upstairs.",
+      "I get along well with the neighbor who lives upstairs."
+    ],
+    "explanation_md": "Para mencionar con quién te llevas bien, agregamos **with**: **get along with somebody**.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "get along"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración relativa exacta.",
+    "content": {
+      "audio_text": "This is the bookstore where I bought my first English novel.",
+      "options": [
+        "This is the bookstore where I bought my first English novel.",
+        "This is the library which lent me my first French novel.",
+        "That is the author whose first English novel won a prize."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This is the bookstore where I bought my first English novel.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **where** cuando el lugar cumple función de ubicación (*en donde compré*).",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "neighbor"
+  },
+
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el phrasal verb adecuado según el contexto.",
+    "content": {
+      "sentence": "We need to stop at a gas station before we ___ fuel.",
+      "hint": "Quedarse sin / agotarse algo",
+      "options": ["run out of", "turn down", "set up"]
+    },
+    "answer": "run out of",
+    "accepted_answers": [],
+    "explanation_md": "**Run out of** (*quedarse sin*) es un phrasal verb inseparable de tres palabras muy frecuente.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "run out of"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Sustituye el verbo subrayado en sentido usando el phrasal verb indicado.",
+    "content": {
+      "original_sentence": "Did you discover what time the museum closes on holidays?",
+      "keyword": "find out"
+    },
+    "answer": "Did you find out what time the museum closes on holidays?",
+    "accepted_answers": [],
+    "explanation_md": "**Find out** equivale a *averiguar o enterarse de una información*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "find out"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Even when grammar feels tricky, don't give up—just carry on practicing.",
+      "audio_asset_id": null,
+      "hint": "'give up' (rendirse) y 'carry on + -ing' (seguir haciendo)"
+    },
+    "answer": "Even when grammar feels tricky, don't give up—just carry on practicing.",
+    "accepted_answers": [
+      "Even when grammar feels tricky, don't give up, just carry on practicing.",
+      "Even when grammar feels tricky, do not give up, just carry on practicing."
+    ],
+    "explanation_md": "Después de **carry on** (*continuar*), el verbo va con **-ing** (**carry on practicing**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "carry on"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Conecta cada phrasal verb con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "give up", "es": "rendirse / dejar un hábito" },
+        { "en": "find out", "es": "averiguar" },
+        { "en": "run out of", "es": "quedarse sin" },
+        { "en": "carry on", "es": "continuar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro phrasal verbs indispensables para sonar natural en conversaciones cotidianas.",
+    "grammar": null,
+    "vocab": "give up"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi abuelo dejó de fumar hace veinte años.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi abuelo dejó de fumar hace veinte años."
+    },
+    "answer": "My grandfather gave up smoking twenty years ago.",
+    "accepted_answers": [
+      "My grandpa gave up smoking twenty years ago.",
+      "My grandfather gave up smoking 20 years ago."
+    ],
+    "explanation_md": "Para abandonar un hábito usamos **give up + -ing** (en pasado: **gave up smoking**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "give up"
+  },
+
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el perfil de emprendimiento de Martín y responde las preguntas.",
+    "content": {
+      "passage_md": "Two years ago, Martin—**who** had worked in logistics for a decade—decided to **set up** a bicycle repair cooperative in Rosario. At first, a big retail chain offered to buy his brand name, which sounded tempting, but he **turned it down** because he wanted the shop to stay independent. Whenever workshops get busy, he never **puts off** answering customer messages, and he even **picks up** broken bikes from elderly **neighbors** who can't carry them. Today, the workshop, **where** six young mechanics have trained, is thriving.",
+      "questions": [
+        {
+          "prompt": "What kind of business did Martin set up in Rosario?",
+          "options": [
+            "A bicycle repair cooperative",
+            "A large retail clothing chain",
+            "An international logistics airline"
+          ],
+          "answer": "A bicycle repair cooperative"
+        },
+        {
+          "prompt": "Why did Martin turn down the retail chain's offer?",
+          "options": [
+            "Because he wanted his shop to remain independent",
+            "Because he had already sold the shop to his neighbors",
+            "Because he wanted to give up repairing bikes"
+          ],
+          "answer": "Because he wanted his shop to remain independent"
+        },
+        {
+          "prompt": "How does Martin help elderly neighbors?",
+          "options": [
+            "He picks up their broken bikes when they can't carry them",
+            "He puts off repairing their bikes until winter",
+            "He teaches them Japanese at the cooperative"
+          ],
+          "answer": "He picks up their broken bikes when they can't carry them"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Nota la combinación de cláusulas relativas con comas (*Martin—who...*, *the workshop, where...*) y sin comas (*neighbors who can't...*), además de **turned it down**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "set up"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la posición del pronombre objeto con un phrasal verb separable.",
+    "content": {
+      "incorrect_sentence": "The meeting wasn't urgent, so we decided to put off it until Monday.",
+      "hint": "Cuando el objeto de un phrasal verb separable es un pronombre ('it'), ¿dónde debe ubicarse?"
+    },
+    "answer": "The meeting wasn't urgent, so we decided to put it off until Monday.",
+    "accepted_answers": ["The meeting was not urgent, so we decided to put it off until Monday."],
+    "explanation_md": "Con pronombres personales (*it, them, me, you*), la posición intermedia es **obligatoria**: **put it off** (nunca *put off it*).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "put off"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el phrasal verb indicado y un pronombre en la posición correcta.",
+    "content": {
+      "original_sentence": "The job offer required night shifts, so Clara rejected it.",
+      "keyword": "turned"
+    },
+    "answer": "The job offer required night shifts, so Clara turned it down.",
+    "accepted_answers": [],
+    "explanation_md": "*Rejected it* equivale al phrasal verb separable **turned it down**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "turn down"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje de voz y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "My train arrives at seven—could you pick me up at the main exit?",
+      "options": [
+        "My train arrives at seven—could you pick me up at the main exit?",
+        "My bus leaves at seven—did you put me off at the north gate?",
+        "My flight lands at nine—could you set it up in the main hall?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My train arrives at seven—could you pick me up at the main exit?",
+    "accepted_answers": [],
+    "explanation_md": "De nuevo vemos el pronombre en el medio: **pick me up** (*pasarme a buscar*).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "pick up"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un párrafo (50–90 palabras) recomendando un lugar especial de tu barrio o una persona que admires. Incluye al menos dos cláusulas relativas ('who', 'which', 'where' o 'whose') y dos phrasal verbs de esta unidad.",
+    "content": {
+      "rubric_focus": [
+        "Al menos dos cláusulas relativas bien puntuadas (con o sin comas)",
+        "Uso natural de al menos dos phrasal verbs (set up, get along, look forward to, give up, pick up)",
+        "Posición correcta del objeto si se usa un pronombre",
+        "Fluidez descriptiva propia de nivel B1"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "One place where I love spending Saturday mornings is El Solar, a small cultural cafe in my neighborhood. It was set up by Elena, a former music teacher whose passion for books brought everyone together. Even when costs rose last year, she refused to give up. Neighbors who visit the cafe get along easily, and I always look forward to picking up a fresh pastry and chatting there."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Integrar cláusulas relativas (*where, whose, who*) y phrasal verbs conecta tus oraciones con soltura de nivel intermedio consolidado.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "set up"
+  }
+]

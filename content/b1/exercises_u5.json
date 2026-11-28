@@ -1,0 +1,296 @@
+[
+  {
+    "lesson_slug": "b1-u5-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración hipotética en Second Conditional.",
+    "content": {
+      "sentence": "If we ___ closer to the mountains, we would go hiking every weekend.",
+      "hint": "En la cláusula del 'if' usamos Past Simple para hipótesis presentes",
+      "options": ["lived", "live", "would live"]
+    },
+    "answer": "lived",
+    "accepted_answers": [],
+    "explanation_md": "El **Second Conditional** lleva **If + Past Simple** (**lived**) en la condición y **would + verbo base** en el resultado.",
+    "grammar": "b1-second-conditional",
+    "vocab": "imagine"
+  },
+  {
+    "lesson_slug": "b1-u5-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta imaginaria.",
+    "content": {
+      "words": ["would", "What", "you", "do", "if", "won", "you", "the", "lottery"],
+      "translation": "¿Qué harías si ganaras la lotería?"
+    },
+    "answer": "What would you do if you won the lottery",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de Second Conditional invertimos **would + sujeto + verbo base** en la cláusula principal: **What would you do...?**",
+    "grammar": "b1-second-conditional",
+    "vocab": "lottery"
+  },
+  {
+    "lesson_slug": "b1-u5-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si tuviéramos más ahorros, podríamos pagar un departamento más grande.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si tuviéramos más ahorros, podríamos pagar un departamento más grande."
+    },
+    "answer": "If we had more savings, we could afford a bigger apartment.",
+    "accepted_answers": [
+      "If we had more savings, we would be able to afford a bigger apartment.",
+      "We could afford a bigger apartment if we had more savings."
+    ],
+    "explanation_md": "En el resultado del Second Conditional podemos usar **could + verbo base** (*podríamos*) en lugar de *would*; **afford** = *permitirse pagar*.",
+    "grammar": "b1-second-conditional",
+    "vocab": "afford"
+  },
+  {
+    "lesson_slug": "b1-u5-l1",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico de poner 'would' dos veces.",
+    "content": {
+      "incorrect_sentence": "If I would have a free day, I would volunteer at the animal shelter.",
+      "hint": "Nunca uses 'would' dentro de la cláusula encabezada por 'if'."
+    },
+    "answer": "If I had a free day, I would volunteer at the animal shelter.",
+    "accepted_answers": ["If I had a free day, I'd volunteer at the animal shelter."],
+    "explanation_md": "En la cláusula con **if** va siempre el **Past Simple** (**If I had**), nunca *If I would have*.",
+    "grammar": "b1-second-conditional",
+    "vocab": "volunteer"
+  },
+  {
+    "lesson_slug": "b1-u5-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la propuesta hipotética y elige la opción exacta.",
+    "content": {
+      "audio_text": "If the concert were sold out, we'd go to the theater instead.",
+      "options": [
+        "If the concert were sold out, we'd go to the theater instead.",
+        "Since the concert was sold out, we went to the cinema instead.",
+        "If the concert is sold out, we'll stay at home instead."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If the concert were sold out, we'd go to the theater instead.",
+    "accepted_answers": [],
+    "explanation_md": "Nota la contracción **we'd** (*we would*) y el subjuntivo **were** en situaciones hipotéticas.",
+    "grammar": "b1-second-conditional",
+    "vocab": "instead"
+  },
+
+  {
+    "lesson_slug": "b1-u5-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la condición usando el conector adecuado.",
+    "content": {
+      "sentence": "You won't reduce the financial risk ___ you diversify your clients.",
+      "hint": "Equivale a 'if ... not' ('a menos que')",
+      "options": ["unless", "instead", "although"]
+    },
+    "answer": "unless",
+    "accepted_answers": [],
+    "explanation_md": "**Unless** significa *a menos que* y ya incluye sentido negativo, por lo que el verbo siguiente va en afirmativo (**unless you diversify**).",
+    "grammar": "b1-first-vs-second-conditional-wish",
+    "vocab": "unless"
+  },
+  {
+    "lesson_slug": "b1-u5-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe esta oración del First Conditional usando la palabra clave.",
+    "content": {
+      "original_sentence": "If we don't leave right now, we'll miss the beginning of the talk.",
+      "keyword": "unless"
+    },
+    "answer": "Unless we leave right now, we'll miss the beginning of the talk.",
+    "accepted_answers": [
+      "Unless we leave right now, we will miss the beginning of the talk.",
+      "We'll miss the beginning of the talk unless we leave right now.",
+      "We will miss the beginning of the talk unless we leave right now."
+    ],
+    "explanation_md": "**If we don't leave** equivale exactamente a **Unless we leave** (recuerda quitar *don't* al introducir *unless*).",
+    "grammar": "b1-first-vs-second-conditional-wish",
+    "vocab": "consequence"
+  },
+  {
+    "lesson_slug": "b1-u5-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta condicional.",
+    "content": {
+      "audio_text": "If you had a choice, would you take that risk?",
+      "audio_asset_id": null,
+      "hint": "Second Conditional con 'choice' y 'risk'"
+    },
+    "answer": "If you had a choice, would you take that risk?",
+    "accepted_answers": ["If you had a choice would you take that risk?"],
+    "explanation_md": "**Take a risk** (*correr/asumir un riesgo*) y **have a choice** (*poder elegir*) son colocaciones naturales de B1.",
+    "grammar": "b1-second-conditional",
+    "vocab": "choice"
+  },
+  {
+    "lesson_slug": "b1-u5-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Une cada sustantivo o verbo de toma de decisiones con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "choice", "es": "elección" },
+        { "en": "consequence", "es": "consecuencia" },
+        { "en": "risk", "es": "riesgo" },
+        { "en": "afford", "es": "permitirse pagar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave para sopesar alternativas reales o hipotéticas.",
+    "grammar": null,
+    "vocab": "risk"
+  },
+  {
+    "lesson_slug": "b1-u5-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés (situación real y probable hoy): Si llueve esta tarde, nos quedaremos adentro.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si llueve esta tarde, nos quedaremos adentro."
+    },
+    "answer": "If it rains this afternoon, we'll stay inside.",
+    "accepted_answers": [
+      "If it rains this afternoon, we will stay inside.",
+      "If it rains this afternoon, we'll stay indoors.",
+      "If it rains this afternoon, we will stay indoors."
+    ],
+    "explanation_md": "Como es una posibilidad real para hoy, usamos **First Conditional**: **If + Present Simple, will + verbo**.",
+    "grammar": "b1-first-vs-second-conditional-wish",
+    "vocab": "choice"
+  },
+
+  {
+    "lesson_slug": "b1-u5-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la columna de consejos laborales y responde las preguntas.",
+    "content": {
+      "passage_md": "**Reader's Dilemma:** *\"I've been offered a higher salary at another firm, but the commute takes ninety minutes each way. What should I do?\" — Lucas*\n\n**Reply:** **If I were you**, I wouldn't look only at the paycheck. Think about the daily **consequences**: spending three hours in traffic every day would leave you very little energy. **I wish** more people calculated the value of their free time before switching jobs! It would be **wise** to have an **honest** conversation with them first: if they allowed you to work from home three days a week, you wouldn't **regret** accepting the offer.",
+      "questions": [
+        {
+          "prompt": "What is the main disadvantage of the job offer Lucas received?",
+          "options": [
+            "It requires a ninety-minute commute each way",
+            "It pays less than his current job",
+            "It is in another country"
+          ],
+          "answer": "It requires a ninety-minute commute each way"
+        },
+        {
+          "prompt": "What does the advisor wish people did more often?",
+          "options": [
+            "Calculated the value of their free time before changing jobs",
+            "Accepted every higher salary immediately",
+            "Bought faster cars for commuting"
+          ],
+          "answer": "Calculated the value of their free time before changing jobs"
+        },
+        {
+          "prompt": "Under what condition would accepting the offer be a good idea?",
+          "options": [
+            "If the firm allowed Lucas to work from home three days a week",
+            "If Lucas moved next to the highway",
+            "Unless the firm offered paid holidays"
+          ],
+          "answer": "If the firm allowed Lucas to work from home three days a week"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en las estructuras clave para aconsejar y desear: **If I were you, I wouldn't...** e **I wish more people calculated...**",
+    "grammar": "b1-second-conditional",
+    "vocab": "wise"
+  },
+  {
+    "lesson_slug": "b1-u5-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal después de 'I wish' para un deseo sobre el presente.",
+    "content": {
+      "incorrect_sentence": "I wish we have a clear solution right now.",
+      "hint": "Después de 'I wish' usamos Past Simple para desear que el presente fuera distinto."
+    },
+    "answer": "I wish we had a clear solution right now.",
+    "accepted_answers": [],
+    "explanation_md": "Al igual que en el Second Conditional, **I wish** usa el **Past Simple** (**I wish we had**) para referirse a deseos irreales en el presente.",
+    "grammar": "b1-first-vs-second-conditional-wish",
+    "vocab": "solution"
+  },
+  {
+    "lesson_slug": "b1-u5-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Da el mismo consejo usando Second Conditional y la palabra clave.",
+    "content": {
+      "original_sentence": "You should tell him the truth before he hears it from someone else.",
+      "keyword": "were"
+    },
+    "answer": "If I were you, I would tell him the truth before he hears it from someone else.",
+    "accepted_answers": [
+      "If I were you, I'd tell him the truth before he hears it from someone else.",
+      "If I were you, I would tell him the truth."
+    ],
+    "explanation_md": "**You should...** se transforma de manera muy natural y cortés en **If I were you, I would ('d)...**",
+    "grammar": "b1-second-conditional",
+    "vocab": "honest"
+  },
+  {
+    "lesson_slug": "b1-u5-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "If you gave up now, you would definitely regret it later.",
+      "options": [
+        "If you gave up now, you would definitely regret it later.",
+        "If you give up now, you will probably forget it later.",
+        "When you woke up late, you immediately regretted it."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If you gave up now, you would definitely regret it later.",
+    "accepted_answers": [],
+    "explanation_md": "**If you gave up..., you would regret...** plantea una hipótesis como advertencia reflexiva.",
+    "grammar": "b1-second-conditional",
+    "vocab": "regret"
+  },
+  {
+    "lesson_slug": "b1-u5-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un breve párrafo (50–90 palabras) respondiendo: ¿Qué cambiarías si fueras el intendente o alcalde de tu ciudad por un año? Usa al menos dos oraciones en Second Conditional y una con 'I wish'.",
+    "content": {
+      "rubric_focus": [
+        "Al menos dos estructuras completas en Second Conditional ('If + Past, would/could + verbo')",
+        "Una oración bien formada con 'I wish + Past Simple / could'",
+        "Ideas claras con conectores y vocabulario de mejoras (solution, afford, instead)",
+        "Ausencia de 'would' dentro de la cláusula con 'if'"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "If I were the mayor of my city for a year, I would invest in faster electric buses and safer bike lanes. Right now, I wish we had more green spaces in my neighborhood. If every district had a public park with free sports areas, families would spend much more time outdoors instead of staying in shopping malls. That would be a wise and lasting solution for everyone."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Usar **If I were...** junto con **I wish + Past Simple** demuestra dominio pleno de las estructuras hipotéticas de nivel B1.",
+    "grammar": "b1-second-conditional",
+    "vocab": "solution"
+  }
+]

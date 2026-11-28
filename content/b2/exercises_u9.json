@@ -1,0 +1,287 @@
+[
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración hendida ('It-cleft') para aislar la verdadera causa del retraso.",
+    "content": {
+      "sentence": "It wasn't technical complexity ___ stalled the project, but a lack of clear leadership.",
+      "hint": "conector relativo de una It-cleft para cosas o conceptos",
+      "options": ["that", "what", "whom", "where"]
+    },
+    "answer": "that",
+    "accepted_answers": ["which"],
+    "explanation_md": "En una **It-cleft sentence** (**It is/was X that...**), el enlace tras un concepto o cosa es **that**, nunca *what*.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "lack"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando a la persona que detectó el mito común con la palabra clave en mayúsculas (comienza con 'It...'):",
+    "content": {
+      "original_sentence": "Dr. Herrera pointed out that widespread misconception during Tuesday's panel.",
+      "keyword": "WHO"
+    },
+    "answer": "It was Dr. Herrera who pointed out that widespread misconception during Tuesday's panel.",
+    "accepted_answers": [
+      "It was Dr Herrera who pointed out that widespread misconception during Tuesday's panel."
+    ],
+    "explanation_md": "Para resaltar al autor de una acción en pasado usamos **It was + [persona] + who + resto de la oración**.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "point out"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para enfocar el momento exacto mediante una oración hendida.",
+    "content": {
+      "words": ["until", "wasn't", "emerged", "that", "underlying", "problem", "May", "It", "the"],
+      "translation": "No fue sino hasta mayo que surgió el problema subyacente."
+    },
+    "answer": "It wasn't until May that the underlying problem emerged",
+    "accepted_answers": [],
+    "explanation_md": "La estructura fija **It wasn't until [momento] that + Past Simple** es una de las fórmulas enfáticas más elegantes del nivel B2.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "underlying"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la aclaración en el debate y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It is this misconception about bilingualism that educators are trying to dispel.",
+      "options": [
+        "It is this misconception about bilingualism that educators are trying to dispel.",
+        "What is this misconception about bilingualism who educators are trying to dispel.",
+        "There is no misconception about bilingualism that educators tried to dispel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is this misconception about bilingualism that educators are trying to dispel.",
+    "accepted_answers": [],
+    "explanation_md": "**It is [objeto enfatizado] that [sujeto + verbo]** permite colocar el objeto directo en primer plano.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "misconception"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de análisis crítico con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "point out", "es": "señalar o hacer notar" },
+        { "en": "misconception", "es": "idea equivocada o mito" },
+        { "en": "underlying", "es": "subyacente o de fondo" },
+        { "en": "lack", "es": "falta o carencia" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para desmontar falacias y precisar causas en textos argumentativos.",
+    "grammar": null,
+    "vocab": "misconception"
+  },
+
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error al mezclar 'What-cleft' con 'that'.",
+    "content": {
+      "incorrect_sentence": "That makes this proposal stand out is its transparent budget.",
+      "hint": "Una oración hendida sin antecedente ('Lo que hace...') debe comenzar con 'What', nunca con 'That'."
+    },
+    "answer": "What makes this proposal stand out is its transparent budget.",
+    "accepted_answers": [],
+    "explanation_md": "Para traducir *Lo que...* al inicio de una oración hendida usamos **What** (*the thing that*): **What makes ... is...**",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "stand out"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce usando una oración hendida con 'All': Lo único que pedimos son reglas transparentes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo único que pedimos son reglas transparentes."
+    },
+    "answer": "All we are asking for is transparent rules.",
+    "accepted_answers": [
+      "All we ask for is transparent rules.",
+      "All we're asking for is transparent rules.",
+      "All we ask for are transparent rules.",
+      "All we are asking for are transparent rules.",
+      "All that we ask for is transparent rules."
+    ],
+    "explanation_md": "**All (that) we ask / are asking for is...** equivale a *Lo único que pedimos es...* y concentra toda la fuerza retórica al final.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "transparent"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe encabezando con 'What' para dar énfasis ejecutivo (usa la palabra clave en mayúsculas y comienza con 'What...'):",
+    "content": {
+      "original_sentence": "Restoring public trust is crucial before launching the new app.",
+      "keyword": "WHAT"
+    },
+    "answer": "What is crucial before launching the new app is restoring public trust.",
+    "accepted_answers": [
+      "What is crucial before launching the new app is to restore public trust."
+    ],
+    "explanation_md": "Con **What is crucial ... is + -ing / to-infinitive**, convertimos una afirmación plana en un mensaje directivo contundente.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "crucial"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración hendida sobre prioridades.",
+    "content": {
+      "audio_text": "What should be our top priority right now is patient safety.",
+      "audio_asset_id": null,
+      "hint": "What should be ... + is + sustantivo compuesto"
+    },
+    "answer": "What should be our top priority right now is patient safety.",
+    "accepted_answers": [],
+    "explanation_md": "La cláusula **What should be our top priority right now** actúa como sujeto singular del verbo **is**.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "priority"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona la opción que completa adecuadamente la estructura 'What + do + is...'.",
+    "content": {
+      "sentence": "What the mediators did next ___ invite both unions to a neutral venue.",
+      "hint": "pasado singular tras 'What the mediators did'",
+      "options": ["was", "were", "that", "who"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "Tras **What + sujeto + did**, usamos **was + (to) verbo base**: *What they did next was (to) invite...*",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "priority"
+  },
+
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el extracto de un discurso de negociación climática municipal y responde.",
+    "content": {
+      "passage_md": "Colleagues, **it isn't** a shortage of ideas **that** keeps delaying our clean-air plan; **it is** our reluctance to share responsibility. Critics say last month's forum achieved nothing, yet the sessions **did produce** a broad **consensus** on expanding bike lanes. **What** speakers **emphasized** repeatedly **was** that cosmetic measures won't suffice: **all** residents want **is** for us to **tackle** the **underlying** sources of smog seriously. I **do genuinely** understand small shopkeepers' concerns about delivery hours, and **what** makes the revised proposal so **compelling** is precisely how fairly it balances commerce with public health.",
+      "questions": [
+        {
+          "prompt": "According to the speaker, what is truly delaying the clean-air plan?",
+          "options": [
+            "A reluctance to share responsibility, rather than a lack of ideas.",
+            "A complete absence of technical proposals.",
+            "Shopkeepers refusing to attend last month's forum."
+          ],
+          "answer": "A reluctance to share responsibility, rather than a lack of ideas."
+        },
+        {
+          "prompt": "Why does the speaker say 'the sessions did produce a broad consensus'?",
+          "options": [
+            "To strongly rebut critics who claimed the forum achieved nothing.",
+            "To ask a question about whether consensus was reached.",
+            "To admit that no agreement was possible."
+          ],
+          "answer": "To strongly rebut critics who claimed the forum achieved nothing."
+        },
+        {
+          "prompt": "What makes the revised proposal compelling?",
+          "options": [
+            "It fairly balances local commerce needs with public health.",
+            "It eliminates all delivery hours permanently.",
+            "It focuses only on cosmetic banners."
+          ],
+          "answer": "It fairly balances local commerce needs with public health."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El discurso combina **It-clefts**, **Wh-clefts** (**What... was**, **all... is**) y el auxiliar enfático (**did produce**, **do genuinely understand**).",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "consensus"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo principal después del auxiliar enfático 'did'.",
+    "content": {
+      "incorrect_sentence": "Although we didn't reach full consensus, the committee did emphasized three shared goals.",
+      "hint": "Después de 'do / does / did' enfático, el verbo principal vuelve siempre a su forma base."
+    },
+    "answer": "Although we didn't reach full consensus, the committee did emphasize three shared goals.",
+    "accepted_answers": [],
+    "explanation_md": "Igual que en preguntas y negaciones, tras el auxiliar enfático **did** el verbo va en **infinitivo sin `to`** (**did emphasize**, jamás *did emphasized*).",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "emphasize"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar agradecimiento sincero con énfasis.",
+    "content": {
+      "words": ["do", "candor", "genuinely", "your", "appreciate", "We", "today"],
+      "translation": "Realmente valoramos de corazón tu franqueza hoy."
+    },
+    "answer": "We do genuinely appreciate your candor today",
+    "accepted_answers": ["Today we do genuinely appreciate your candor"],
+    "explanation_md": "**Do + adverbio (`genuinely`) + verbo base (`appreciate`)** transmite calidez y convicción en discursos y correos formales.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "genuinely"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe añadiendo contraste enfático afirmativo en pasado con la palabra clave en mayúsculas (comienza con 'Even though...'):",
+    "content": {
+      "original_sentence": "Even though the documentary was low-budget, it presented a compelling argument.",
+      "keyword": "DID"
+    },
+    "answer": "Even though the documentary was low-budget, it did present a compelling argument.",
+    "accepted_answers": [],
+    "explanation_md": "Transformamos *presented* en **did present** para subrayar el mérito de la obra en contraste con su bajo presupuesto.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "compelling"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta una intervención persuasiva breve (80–140 palabras) para una reunión de trabajo o debate universitario defendiendo cuál debería ser la prioridad número uno de tu equipo o institución: emplea al menos una 'It-cleft', una 'Wh-cleft' ('What...' o 'All...') y un auxiliar enfático ('do/does/did').",
+    "content": {
+      "rubric_focus": [
+        "Uso correcto de al menos una It-cleft ('It is/was... that/who...')",
+        "Uso correcto de al menos una Wh-cleft ('What... is...' o 'All... is...') y un 'do/does/did' enfático",
+        "Vocabulario B2 (crucial, priority, tackle, underlying, misconception, compelling, consensus)",
+        "Fuerza persuasiva y registro apropiado"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Thank you all for joining today. First, let me clear up a common misconception: it isn't student motivation that has declined this semester, but access to quiet study spaces on campus. While last year's library remodel didn't expand seating as much as hoped, it did improve lighting and digital terminals significantly. However, what is crucial right now is tackling the underlying shortage of group rooms before exam season begins. All students are asking for is transparent booking rules and extended evening hours. Reaching a quick consensus on this top priority will benefit the entire faculty."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra de forma ejemplar **it isn't student motivation that...**, **it did improve**, **what is crucial right now is tackling** y **All students are asking for is...**",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "tackle"
+  }
+]

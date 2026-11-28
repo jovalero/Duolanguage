@@ -1,0 +1,288 @@
+[
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración histórica en Past Simple Passive.",
+    "content": {
+      "sentence": "The World Wide Web ___ by Tim Berners-Lee in 1989.",
+      "hint": "was / were + participio pasado de 'invent'",
+      "options": ["was invented", "invented", "is invented"]
+    },
+    "answer": "was invented",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto (*The World Wide Web*) recibe la acción en 1989, usamos **Past Simple Passive**: **was invented** (+ **by** para el autor).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "invent"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la oración en Present Simple Passive.",
+    "content": {
+      "words": ["are", "These", "medical", "devices", "manufactured", "in", "Germany"],
+      "translation": "Estos dispositivos médicos se fabrican en Alemania."
+    },
+    "answer": "These medical devices are manufactured in Germany",
+    "accepted_answers": [],
+    "explanation_md": "En español solemos usar pasiva refleja (*se fabrican*), que en inglés corresponde a **are manufactured**.",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "manufacture"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Sus canciones se escuchan en todo el mundo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sus canciones se escuchan en todo el mundo."
+    },
+    "answer": "Her songs are played worldwide.",
+    "accepted_answers": [
+      "Her songs are listened to worldwide.",
+      "His songs are played worldwide.",
+      "His songs are listened to worldwide."
+    ],
+    "explanation_md": "Para plural en presente pasivo usamos **are + participio**, acompañado del adverbio **worldwide** (*en todo el mundo*).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "worldwide"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el error común de omitir el verbo 'to be' en la voz pasiva.",
+    "content": {
+      "incorrect_sentence": "Two ancient temples discovered in the jungle last month.",
+      "hint": "Los templos no descubrieron nada; fueron descubiertos (plural pasado)."
+    },
+    "answer": "Two ancient temples were discovered in the jungle last month.",
+    "accepted_answers": [],
+    "explanation_md": "Sin **were**, *discovered* parecería voz activa. La pasiva siempre exige **to be + participio**: **were discovered**.",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "discover"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el dato tecnológico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Every device is tested twice before it leaves the factory.",
+      "options": [
+        "Every device is tested twice before it leaves the factory.",
+        "Every device was broken before it left the factory.",
+        "Every machine is cleaned once after it leaves the lab."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every device is tested twice before it leaves the factory.",
+    "accepted_answers": [],
+    "explanation_md": "**Every + sustantivo singular** concuerda siempre con verbo en singular (**is tested**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "device"
+  },
+
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la noticia reciente en Present Perfect Passive.",
+    "content": {
+      "sentence": "The full report ___ on the ministry's website.",
+      "hint": "has + just + been + participio de 'publish'",
+      "options": ["has just been published", "has just published", "was just publishing"]
+    },
+    "answer": "has just been published",
+    "accepted_answers": [],
+    "explanation_md": "El **Present Perfect Passive** inserta **been** antes del participio: **has just been published** (*acaba de ser publicado*).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "publish"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Pasa la oración activa a voz pasiva usando la palabra clave.",
+    "content": {
+      "original_sentence": "Viewers can watch the ceremony live on three channels.",
+      "keyword": "be"
+    },
+    "answer": "The ceremony can be watched live on three channels.",
+    "accepted_answers": [
+      "The ceremony can be watched live on three channels by viewers."
+    ],
+    "explanation_md": "Con verbos modales (*can, must, should, will*), la pasiva se forma con **modal + be + participio** (**can be watched**).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "broadcast"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración periodística.",
+    "content": {
+      "audio_text": "The opening ceremony was broadcast live in forty countries.",
+      "audio_asset_id": null,
+      "hint": "El participio de 'broadcast' es invariable: 'broadcast'"
+    },
+    "answer": "The opening ceremony was broadcast live in forty countries.",
+    "accepted_answers": [],
+    "explanation_md": "Nota que **broadcast** es irregular e invariable (*broadcast – broadcast – broadcast*).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "broadcast"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Une cada término de medios y comunicación con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "headline", "es": "titular" },
+        { "en": "article", "es": "artículo" },
+        { "en": "publish", "es": "publicar" },
+        { "en": "broadcast", "es": "transmitir" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para leer prensa y noticias internacionales en inglés.",
+    "grammar": null,
+    "vocab": "headline"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ese artículo ha sido compartido por miles de lectores.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ese artículo ha sido compartido por miles de lectores."
+    },
+    "answer": "That article has been shared by thousands of readers.",
+    "accepted_answers": [],
+    "explanation_md": "**Ha sido compartido por...** corresponde palabra por palabra a **has been shared by...**",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "article"
+  },
+
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la nota de divulgación científica y responde las preguntas.",
+    "content": {
+      "passage_md": "A promising **breakthrough** in clean energy **has just been announced** by engineers in Chile. Over the past three years, extensive **research** has been carried out in the Atacama Desert, where some of the highest solar radiation levels on Earth **are recorded**. During a six-month **experiment**, new ultra-thin panels **were tested** in extreme wind and dust. According to the journal where the study was published, these panels **can be manufactured** at a lower cost and provide **reliable** power even on cloudy afternoons.",
+      "questions": [
+        {
+          "prompt": "Where was the clean-energy research carried out?",
+          "options": [
+            "In the Atacama Desert in Chile",
+            "In a European mountain tunnel",
+            "On an offshore platform in the Atlantic"
+          ],
+          "answer": "In the Atacama Desert in Chile"
+        },
+        {
+          "prompt": "How long did the field experiment with the ultra-thin panels last?",
+          "options": [
+            "Six months",
+            "Three weeks",
+            "Ten years"
+          ],
+          "answer": "Six months"
+        },
+        {
+          "prompt": "What are two advantages of the new solar panels?",
+          "options": [
+            "They can be manufactured at a lower cost and work reliably on cloudy afternoons",
+            "They never need sunlight and are made of wood",
+            "They were invented a century ago and require no testing"
+          ],
+          "answer": "They can be manufactured at a lower cost and work reliably on cloudy afternoons"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En textos científicos la voz pasiva (*has just been announced, are recorded, were tested, can be manufactured*) mantiene un tono objetivo centrado en los hallazgos.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "breakthrough"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la pasiva con verbo modal.",
+    "content": {
+      "incorrect_sentence": "Safety goggles must worn during the chemistry experiment.",
+      "hint": "Entre 'must' y el participio falta el verbo 'be'."
+    },
+    "answer": "Safety goggles must be worn during the chemistry experiment.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura pasiva con modales siempre requiere **be**: **must be worn** (*deben usarse*).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "experiment"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Transforma la oración activa en pasiva incluyendo el agente con la palabra clave.",
+    "content": {
+      "original_sentence": "Dr. Morales led the medical research.",
+      "keyword": "by"
+    },
+    "answer": "The medical research was led by Dr. Morales.",
+    "accepted_answers": [],
+    "explanation_md": "*Led* está en Past Simple activo, por lo que pasa a **was led by...** (recuerda que *research* es incontable singular).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "research"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo sobre noticias digitales y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Facts should always be verified with reliable sources before sharing.",
+      "options": [
+        "Facts should always be verified with reliable sources before sharing.",
+        "Headlines were never checked by reliable editors before printing.",
+        "Photos can easily be edited on mobile devices nowadays."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Facts should always be verified with reliable sources before sharing.",
+    "accepted_answers": [],
+    "explanation_md": "**Should always be verified** ilustra dónde va el adverbio de frecuencia dentro de una pasiva modal.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "reliable"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un texto breve (50–90 palabras) sobre un invento, una aplicación o un producto típico de tu país. Usa al menos tres verbos en voz pasiva (por ejemplo, cuándo fue inventado/creado, dónde se produce y cómo puede usarse hoy).",
+    "content": {
+      "rubric_focus": [
+        "Uso correcto de Past Simple Passive ('was/were + participio')",
+        "Uso correcto de Present Simple Passive o Modal Passive ('is/are used', 'can be found')",
+        "Elección pertinente de cuándo incluir u omitir 'by'",
+        "Claridad informativa y vocabulario adecuado (invent, manufacture, worldwide, device)"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "The ballpoint pen, known in Argentina as the 'birome', was developed by Ladislao Biro in the late 1930s and patented in Buenos Aires in 1943. Before that, fountain pens were used everywhere, but their ink dried slowly and often stained paper. Biro's invention was quickly adopted by pilots and students. Today, billions of ballpoint pens are manufactured worldwide every year, and they can be found in almost every backpack and office."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Describir inventos o productos regionales es el terreno ideal para brillar con la voz pasiva en inglés.",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "invent"
+  }
+]

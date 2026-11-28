@@ -1,0 +1,296 @@
+[
+  {
+    "lesson_slug": "b1-u4-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma de futuro adecuada para una cita ya agendada con hora.",
+    "content": {
+      "sentence": "I can't join you at ten tomorrow; I ___ a job interview with the HR director.",
+      "hint": "Compromiso confirmado en agenda (Present Continuous)",
+      "options": ["am having", "have", "will had"]
+    },
+    "answer": "am having",
+    "accepted_answers": ["'m having"],
+    "explanation_md": "Para citas y reuniones ya acordadas con otra persona en día y hora concretos preferimos el **Present Continuous** (**am having**).",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "interview"
+  },
+  {
+    "lesson_slug": "b1-u4-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la oración para expresar una intención laboral previa.",
+    "content": {
+      "words": ["going", "She", "is", "to", "apply", "for", "that", "position"],
+      "translation": "Ella va a postularse para ese puesto."
+    },
+    "answer": "She is going to apply for that position",
+    "accepted_answers": ["She's going to apply for that position"],
+    "explanation_md": "Usamos **be going to + verbo** para planes e intenciones pensadas de antemano, y **apply for** para postularse a un puesto.",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "apply"
+  },
+  {
+    "lesson_slug": "b1-u4-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés (ofrecimiento espontáneo): No te preocupes, te ayudaré a revisar tu currículum.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No te preocupes, te ayudaré a revisar tu currículum."
+    },
+    "answer": "Don't worry, I'll help you check your CV.",
+    "accepted_answers": [
+      "Don't worry, I will help you check your CV.",
+      "Don't worry, I'll help you review your resume.",
+      "Don't worry, I will help you review your CV."
+    ],
+    "explanation_md": "Los ofrecimientos espontáneos en el momento de hablar llevan **I'll (I will) + verbo base**.",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "qualification"
+  },
+  {
+    "lesson_slug": "b1-u4-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre la empresa y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It's an ambitious project, so they're going to hire more engineers.",
+      "options": [
+        "It's an ambitious project, so they're going to hire more engineers.",
+        "It's an expensive project, so they won't hire any engineers.",
+        "It's an ambitious company, so they hired twenty engineers."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It's an ambitious project, so they're going to hire more engineers.",
+    "accepted_answers": [],
+    "explanation_md": "**They're going to hire** expresa un plan empresarial ya decidido.",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "hire"
+  },
+  {
+    "lesson_slug": "b1-u4-l1",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el error en esta predicción con evidencia inmediata.",
+    "content": {
+      "incorrect_sentence": "Look at the traffic! We will be late for the presentation.",
+      "hint": "Cuando vemos evidencia física en el presente ('Look at the traffic!'), usamos otra estructura futura."
+    },
+    "answer": "Look at the traffic! We are going to be late for the presentation.",
+    "accepted_answers": ["Look at the traffic! We're going to be late for the presentation."],
+    "explanation_md": "Ante **evidencia presente clara** (*Look at the traffic!*), el inglés prefiere **be going to** sobre *will*.",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "ambitious"
+  },
+
+  {
+    "lesson_slug": "b1-u4-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula temporal de futuro correctamente.",
+    "content": {
+      "sentence": "I'll forward the new schedule to you as soon as the manager ___ it.",
+      "hint": "Después de 'as soon as' usamos Present Simple con significado futuro (he/she)",
+      "options": ["approves", "will approve", "approved"]
+    },
+    "answer": "approves",
+    "accepted_answers": [],
+    "explanation_md": "Nunca usamos *will* dentro de la cláusula introducida por **as soon as, when, until** o **before**; usamos **Present Simple** (**approves**).",
+    "grammar": "b1-future-time-clauses",
+    "vocab": "schedule"
+  },
+  {
+    "lesson_slug": "b1-u4-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Combina las oraciones usando la palabra clave.",
+    "content": {
+      "original_sentence": "First we will discuss the salary. Then I will sign the offer.",
+      "keyword": "until"
+    },
+    "answer": "I won't sign the offer until we discuss the salary.",
+    "accepted_answers": [
+      "I will not sign the offer until we discuss the salary."
+    ],
+    "explanation_md": "**Won't ... until + Present Simple** (*no haré X hasta que hagamos Y*) es una estructura esencial en negociaciones y trabajo.",
+    "grammar": "b1-future-time-clauses",
+    "vocab": "salary"
+  },
+  {
+    "lesson_slug": "b1-u4-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "My colleague works in a remote team, so we'll meet online tomorrow.",
+      "audio_asset_id": null,
+      "hint": "'colleague', 'remote' y contracción de 'we will'"
+    },
+    "answer": "My colleague works in a remote team, so we'll meet online tomorrow.",
+    "accepted_answers": [
+      "My colleague works in a remote team, so we will meet online tomorrow."
+    ],
+    "explanation_md": "Presta atención a la ortografía de **colleague** (*compañero de trabajo*), distinta de *college* (*universidad/facultad*).",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "colleague"
+  },
+  {
+    "lesson_slug": "b1-u4-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Une cada término del ámbito laboral con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "salary", "es": "sueldo" },
+        { "en": "colleague", "es": "compañero de trabajo" },
+        { "en": "schedule", "es": "cronograma" },
+        { "en": "remote", "es": "remoto" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario de alta frecuencia para describir condiciones de empleo modernas.",
+    "grammar": null,
+    "vocab": "remote"
+  },
+  {
+    "lesson_slug": "b1-u4-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Antes de que termine la reunión, revisaremos las fechas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Antes de que termine la reunión, revisaremos las fechas."
+    },
+    "answer": "Before the meeting finishes, we'll check the dates.",
+    "accepted_answers": [
+      "Before the meeting finishes, we will check the dates.",
+      "Before the meeting ends, we'll check the dates.",
+      "Before the meeting ends, we will check the dates."
+    ],
+    "explanation_md": "El subjuntivo español *termine* se traduce con **Present Simple** en tercera persona (**finishes / ends**) después de **before**.",
+    "grammar": "b1-future-time-clauses",
+    "vocab": "schedule"
+  },
+
+  {
+    "lesson_slug": "b1-u4-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el correo interno de Julián a su equipo y responde las preguntas.",
+    "content": {
+      "passage_md": "Hi everyone,\n\nQuick update on the Q3 launch! Tomorrow at 11:00 a.m., we **are meeting** the client to show the mobile prototype. Our final **deadline** is next Wednesday, so Camila and I **are going to** test all payment flows this afternoon. **As soon as** we finish the tests, I'll upload the report to the shared folder. Also, great news: next month the company will **promote** Sofia to Senior Designer, and she's going to lead a workshop on presentation **skills** for the whole department.",
+      "questions": [
+        {
+          "prompt": "When is the team meeting the client to show the prototype?",
+          "options": [
+            "Tomorrow at 11:00 a.m.",
+            "Next Wednesday afternoon",
+            "Next month"
+          ],
+          "answer": "Tomorrow at 11:00 a.m."
+        },
+        {
+          "prompt": "When will Julian upload the test report?",
+          "options": [
+            "As soon as he and Camila finish testing the payment flows",
+            "Before they test the payment flows",
+            "After Sofia's workshop next month"
+          ],
+          "answer": "As soon as he and Camila finish testing the payment flows"
+        },
+        {
+          "prompt": "What new role or responsibility will Sofia have?",
+          "options": [
+            "She will be promoted to Senior Designer and lead a presentation skills workshop",
+            "She is going to replace the client next Wednesday",
+            "She will test the payment flows alone tonight"
+          ],
+          "answer": "She will be promoted to Senior Designer and lead a presentation skills workshop"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo conviven naturalmente **we are meeting** (cita con hora), **are going to test** (plan) y **As soon as we finish, I'll upload** (cláusula temporal).",
+    "grammar": "b1-future-time-clauses",
+    "vocab": "deadline"
+  },
+  {
+    "lesson_slug": "b1-u4-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical en la cláusula temporal.",
+    "content": {
+      "incorrect_sentence": "As soon as I will hear from the recruiter, I'll let you know.",
+      "hint": "Elimina el auxiliar modal que sobra después de 'As soon as'."
+    },
+    "answer": "As soon as I hear from the recruiter, I'll let you know.",
+    "accepted_answers": ["As soon as I hear from the recruiter, I will let you know."],
+    "explanation_md": "Después de **as soon as** siempre usamos **Present Simple** (*I hear*), nunca *I will hear*.",
+    "grammar": "b1-future-time-clauses",
+    "vocab": "as soon as"
+  },
+  {
+    "lesson_slug": "b1-u4-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando un acuerdo ya agendado y usando la palabra clave.",
+    "content": {
+      "original_sentence": "I have an arrangement to have lunch with our new colleague on Thursday.",
+      "keyword": "having"
+    },
+    "answer": "I am having lunch with our new colleague on Thursday.",
+    "accepted_answers": [
+      "I'm having lunch with our new colleague on Thursday."
+    ],
+    "explanation_md": "Un compromiso ya coordinado (*have an arrangement*) se expresa en inglés cotidiano con **Present Continuous** (**I'm having lunch...**).",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "skill"
+  },
+  {
+    "lesson_slug": "b1-u4-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario laboral y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "If she meets this deadline, I think they'll promote her in June.",
+      "options": [
+        "If she meets this deadline, I think they'll promote her in June.",
+        "When she misses this deadline, they won't promote her in June.",
+        "If she meets the client, I think they'll hire her in July."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If she meets this deadline, I think they'll promote her in June.",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos de opinión como **I think**, usamos **will ('ll)** para predicciones generales (*I think they'll promote her*).",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "promote"
+  },
+  {
+    "lesson_slug": "b1-u4-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un mensaje breve (50–90 palabras) a un compañero de estudio o trabajo sobre tus planes para la próxima semana. Incluye una reunión fija (Present Continuous), un objetivo personal (going to) y una oración con 'as soon as' o 'before'.",
+    "content": {
+      "rubric_focus": [
+        "Present Continuous para un compromiso agendado con día u hora",
+        "'be going to' para una intención o plan de trabajo/estudio",
+        "Cláusula temporal ('as soon as', 'when', 'before', 'until') con Present Simple",
+        "Vocabulario profesional B1 (deadline, schedule, skill, colleague)"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "Hi Laura! Next week is going to be busy for our team. On Tuesday at 10 a.m., I'm meeting the marketing manager to review the campaign schedule. After that, I'm going to update the slides so we don't miss Friday's deadline. As soon as I finish the first draft, I'll send it to you for feedback. Let me know if you need help with your section!"
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Excelente práctica para combinar agenda fija (*I'm meeting*), planes (*I'm going to update*) y secuencias futuras (*As soon as I finish, I'll send*).",
+    "grammar": "b1-future-forms-contrast",
+    "vocab": "deadline"
+  }
+]

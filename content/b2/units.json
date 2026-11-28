@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "b2-u1-aspect-stative-shifts",
+    "position": 1,
+    "title": "Ritmo Actual: Procesos y Verbos de Estado",
+    "description": "Contrasta el Present Perfect Simple y Continuous para enfatizar duración frente a resultado, y domina los cambios de significado entre usos estáticos y dinámicos."
+  },
+  {
+    "slug": "b2-u2-narrative-tenses",
+    "position": 2,
+    "title": "Crónicas e Historias: Tiempos Narrativos",
+    "description": "Articula relatos complejos combinando Past Simple, Past Continuous, Past Perfect Simple y Past Perfect Continuous para ordenar causas y escenas."
+  },
+  {
+    "slug": "b2-u3-third-mixed-conditionals",
+    "position": 3,
+    "title": "Puntos de Inflexión: Condicionales 3 y Mixtos",
+    "description": "Analiza escenarios contrafactuales del pasado y conecta decisiones pasadas con consecuencias presentes mediante Third y Mixed Conditionals."
+  },
+  {
+    "slug": "b2-u4-wishes-regrets",
+    "position": 4,
+    "title": "Deseos, Quejas y Arrepentimientos",
+    "description": "Expresa deseos hipotéticos, lamentos sobre el pasado y reclamos corteses o urgentes usando 'wish', 'if only', 'would rather' e 'it's high time'."
+  },
+  {
+    "slug": "b2-u5-past-modals-deduction",
+    "position": 5,
+    "title": "Deducciones y Críticas en el Pasado",
+    "description": "Formula hipótesis lógicas sobre hechos pasados ('must have', 'can't have', 'might have') y evalúa acciones con 'should have' y 'needn't have'."
+  },
+  {
+    "slug": "b2-u6-impersonal-passive-causative",
+    "position": 6,
+    "title": "Prensa, Rumores y Estructura Causativa",
+    "description": "Reporta información con distancia periodística ('It is rumored that...', 'She is said to...') y delega servicios profesionales con 'have / get something done'."
+  },
+  {
+    "slug": "b2-u7-future-continuous-perfect",
+    "position": 7,
+    "title": "Proyecciones y Metas: Futuro Continuo y Perfecto",
+    "description": "Describe acciones en curso en un punto futuro y proyecta hitos cumplidos o su duración acumulada con 'will be doing', 'will have done' y 'will have been doing'."
+  },
+  {
+    "slug": "b2-u8-gerund-infinitive-participles",
+    "position": 8,
+    "title": "Matices Verbales y Cláusulas de Participio",
+    "description": "Distingue cambios radicales de sentido entre gerundio e infinitivo ('remember', 'stop', 'regret', 'try') y condensa oraciones con cláusulas de participio."
+  },
+  {
+    "slug": "b2-u9-cleft-sentences-emphasis",
+    "position": 9,
+    "title": "Retórica y Énfasis: Oraciones Hendidas",
+    "description": "Dirige la atención del interlocutor y persuade con precisión mediante 'It-clefts' ('It was... that'), 'Wh-clefts' ('What matters is...') y el auxiliar enfático 'do'."
+  },
+  {
+    "slug": "b2-u10-concession-linkers-exam",
+    "position": 10,
+    "title": "Argumentación, Concesión y Examen Final B2",
+    "description": "Construye ensayos equilibrados con conectores de contraste y concesión ('despite', 'whereas', 'nevertheless') y supera la evaluación certificadora MCER B2."
+  }
+]

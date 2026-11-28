@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "code": "B1",
+  "title": "Intermedio (MCER B1)",
+  "can_do": [
+    "Comprender las ideas principales de textos claros y conversaciones estándar sobre trabajo, estudio, viajes y temas de actualidad.",
+    "Desenvolverse con autonomía en la mayoría de las situaciones que surgen al viajar, resolver imprevistos y explicar experiencias pasadas o recientes.",
+    "Producir textos breves y coherentes sobre asuntos familiares o de interés personal, conectando ideas con marcadores de contraste, causa y propósito.",
+    "Describir sueños, hipótesis, deducciones, cambios de vida y opiniones fundamentadas, así como transmitir lo que otras personas dijeron o preguntaron."
+  ],
+  "passing_score": 75
+}

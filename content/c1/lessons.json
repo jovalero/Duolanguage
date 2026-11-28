@@ -1,0 +1,396 @@
+[
+  {
+    "slug": "c1-u1-l1",
+    "unit_slug": "c1-u1-negative-restrictive-inversion",
+    "position": 1,
+    "title": "Adverbiales Negativos y Énfasis Retórico",
+    "intro_md": "Domina la inversión sujeto-auxiliar tras **Never, Seldom, Under no circumstances, By no means** y **Little**.",
+    "is_level_exam": false,
+    "grammar": ["c1-negative-adverbial-inversion"],
+    "vocab": ["seldom", "under no circumstances", "by no means", "scrutiny", "fathom"]
+  },
+  {
+    "slug": "c1-u1-l2",
+    "unit_slug": "c1-u1-negative-restrictive-inversion",
+    "position": 2,
+    "title": "Inversión Restrictiva y Correlativa",
+    "intro_md": "Ubica la inversión en la cláusula principal tras **Only after / when / by** y domina **No sooner... than** frente a **Scarcely... when**.",
+    "is_level_exam": false,
+    "grammar": ["c1-restrictive-correlative-inversion"],
+    "vocab": ["scarcely", "unprecedented", "shortcoming", "repercussion"]
+  },
+  {
+    "slug": "c1-u1-l3",
+    "unit_slug": "c1-u1-negative-restrictive-inversion",
+    "position": 3,
+    "title": "Discurso Crítico con Inversión Integrada",
+    "intro_md": "Combina inversión negativa, restrictiva y correlativa en informes de auditoría y ensayos argumentativos de nivel C1.",
+    "is_level_exam": false,
+    "grammar": ["c1-negative-adverbial-inversion", "c1-restrictive-correlative-inversion"],
+    "vocab": ["jeopardize", "complacency", "unequivocal", "in vain"]
+  },
+
+  {
+    "slug": "c1-u2-l1",
+    "unit_slug": "c1-u2-conditional-inversion",
+    "position": 1,
+    "title": "Contrafactuales Invertidos con Had y But For",
+    "intro_md": "Reformula terceros condicionales y mixtos con **Had + sujeto + (not) + participio**, **Had it not been for** y **But for**.",
+    "is_level_exam": false,
+    "grammar": ["c1-inverted-third-mixed-conditionals"],
+    "vocab": ["insolvency", "avert", "but for", "windfall"]
+  },
+  {
+    "slug": "c1-u2-l2",
+    "unit_slug": "c1-u2-conditional-inversion",
+    "position": 2,
+    "title": "Hipótesis Diplomáticas con Should y Were... to",
+    "intro_md": "Redacta cláusulas preventivas e hipótesis cautelares usando **Should you...**, **Were we to...** y **Were it not for**.",
+    "is_level_exam": false,
+    "grammar": ["c1-inverted-first-second-conditionals"],
+    "vocab": ["contingency", "expedite", "detrimental", "precarious", "foreseeable"]
+  },
+  {
+    "slug": "c1-u2-l3",
+    "unit_slug": "c1-u2-conditional-inversion",
+    "position": 3,
+    "title": "Evaluación Ejecutiva de Riesgos y Contingencias",
+    "intro_md": "Integra los tres tipos de inversión condicional en memorandos estratégicos y análisis de viabilidad financiera.",
+    "is_level_exam": false,
+    "grammar": ["c1-inverted-third-mixed-conditionals", "c1-inverted-first-second-conditionals"],
+    "vocab": ["mitigate", "viability", "forestall", "contingent on"]
+  },
+
+  {
+    "slug": "c1-u3-l1",
+    "unit_slug": "c1-u3-subjunctive-mandative",
+    "position": 1,
+    "title": "El Subjuntivo Mandativo Institucional",
+    "intro_md": "Aplica **that + sujeto + verbo base / be / not be** tras verbos y adjetivos como **stipulate, mandate, imperative** y **paramount**.",
+    "is_level_exam": false,
+    "grammar": ["c1-mandative-subjunctive"],
+    "vocab": ["stipulate", "imperative", "mandate", "paramount", "oversight"]
+  },
+  {
+    "slug": "c1-u3-l2",
+    "unit_slug": "c1-u3-subjunctive-mandative",
+    "position": 2,
+    "title": "Prevención con Lest y Subjuntivo Fosilizado",
+    "intro_md": "Construye cláusulas preventivas con **lest** e incorpora fórmulas cultas como **be that as it may** y **suffice it to say**.",
+    "is_level_exam": false,
+    "grammar": ["c1-formulaic-lest-subjunctive"],
+    "vocab": ["lest", "suffice it to say", "be that as it may", "adjourn"]
+  },
+  {
+    "slug": "c1-u3-l3",
+    "unit_slug": "c1-u3-subjunctive-mandative",
+    "position": 3,
+    "title": "Gobernanza, Cumplimiento y Redacción Estatutaria",
+    "intro_md": "Produce dictámenes y propuestas normativas articulando el subjuntivo mandativo y preventivo con precisión jurídica.",
+    "is_level_exam": false,
+    "grammar": ["c1-mandative-subjunctive", "c1-formulaic-lest-subjunctive"],
+    "vocab": ["compliance", "stringent", "abide by", "prerogative"]
+  },
+
+  {
+    "slug": "c1-u4-l1",
+    "unit_slug": "c1-u4-hedging-epistemic-nuance",
+    "position": 1,
+    "title": "Mitigadores Léxicos y Sintácticos en Academia",
+    "intro_md": "Evita generalizaciones absolutas mediante **arguably, appear to, corroborate, cast doubt on** y salvedades con **caveat**.",
+    "is_level_exam": false,
+    "grammar": ["c1-academic-hedging-devices"],
+    "vocab": ["arguably", "tentative", "corroborate", "cast doubt on", "caveat"]
+  },
+  {
+    "slug": "c1-u4-l2",
+    "unit_slug": "c1-u4-hedging-epistemic-nuance",
+    "position": 2,
+    "title": "Modalidad Epistémica y Grados de Plausibilidad",
+    "intro_md": "Distingue **bound to, liable to, apt to** y **conceivably** para calibrar probabilidades y riesgos analíticos.",
+    "is_level_exam": false,
+    "grammar": ["c1-epistemic-modality-nuance"],
+    "vocab": ["conceivably", "plausible", "liable", "conjecture"]
+  },
+  {
+    "slug": "c1-u4-l3",
+    "unit_slug": "c1-u4-hedging-epistemic-nuance",
+    "position": 3,
+    "title": "Evaluación Crítica de Evidencia Empírica",
+    "intro_md": "Integra atenuación epistémica y crítica metodológica en reseñas científicas e informes de política pública.",
+    "is_level_exam": false,
+    "grammar": ["c1-academic-hedging-devices", "c1-epistemic-modality-nuance"],
+    "vocab": ["substantiate", "nuanced", "fallacy", "tenuous"]
+  },
+
+  {
+    "slug": "c1-u5-l1",
+    "unit_slug": "c1-u5-nominalization-cohesion",
+    "position": 1,
+    "title": "Nominalización y Densidad Conceptual",
+    "intro_md": "Convierte cláusulas verbales en sintagmas nominales abstractos con sustantivos como **proliferation, obsolescence** y **ramification**.",
+    "is_level_exam": false,
+    "grammar": ["c1-nominalization-dense-noun-phrases"],
+    "vocab": ["proliferation", "disparity", "obsolescence", "ramification", "attrition"]
+  },
+  {
+    "slug": "c1-u5-l2",
+    "unit_slug": "c1-u5-nominalization-cohesion",
+    "position": 2,
+    "title": "Adverbios Cohesivos Jurídicos y Académicos",
+    "intro_md": "Enlaza procesos y resultados con **whereby, thereby, hitherto, henceforth** y el adjetivo anafórico **aforementioned**.",
+    "is_level_exam": false,
+    "grammar": ["c1-formal-cohesive-adverbials"],
+    "vocab": ["whereby", "henceforth", "hitherto", "thereby", "aforementioned"]
+  },
+  {
+    "slug": "c1-u5-l3",
+    "unit_slug": "c1-u5-nominalization-cohesion",
+    "position": 3,
+    "title": "Síntesis Institucional y Cohesión Textual",
+    "intro_md": "Reescribe textos conversacionales en prosa ejecutiva densa, cohesionada e impersonal.",
+    "is_level_exam": false,
+    "grammar": ["c1-nominalization-dense-noun-phrases", "c1-formal-cohesive-adverbials"],
+    "vocab": ["exacerbate", "ameliorate", "framework"]
+  },
+
+  {
+    "slug": "c1-u6-l1",
+    "unit_slug": "c1-u6-clefting-fronting",
+    "position": 1,
+    "title": "Hendidas con What, All e Inferenciales",
+    "intro_md": "Focaliza argumentos medulares mediante **What warrants... is**, **All they sought was** y **It is not that...**.",
+    "is_level_exam": false,
+    "grammar": ["c1-wh-all-inferential-clefts"],
+    "vocab": ["warrant", "crux", "underscore", "foreground", "contention"]
+  },
+  {
+    "slug": "c1-u6-l2",
+    "unit_slug": "c1-u6-clefting-fronting",
+    "position": 2,
+    "title": "Anteposición Enfática con Such, So y Predicados",
+    "intro_md": "Invierte predicados antepuestos como **Such was the magnitude...**, **So disconcerting were...** y **Pivotal to this is...**.",
+    "is_level_exam": false,
+    "grammar": ["c1-emphatic-fronting-inversion"],
+    "vocab": ["pivotal", "disconcerting", "magnitude", "gravitas"]
+  },
+  {
+    "slug": "c1-u6-l3",
+    "unit_slug": "c1-u6-clefting-fronting",
+    "position": 3,
+    "title": "Arquitectura Informativa en Ponencias y Ensayos",
+    "intro_md": "Orquesta hendidas y anteposiciones para guiar la atención del lector en textos persuasivos de alto impacto.",
+    "is_level_exam": false,
+    "grammar": ["c1-wh-all-inferential-clefts", "c1-emphatic-fronting-inversion"],
+    "vocab": ["salient", "catalyst", "indispensable", "overarching"]
+  },
+
+  {
+    "slug": "c1-u7-l1",
+    "unit_slug": "c1-u7-participle-absolute-clauses",
+    "position": 1,
+    "title": "Cláusulas de Participio Compuesto y Pasivo",
+    "intro_md": "Condensa causas y secuencias con **Having spearheaded...**, participios pasivos iniciales y negación con **Not + -ing**.",
+    "is_level_exam": false,
+    "grammar": ["c1-perfect-passive-participle-clauses"],
+    "vocab": ["spearhead", "culminate", "devoid of", "stalemate", "unscathed"]
+  },
+  {
+    "slug": "c1-u7-l2",
+    "unit_slug": "c1-u7-participle-absolute-clauses",
+    "position": 2,
+    "title": "Construcciones Absolutas Nominativas y con With",
+    "intro_md": "Domina cláusulas con sujeto propio como **Weather permitting**, **All things considered** y **With reserves depleted**.",
+    "is_level_exam": false,
+    "grammar": ["c1-nominative-with-absolute-clauses"],
+    "vocab": ["deplete", "all things considered", "hamper", "ensuing"]
+  },
+  {
+    "slug": "c1-u7-l3",
+    "unit_slug": "c1-u7-participle-absolute-clauses",
+    "position": 3,
+    "title": "Síntesis Narrativa y Crónica Analítica",
+    "intro_md": "Elimina falsos sujetos (*dangling participles*) y articula crónicas económicas densas con cláusulas absolutas.",
+    "is_level_exam": false,
+    "grammar": ["c1-perfect-passive-participle-clauses", "c1-nominative-with-absolute-clauses"],
+    "vocab": ["bolster", "impending", "aftermath"]
+  },
+
+  {
+    "slug": "c1-u8-l1",
+    "unit_slug": "c1-u8-ellipsis-substitution",
+    "position": 1,
+    "title": "Sustitución Verbal y Clausal con Do So, So y Not",
+    "intro_md": "Sustituye predicados complejos con **do so / do likewise** y cláusulas enteras con **appear not, suspect so, if so / if not**.",
+    "is_level_exam": false,
+    "grammar": ["c1-clausal-verbal-substitution"],
+    "vocab": ["concur", "likewise", "reiterate", "streamline"]
+  },
+  {
+    "slug": "c1-u8-l2",
+    "unit_slug": "c1-u8-ellipsis-substitution",
+    "position": 2,
+    "title": "Infinitivos Reducidos y Elipsis Discursiva",
+    "intro_md": "Aplica elipsis tras **to**, subordinadas sin verbo *be* y matizadores como **seldom, if ever** y **little, if any**.",
+    "is_level_exam": false,
+    "grammar": ["c1-situational-comparative-ellipsis"],
+    "vocab": ["seldom if ever", "succinct", "redundant", "verbose"]
+  },
+  {
+    "slug": "c1-u8-l3",
+    "unit_slug": "c1-u8-ellipsis-substitution",
+    "position": 3,
+    "title": "Concisión Ejecutiva y Edición de Alto Nivel",
+    "intro_md": "Depura borradores extensos logrando máxima economía expresiva sin pérdida de rigor semántico.",
+    "is_level_exam": false,
+    "grammar": ["c1-clausal-verbal-substitution", "c1-situational-comparative-ellipsis"],
+    "vocab": ["brevity", "implicit", "reciprocity", "by the same token"]
+  },
+
+  {
+    "slug": "c1-u9-l1",
+    "unit_slug": "c1-u9-concession-contrast",
+    "position": 1,
+    "title": "Concesión Formal con Albeit, Notwithstanding y Whereas",
+    "intro_md": "Usa con precisión sintáctica **albeit** (ante sintagmas no finitos), **notwithstanding**, **whereas** e **inasmuch as**.",
+    "is_level_exam": false,
+    "grammar": ["c1-formal-concessive-prepositions-conjunctions"],
+    "vocab": ["albeit", "notwithstanding", "whereas", "inasmuch as", "counterintuitive"]
+  },
+  {
+    "slug": "c1-u9-l2",
+    "unit_slug": "c1-u9-concession-contrast",
+    "position": 2,
+    "title": "Concesivas Invertidas con Though, As y Much As",
+    "intro_md": "Antepón adjetivos y verbos en **Compelling though it may be**, **Try as they might** y **Much as we admire...**.",
+    "is_level_exam": false,
+    "grammar": ["c1-inverted-fronted-concession"],
+    "vocab": ["compelling", "paradoxical", "formidable", "surmount"]
+  },
+  {
+    "slug": "c1-u9-l3",
+    "unit_slug": "c1-u9-concession-contrast",
+    "position": 3,
+    "title": "Dialéctica y Contraargumentación Académica",
+    "intro_md": "Construye ensayos equilibrados que conceden méritos parciales al adversario antes de refutar su premisa central.",
+    "is_level_exam": false,
+    "grammar": ["c1-formal-concessive-prepositions-conjunctions", "c1-inverted-fronted-concession"],
+    "vocab": ["concede", "dichotomy", "stark"]
+  },
+
+  {
+    "slug": "c1-u10-l1",
+    "unit_slug": "c1-u10-idioms-metaphorical-phrasals",
+    "position": 1,
+    "title": "Phrasal Verbs Metafóricos de Causalidad y Gestión",
+    "intro_md": "Domina **stem from, hinge on, boil down to, weed out, iron out** y **phase out** en contextos formales.",
+    "is_level_exam": false,
+    "grammar": ["c1-metaphorical-abstract-phrasal-verbs"],
+    "vocab": ["stem from", "hinge on", "weed out", "iron out", "boil down to", "phase out"]
+  },
+  {
+    "slug": "c1-u10-l2",
+    "unit_slug": "c1-u10-idioms-metaphorical-phrasals",
+    "position": 2,
+    "title": "Modismos Estratégicos en el Debate Corporativo",
+    "intro_md": "Emplea con naturalidad **play devil's advocate, walk on eggshells, double-edged sword** y **read between the lines**.",
+    "is_level_exam": false,
+    "grammar": ["c1-executive-academic-idioms"],
+    "vocab": ["play devil's advocate", "walk on eggshells", "double-edged sword", "read between the lines"]
+  },
+  {
+    "slug": "c1-u10-l3",
+    "unit_slug": "c1-u10-idioms-metaphorical-phrasals",
+    "position": 3,
+    "title": "Fluidez Idiomática y Precisión Colocacional",
+    "intro_md": "Integra verbos fraseales abstractos y expresiones idiomáticas en evaluaciones de proyectos y artículos de opinión.",
+    "is_level_exam": false,
+    "grammar": ["c1-metaphorical-abstract-phrasal-verbs", "c1-executive-academic-idioms"],
+    "vocab": ["cut corners", "weather the storm"]
+  },
+
+  {
+    "slug": "c1-u11-l1",
+    "unit_slug": "c1-u11-evidential-distancing",
+    "position": 1,
+    "title": "Pasivas Reportativas e Infinitivos Perfectos",
+    "intro_md": "Reporta alegaciones previas o en curso con **is alleged to have embezzled** e **is thought to have been fabricated**.",
+    "is_level_exam": false,
+    "grammar": ["c1-passive-reporting-perfect-infinitives"],
+    "vocab": ["embezzle", "collusion", "fabricate", "disclose"]
+  },
+  {
+    "slug": "c1-u11-l2",
+    "unit_slug": "c1-u11-evidential-distancing",
+    "position": 2,
+    "title": "Matices entre Allegedly, Purportedly y Ostensibly",
+    "intro_md": "Diferencia imputación legal (**allegedly**), duda de autenticidad (**purportedly**) y pretexto aparente (**ostensibly**).",
+    "is_level_exam": false,
+    "grammar": ["c1-evidential-adverbials-impersonal-frames"],
+    "vocab": ["allegedly", "purportedly", "ostensibly", "hearsay"]
+  },
+  {
+    "slug": "c1-u11-l3",
+    "unit_slug": "c1-u11-evidential-distancing",
+    "position": 3,
+    "title": "Periodismo de Investigación y Rigor Probatorio",
+    "intro_md": "Redacta crónicas judiciales e informes de auditoría deslindando hechos verificados de alegaciones sin sustento.",
+    "is_level_exam": false,
+    "grammar": ["c1-passive-reporting-perfect-infinitives", "c1-evidential-adverbials-impersonal-frames"],
+    "vocab": ["unsubstantiated", "retraction", "impartiality", "whistleblower"]
+  },
+
+  {
+    "slug": "c1-u12-l1",
+    "unit_slug": "c1-u12-rhetoric-register-exam",
+    "position": 1,
+    "title": "Paralelismo, Antítesis y Do Enfático",
+    "intro_md": "Construye discursos persuasivos mediante tríadas rítmicas, antítesis simétricas y el auxiliar **do / did** enfático.",
+    "is_level_exam": false,
+    "grammar": ["c1-rhetorical-parallelism-antithesis"],
+    "vocab": ["eloquence", "antithesis", "candor", "resonance", "watershed"]
+  },
+  {
+    "slug": "c1-u12-l2",
+    "unit_slug": "c1-u12-rhetoric-register-exam",
+    "position": 2,
+    "title": "Lítote, Tacto Diplomático y Cambio de Registro",
+    "intro_md": "Modula el tono con lítotes (**far from straightforward**, **not inconsiderable**) y transforma giros coloquiales a registro C1.",
+    "is_level_exam": false,
+    "grammar": ["c1-register-modulation-pragmatics"],
+    "vocab": ["understatement", "tactful", "colloquial", "untenable", "far from straightforward"]
+  },
+  {
+    "slug": "c1-u12-l3",
+    "unit_slug": "c1-u12-rhetoric-register-exam",
+    "position": 3,
+    "title": "Integración Maestra Pre-Certificación C1",
+    "intro_md": "Síntesis avanzada de inversión, subjuntivo, atenuación, cohesión nominal y retórica antes del examen certificador.",
+    "is_level_exam": false,
+    "grammar": ["c1-rhetorical-parallelism-antithesis", "c1-register-modulation-pragmatics"],
+    "vocab": ["pragmatic", "articulate"]
+  },
+  {
+    "slug": "c1-u12-l4",
+    "unit_slug": "c1-u12-rhetoric-register-exam",
+    "position": 4,
+    "title": "Examen Final de Certificación C1",
+    "intro_md": "Evaluación integradora del nivel **C1 (Avanzado)**. Selecciona dinámicamente ejercicios de las 12 unidades mediante `get_level_exam`.",
+    "is_level_exam": true,
+    "grammar": [
+      "c1-negative-adverbial-inversion",
+      "c1-inverted-third-mixed-conditionals",
+      "c1-mandative-subjunctive",
+      "c1-academic-hedging-devices",
+      "c1-nominalization-dense-noun-phrases",
+      "c1-wh-all-inferential-clefts",
+      "c1-nominative-with-absolute-clauses",
+      "c1-clausal-verbal-substitution",
+      "c1-formal-concessive-prepositions-conjunctions",
+      "c1-metaphorical-abstract-phrasal-verbs",
+      "c1-passive-reporting-perfect-infinitives",
+      "c1-register-modulation-pragmatics"
+    ],
+    "vocab": []
+  }
+]

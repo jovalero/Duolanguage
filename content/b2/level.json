@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "code": "B2",
+  "title": "Intermedio Alto (MCER B2)",
+  "can_do": [
+    "Comprender las ideas principales de textos complejos sobre temas tanto concretos como abstractos, incluidas discusiones técnicas dentro de su especialidad profesional o académica.",
+    "Relacionarse con hablantes nativos con un grado suficiente de fluidez y naturalidad, de modo que la comunicación se realice sin esfuerzo por parte de ninguno de los interlocutores.",
+    "Producir textos claros, bien estructurados y detallados sobre una amplia gama de temas, defendiendo un punto de vista y evaluando ventajas y desventajas de distintas opciones.",
+    "Matizar hipótesis pasadas, deducciones, arrepentimientos, énfasis discursivo y concesiones formales utilizando estructuras gramaticales avanzadas con precisión."
+  ],
+  "passing_score": 75
+}

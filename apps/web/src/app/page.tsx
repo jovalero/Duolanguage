@@ -8,50 +8,28 @@ import {
   type PathUnitItem,
 } from '@/components/LearningPathClient';
 
-export default async function HomePage() {
+export default async function HomePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ level?: string }>;
+}) {
+  const { level: requestedLevelParam } = await searchParams;
   const supabase = await createClient();
 
-  // Check authenticated claims in parallel with curriculum queries (zero waterfalls)
-  const [
-    claimsResult,
-    levelResult,
-    unitsResult,
-    lessonsResult,
-    grammarResult,
-    lessonGrammarResult,
-  ] = await Promise.all([
-    supabase.auth.getClaims(),
-    supabase
-      .from('levels')
-      .select('id, code, title, can_do, passing_score')
-      .eq('code', 'A1')
-      .single(),
-    supabase
-      .from('units')
-      .select('id, slug, position, title, description')
-      .order('position', { ascending: true }),
-    supabase
-      .from('lessons')
-      .select('id, unit_id, slug, position, title, intro_md, is_level_exam')
-      .order('position', { ascending: true }),
-    supabase
-      .from('grammar_points')
-      .select('id, slug, title, explanation_md, examples'),
-    supabase.from('lesson_grammar').select('lesson_id, grammar_point_id'),
-  ]);
-
+  const claimsResult = await supabase.auth.getClaims();
   const claims = claimsResult.data?.claims;
   const userId = typeof claims?.sub === 'string' ? claims.sub : null;
   const userEmail = typeof claims?.email === 'string' ? claims.email : null;
 
   let initialStreak = 0;
+  let profileLevelCode = 'A1';
   const initialProgress: InitialProgressMap = {};
 
   if (userId) {
     const [profileRes, progressRes] = await Promise.all([
       supabase
         .from('user_profiles')
-        .select('streak_count')
+        .select('streak_count, current_level_code')
         .eq('user_id', userId)
         .maybeSingle(),
       supabase
@@ -61,6 +39,9 @@ export default async function HomePage() {
     ]);
 
     initialStreak = profileRes.data?.streak_count ?? 0;
+    if (profileRes.data?.current_level_code) {
+      profileLevelCode = profileRes.data.current_level_code;
+    }
     for (const row of progressRes.data ?? []) {
       if (row.status === 'unlocked' || row.status === 'completed') {
         initialProgress[row.lesson_id] = {
@@ -71,7 +52,66 @@ export default async function HomePage() {
     }
   }
 
-  const level = levelResult.data;
+  const validCodes = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  const normalizedParam = requestedLevelParam?.toUpperCase();
+  const targetCode =
+    normalizedParam && validCodes.includes(normalizedParam)
+      ? normalizedParam
+      : profileLevelCode;
+
+  // Guests (anon) only have RLS access to A1; flag locked preview if guest requests A2-C1
+  const guestRequiresAuthForLevel = !userId && targetCode !== 'A1';
+  const queryLevelCode = guestRequiresAuthForLevel ? 'A1' : targetCode;
+
+  const [allLevelsRes, levelResult] = await Promise.all([
+    supabase
+      .from('levels')
+      .select('id, code, title')
+      .order('code', { ascending: true }),
+    supabase
+      .from('levels')
+      .select('id, code, title, can_do, passing_score')
+      .eq('code', queryLevelCode)
+      .maybeSingle(),
+  ]);
+
+  const activeLevel = levelResult.data;
+  const activeLevelId = activeLevel?.id ?? '';
+
+  const [unitsResult, grammarResult] = activeLevelId
+    ? await Promise.all([
+        supabase
+          .from('units')
+          .select('id, slug, position, title, description')
+          .eq('level_id', activeLevelId)
+          .order('position', { ascending: true }),
+        supabase
+          .from('grammar_points')
+          .select('id, slug, title, explanation_md, examples')
+          .eq('level_id', activeLevelId),
+      ])
+    : [{ data: [] }, { data: [] }];
+
+  const unitIds = (unitsResult.data ?? []).map((u) => u.id);
+  const lessonsResult =
+    unitIds.length > 0
+      ? await supabase
+          .from('lessons')
+          .select('id, unit_id, slug, position, title, intro_md, is_level_exam')
+          .in('unit_id', unitIds)
+          .order('position', { ascending: true })
+      : { data: [] };
+
+  const lessonIds = (lessonsResult.data ?? []).map((l) => l.id);
+  const lessonGrammarResult =
+    lessonIds.length > 0
+      ? await supabase
+          .from('lesson_grammar')
+          .select('lesson_id, grammar_point_id')
+          .in('lesson_id', lessonIds)
+      : { data: [] };
+
+  const level = activeLevel;
   const grammarById = new Map<string, PathGrammarItem>();
   for (const gp of grammarResult.data ?? []) {
     grammarById.set(gp.id, {
@@ -142,6 +182,9 @@ export default async function HomePage() {
   return (
     <LearningPathClient
       levelCode={level?.code ?? 'A1'}
+      requestedLevelCode={targetCode}
+      guestRequiresAuthForLevel={guestRequiresAuthForLevel}
+      availableLevels={(allLevelsRes.data ?? []).map((l) => l.code)}
       levelTitle={level?.title ?? 'Principiante (MCER A1)'}
       passingScore={level?.passing_score ?? 70}
       canDo={canDo}

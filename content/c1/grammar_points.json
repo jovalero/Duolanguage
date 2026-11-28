@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "c1-negative-adverbial-inversion",
+    "title": "Inversion after Negative & Semi-Negative Adverbials",
+    "explanation_md": "Cuando un adverbio o locución de sentido **negativo o casi negativo** encabeza la oración para intensificar el tono retórico, el inglés exige **orden interrogativo** (`auxiliar + sujeto + verbo principal`), exactamente como en una pregunta directa:\n- **Frecuencia nula o mínima:** `Never`, `Seldom`, `Rarely`, `Scarcely ever`.\n- **Prohibición o negación enfática:** `Under no circumstances`, `On no account`, `By no means`, `At no time`, `In no way`.\n- **Conocimiento nulo (*Little*):** `Little did they know / realize / suspect...` (*Poco sabían / imaginaban...*).\n\n**¡Atención hispanohablantes!** En Present Simple y Past Simple sin auxiliar visible, es obligatorio insertar **do / does / did** y devolver el verbo a su forma base (*Little **did** she **fathom***, nunca *Little fathomed she*).",
+    "examples": [
+      {
+        "en": "Never before have regulators faced such unprecedented scrutiny.",
+        "es": "Nunca antes se habían enfrentado los reguladores a un escrutinio tan inédito."
+      },
+      {
+        "en": "Under no circumstances should confidential audit files leave the premises.",
+        "es": "Bajo ninguna circunstancia deben salir de las instalaciones los archivos confidenciales de auditoría."
+      },
+      {
+        "en": "Little did the board suspect that complacency would jeopardize the merger.",
+        "es": "Poco sospechaba el directorio que la autocomplacencia pondría en peligro la fusión."
+      }
+    ]
+  },
+  {
+    "slug": "c1-restrictive-correlative-inversion",
+    "title": "Restrictive ('Only...') & Correlative Inversion ('No sooner / Hardly')",
+    "explanation_md": "Existen dos grandes familias de inversión restrictiva y correlativa en nivel C1:\n1. **Cláusulas encabezadas por `Only`:** con `Only after`, `Only when`, `Only if` u `Only by + -ing`, la inversión **NO ocurre en la cláusula subordinada**, sino **en la cláusula principal** posterior:\n   - `Only after the report was leaked **did the ministry acknowledge** its shortcomings.`\n2. **Correlativas de inmediatez en pasado (`Past Perfect`):**\n   - **No sooner + had + sujeto + participio + than** + Past Simple.\n   - **Hardly / Scarcely / Barely + had + sujeto + participio + when** + Past Simple.\n3. **Adición enfática:** `Not only + auxiliar + sujeto + verbo..., but (...) also...`",
+    "examples": [
+      {
+        "en": "Only by overhauling its supply chain did the firm avert further repercussions.",
+        "es": "Solo al reestructurar su cadena de suministro evitó la firma mayores repercusiones."
+      },
+      {
+        "en": "No sooner had the treaty been ratified than fresh disputes erupted.",
+        "es": "Apenas se había ratificado el tratado cuando estallaron nuevas disputas."
+      },
+      {
+        "en": "Not only did they ignore our warnings, but they also concealed the deficit.",
+        "es": "No solo ignoraron nuestras advertencias, sino que también ocultaron el déficit."
+      }
+    ]
+  },
+  {
+    "slug": "c1-inverted-third-mixed-conditionals",
+    "title": "Inverted Third & Mixed Conditionals ('Had... / Had it not been for')",
+    "explanation_md": "En el registro formal, jurídico y académico omitimos `if` en los condicionales contrafactuales del pasado anteponiendo **Had** al sujeto:\n- **Afirmativa:** `Had we anticipated the downturn, we would have diversified earlier.`\n- **Negativa (¡regla crítica!):** nunca se usa la contracción *Hadn't*; **not** se coloca **después del sujeto**: `Had the central bank **not** intervened...` (*Si el banco central no hubiera intervenido...*).\n- **Equivalentes nominales de 'sin':** `Had it not been for + sintagma nominal` (pasado) equivale en concisión a `But for + sintagma nominal`.",
+    "examples": [
+      {
+        "en": "Had the auditors not flagged the discrepancy, insolvency would be inevitable today.",
+        "es": "Si los auditores no hubieran señalado la discrepancia, la insolvencia sería inevitable hoy."
+      },
+      {
+        "en": "Had it not been for that emergency windfall, the laboratory would have closed.",
+        "es": "De no haber sido por ese ingreso extraordinario de emergencia, el laboratorio habría cerrado."
+      }
+    ]
+  },
+  {
+    "slug": "c1-inverted-first-second-conditionals",
+    "title": "Inverted First & Second Conditionals ('Should... / Were... to')",
+    "explanation_md": "Para proyectar escenarios futuros o hipotéticos con elegancia diplomática y contractual:\n1. **Primer condicional formal (`Should`):** reemplaza a *If + sujeto + should / Present Simple* para contingencias posibles pero no garantizadas:\n   - `Should you require further clarification, please contact legal counsel.`\n2. **Segundo condicional formal (`Were`):**\n   - Con el verbo *to be*: `Were the data reliable...` / `Were it not for your support...` (presente).\n   - Con cualquier otro verbo: **`Were + sujeto + to + infinitivo`** atenúa la probabilidad de una hipótesis: `Were the committee to expedite approval, construction could begin in May.`",
+    "examples": [
+      {
+        "en": "Should any unforeseen contingency arise, the escrow clause will apply.",
+        "es": "En caso de que surja cualquier contingencia imprevista, se aplicará la cláusula de depósito en garantía."
+      },
+      {
+        "en": "Were we to postpone the transition, the long-term costs would be detrimental.",
+        "es": "Si llegáramos a posponer la transición, los costos a largo plazo serían perjudiciales."
+      },
+      {
+        "en": "Were it not for stringent capital reserves, their viability would remain precarious.",
+        "es": "De no ser por las estrictas reservas de capital, su viabilidad seguiría siendo precaria."
+      }
+    ]
+  },
+  {
+    "slug": "c1-mandative-subjunctive",
+    "title": "The Mandative Subjunctive ('insist that he be / not be')",
+    "explanation_md": "Tras verbos, adjetivos o sustantivos que expresan **exigencia, recomendación o necesidad institucional** (`insist, demand, stipulate, mandate, recommend, propose`; `imperative, vital, paramount, essential`), el inglés formal emplea el **subjuntivo mandativo**:\n- Se construye con **`that + sujeto + infinitivo sin 'to'`** para **todas las personas** y todos los tiempos del verbo principal (incluso en pasado: *They demanded that he resign*).\n- **Con *to be*:** siempre **`be`** (*that the clause be amended*).\n- **Negación:** se antepone **`not`** directamente al verbo base **sin auxiliar *do/does/did***: `It is paramount that the witness **not be** coerced.`",
+    "examples": [
+      {
+        "en": "The regulator stipulated that every subsidiary submit an independent audit.",
+        "es": "El ente regulador estipuló que cada filial presentara una auditoría independiente."
+      },
+      {
+        "en": "It is imperative that parliamentary oversight not be sidelined during emergencies.",
+        "es": "Es imperativo que la supervisión parlamentaria no sea marginada durante las emergencias."
+      }
+    ]
+  },
+  {
+    "slug": "c1-formulaic-lest-subjunctive",
+    "title": "Clauses with 'Lest' & Formulaic Subjunctive Expressions",
+    "explanation_md": "Además del uso mandativo, el subjuntivo sobrevive en dos estructuras distintivas de nivel C1:\n1. **Conjunción preventiva `lest`** (*por temor a que / no sea que / para evitar que*): introduce un riesgo que se busca conjurar y rige **subjuntivo base** o **`should + infinitivo`** (nunca indicativo con *-s* ni negación redundante):\n   - `They encrypted the archives lest sensitive records fall (or: should fall) into rival hands.`\n2. **Fórmulas concesivas y metadiscursivas fijas:**\n   - `Be that as it may` (*Sea como fuere*)\n   - `Suffice it to say (that)...` (*Baste decir que...*)\n   - `Come what may` (*Pase lo que pase*)\n   - `Far be it from me to...` (*Lejos de mí pretender...*)",
+    "examples": [
+      {
+        "en": "The judge adjourned the hearing lest media coverage prejudice the jury.",
+        "es": "La jueza levantó la audiencia para evitar que la cobertura mediática condicionara al jurado."
+      },
+      {
+        "en": "Be that as it may, strict compliance with safety protocols remains non-negotiable.",
+        "es": "Sea como fuere, el estricto cumplimiento de los protocolos de seguridad sigue siendo innegociable."
+      },
+      {
+        "en": "Suffice it to say that exercising that prerogative proved politically costly.",
+        "es": "Baste decir que ejercer esa prerrogativa resultó políticamente costoso."
+      }
+    ]
+  },
+  {
+    "slug": "c1-academic-hedging-devices",
+    "title": "Academic & Executive Hedging Devices",
+    "explanation_md": "En la escritura académica y ejecutiva anglosajona, las generalizaciones categóricas restan credibilidad. El **hedging** (atenuación epistémica) protege una tesis frente a contraejemplos:\n- **Verbos copulativos y de tendencia:** `appear to`, `seem to`, `tend to` (*Data appear to corroborate...*).\n- **Adverbios evaluativos y de alcance:** `arguably` (*podría sostenerse que*), `conceivably`, `broadly`, `to a large extent`, `in many respects`.\n- **Marcos nominales cautelares:** `There is reason to believe that...`, `Available evidence points to a tentative link between...`, `One crucial caveat is that...`.",
+    "examples": [
+      {
+        "en": "This longitudinal study arguably casts doubt on earlier macroeconomic assumptions.",
+        "es": "Podría sostenerse que este estudio longitudinal pone en duda los supuestos macroeconómicos previos."
+      },
+      {
+        "en": "Preliminary trials appear to corroborate a tentative correlation, albeit with caveats.",
+        "es": "Los ensayos preliminares parecen corroborar una correlación tentativa, aunque con salvedades."
+      }
+    ]
+  },
+  {
+    "slug": "c1-epistemic-modality-nuance",
+    "title": "Epistemic Modality & Gradations of Probability ('liable / bound / apt')",
+    "explanation_md": "Más allá de *may/might/could*, el nivel C1 distingue matices finos de propensión e inevitabilidad:\n- **`be bound to + inf.`:** certeza lógica casi absoluta respecto del futuro o una deducción (*Unchecked inflation is bound to erode savings*).\n- **`be liable to + inf.`:** propensión hacia consecuencias **adversas o indeseadas** (*Hasty forecasts are liable to mislead investors*). No confundir con `liable for + noun` (*legalmente responsable de*).\n- **`be apt to + inf.`:** tendencia natural o habitual comprobada (*Analysts are apt to overlook survivorship bias*).\n- **`might well / could conceivably + inf.`:** refuerza o matiza la plausibilidad de una conjetura.",
+    "examples": [
+      {
+        "en": "Any model built on such tenuous assumptions is liable to collapse under stress.",
+        "es": "Cualquier modelo construido sobre supuestos tan endebles es propenso a colapsar bajo presión."
+      },
+      {
+        "en": "Without empirical data to substantiate it, the claim remains mere conjecture.",
+        "es": "Sin datos empíricos que la respalden, la afirmación sigue siendo mera conjetura."
+      }
+    ]
+  },
+  {
+    "slug": "c1-nominalization-dense-noun-phrases",
+    "title": "Nominalization & High-Density Academic Prose",
+    "explanation_md": "La **nominalización** convierte procesos verbales y adjetivos en **núcleos sustantivos abstractos** (`proliferate -> proliferation`, `implement -> implementation`, `obsolete -> obsolescence`, `disparate -> disparity`), lo que permite:\n1. Empaquetar una cláusula entera como **sujeto temático** de un verbo analítico (`exacerbate`, `ameliorate`, `trigger`, `stem from`).\n2. Despersonalizar el discurso eliminando pronombres personales innecesarios:\n   - *Estilo conversacional (B1/B2):* `Because short-term contracts proliferated rapidly, many engineers left.`\n   - *Estilo nominalizado (C1):* `The rapid proliferation of short-term contracts accelerated staff attrition.`",
+    "examples": [
+      {
+        "en": "The rapid obsolescence of legacy hardware exacerbated regional disparities.",
+        "es": "La rápida obsolescencia de los equipos heredados agravó las disparidades regionales."
+      },
+      {
+        "en": "Failure to assess the long-term ramifications of deregulation proved costly.",
+        "es": "La falta de evaluación de las ramificaciones a largo plazo de la desregulación resultó costosa."
+      }
+    ]
+  },
+  {
+    "slug": "c1-formal-cohesive-adverbials",
+    "title": "Formal Cohesive Adverbials ('whereby, thereby, hitherto, henceforth')",
+    "explanation_md": "El inglés jurídico, científico e institucional emplea adverbios pronominales y temporales de alta precisión cohesiva:\n- **`whereby`** (*mediante el cual / por el cual*): relativo formal que modifica sustantivos como *system, mechanism, framework, arrangement* (`a framework whereby disputes are settled`).\n- **`thereby + -ing`** (*con ello / logrando así*): introduce la consecuencia directa de la acción previa (`streamlining customs, thereby cutting delays`).\n- **`hitherto`** (*hasta ahora / hasta la fecha*): acompaña participios o adjetivos (`hitherto unknown variables`).\n- **`henceforth`** (*de ahora en adelante / en lo sucesivo*) y **`aforementioned`** (*antedicho / antes mencionado*).",
+    "examples": [
+      {
+        "en": "They established a bilateral framework whereby tariffs will henceforth be waived.",
+        "es": "Establecieron un marco bilateral mediante el cual, en lo sucesivo, se eximirán los aranceles."
+      },
+      {
+        "en": "The reform simplified hitherto fragmented rules, thereby ameliorating compliance burdens.",
+        "es": "La reforma simplificó normas hasta entonces fragmentadas, aliviando así las cargas de cumplimiento."
+      }
+    ]
+  },
+  {
+    "slug": "c1-wh-all-inferential-clefts",
+    "title": "Pseudo-Clefts ('What / All') & Inferential 'It'-Clefts",
+    "explanation_md": "Las **oraciones hendidas (*cleft sentences*)** dividen una proposición en dos cláusulas para aislar y contrastar información nueva:\n1. **Pseudo-hendidas con `What`:** `What + sujeto + verbo + is/was + foco` (si el foco es una acción, admite infinitivo con o sin *to*: `What the crisis underscored was the fragility of credit`, `What they did was [to] freeze hiring`).\n2. **Hendidas exclusivas con `All` (*Lo único que...*):** `All we seek is transparency.`\n3. **Hendidas inferenciales/correctivas:** `It is not that we oppose innovation; rather, it is the lack of safeguards that warrants caution.`",
+    "examples": [
+      {
+        "en": "What warrants immediate attention is the crux of their legal contention.",
+        "es": "Lo que amerita atención inmediata es el meollo de su argumento jurídico."
+      },
+      {
+        "en": "All the mediator sought was to underscore the overarching goals shared by both sides.",
+        "es": "Lo único que buscaba la mediadora era subrayar los objetivos generales compartidos por ambas partes."
+      }
+    ]
+  },
+  {
+    "slug": "c1-emphatic-fronting-inversion",
+    "title": "Emphatic Fronting of Predicates & 'Such / So' Structures",
+    "explanation_md": "El **fronting** traslada al inicio de la oración un complemento predicativo, participial o locativo para crear impacto discursivo. Cuando el sujeto es un sintagma nominal pleno (no un pronombre) y el verbo es copulativo o intransitivo, suele producirse **inversión verbo-sujeto**:\n- **`Such + be + sintagma nominal + that...`:** `Such was the magnitude of the leak that the CEO resigned.`\n- **`So + adjetivo/adverbio + auxiliar/be + sujeto + that...`:** `So disconcerting were the findings that...`\n- **Participios y adjetivos predicativos:** `Gone are the days when...`, `Central / Pivotal to this transformation is...`, `Equally salient is...`",
+    "examples": [
+      {
+        "en": "Such was her gravitas that even hostile delegates listened in silence.",
+        "es": "Tal era su autoridad moral que incluso los delegados hostiles escucharon en silencio."
+      },
+      {
+        "en": "Pivotal to the recovery was an indispensable injection of public research funding.",
+        "es": "Fundamental para la recuperación fue una indispensable inyección de fondos públicos de investigación."
+      }
+    ]
+  },
+  {
+    "slug": "c1-perfect-passive-participle-clauses",
+    "title": "Perfect, Passive & Negative Participle Clauses",
+    "explanation_md": "Las cláusulas de participio comprimen subordinadas temporales, causales o concesivas siempre que **su sujeto coincida con el sujeto de la cláusula principal** (evitando los errores de *dangling participle*):\n- **Anterioridad activa (`Having + past participle`):** `Having spearheaded the pilot project, Clara was appointed director.`\n- **Pasiva (`Past participle` o `Having been + past participle`):** `Depleted by years of litigation, the fund merged with a rival.`\n- **Negación:** `Not` precede siempre al participio (`Not wishing to hamper negotiations, the envoy abstained`).",
+    "examples": [
+      {
+        "en": "Having culminated in a bitter stalemate, the summit left both delegations unscathed but frustrated.",
+        "es": "Tras culminar en un amargo estancamiento, la cumbre dejó a ambas delegaciones ilesas pero frustradas."
+      },
+      {
+        "en": "Stripped of partisan rhetoric, the proposal is devoid of fiscal substance.",
+        "es": "Despojada de retórica partidista, la propuesta carece por completo de sustento fiscal."
+      }
+    ]
+  },
+  {
+    "slug": "c1-nominative-with-absolute-clauses",
+    "title": "Nominative & 'With'-Augmented Absolute Constructions",
+    "explanation_md": "Cuando la cláusula reducida tiene **su propio sujeto distinto** del sujeto principal, ya no es un simple participio adjunto sino una **construcción absoluta**:\n1. **Absoluta nominativa (`Sujeto + participio / adjetivo / sintagma preposicional`):** propia de la prosa ensayística, histórica y ejecutiva:\n   - `All things considered`, `Weather permitting`, `All else being equal`, `Negotiations having collapsed, observers braced for tariffs.`\n2. **Absoluta con `With / Without` (`With + objeto + participio / adjetivo`):** muy productiva para expresar causas concurrentes:\n   - `With reserves depleted and an impending audit looming, the board convened urgently.`",
+    "examples": [
+      {
+        "en": "With supply lines hampered by the ensuing strike, output fell by twenty percent.",
+        "es": "Con las líneas de suministro obstaculizadas por la huelga subsiguiente, la producción cayó un veinte por ciento."
+      },
+      {
+        "en": "All things considered, the central bank's intervention bolstered confidence in the aftermath of the shock.",
+        "es": "Considerándolo todo, la intervención del banco central apuntaló la confianza tras el impacto."
+      }
+    ]
+  },
+  {
+    "slug": "c1-clausal-verbal-substitution",
+    "title": "Verbal ('do so') & Clausal Substitution ('so / not')",
+    "explanation_md": "En registros formales el inglés evita repetir predicados y cláusulas enteras mediante sustitutos precisos:\n- **`do so` (`doing so`, `done so`, `to do so`):** sustituye un verbo dinámico más todos sus complementos en contextos formales (*We planned to streamline operations, and **doing so** saved millions*).\n- **`so` y `not` clausales:** tras verbos epistémicos (`assume, presume, suspect, appear, seem, gather`) y condicionales reducidos (`if so`, `if not`):\n  - `Will the merger clear antitrust review? Regulators **appear not** / Analysts **suspect so**.`\n  - `Verify whether the clause is redundant; **if so**, delete it; **if not**, retain it.`",
+    "examples": [
+      {
+        "en": "Shareholders urged the board to reiterate its targets, and it did so succinctly.",
+        "es": "Los accionistas instaron al directorio a reiterar sus metas, y este lo hizo de forma sucinta."
+      },
+      {
+        "en": "Has the committee concurred on reciprocity? If not, talks will resume Monday.",
+        "es": "¿Ha coincidido el comité respecto de la reciprocidad? De no ser así, las conversaciones se reanudarán el lunes."
+      }
+    ]
+  },
+  {
+    "slug": "c1-situational-comparative-ellipsis",
+    "title": "Reduced Infinitives & Concessive/Comparative Ellipsis",
+    "explanation_md": "La compresión discursiva de nivel C1 también opera por **elipsis controlada**:\n1. **Infinitivo reducido (`to`):** omitimos el verbo tras `to` cuando ya apareció en el contexto inmediato (*They refused to streamline the text, though they had promised **to***; con *to be*, se conserva `to be`: *He wasn't invited, though he expected **to be***).\n2. **Subordinadas reducidas sin sujeto + *be*:** tras `when, while, if, once, unless` + adjetivo o participio (`Amend verbose passages **where necessary**`).\n3. **Locuciones elípticas fijas:** `seldom, if ever` (*rara vez, si es que alguna*), `little, if any` (*escaso, por no decir nulo*), `if anything` (*en todo caso / más bien al contrario*).",
+    "examples": [
+      {
+        "en": "Seldom, if ever, does a verbose memorandum achieve strategic clarity.",
+        "es": "Rara vez, si es que alguna, un memorando verborrágico logra claridad estratégica."
+      },
+      {
+        "en": "By the same token, implicit rules carry little, if any, legal weight unless codified.",
+        "es": "Por la misma razón, las reglas implícitas tienen escaso —por no decir nulo— peso legal a menos que se codifiquen."
+      }
+    ]
+  },
+  {
+    "slug": "c1-formal-concessive-prepositions-conjunctions",
+    "title": "High-Register Concession & Contrast ('albeit, notwithstanding, whereas')",
+    "explanation_md": "Distingue con rigor sintáctico los conectores cultos de concesión y contraste:\n- **`albeit` (*si bien / aunque*):** nunca introduce una cláusula con verbo finito conjugado; solo precede a **adjetivos, adverbios o sintagmas preposicionales/participiales**: `a compelling, **albeit** counterintuitive, hypothesis` (nunca *albeit it is counterintuitive*).\n- **`notwithstanding` (*a pesar de / no obstante*):** funciona como **preposición** antes o después de un sintagma nominal (`**Notwithstanding** formidable obstacles` / `These objections **notwithstanding**`).\n- **`whereas` / `whilst`:** contraste simétrico entre dos hechos reales.\n- **`inasmuch as` (*en la medida en que / dado que*):** delimita el alcance exacto de una afirmación.",
+    "examples": [
+      {
+        "en": "The trial yielded a statistically significant, albeit modest, improvement.",
+        "es": "El ensayo arrojó una mejora estadísticamente significativa, si bien modesta."
+      },
+      {
+        "en": "Notwithstanding stark ideological differences, both factions conceded the urgency of reform.",
+        "es": "A pesar de las marcadas diferencias ideológicas, ambas facciones admitieron la urgencia de la reforma."
+      }
+    ]
+  },
+  {
+    "slug": "c1-inverted-fronted-concession",
+    "title": "Fronted Concessive Clauses ('Much as... / Adj + as/though / Try as...')",
+    "explanation_md": "Para conceder un punto antes de refutarlo con fuerza retórica, el inglés avanzado utiliza tres patrones de anteposición:\n1. **`Adjetivo / Adverbio + as / though + sujeto + verbo (may be)`:**\n   - `Paradoxical **though** this dichotomy **may seem**, both trends coexist.`\n2. **`Verbo base + as + sujeto + may / might / will`:**\n   - `**Try as** they **might**, engineers could not surmount the thermal limit.`\n3. **`Much as + sujeto + verbo de actitud mental` (*Por mucho que...*):**\n   - `**Much as** I admire her candor, her thesis overlooks crucial evidence.` (Nota: no digas *Although much* ni *As much that*).",
+    "examples": [
+      {
+        "en": "Compelling though the anecdote may be, it cannot replace peer-reviewed data.",
+        "es": "Por muy convincente que pueda resultar la anécdota, no puede sustituir a los datos revisados por pares."
+      },
+      {
+        "en": "Much as we respect legacy traditions, surmounting this crisis requires bold innovation.",
+        "es": "Por mucho que respetemos las tradiciones heredadas, superar esta crisis exige una innovación audaz."
+      }
+    ]
+  },
+  {
+    "slug": "c1-metaphorical-abstract-phrasal-verbs",
+    "title": "Metaphorical & Analytical Phrasal Verbs",
+    "explanation_md": "En el nivel C1, los *phrasal verbs* dejan de expresar movimiento físico y adquieren **significados causales, analíticos y ejecutivos** plenamente aceptados en ensayos e informes:\n- **Causalidad y dependencia:** `stem from` (*originarse en / derivar de*), `hinge on` (*depender crucialmente de*), `boil down to` (*reducirse en última instancia a*).\n- **Gestión y depuración:** `weed out` (*erradicar / filtrar elementos deficientes*, separable), `iron out` (*limar o resolver discrepancias*, separable), `phase out` (*retirar gradualmente*, separable).\n- Recuerda que si el objeto de un verbo separable es un **pronombre** (`it / them`), debe ir **entre el verbo y la partícula** (*iron **them** out*).",
+    "examples": [
+      {
+        "en": "Whether the treaty succeeds hinges on our ability to iron out customs disputes.",
+        "es": "El éxito del tratado depende crucialmente de nuestra capacidad para limar las disputas aduaneras."
+      },
+      {
+        "en": "Most systemic failures stem from incentives that reward cutting corners.",
+        "es": "La mayoría de los fallos sistémicos se originan en incentivos que premian el tomar atajos."
+      }
+    ]
+  },
+  {
+    "slug": "c1-executive-academic-idioms",
+    "title": "Idiomatic Precision in Professional & Analytical Discourse",
+    "explanation_md": "Los modismos de nivel C1 condensan evaluaciones estratégicas complejas sin caer en el argot coloquial:\n- **`play devil's advocate`:** plantear deliberadamente objeciones para poner a prueba la solidez de un argumento.\n- **`a double-edged sword`:** un factor con ventajas evidentes pero riesgos contrapuestos equivalentes.\n- **`walk on eggshells`:** actuar con extrema cautela diplomática para no desatar un conflicto.\n- **`read between the lines`:** captar intenciones veladas o implícitas en un comunicado.\n- **`weather the storm`:** resistir y superar una coyuntura adversa aguda.",
+    "examples": [
+      {
+        "en": "To test our strategy, Elena played devil's advocate during the boardroom briefing.",
+        "es": "Para poner a prueba nuestra estrategia, Elena hizo de abogada del diablo durante la reunión del directorio."
+      },
+      {
+        "en": "Algorithmic automation remains a double-edged sword for knowledge workers.",
+        "es": "La automatización algorítmica sigue siendo un arma de doble filo para los trabajadores del conocimiento."
+      }
+    ]
+  },
+  {
+    "slug": "c1-passive-reporting-perfect-infinitives",
+    "title": "Complex Passive Reporting & Perfect/Continuous Infinitives",
+    "explanation_md": "En periodismo de investigación, derecho y academia, para atribuir hechos no probados usamos **`Sujeto + pasiva reportativa + to-infinitivo`** (`is alleged, is rumoured, is thought, is purported, is understood`):\n- **Simultaneidad:** `+ to be / to V` (`The cartel is believed to control three ports`) o continuo `+ to be V-ing` (`Talks are rumoured to be stalling`).\n- **Anterioridad respecto del reporte (`Perfect Infinitive`):** **`+ to have + participio`** (o pasivo `to have been + participio`):\n  - `The former treasurer **is alleged to have embezzled** municipal funds.`\n  - `Confidential files **are thought to have been fabricated** prior to the audit.`",
+    "examples": [
+      {
+        "en": "Two executives are alleged to have engaged in price-fixing collusion for years.",
+        "es": "Se alega que dos ejecutivos participaron durante años en colusión para fijar precios."
+      },
+      {
+        "en": "Key whistleblower testimonies appear to have been suppressed before the inquiry.",
+        "es": "Testimonios clave de denunciantes internos parecen haber sido suprimidos antes de la investigación."
+      }
+    ]
+  },
+  {
+    "slug": "c1-evidential-adverbials-impersonal-frames",
+    "title": "Evidential Adverbials ('allegedly, purportedly, ostensibly')",
+    "explanation_md": "Diferencia tres adverbios evidenciales esenciales en el examen C1:\n- **`allegedly` (*presuntamente*):** imputación grave (a menudo ilícita) aún sin sentencia o prueba concluyente.\n- **`purportedly` (*supuestamente / según se pretende*):** introduce escepticismo sobre la autenticidad o veracidad de lo que alguien afirma ser o haber hecho (`a **purportedly** impartial audit`).\n- **`ostensibly` (*aparentemente / con el pretexto oficial de*):** señala que la razón declarada oculta probablemente un motivo real distinto (`The law was passed **ostensibly** to protect consumers, yet it entrenched monopolies`).",
+    "examples": [
+      {
+        "en": "The merger was ostensibly designed to cut costs, yet it eliminated their main rival.",
+        "es": "La fusión se diseñó en apariencia para reducir costos, pero eliminó a su principal rival."
+      },
+      {
+        "en": "Editors issued a formal retraction after relying on unsubstantiated hearsay.",
+        "es": "Los editores publicaron una retractación formal tras basarse en rumores sin fundamento."
+      }
+    ]
+  },
+  {
+    "slug": "c1-rhetorical-parallelism-antithesis",
+    "title": "Rhetorical Devices: Parallelism, Triads, Antithesis & Emphatic 'Do'",
+    "explanation_md": "La persuasión oral y escrita en nivel C1 se apoya en la arquitectura rítmica de la frase:\n1. **Paralelismo sintáctico y tríadas (*rule of three*):** coordinar estructuras gramaticalmente idénticas (`not by silencing dissent, **but by** articulating a pragmatic vision`).\n2. **Antítesis:** contraponer conceptos simétricos para fijar una tesis memorable (`We face not a deficit of resources, but a deficit of political will`).\n3. **`Do / does / did` enfático en afirmaciones:** resalta un contraste concesivo real (`While the treaty falls short of perfection, it **does** represent a watershed moment`).",
+    "examples": [
+      {
+        "en": "While the reform did provoke initial friction, its long-term resonance proved undeniable.",
+        "es": "Si bien la reforma sí provocó fricciones iniciales, su resonancia a largo plazo resultó innegable."
+      },
+      {
+        "en": "True leadership demands candor in crisis, humility in triumph, and resolve in uncertainty.",
+        "es": "El verdadero liderazgo exige franqueza en la crisis, humildad en el triunfo y determinación en la incertidumbre."
+      }
+    ]
+  },
+  {
+    "slug": "c1-register-modulation-pragmatics",
+    "title": "Register Modulation, Diplomatic Pragmatics & Litotes",
+    "explanation_md": "El hablante C1 adapta léxico y sintaxis al destinatario y emplea la **lítote (*understatement* con negación atenuada)** para formular críticas firmes con tacto diplomático:\n- **Lítote (`not un- / far from / hardly`):**\n  - `not inconsiderable` = muy cuantioso; `not entirely unfounded` = bastante justificado.\n  - `far from straightforward` = sumamente complejo; `leaves much to be desired` = es muy deficiente.\n- **Cambio de registro (Coloquial -> Ejecutivo):**\n  - *ask for* -> `solicit / request`; *get rid of* -> `dispense with`; *unacceptable* -> `wholly untenable`.",
+    "examples": [
+      {
+        "en": "Implementing the accord remains far from straightforward given the not inconsiderable cost.",
+        "es": "Implementar el acuerdo dista mucho de ser sencillo dado el costo nada desdeñable."
+      },
+      {
+        "en": "In a tactful memorandum, counsel noted that the current position had become legally untenable.",
+        "es": "En un memorando lleno de tacto, la asesoría letrada señaló que la postura actual se había vuelto jurídicamente insostenible."
+      }
+    ]
+  }
+]

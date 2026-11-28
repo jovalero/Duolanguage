@@ -150,6 +150,7 @@ export interface WritingPromptContent {
   min_words: number;
   max_words: number;
   target_level: 'B1' | 'B2' | 'C1';
+  sample_answer?: string;
 }
 
 export type ExerciseContent =

@@ -1,0 +1,298 @@
+[
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el pasado correcto de 'leave'.",
+    "content": {
+      "sentence": "Our flight to Lima ___ on time this morning.",
+      "hint": "pasado irregular de 'leave'",
+      "options": ["left", "leaved", "leaves"]
+    },
+    "answer": "left",
+    "accepted_answers": [],
+    "explanation_md": "**leave** es un verbo irregular muy frecuente; su forma en Past Simple es **left** (nunca *leaved*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "leave"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nos alojamos en un hotel pequeño.",
+    "content": { "direction": "es-en", "source_text": "Nos alojamos en un hotel pequeño." },
+    "answer": "We stayed in a small hotel.",
+    "accepted_answers": ["We stayed at a small hotel."],
+    "explanation_md": "**stay** es regular y conserva la **-y** antes de **-ed** porque le precede una vocal (*stayed*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "stay"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar qué ocurrió en el aeropuerto.",
+    "content": {
+      "words": ["missed", "early", "his", "He", "flight"],
+      "translation": "Él perdió su vuelo temprano."
+    },
+    "answer": "He missed his early flight",
+    "accepted_answers": [],
+    "explanation_md": "Para medios de transporte que no alcanzamos a tomar usamos **miss** (*missed his early flight*), no *lose*.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "miss"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "They arrived in Madrid late last night.",
+      "options": [
+        "They arrived in Madrid late last night.",
+        "They arrive in Madrid late tonight.",
+        "They stayed in Madrid late last night."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They arrived in Madrid late last night.",
+    "accepted_answers": [],
+    "explanation_md": "Con ciudades y países usamos **arrive in** (*arrived in Madrid*), mientras que con edificios o estaciones usamos **arrive at**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "arrive"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración en pasado.",
+    "content": {
+      "audio_text": "My flight arrived twenty minutes early.",
+      "audio_asset_id": null,
+      "hint": "Verbo regular terminado en -e agrega solo -d"
+    },
+    "answer": "My flight arrived twenty minutes early.",
+    "accepted_answers": ["My flight arrived 20 minutes early.", "My flight arrived twenty minutes early"],
+    "explanation_md": "Como **arrive** ya termina en `-e`, formamos el pasado agregando únicamente **-d**: **arrived**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "flight"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra de viaje con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "arrive", "es": "llegar" },
+        { "en": "stay", "es": "alojarse" },
+        { "en": "leave", "es": "salir / irse" },
+        { "en": "flight", "es": "vuelo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para relatar salidas y llegadas en cualquier viaje.",
+    "grammar": null,
+    "vocab": "arrive"
+  },
+
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la negación en Past Simple.",
+    "content": {
+      "sentence": "Luckily, I didn't ___ my luggage on the train.",
+      "hint": "después de didn't va el verbo en forma base",
+      "options": ["lose", "lost", "losing"]
+    },
+    "answer": "lose",
+    "accepted_answers": [],
+    "explanation_md": "El auxiliar **didn't** ya marca el pasado, por lo que el verbo principal va siempre en su **forma base** (**lose**, no *lost*).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "lose"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Conocimos a mucha gente amable.",
+    "content": { "direction": "es-en", "source_text": "Conocimos a mucha gente amable." },
+    "answer": "We met a lot of friendly people.",
+    "accepted_answers": ["We met many friendly people.", "We met lots of friendly people."],
+    "explanation_md": "El pasado irregular de **meet** es **met**, y en inglés no lleva la preposición *a* delante de personas (*met friendly people*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "meet"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración negativa en pasado.",
+    "content": {
+      "words": ["tickets", "forget", "didn't", "She", "the"],
+      "translation": "Ella no olvidó los pasajes."
+    },
+    "answer": "She didn't forget the tickets",
+    "accepted_answers": ["She did not forget the tickets"],
+    "explanation_md": "Estructura negativa en Past Simple: **sujeto + didn't + verbo base (forget)**.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "forget"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha con atención y elige lo que ocurrió.",
+    "content": {
+      "audio_text": "He lost his keys, but he found them under the bed.",
+      "options": [
+        "He lost his keys, but he found them under the bed.",
+        "He left his keys, and he didn't find them.",
+        "He forgot his luggage, but he found it at the hotel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He lost his keys, but he found them under the bed.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el par de irregulares opuestos en pasado: **lose -> lost** y **find -> found**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "find"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "The airline found our luggage yesterday.",
+      "audio_asset_id": null,
+      "hint": "'luggage' es incontable en inglés"
+    },
+    "answer": "The airline found our luggage yesterday.",
+    "accepted_answers": ["The airline found our luggage yesterday"],
+    "explanation_md": "**luggage** (*equipaje*) es incontable en inglés: nunca decimos *luggages*.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "forget", "es": "olvidar" },
+        { "en": "lose", "es": "perder (un objeto)" },
+        { "en": "find", "es": "encontrar" },
+        { "en": "meet", "es": "conocer / encontrarse con" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro verbos irregulares clave (`forgot, lost, found, met`) para narrar anécdotas.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "forget"
+  },
+
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 1,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por una visita reciente.",
+    "content": {
+      "words": ["museum", "Did", "visit", "you", "the", "yesterday"],
+      "translation": "¿Visitaste el museo ayer?"
+    },
+    "answer": "Did you visit the museum yesterday",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas cerradas del Past Simple colocamos **Did + sujeto + verbo base**: *Did you visit...?*",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "museum"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra adecuada para indicar cuánto tiempo pasó.",
+    "content": {
+      "sentence": "We went on a road trip three months ___.",
+      "hint": "equivale a 'hace tres meses'",
+      "options": ["ago", "last", "before"]
+    },
+    "answer": "ago",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia del español (*hace tres meses*), **ago** se ubica al final de la expresión de tiempo: **three months ago**.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "ago"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Dónde compraste ese recuerdo?",
+    "content": { "direction": "es-en", "source_text": "¿Dónde compraste ese recuerdo?" },
+    "answer": "Where did you buy that souvenir?",
+    "accepted_answers": ["Where did you buy that souvenir"],
+    "explanation_md": "En preguntas con palabra interrogativa mantenemos el orden **Where + did + sujeto + verbo base (buy)**.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "souvenir"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Did they travel to Chile last year?",
+      "options": [
+        "Did they travel to Chile last year?",
+        "Did they traveled to Chile last year?",
+        "Do they travel to Chile every year?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Did they travel to Chile last year?",
+    "accepted_answers": [],
+    "explanation_md": "**last year** no lleva artículo *the* en inglés (decimos *last year*, nunca *the last year* para 'el año pasado').",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "last year"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta en inglés.",
+    "content": {
+      "audio_text": "How was your trip to Mendoza?",
+      "audio_asset_id": null,
+      "hint": "Pregunta con el pasado de 'to be'"
+    },
+    "answer": "How was your trip to Mendoza?",
+    "accepted_answers": ["How was your trip to Mendoza"],
+    "explanation_md": "Con el verbo **to be** en pasado (**was / were**) no usamos el auxiliar *did*.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "trip"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada expresión con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "ago", "es": "hace (tiempo atrás)" },
+        { "en": "last year", "es": "el año pasado" },
+        { "en": "museum", "es": "museo" },
+        { "en": "souvenir", "es": "recuerdo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones de tiempo y sustantivos frecuentes al conversar sobre viajes pasados.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "museum"
+  }
+]

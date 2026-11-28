@@ -60,6 +60,9 @@ export interface InitialProgressMap {
 
 interface Props {
   levelCode: string;
+  requestedLevelCode?: string;
+  guestRequiresAuthForLevel?: boolean;
+  availableLevels?: string[];
   levelTitle: string;
   passingScore: number;
   canDo: string[];
@@ -69,8 +72,12 @@ interface Props {
   initialProgress: InitialProgressMap;
 }
 
+const ALL_CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
+
 export function LearningPathClient({
   levelCode,
+  requestedLevelCode,
+  guestRequiresAuthForLevel = false,
   levelTitle,
   passingScore,
   canDo,
@@ -241,6 +248,52 @@ export function LearningPathClient({
       {/* Main Content */}
       <main className="mx-auto max-w-2xl px-4 pt-5 pb-12">
         <PwaInstallBanner />
+
+        {/* CEFR Level Switcher (A1 -> C1) */}
+        <nav
+          aria-label="Selector de nivel MCER"
+          className="mb-4 grid grid-cols-5 gap-1.5 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-2xs"
+        >
+          {ALL_CEFR_LEVELS.map((code) => {
+            const isSelected = (requestedLevelCode ?? levelCode) === code;
+            const lockedForGuest = !userEmail && code !== 'A1';
+            return (
+              <Link
+                key={code}
+                href={`/?level=${code}`}
+                className={`flex items-center justify-center gap-1 rounded-xl py-2 text-xs font-extrabold transition ${
+                  isSelected
+                    ? 'bg-emerald-600 text-white shadow-xs'
+                    : 'text-slate-600 hover:bg-slate-100'
+                }`}
+              >
+                <span>{code}</span>
+                {lockedForGuest ? (
+                  <Lock className="h-3 w-3 opacity-70" />
+                ) : null}
+              </Link>
+            );
+          })}
+        </nav>
+
+        {guestRequiresAuthForLevel ? (
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+            <div>
+              <p className="font-bold">
+                El nivel {requestedLevelCode} requiere iniciar sesión
+              </p>
+              <p className="text-xs text-amber-800">
+                El Modo Invitado incluye acceso libre a A1. Creá una cuenta gratis para desbloquear de A2 a C1.
+              </p>
+            </div>
+            <Link
+              href="/login"
+              className="rounded-xl bg-amber-600 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-amber-700"
+            >
+              Iniciar sesión / Crear cuenta
+            </Link>
+          </div>
+        ) : null}
 
         {/* Level Overview Hero */}
         <section className="mb-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-xs">

@@ -1,0 +1,300 @@
+[
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el cuantificador correcto para un sustantivo incontable.",
+    "content": {
+      "sentence": "I only have ___ cash in my wallet right now.",
+      "hint": "'cash' es incontable ('un poco de efectivo')",
+      "options": ["a little", "a few", "many"]
+    },
+    "answer": "a little",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **a little** con sustantivos incontables como **cash** (*dinero en efectivo*), y *a few* con contables plurales.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "cash"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hay muchos clientes en la tienda.",
+    "content": { "direction": "es-en", "source_text": "Hay muchos clientes en la tienda." },
+    "answer": "There are a lot of customers in the store.",
+    "accepted_answers": [
+      "There are many customers in the store.",
+      "There are a lot of customers in the shop.",
+      "There are many customers in the shop.",
+      "There are lots of customers in the store."
+    ],
+    "explanation_md": "En oraciones afirmativas cotidianas **a lot of** es muy natural tanto con contables plurales (**customers**) como con incontables.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "customer"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para ofrecer un descuento.",
+    "content": {
+      "words": ["discount", "a", "get", "Students", "small"],
+      "translation": "Los estudiantes obtienen un pequeño descuento."
+    },
+    "answer": "Students get a small discount",
+    "accepted_answers": [],
+    "explanation_md": "**discount** es contable singular: lleva artículo indefinido **a** (*a small discount*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "discount"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha al cajero y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Would you like your receipt in the bag?",
+      "options": [
+        "Would you like your receipt in the bag?",
+        "Did you leave your wallet in the bag?",
+        "Do you have any cash for the bill?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Would you like your receipt in the bag?",
+    "accepted_answers": [],
+    "explanation_md": "¡Ojo con la pronunciación! En **receipt** la letra **p** es muda: `/rɪˈsiːt/`.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "receipt"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "I have a few coins in my wallet.",
+      "audio_asset_id": null
+    },
+    "answer": "I have a few coins in my wallet.",
+    "accepted_answers": ["I have a few coins in my wallet"],
+    "explanation_md": "Con contables en plural (**coins**) usamos **a few** (*unas pocas*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "wallet"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada palabra de compras con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "customer", "es": "cliente" },
+        { "en": "cash", "es": "efectivo" },
+        { "en": "receipt", "es": "recibo" },
+        { "en": "wallet", "es": "billetera" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos indispensables al pagar en cualquier comercio.",
+    "grammar": null,
+    "vocab": "wallet"
+  },
+
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el orden correcto de 'enough' junto a un adjetivo.",
+    "content": {
+      "sentence": "This sweater isn't ___ for winter; I need a bigger size.",
+      "hint": "adjetivo + enough",
+      "options": ["loose enough", "enough loose", "too enough"]
+    },
+    "answer": "loose enough",
+    "accepted_answers": [],
+    "explanation_md": "Con adjetivos, **enough** se coloca siempre **después**: **loose enough** (*lo suficientemente holgado*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "loose"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estos zapatos son demasiado ajustados.",
+    "content": { "direction": "es-en", "source_text": "Estos zapatos son demasiado ajustados." },
+    "answer": "These shoes are too tight.",
+    "accepted_answers": ["These shoes are too tight"],
+    "explanation_md": "**too + adjetivo** (**too tight**) expresa exceso con sentido de inconveniente (a diferencia de *very*, que solo intensifica).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "tight"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para pedir probarte una prenda.",
+    "content": {
+      "words": ["jacket", "try", "Can", "on", "this", "I"],
+      "translation": "¿Puedo probarme esta campera?"
+    },
+    "answer": "Can I try on this jacket",
+    "accepted_answers": ["Can I try this jacket on"],
+    "explanation_md": "El phrasal verb **try on** significa *probarse ropa o calzado*.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "try on"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario en el probador y marca la opción exacta.",
+    "content": {
+      "audio_text": "The sleeves are too long, and the shirt isn't warm enough.",
+      "options": [
+        "The sleeves are too long, and the shirt isn't warm enough.",
+        "The sleeves are long enough, and the shirt is too warm.",
+        "The jeans are too tight, so I'll try on another pair."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The sleeves are too long, and the shirt isn't warm enough.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste de posición: **too** va *antes* del adjetivo (*too long*) y **enough** va *después* (*warm enough*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "enough"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "That dress is too expensive for me.",
+      "audio_asset_id": null
+    },
+    "answer": "That dress is too expensive for me.",
+    "accepted_answers": ["That dress is too expensive for me"],
+    "explanation_md": "Añadimos **for + pronombre objeto** (*for me*) después de *too + adjetivo*.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "too"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra del probador con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "tight", "es": "ajustado" },
+        { "en": "loose", "es": "holgado / suelto" },
+        { "en": "too", "es": "demasiado" },
+        { "en": "try on", "es": "probarse (ropa)" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial al comprar indumentaria.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "try on"
+  },
+
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la expresión correcta para un sustantivo contable plural.",
+    "content": {
+      "sentence": "Let's come back later; there are ___ people in the queue.",
+      "hint": "'people' es contable plural",
+      "options": ["too many", "too much", "a little"]
+    },
+    "answer": "too many",
+    "accepted_answers": [],
+    "explanation_md": "**people** es plural en inglés, por lo que usamos **too many people** (nunca *too much people*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "queue"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No tenemos suficiente dinero.",
+    "content": { "direction": "es-en", "source_text": "No tenemos suficiente dinero." },
+    "answer": "We don't have enough money.",
+    "accepted_answers": ["We do not have enough money."],
+    "explanation_md": "Delante de sustantivos (**money**), **enough** se coloca **antes**: **enough money**.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "enough"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hablar de ahorrar.",
+    "content": {
+      "words": ["save", "every", "money", "I", "little", "a", "month"],
+      "translation": "Ahorro un poco de dinero cada mes."
+    },
+    "answer": "I save a little money every month",
+    "accepted_answers": [],
+    "explanation_md": "Como **money** es incontable, usamos **a little money** (*un poco de dinero*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "save"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona lo que dice el comprador.",
+    "content": {
+      "audio_text": "I want to return these headphones because they don't work.",
+      "options": [
+        "I want to return these headphones because they don't work.",
+        "I want to buy those headphones because they're on sale.",
+        "I spent too much money on headphones last week."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I want to return these headphones because they don't work.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **return** para devolver un producto fallado o cambiarlo con el recibo.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "return"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "Don't spend too much money on shoes.",
+      "audio_asset_id": null
+    },
+    "answer": "Don't spend too much money on shoes.",
+    "accepted_answers": ["Do not spend too much money on shoes.", "Don't spend too much money on shoes"],
+    "explanation_md": "Con **spend** usamos la preposición **on**: *spend too much money **on** shoes*.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "spend"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada expresión comercial con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "return", "es": "devolver" },
+        { "en": "spend", "es": "gastar" },
+        { "en": "queue", "es": "fila / cola" },
+        { "en": "on sale", "es": "en oferta" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario de compras y presupuesto de la Unidad 5.",
+    "grammar": null,
+    "vocab": "on sale"
+  }
+]

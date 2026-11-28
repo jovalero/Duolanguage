@@ -1,0 +1,298 @@
+[
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la crónica combinando la escena en progreso con la acción puntual.",
+    "content": {
+      "sentence": "Hundreds of commuters were boarding the ferry when an eyewitness suddenly ___ thick smoke near the engine room.",
+      "hint": "evento puntual que interrumpe la escena en curso",
+      "options": ["spotted", "was spotting", "has spotted", "spots"]
+    },
+    "answer": "spotted",
+    "accepted_answers": [],
+    "explanation_md": "Mientras **were boarding** pinta el telón de fondo en progreso, el verbo **spotted** en **Past Simple** introduce el suceso repentino que irrumpe en la escena.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "spot"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave en mayúsculas para describir los hechos en desarrollo (comienza con 'While...'):",
+    "content": {
+      "original_sentence": "During the gradual development of the crisis, reporters broadcast live from the square.",
+      "keyword": "UNFOLDING"
+    },
+    "answer": "While the crisis was unfolding, reporters broadcast live from the square.",
+    "accepted_answers": [
+      "While the crisis was unfolding, reporters were broadcasting live from the square.",
+      "While the crisis was unfolding reporters broadcast live from the square."
+    ],
+    "explanation_md": "Con **While + Past Continuous** (**was unfolding**) expresamos un proceso gradual de fondo durante el cual transcurre la cobertura periodística.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "unfold"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reconstruir el testimonio de un testigo presencial.",
+    "content": {
+      "words": ["total", "into", "station", "blackout", "The", "plunged", "chaos", "the"],
+      "translation": "El apagón sumió a la estación en un caos total."
+    },
+    "answer": "The blackout plunged the station into total chaos",
+    "accepted_answers": [],
+    "explanation_md": "La colocación **plunge [something] into chaos** es muy frecuente en crónicas periodísticas de nivel B2.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "chaos"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento radial y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "An eyewitness was filming the harbor when the siren echoed across town.",
+      "options": [
+        "An eyewitness was filming the harbor when the siren echoed across town.",
+        "An eyewitness filmed the harbor after the siren had echoed across town.",
+        "An eyewitness has filmed the harbor while the siren echoes across town."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "An eyewitness was filming the harbor when the siren echoed across town.",
+    "accepted_answers": [],
+    "explanation_md": "**Was filming** marca la acción continua previa en curso cuando ocurrió **echoed**.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "eyewitness"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término narrativo y periodístico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "eyewitness", "es": "testigo presencial" },
+        { "en": "unfold", "es": "desarrollarse los hechos" },
+        { "en": "spot", "es": "divisar o detectar" },
+        { "en": "chaos", "es": "caos o desorden total" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para relatar incidentes, noticias y testimonios en pasado.",
+    "grammar": null,
+    "vocab": "eyewitness"
+  },
+
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para reflejar el orden cronológico real de los hechos.",
+    "content": {
+      "incorrect_sentence": "By the time we reached the stadium, the organizers already called off the concert.",
+      "hint": "La cancelación ocurrió ANTES de nuestra llegada al estadio."
+    },
+    "answer": "By the time we reached the stadium, the organizers had already called off the concert.",
+    "accepted_answers": [
+      "By the time we reached the stadium, the organizers'd already called off the concert."
+    ],
+    "explanation_md": "Con **By the time + Past Simple**, el evento anterior requiere **Past Perfect** (**had already called off**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "call off"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Resultó que alguien había cambiado la contraseña antes de la reunión.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Resultó que alguien había cambiado la contraseña antes de la reunión."
+    },
+    "answer": "It turned out that someone had changed the password prior to the meeting.",
+    "accepted_answers": [
+      "It turned out someone had changed the password prior to the meeting.",
+      "It turned out that someone had changed the password before the meeting.",
+      "It turned out someone had changed the password before the meeting.",
+      "It turned out that somebody had changed the password prior to the meeting.",
+      "It turned out that somebody had changed the password before the meeting."
+    ],
+    "explanation_md": "**It turned out (that)...** va en Past Simple como descubrimiento principal, mientras que **had changed** señala la acción anterior (**prior to / before the meeting**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "turn out"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la expresión clave en mayúsculas (comienza con 'By the time...'):",
+    "content": {
+      "original_sentence": "The ferry departed first, and ten minutes later Lucas arrived at the dock.",
+      "keyword": "TIME"
+    },
+    "answer": "By the time Lucas arrived at the dock, the ferry had already departed.",
+    "accepted_answers": [
+      "By the time Lucas arrived at the dock, the ferry had departed.",
+      "By the time Lucas got to the dock, the ferry had already departed."
+    ],
+    "explanation_md": "**By the time + Past Simple** exige **Past Perfect** (**had departed**) en la cláusula principal para dejar claro que el barco partió antes.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "by the time"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con precisión.",
+    "content": {
+      "audio_text": "She had never flown abroad prior to accepting that post in Lisbon.",
+      "audio_asset_id": null,
+      "hint": "Past Perfect con 'never' + 'prior to + -ing'"
+    },
+    "answer": "She had never flown abroad prior to accepting that post in Lisbon.",
+    "accepted_answers": [
+      "She'd never flown abroad prior to accepting that post in Lisbon."
+    ],
+    "explanation_md": "Observa cómo la preposición formal **prior to** va seguida de sustantivo o **gerundio (-ing)**: *prior to accepting*.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "prior to"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige la opción que indica qué ocurrió con anterioridad al hallazgo.",
+    "content": {
+      "sentence": "When the auditors opened the safe, they realized the key documents ___ weeks earlier.",
+      "hint": "voz activa o pasiva anterior a 'realized'",
+      "options": ["had vanished", "vanished", "were vanishing", "have vanished"]
+    },
+    "answer": "had vanished",
+    "accepted_answers": [],
+    "explanation_md": "La desaparición sucedió semanas **antes** de *opened* y *realized*, por lo que usamos **had vanished**.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "turn out"
+  },
+
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica sobre un rescate invernal en los Andes y responde.",
+    "content": {
+      "passage_md": "When the blizzard struck the mountain pass on Tuesday evening, forty passengers were left **stranded** inside a long-distance coach. Unbeknownst to the driver, freezing rain **had been weakening** the upper slope for days, and a minor tremor finally **triggered** a snowdrift that blocked both lanes. **By the time** emergency crews reached the valley in the **aftermath** of the storm, the travelers **had been rationing** their snacks and battery power for nearly fourteen hours. Fortunately, a **thorough** search led by local rangers achieved a crucial **breakthrough** at dawn, clearing a narrow path so everyone could be evacuated safely.",
+      "questions": [
+        {
+          "prompt": "What had been happening for days before the blizzard trapped the coach?",
+          "options": [
+            "Freezing rain had been gradually weakening the mountain slope.",
+            "Local rangers had been evacuating forty tourists by helicopter.",
+            "The driver had been ignoring radio warnings for fourteen hours."
+          ],
+          "answer": "Freezing rain had been gradually weakening the mountain slope."
+        },
+        {
+          "prompt": "How long had the passengers been rationing supplies when rescuers arrived?",
+          "options": [
+            "For almost fourteen hours.",
+            "For several days prior to Tuesday.",
+            "Only for twenty minutes after dawn."
+          ],
+          "answer": "For almost fourteen hours."
+        },
+        {
+          "prompt": "Why is 'had been rationing' used instead of 'rationed'?",
+          "options": [
+            "To stress the ongoing duration of their effort up to the moment of rescue.",
+            "To show that they started rationing after the rangers arrived.",
+            "To describe a permanent habit they still have today."
+          ],
+          "answer": "To stress the ongoing duration of their effort up to the moment of rescue."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El **Past Perfect Continuous** (**had been weakening**, **had been rationing**) destaca procesos prolongados previos al punto central pasado.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "stranded"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la duración previa a un logro pasado.",
+    "content": {
+      "incorrect_sentence": "The biochemists have been testing the vaccine for six years before they achieved a breakthrough in 2021.",
+      "hint": "El hito ('in 2021') está cerrado en el pasado; el proceso previo debe anclarse en el pasado, no en el presente."
+    },
+    "answer": "The biochemists had been testing the vaccine for six years before they achieved a breakthrough in 2021.",
+    "accepted_answers": [
+      "The biochemists'd been testing the vaccine for six years before they achieved a breakthrough in 2021."
+    ],
+    "explanation_md": "Como el punto de referencia (*before they achieved ... in 2021*) es pasado, no podemos usar *have been*; corresponde **had been testing**.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "breakthrough"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar por qué los vuelos quedaron suspendidos.",
+    "content": {
+      "words": ["volcanic", "ash", "widespread", "triggered", "had", "delays", "The"],
+      "translation": "La ceniza volcánica había provocado demoras generalizadas."
+    },
+    "answer": "The volcanic ash had triggered widespread delays",
+    "accepted_answers": [],
+    "explanation_md": "**Had triggered** señala la causa previa que explica el estado posterior de los pasajeros varados.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "trigger"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave en mayúsculas para enfatizar la causa continua del cansancio (comienza con 'The volunteers...'):",
+    "content": {
+      "original_sentence": "After twelve nonstop hours of clearing debris in the aftermath, the volunteers were exhausted.",
+      "keyword": "BEEN"
+    },
+    "answer": "The volunteers were exhausted because they had been clearing debris in the aftermath for twelve hours.",
+    "accepted_answers": [
+      "The volunteers were exhausted because they'd been clearing debris in the aftermath for twelve hours.",
+      "The volunteers were exhausted as they had been clearing debris in the aftermath for twelve nonstop hours."
+    ],
+    "explanation_md": "Para explicar la causa prolongada de un estado pasado (*were exhausted*), usamos **because they had been + verbo-ing**.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "aftermath"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una crónica breve (80–140 palabras) sobre un viaje accidentado, un corte eléctrico inesperado o un descubrimiento sorprendente. Asegúrate de combinar los cuatro tiempos narrativos para ordenar qué estaba ocurriendo, qué había pasado antes y cómo se resolvió.",
+    "content": {
+      "rubric_focus": [
+        "Uso coordinado de Past Simple, Past Continuous, Past Perfect Simple y Past Perfect Continuous",
+        "Marcadores temporales precisos (by the time, prior to, while, suddenly)",
+        "Vocabulario narrativo B2 (unfold, stranded, chaos, turn out, thorough, aftermath)",
+        "Cohesión narrativa y ritmo atractivo"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Last November, I was waiting for a late flight in Lisbon when a sudden storm plunged the airport into chaos. Heavy winds had been battering the coast all afternoon, and airlines had already called off a dozen regional routes prior to our boarding time. Hundreds of tired travelers were left stranded near the gates as rumors unfolded. By the time technicians restored the main screens, we had been sitting on our suitcases for five hours. Fortunately, it turned out that the crew had arranged hotel vouchers and shuttle buses for everyone, bringing order after a thoroughly exhausting night."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo la muestra entrelaza **was waiting** (escena), **plunged** (evento), **had been battering / had been sitting** (duración previa) y **had already called off** (acción anterior completada).",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "thorough"
+  }
+]

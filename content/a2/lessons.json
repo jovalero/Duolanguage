@@ -1,0 +1,269 @@
+[
+  {
+    "slug": "a2-u1-l1",
+    "unit_slug": "a2-u1-past-experiences",
+    "position": 1,
+    "title": "Llegadas y Partidas en Pasado",
+    "intro_md": "Relata cómo empezó y terminó un viaje combinando verbos regulares en **-ed** (*arrived, stayed, missed*) con irregulares esenciales como **left**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-simple-regular-irregular"],
+    "vocab": ["arrive", "stay", "miss", "leave", "flight"]
+  },
+  {
+    "slug": "a2-u1-l2",
+    "unit_slug": "a2-u1-past-experiences",
+    "position": 2,
+    "title": "Imprevistos de Equipaje y Encuentros",
+    "intro_md": "Domina verbos irregulares de alta frecuencia (**forgot, lost, found, met**) y niega acciones pasadas con **didn't + verbo base**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-simple-regular-irregular", "a2-past-simple-neg-questions"],
+    "vocab": ["forget", "lose", "find", "meet", "luggage"]
+  },
+  {
+    "slug": "a2-u1-l3",
+    "unit_slug": "a2-u1-past-experiences",
+    "position": 3,
+    "title": "¿Cuándo Fue Tu Último Viaje?",
+    "intro_md": "Formula preguntas abiertas y cerradas con **Did...?** y ubica recuerdos en el tiempo usando **ago** y **last year**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-simple-neg-questions"],
+    "vocab": ["ago", "last year", "museum", "souvenir", "trip"]
+  },
+
+  {
+    "slug": "a2-u2-l1",
+    "unit_slug": "a2-u2-city-comparisons",
+    "position": 1,
+    "title": "Comparando Calles y Transportes",
+    "intro_md": "Compara opciones urbanas aplicando **-er than** en adjetivos cortos y **more ... than** en adjetivos largos.",
+    "is_level_exam": false,
+    "grammar": ["a2-comparative-adjectives"],
+    "vocab": ["quiet", "noisy", "safe", "dangerous", "subway"]
+  },
+  {
+    "slug": "a2-u2-l2",
+    "unit_slug": "a2-u2-city-comparisons",
+    "position": 2,
+    "title": "Ritmo Urbano e Igualdad (as ... as)",
+    "intro_md": "Usa comparativos irregulares (**better, worse**) y expresa igualdad o diferencia con **(not) as + adjetivo + as**.",
+    "is_level_exam": false,
+    "grammar": ["a2-comparative-adjectives"],
+    "vocab": ["crowded", "modern", "traffic", "neighborhood", "bridge"]
+  },
+  {
+    "slug": "a2-u2-l3",
+    "unit_slug": "a2-u2-city-comparisons",
+    "position": 3,
+    "title": "Los Rincones Más Famosos de la Ciudad",
+    "intro_md": "Destaca lugares únicos usando el superlativo (**the -est / the most ... / the best**) seguido de **in**.",
+    "is_level_exam": false,
+    "grammar": ["a2-superlative-adjectives", "a2-comparative-adjectives"],
+    "vocab": ["building", "square", "comfortable", "popular", "downtown"]
+  },
+
+  {
+    "slug": "a2-u3-l1",
+    "unit_slug": "a2-u3-health-advice",
+    "position": 1,
+    "title": "Síntomas y Consejos con Should",
+    "intro_md": "Describe malestares frecuentes y ofrece recomendaciones claras usando **should** y **shouldn't**.",
+    "is_level_exam": false,
+    "grammar": ["a2-should-advice"],
+    "vocab": ["headache", "fever", "cough", "medicine", "rest"]
+  },
+  {
+    "slug": "a2-u3-l2",
+    "unit_slug": "a2-u3-health-advice",
+    "position": 2,
+    "title": "En el Consultorio y Hábitos Sanos",
+    "intro_md": "Pide consejos con **Should I...?** y conversa sobre turnos médicos y bienestar cotidiano.",
+    "is_level_exam": false,
+    "grammar": ["a2-should-advice", "a2-have-to-must"],
+    "vocab": ["stomachache", "sore throat", "appointment", "healthy", "exercise"]
+  },
+  {
+    "slug": "a2-u3-l3",
+    "unit_slug": "a2-u3-health-advice",
+    "position": 3,
+    "title": "Obligación, Opcionalidad y Prohibición",
+    "intro_md": "Distingue con precisión entre **have to** (obligación), **don't have to** (no es necesario) y **mustn't** (prohibido).",
+    "is_level_exam": false,
+    "grammar": ["a2-have-to-must"],
+    "vocab": ["prescription", "hurt", "stress", "relax", "rule"]
+  },
+
+  {
+    "slug": "a2-u4-l1",
+    "unit_slug": "a2-u4-life-experiences",
+    "position": 1,
+    "title": "¿Alguna Vez Has Viajado al Exterior?",
+    "intro_md": "Pregunta por vivencias usando **Have you ever + participio pasado...?** con verbos regulares e irregulares.",
+    "is_level_exam": false,
+    "grammar": ["a2-present-perfect-ever-never"],
+    "vocab": ["ever", "abroad", "climb", "mountain", "try"]
+  },
+  {
+    "slug": "a2-u4-l2",
+    "unit_slug": "a2-u4-life-experiences",
+    "position": 2,
+    "title": "Logros y Cosas Que Nunca Hice",
+    "intro_md": "Expresa experiencias positivas y negativas con **have/has** y **never** evitando la doble negación.",
+    "is_level_exam": false,
+    "grammar": ["a2-present-perfect-ever-never"],
+    "vocab": ["win", "prize", "concert", "camping", "desert"]
+  },
+  {
+    "slug": "a2-u4-l3",
+    "unit_slug": "a2-u4-life-experiences",
+    "position": 3,
+    "title": "Present Perfect vs. Past Simple",
+    "intro_md": "Abre una conversación con **Present Perfect** (*once, twice*) y pasa al **Past Simple** al dar detalles de cuándo ocurrió.",
+    "is_level_exam": false,
+    "grammar": ["a2-present-perfect-vs-past-simple", "a2-present-perfect-ever-never"],
+    "vocab": ["ocean", "island", "twice", "once", "experience"]
+  },
+
+  {
+    "slug": "a2-u5-l1",
+    "unit_slug": "a2-u5-shopping-quantifiers",
+    "position": 1,
+    "title": "En la Caja: Efectivo, Descuentos y Cantidades",
+    "intro_md": "Elige entre **a lot of, much, many, a few** y **a little** al hablar de dinero, clientes y compras.",
+    "is_level_exam": false,
+    "grammar": ["a2-quantifiers-lot-few-little"],
+    "vocab": ["customer", "cash", "receipt", "discount", "wallet"]
+  },
+  {
+    "slug": "a2-u5-l2",
+    "unit_slug": "a2-u5-shopping-quantifiers",
+    "position": 2,
+    "title": "En el Probador: Too & Enough",
+    "intro_md": "Explica si una prenda es demasiado ajustada (**too tight**) o lo bastante holgada (**loose enough**).",
+    "is_level_exam": false,
+    "grammar": ["a2-too-and-enough"],
+    "vocab": ["tight", "loose", "enough", "too", "try on"]
+  },
+  {
+    "slug": "a2-u5-l3",
+    "unit_slug": "a2-u5-shopping-quantifiers",
+    "position": 3,
+    "title": "Devoluciones, Ofertas y Presupuesto",
+    "intro_md": "Combina **too much / too many** y **enough + sustantivo** para administrar gastos y hacer cambios en tiendas.",
+    "is_level_exam": false,
+    "grammar": ["a2-too-and-enough", "a2-quantifiers-lot-few-little"],
+    "vocab": ["return", "spend", "save", "queue", "on sale"]
+  },
+
+  {
+    "slug": "a2-u6-l1",
+    "unit_slug": "a2-u6-plans-predictions",
+    "position": 1,
+    "title": "Promesas, Favores y Predicciones con Will",
+    "intro_md": "Ofrece ayuda en el acto, haz promesas y expresa opiniones sobre el futuro con **will** y **won't**.",
+    "is_level_exam": false,
+    "grammar": ["a2-will-predictions-decisions"],
+    "vocab": ["probably", "promise", "hope", "lend", "borrow"]
+  },
+  {
+    "slug": "a2-u6-l2",
+    "unit_slug": "a2-u6-plans-predictions",
+    "position": 2,
+    "title": "Proyectos Profesionales: Will vs. Going To",
+    "intro_md": "Contrasta decisiones espontáneas (**will**) con planes decididos de antemano (**be going to**) sobre estudio y trabajo.",
+    "is_level_exam": false,
+    "grammar": ["a2-will-vs-going-to", "a2-will-predictions-decisions"],
+    "vocab": ["career", "move", "graduate", "interview", "company"]
+  },
+  {
+    "slug": "a2-u6-l3",
+    "unit_slug": "a2-u6-plans-predictions",
+    "position": 3,
+    "title": "Agenda Confirmada y Festejos",
+    "intro_md": "Coordina invitaciones y compromisos con fecha y hora fija usando el **Present Continuous** con valor de futuro.",
+    "is_level_exam": false,
+    "grammar": ["a2-will-vs-going-to"],
+    "vocab": ["invite", "celebrate", "guest", "schedule", "soon"]
+  },
+
+  {
+    "slug": "a2-u7-l1",
+    "unit_slug": "a2-u7-storytelling-past",
+    "position": 1,
+    "title": "¿Qué Estaba Pasando a Esa Hora?",
+    "intro_md": "Ambienta escenas en el pasado describiendo acciones en desarrollo con **was / were + verbo-ing**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-continuous"],
+    "vocab": ["shine", "snow", "wait", "carry", "laugh"]
+  },
+  {
+    "slug": "a2-u7-l2",
+    "unit_slug": "a2-u7-storytelling-past",
+    "position": 2,
+    "title": "Interrupciones con When y While",
+    "intro_md": "Conecta acciones de fondo (**Past Continuous**) con sucesos repentinos (**Past Simple**) mediante **while** y **when**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-continuous-when-while", "a2-past-continuous"],
+    "vocab": ["while", "suddenly", "fall", "drop", "ring"]
+  },
+  {
+    "slug": "a2-u7-l3",
+    "unit_slug": "a2-u7-storytelling-past",
+    "position": 3,
+    "title": "Una Noche de Tormenta: Contando la Historia",
+    "intro_md": "Narra una anécdota completa de principio a fin articulando conectores como **suddenly** y **fortunately**.",
+    "is_level_exam": false,
+    "grammar": ["a2-past-continuous-when-while"],
+    "vocab": ["happen", "fortunately", "dark", "storm", "neighbor"]
+  },
+
+  {
+    "slug": "a2-u8-l1",
+    "unit_slug": "a2-u8-tech-environment-exam",
+    "position": 1,
+    "title": "Tecnología Diaria y Propósito (to + verbo)",
+    "intro_md": "Explica para qué usas aplicaciones y dispositivos mediante el **infinitivo de propósito** sin caer en *for to*.",
+    "is_level_exam": false,
+    "grammar": ["a2-infinitive-of-purpose-might"],
+    "vocab": ["laptop", "screen", "password", "download", "charge"]
+  },
+  {
+    "slug": "a2-u8-l2",
+    "unit_slug": "a2-u8-tech-environment-exam",
+    "position": 2,
+    "title": "Cuidar el Planeta (First Conditional)",
+    "intro_md": "Plantea causas presentes y resultados futuros reales usando **If + Present Simple, will + verbo base**.",
+    "is_level_exam": false,
+    "grammar": ["a2-first-conditional"],
+    "vocab": ["recycle", "plastic", "pollution", "protect", "planet"]
+  },
+  {
+    "slug": "a2-u8-l3",
+    "unit_slug": "a2-u8-tech-environment-exam",
+    "position": 3,
+    "title": "El Futuro Posible con Might y Repaso A2",
+    "intro_md": "Expresa posibilidades futuras con **might** e integra condicionales y vocabulario ambiental antes del examen.",
+    "is_level_exam": false,
+    "grammar": ["a2-infinitive-of-purpose-might", "a2-first-conditional"],
+    "vocab": ["energy", "waste", "nature", "device", "change"]
+  },
+  {
+    "slug": "a2-u8-l4",
+    "unit_slug": "a2-u8-tech-environment-exam",
+    "position": 4,
+    "title": "Examen Final de Certificación A2",
+    "intro_md": "Evaluación integradora del nivel **A2**. Selecciona dinámicamente ejercicios de las 8 unidades mediante `get_level_exam`.",
+    "is_level_exam": true,
+    "grammar": [
+      "a2-past-simple-neg-questions",
+      "a2-comparative-adjectives",
+      "a2-superlative-adjectives",
+      "a2-have-to-must",
+      "a2-present-perfect-vs-past-simple",
+      "a2-too-and-enough",
+      "a2-will-vs-going-to",
+      "a2-past-continuous-when-while",
+      "a2-first-conditional"
+    ],
+    "vocab": []
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el deseo hipotético sobre el costo actual de la vivienda.",
+    "content": {
+      "sentence": "Young professionals wish apartments near the subway ___ far more affordable.",
+      "hint": "deseo irreal sobre el presente",
+      "options": ["were", "are", "will be", "have been"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar deseos irreales sobre el **presente**, **wish** va seguido de **Past Simple** (**were**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "affordable"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe el lamento presente usando 'If only' y la palabra clave en mayúsculas (comienza con 'If only...'):",
+    "content": {
+      "original_sentence": "It's a pity my daily commute takes almost two hours each way.",
+      "keyword": "TAKE"
+    },
+    "answer": "If only my daily commute didn't take almost two hours each way.",
+    "accepted_answers": [
+      "If only my daily commute did not take almost two hours each way.",
+      "If only my daily commute didn't take almost two hours each way!"
+    ],
+    "explanation_md": "Transformamos una realidad presente lamentable (*takes*) en un deseo contrafactual con **If only + Past Simple negativo** (**didn't take**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "commute"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un deseo presente con habilidad ('could').",
+    "content": {
+      "words": ["wish", "concerts", "didn't", "out", "we", "local", "I", "miss", "on"],
+      "translation": "Ojalá no nos perdiéramos los conciertos locales."
+    },
+    "answer": "I wish we didn't miss out on local concerts",
+    "accepted_answers": [],
+    "explanation_md": "El phrasal verb de tres palabras **miss out on** (*perderse algo valioso*) se conjuga en **Past Simple** (**didn't miss out on**) tras *I wish*.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "miss out on"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre expectativas laborales y elige la oración exacta.",
+    "content": {
+      "audio_text": "Sometimes I wish I didn't have to settle for temporary contracts.",
+      "options": [
+        "Sometimes I wish I didn't have to settle for temporary contracts.",
+        "Sometimes I wish I won't have to settle for temporary contracts.",
+        "Sometimes I wish I hadn't settled for temporary contracts."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Sometimes I wish I didn't have to settle for temporary contracts.",
+    "accepted_answers": [],
+    "explanation_md": "**Wish + didn't have to settle for** expresa insatisfacción con una situación vigente hoy.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "settle for"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada expresión sobre vida urbana y oportunidades con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "commute", "es": "viaje diario al trabajo" },
+        { "en": "affordable", "es": "asequible en precio" },
+        { "en": "settle for", "es": "conformarse con menos" },
+        { "en": "miss out on", "es": "perderse una oportunidad" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Combinaciones léxicas frecuentes al hablar de calidad de vida y decisiones personales.",
+    "grammar": null,
+    "vocab": "commute"
+  },
+
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para expresar un arrepentimiento sobre una reunión pasada.",
+    "content": {
+      "incorrect_sentence": "I really wish I spoke up when the manager took credit for our design yesterday.",
+      "hint": "'Yesterday' sitúa el lamento en el pasado; necesitas retroceder un tiempo más."
+    },
+    "answer": "I really wish I had spoken up when the manager took credit for our design yesterday.",
+    "accepted_answers": [
+      "I really wish I'd spoken up when the manager took credit for our design yesterday."
+    ],
+    "explanation_md": "Para lamentar algo ocurrido en el **pasado** (*yesterday*), es obligatorio usar **wish + Past Perfect** (**had spoken up**), no *spoke up*.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "speak up"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¡Ojalá no hubiéramos pospuesto la reparación del techo!",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¡Ojalá no hubiéramos pospuesto la reparación del techo!"
+    },
+    "answer": "If only we hadn't put off repairing the roof!",
+    "accepted_answers": [
+      "If only we had not put off repairing the roof!",
+      "I wish we hadn't put off repairing the roof!",
+      "If only we hadn't put off the roof repair!",
+      "If only we hadn't postponed repairing the roof!"
+    ],
+    "explanation_md": "**If only + hadn't put off + verbo-ing** expresa un fuerte arrepentimiento pasado; recuerda que *put off* exige gerundio o sustantivo.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "put off"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe el remordimiento usando la palabra clave en mayúsculas (comienza con 'Clara wishes...'):",
+    "content": {
+      "original_sentence": "Clara regrets ignoring her second thoughts before signing the lease.",
+      "keyword": "HAD"
+    },
+    "answer": "Clara wishes she had listened to her second thoughts before signing the lease.",
+    "accepted_answers": [
+      "Clara wishes she had not ignored her second thoughts before signing the lease.",
+      "Clara wishes that she had not ignored her second thoughts before signing the lease."
+    ],
+    "explanation_md": "*Regrets + -ing* sobre el pasado equivale a **wishes + sujeto + had (not) + participio**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "second thoughts"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre remordimiento pasado.",
+    "content": {
+      "audio_text": "Filled with remorse, he wished he hadn't lost his temper.",
+      "audio_asset_id": null,
+      "hint": "Participio inicial 'Filled with remorse,' + 'wished he hadn't...'"
+    },
+    "answer": "Filled with remorse, he wished he hadn't lost his temper.",
+    "accepted_answers": [
+      "Filled with remorse, he wished he had not lost his temper."
+    ],
+    "explanation_md": "**Remorse** (*remordimiento profundo*) suele combinarse con *feel* o *filled with*, seguido de **wish + Past Perfect**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "remorse"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona la forma correcta para lamentar una oportunidad perdida el mes pasado.",
+    "content": {
+      "sentence": "If only I ___ for that exchange grant before the portal closed last month!",
+      "hint": "arrepentimiento sobre el pasado",
+      "options": ["had applied", "applied", "would apply", "have applied"]
+    },
+    "answer": "had applied",
+    "accepted_answers": [],
+    "explanation_md": "Al referirse a *last month*, **If only** requiere **Past Perfect** (**had applied**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "put off"
+  },
+
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la carta abierta de una asociación vecinal y responde las preguntas.",
+    "content": {
+      "passage_md": "**Frankly**, residents of Elm District have run out of patience. For months we have asked delivery vans not to block wheelchair ramps, yet **I wish** drivers **would stop** parking on corners during rush hour. Such **inconsiderate** habits don't merely **bother** pedestrians; they put elderly neighbors at risk. Furthermore, **it's high time** the municipal council **addressed** the **overdue** repairs to street lighting along River Avenue. **We'd rather** officials **invested** in safe sidewalks right now than spent another fortune on promotional banners. **If only** city planners **had consulted** locals before redesigning the square last year!",
+      "questions": [
+        {
+          "prompt": "Why does the writer say 'I wish drivers would stop parking on corners'?",
+          "options": [
+            "To express annoyance at other people's repeated behavior and ask for change.",
+            "To describe a habit drivers used to have decades ago.",
+            "To congratulate delivery companies on their punctuality."
+          ],
+          "answer": "To express annoyance at other people's repeated behavior and ask for change."
+        },
+        {
+          "prompt": "What does 'it's high time the municipal council addressed...' imply?",
+          "options": [
+            "Street lighting repairs are overdue and should be done urgently now.",
+            "The municipal council already repaired the lights last year.",
+            "There is plenty of time left before repairs become necessary."
+          ],
+          "answer": "Street lighting repairs are overdue and should be done urgently now."
+        },
+        {
+          "prompt": "What would residents prefer officials to do right now?",
+          "options": [
+            "Invest in safe sidewalks instead of promotional banners.",
+            "Postpone all street maintenance until next winter.",
+            "Close River Avenue permanently to pedestrians."
+          ],
+          "answer": "Invest in safe sidewalks instead of promotional banners."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje contrasta **wish + would** (queja sobre terceros), **it's high time + Past Simple** (urgencia actual), **would rather + sujeto + Past Simple** (preferencia) e **If only + Past Perfect** (lamento pasado).",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "inconsiderate"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error de correferencia con 'wish + would'.",
+    "content": {
+      "incorrect_sentence": "I wish I would have more free time to practice the cello this year.",
+      "hint": "El sujeto de 'wish' y el de 'would' no pueden ser la misma persona ('I... I'), además 'have' es estado presente."
+    },
+    "answer": "I wish I had more free time to practice the cello this year.",
+    "accepted_answers": [
+      "If only I had more free time to practice the cello this year."
+    ],
+    "explanation_md": "**Nunca** decimos *I wish I would...*: para deseos propios sobre el presente usamos **I wish I had...** (*Past Simple*).",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "bother"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reclamar con urgencia una acción pendiente.",
+    "content": {
+      "words": ["overdue", "time", "high", "we", "these", "addressed", "reforms", "It's"],
+      "translation": "Ya es hora de que abordemos estas reformas atrasadas."
+    },
+    "answer": "It's high time we addressed these overdue reforms",
+    "accepted_answers": [],
+    "explanation_md": "Después de **It's high time** (o *It's about time*) usamos **sujeto + Past Simple** (**we addressed**) aunque el sentido sea presente/urgente.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "overdue"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando preferencia cortés hacia otra persona con la palabra clave en mayúsculas (comienza con 'Frankly, I'd...'):",
+    "content": {
+      "original_sentence": "Frankly, please don't bother the clients with minor updates over the weekend.",
+      "keyword": "RATHER"
+    },
+    "answer": "Frankly, I'd rather you didn't bother the clients with minor updates over the weekend.",
+    "accepted_answers": [
+      "Frankly, I would rather you didn't bother the clients with minor updates over the weekend.",
+      "Frankly, I'd rather you did not bother the clients with minor updates over the weekend."
+    ],
+    "explanation_md": "Para pedir diplomáticamente que otra persona haga o no haga algo ahora/en el futuro, empleamos **I'd rather + you + Past Simple** (**didn't bother**).",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "frankly"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un mensaje constructivo para el foro de tu comunidad o edificio (80–140 palabras) señalando dos problemas de convivencia o mantenimiento, algo que lamentas que no se haya hecho antes y qué cambio urgente propones.",
+    "content": {
+      "rubric_focus": [
+        "Uso diferenciado de 'wish + Past Simple/Perfect', 'wish + would' y 'It's high time / would rather'",
+        "Respetar la restricción de sujetos distintos en 'wish + would'",
+        "Vocabulario B2 (inconsiderate, overdue, address, put off, commute, affordable, bother)",
+        "Tono firme pero respetuoso"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Dear neighbors, frankly, it's high time we addressed two overdue issues in our building. First, I wish people wouldn't leave heavy parcels blocking the main hallway, as it bothers residents with strollers and wheelchairs. Second, if only we hadn't put off servicing the central elevator last autumn, we wouldn't be climbing six flights of stairs every morning before our commute! I wish our maintenance fund were larger, of course, but we can't settle for temporary patches forever. I'd rather everyone attended Thursday's meeting so we can approve a fair repair schedule together."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La respuesta modelo integra con total naturalidad **it's high time we addressed**, **I wish people wouldn't leave**, **if only we hadn't put off**, **I wish our fund were** e **I'd rather everyone attended**.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "address"
+  }
+]

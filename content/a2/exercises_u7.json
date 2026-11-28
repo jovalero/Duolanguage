@@ -1,0 +1,300 @@
+[
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la escena en Past Continuous.",
+    "content": {
+      "sentence": "At eight o'clock this morning, the sun ___ brightly.",
+      "hint": "'the sun' es singular (was + -ing)",
+      "options": ["was shining", "were shining", "shined"]
+    },
+    "answer": "was shining",
+    "accepted_answers": [],
+    "explanation_md": "Con sujetos singulares (*the sun*) usamos **was + verbo-ing** (**shine** pierde la `-e`: **shining**).",
+    "grammar": "a2-past-continuous",
+    "vocab": "shine"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estábamos esperando el tren.",
+    "content": { "direction": "es-en", "source_text": "Estábamos esperando el tren." },
+    "answer": "We were waiting for the train.",
+    "accepted_answers": ["We were waiting for the train"],
+    "explanation_md": "¡Recuerda la preposición obligatoria! En inglés siempre decimos **wait for** alguien o algo (*waiting for the train*).",
+    "grammar": "a2-past-continuous",
+    "vocab": "wait"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar qué ocurría anoche.",
+    "content": {
+      "words": ["it", "snowing", "last", "Was", "night"],
+      "translation": "¿Estaba nevando anoche?"
+    },
+    "answer": "Was it snowing last night",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntas en Past Continuous invertimos **Was / Were + sujeto + verbo-ing**.",
+    "grammar": "a2-past-continuous",
+    "vocab": "snow"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción y marca la opción exacta.",
+    "content": {
+      "audio_text": "He was carrying two heavy suitcases to the taxi.",
+      "options": [
+        "He was carrying two heavy suitcases to the taxi.",
+        "They were carrying small bags to the subway.",
+        "He carried two suitcases yesterday morning."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He was carrying two heavy suitcases to the taxi.",
+    "accepted_answers": [],
+    "explanation_md": "En verbos terminados en `-y` (**carry**), conservamos la `-y` al añadir `-ing`: **carrying**.",
+    "grammar": "a2-past-continuous",
+    "vocab": "carry"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Everyone at the table was laughing.",
+      "audio_asset_id": null,
+      "hint": "'Everyone' concuerda siempre en singular (was)"
+    },
+    "answer": "Everyone at the table was laughing.",
+    "accepted_answers": ["Everyone at the table was laughing"],
+    "explanation_md": "Pronombres indefinidos como **everyone / everybody** llevan siempre verbo en singular (**was laughing**).",
+    "grammar": "a2-past-continuous",
+    "vocab": "laugh"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada verbo con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "shine", "es": "brillar" },
+        { "en": "snow", "es": "nevar" },
+        { "en": "carry", "es": "llevar / cargar" },
+        { "en": "laugh", "es": "reírse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos muy visuales para ambientar relatos en Past Continuous.",
+    "grammar": "a2-past-continuous",
+    "vocab": "shine"
+  },
+
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la interrupción con el pasado correcto de 'ring'.",
+    "content": {
+      "sentence": "While I was cooking pasta, my phone suddenly ___.",
+      "hint": "pasado simple irregular de 'ring'",
+      "options": ["rang", "was ringing", "ringed"]
+    },
+    "answer": "rang",
+    "accepted_answers": [],
+    "explanation_md": "La acción en progreso va en Past Continuous (*was cooking*) y la interrupción repentina va en **Past Simple** (**ring -> rang**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "ring"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para conectar dos acciones pasadas con 'while'.",
+    "content": {
+      "words": ["dropped", "running", "keys", "his", "He", "while", "was", "he"],
+      "translation": "Se le cayeron las llaves mientras estaba corriendo."
+    },
+    "answer": "He dropped his keys while he was running",
+    "accepted_answers": [],
+    "explanation_md": "**while** introduce la acción larga en progreso (**while he was running**) y **dropped** marca el incidente puntual.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "drop"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella se cayó cuando estaba caminando a casa.",
+    "content": { "direction": "es-en", "source_text": "Ella se cayó cuando estaba caminando a casa." },
+    "answer": "She fell while she was walking home.",
+    "accepted_answers": [
+      "She fell when she was walking home.",
+      "She fell down while she was walking home.",
+      "She fell down when she was walking home."
+    ],
+    "explanation_md": "El pasado irregular de **fall** es **fell**, y con **home** no usamos preposición *to* (*walking home*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "fall"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Suddenly, the waiter dropped a tray of glasses.",
+      "options": [
+        "Suddenly, the waiter dropped a tray of glasses.",
+        "While the waiter was carrying glasses, he laughed.",
+        "Fortunately, nobody dropped their phone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Suddenly, the waiter dropped a tray of glasses.",
+    "accepted_answers": [],
+    "explanation_md": "**Suddenly** (*De repente*) introduce giros inesperados con verbos en Past Simple (**drop -> dropped**, doblando la `p`).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "suddenly"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Were you sleeping when I called?",
+      "audio_asset_id": null
+    },
+    "answer": "Were you sleeping when I called?",
+    "accepted_answers": ["Were you sleeping when I called"],
+    "explanation_md": "**Were you sleeping** pregunta qué estaba en curso en el momento puntual **when I called**.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "while"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra de relatos con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "while", "es": "mientras" },
+        { "en": "suddenly", "es": "de repente" },
+        { "en": "fall", "es": "caerse" },
+        { "en": "ring", "es": "sonar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Conectores y verbos esenciales para narrar interrupciones.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "while"
+  },
+
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el conector correcto según las formas verbales.",
+    "content": {
+      "sentence": "It was getting dark ___ the storm hit our neighborhood.",
+      "hint": "introduce la acción corta en Past Simple ('hit')",
+      "options": ["when", "while", "ago"]
+    },
+    "answer": "when",
+    "accepted_answers": [],
+    "explanation_md": "Delante de la acción puntual en Past Simple (*the storm hit*) usamos **when**.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "storm"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Qué ocurrió anoche?",
+    "content": { "direction": "es-en", "source_text": "¿Qué ocurrió anoche?" },
+    "answer": "What happened last night?",
+    "accepted_answers": ["What happened last night"],
+    "explanation_md": "¡Punto clave! Cuando **What** es el sujeto de la pregunta (*¿Qué ocurrió?*), **no** usamos *did*: decimos directamente **What happened?**",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "happen"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para cerrar una historia con alivio.",
+    "content": {
+      "words": ["helped", "our", "Fortunately", "us", "neighbor"],
+      "translation": "Afortunadamente, nuestro vecino nos ayudó."
+    },
+    "answer": "Fortunately our neighbor helped us",
+    "accepted_answers": [],
+    "explanation_md": "**Fortunately** (*Afortunadamente*) encabeza el desenlace positivo del relato.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "fortunately"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el final de la anécdota y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "The street was completely dark because of the storm.",
+      "options": [
+        "The street was completely dark because of the storm.",
+        "Our neighbor was walking in the park before the storm.",
+        "Nothing happened while we were watching TV."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The street was completely dark because of the storm.",
+    "accepted_answers": [],
+    "explanation_md": "**because of + sustantivo** (*because of the storm* = *a causa de la tormenta*) explica el motivo.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "dark"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "Our neighbor called us while we were driving.",
+      "audio_asset_id": null
+    },
+    "answer": "Our neighbor called us while we were driving.",
+    "accepted_answers": ["Our neighbour called us while we were driving.", "Our neighbor called us while we were driving"],
+    "explanation_md": "Aceptamos ortografía americana (**neighbor**) y británica (**neighbour**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "neighbor"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada palabra con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "happen", "es": "ocurrir / suceder" },
+        { "en": "fortunately", "es": "afortunadamente" },
+        { "en": "storm", "es": "tormenta" },
+        { "en": "neighbor", "es": "vecino" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario narrativo de la Unidad 7.",
+    "grammar": null,
+    "vocab": "storm"
+  }
+]

@@ -1,0 +1,295 @@
+[
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la promesa con la forma negativa de 'will'.",
+    "content": {
+      "sentence": "I promise I ___ forget your birthday again.",
+      "hint": "contracción negativa de 'will not'",
+      "options": ["won't", "willn't", "don't"]
+    },
+    "answer": "won't",
+    "accepted_answers": ["will not"],
+    "explanation_md": "La contracción negativa de *will not* es **won't** (nunca *willn't*), muy común con **I promise**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "promise"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Te prestaré mi paraguas.",
+    "content": { "direction": "es-en", "source_text": "Te prestaré mi paraguas." },
+    "answer": "I'll lend you my umbrella.",
+    "accepted_answers": ["I will lend you my umbrella."],
+    "explanation_md": "Para ofrecimientos espontáneos usamos **I'll + verbo base**. Recuerda: **lend** = prestar; **borrow** = pedir prestado.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "lend"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hacer una predicción con 'probably'.",
+    "content": {
+      "words": ["probably", "They", "arrive", "will", "late"],
+      "translation": "Probablemente ellos llegarán tarde."
+    },
+    "answer": "They will probably arrive late",
+    "accepted_answers": ["They'll probably arrive late"],
+    "explanation_md": "En afirmativo, **probably** va después de **will** (`will probably arrive`), pero antes de *won't* (`probably won't arrive`).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "probably"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el diálogo y elige la frase exacta.",
+    "content": {
+      "audio_text": "Can I borrow your charger? I'll give it back tonight.",
+      "options": [
+        "Can I borrow your charger? I'll give it back tonight.",
+        "Can you lend me some cash? I'll pay you tomorrow.",
+        "I hope you'll pass the exam next Friday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Can I borrow your charger? I'll give it back tonight.",
+    "accepted_answers": [],
+    "explanation_md": "El hablante pide algo prestado con **Can I borrow...?** y promete devolverlo con **I'll**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "borrow"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "I hope everything will be fine.",
+      "audio_asset_id": null
+    },
+    "answer": "I hope everything will be fine.",
+    "accepted_answers": ["I hope everything will be fine"],
+    "explanation_md": "Después de **I hope** o **I think** es muy habitual expresar expectativas futuras con **will**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "hope"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "probably", "es": "probablemente" },
+        { "en": "promise", "es": "prometer" },
+        { "en": "lend", "es": "prestar" },
+        { "en": "borrow", "es": "pedir prestado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos y adverbios esenciales al hacer promesas, favores y predicciones.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "lend"
+  },
+
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma adecuada para un plan pensado y decidido previamente.",
+    "content": {
+      "sentence": "We already signed the contract; we ___ move to Cordoba next month.",
+      "hint": "plan decidido con antelación (sujeto 'we')",
+      "options": ["are going to", "will probably", "is going to"]
+    },
+    "answer": "are going to",
+    "accepted_answers": ["'re going to"],
+    "explanation_md": "Como el plan ya fue decidido antes de hablar (*ya firmamos el contrato*), usamos **are going to move**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "move"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella va a graduarse este año.",
+    "content": { "direction": "es-en", "source_text": "Ella va a graduarse este año." },
+    "answer": "She's going to graduate this year.",
+    "accepted_answers": ["She is going to graduate this year."],
+    "explanation_md": "Con planes e intenciones personales claras usamos **be going to + verbo base** (**graduate**).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "graduate"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reaccionar en el momento ante una llamada.",
+    "content": {
+      "words": ["phone", "answer", "the", "I'll", "now"],
+      "translation": "Yo atenderé el teléfono ahora."
+    },
+    "answer": "I'll answer the phone now",
+    "accepted_answers": ["I will answer the phone now"],
+    "explanation_md": "Reaccionar en el acto (*¡Suena el teléfono! Yo atiendo*) requiere **I'll**, nunca Present Simple ni *going to*.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "company"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario laboral y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "He's going to apply to an international company.",
+      "options": [
+        "He's going to apply to an international company.",
+        "He worked at a local company two years ago.",
+        "He'll probably start a different career."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He's going to apply to an international company.",
+    "accepted_answers": [],
+    "explanation_md": "**He's going to apply** expresa una intención laboral planificada.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "company"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Good luck with your job interview!",
+      "audio_asset_id": null
+    },
+    "answer": "Good luck with your job interview!",
+    "accepted_answers": ["Good luck with your job interview", "Good luck with your job interview."],
+    "explanation_md": "**job interview** (*entrevista de trabajo*) es una colocación de uso diario en A2.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "interview"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término profesional con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "career", "es": "carrera profesional" },
+        { "en": "move", "es": "mudarse" },
+        { "en": "graduate", "es": "graduarse" },
+        { "en": "interview", "es": "entrevista" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Nota: *university degree* es la carrera universitaria de estudio; **career** es la trayectoria profesional.",
+    "grammar": null,
+    "vocab": "career"
+  },
+
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el compromiso ya agendado con Present Continuous futuro.",
+    "content": {
+      "sentence": "We ___ Sofia's promotion at an Italian restaurant on Friday at nine.",
+      "hint": "evento ya reservado (am/is/are + -ing)",
+      "options": ["are celebrating", "celebrates", "celebrated"]
+    },
+    "answer": "are celebrating",
+    "accepted_answers": ["'re celebrating"],
+    "explanation_md": "Cuando hay lugar, día y hora acordados con otras personas, el **Present Continuous** (**are celebrating**) es la forma más natural.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "celebrate"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar cuántos invitados asistirán.",
+    "content": {
+      "words": ["coming", "guests", "How", "tonight", "many", "are"],
+      "translation": "¿Cuántos invitados vienen esta noche?"
+    },
+    "answer": "How many guests are coming tonight",
+    "accepted_answers": [],
+    "explanation_md": "**are coming tonight** usa Present Continuous para un evento social ya organizado para esta noche.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "guest"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Vas a invitar a tus amigos?",
+    "content": { "direction": "es-en", "source_text": "¿Vas a invitar a tus amigos?" },
+    "answer": "Are you going to invite your friends?",
+    "accepted_answers": ["Are you inviting your friends?"],
+    "explanation_md": "En inglés el verbo **invite** lleva el objeto directo sin preposición *a*: **invite your friends**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "invite"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje de voz y elige lo que dice.",
+    "content": {
+      "audio_text": "My schedule is full tomorrow, so let's meet soon!",
+      "options": [
+        "My schedule is full tomorrow, so let's meet soon!",
+        "My schedule was empty yesterday afternoon.",
+        "Ten guests are arriving at the hotel soon."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My schedule is full tomorrow, so let's meet soon!",
+    "accepted_answers": [],
+    "explanation_md": "**schedule** puede pronunciarse `/ˈskedʒ.uːl/` (EE. UU.) o `/ˈʃedʒ.uːl/` (Reino Unido).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "schedule"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la despedida.",
+    "content": {
+      "audio_text": "I'll call you back very soon.",
+      "audio_asset_id": null
+    },
+    "answer": "I'll call you back very soon.",
+    "accepted_answers": ["I will call you back very soon.", "I'll call you back very soon"],
+    "explanation_md": "**call someone back** significa devolver una llamada telefónica, acompañado de la promesa **I'll**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "soon"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada palabra con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "invite", "es": "invitar" },
+        { "en": "celebrate", "es": "festejar" },
+        { "en": "guest", "es": "invitado" },
+        { "en": "schedule", "es": "agenda / horario" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cierre de vocabulario de la Unidad 6 sobre planes y eventos.",
+    "grammar": null,
+    "vocab": "guest"
+  }
+]

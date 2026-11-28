@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "b2-present-perfect-simple-vs-continuous",
+    "title": "Present Perfect Continuous vs. Present Perfect Simple",
+    "explanation_md": "Ambos conectan el pasado con el presente, pero enfocan aspectos distintos de la experiencia:\n- **Present Perfect Continuous** (`have/has been + verbo-ing`): destaca la **duración**, el **proceso en curso** o una actividad reciente cuyos efectos son visibles ahora (*You're out of breath — have you been running?*). Responde a **How long...?**\n- **Present Perfect Simple** (`have/has + participio`): destaca el **resultado completado** o la **cantidad exacta** lograda (*I've written three reports this morning*). Responde a **How many / How much...?**\n- ¡Atención hispanohablantes! Para traducir *Llevo tres años trabajando aquí*, evita el presente simple (*I work here since...*); usa **I've been working here for three years**.",
+    "examples": [
+      {
+        "en": "She has been juggling two projects all month, so she looks exhausted.",
+        "es": "Ella lleva todo el mes compaginando dos proyectos, así que se la ve agotada."
+      },
+      {
+        "en": "We have already assessed five proposals today.",
+        "es": "Ya hemos evaluado cinco propuestas hoy."
+      },
+      {
+        "en": "How long have you been coping with this heavy workload?",
+        "es": "¿Cuánto tiempo llevas lidiando con esta carga de trabajo tan pesada?"
+      }
+    ]
+  },
+  {
+    "slug": "b2-stative-dynamic-meaning-shifts",
+    "title": "Stative vs. Dynamic Verb Meaning Shifts",
+    "explanation_md": "Muchos verbos que en niveles básicos aprendimos como **estáticos** (sin forma `-ing`) admiten el aspecto continuo en B2 cuando cambian a un significado **dinámico, voluntario o temporal**:\n- **think**: *I think it's sustainable* (opinión fija) vs. *I'm thinking of changing careers* (evaluar mentalmente una idea).\n- **see**: *I see your point* (comprender/percibir) vs. *The director is seeing candidates tomorrow* (reunirse con) o *Are you seeing anyone?* (salir en pareja).\n- **have**: *They have a flexible mindset* (posesión) vs. *We're having a tough week* (experimentar una vivencia o acción).\n- **be**: *He is reluctant* (rasgo general) vs. *He is being unusually reluctant today* (comportamiento puntual en este momento).\n- **taste / smell / appear**: estado o cualidad (*The soup tastes great*) vs. acción deliberada (*The chef is tasting the sauce*).",
+    "examples": [
+      {
+        "en": "I think remote work is effective, so I'm thinking of relocating.",
+        "es": "Creo que el trabajo remoto es efectivo, así que estoy pensando en mudarme."
+      },
+      {
+        "en": "He's usually cooperative, but today he's being strangely defensive.",
+        "es": "Por lo general es colaborador, pero hoy se está comportando de forma extrañamente defensiva."
+      },
+      {
+        "en": "Our manager is seeing the new clients right after lunch.",
+        "es": "Nuestra gerente se reúne con los clientes nuevos justo después del almuerzo."
+      }
+    ]
+  },
+  {
+    "slug": "b2-narrative-past-continuous-perfect",
+    "title": "Narrative Tenses: Past Simple, Continuous & Perfect",
+    "explanation_md": "En crónicas, noticias y relatos literarios combinamos tres tiempos para dar profundidad temporal:\n- **Past Simple** (`unfolded, spotted`): hace avanzar la trama con acciones principales sucesivas.\n- **Past Continuous** (`was raining, were waiting`): pinta la **escena de fondo** o una acción en progreso interrumpida por un evento puntual.\n- **Past Perfect Simple** (`had left, had called off`): marca un **flashback** o hecho ocurrido **antes** del momento principal del relato (*By the time rescuers arrived, the storm had already triggered a power outage*).\n- Evita abusar del Past Simple cuando alteras el orden cronológico: sin **had + participio**, el lector creerá que un hecho ocurrió después y no antes.",
+    "examples": [
+      {
+        "en": "Commuters were waiting on the platform when the announcer called off all trains.",
+        "es": "Los pasajeros estaban esperando en el andén cuando el locutor canceló todos los trenes."
+      },
+      {
+        "en": "By the time the journalist arrived, the eyewitnesses had already left the scene.",
+        "es": "Para cuando llegó el periodista, los testigos presenciales ya se habían marchado del lugar."
+      },
+      {
+        "en": "It turned out that someone had spotted the flaw weeks prior to the launch.",
+        "es": "Resultó que alguien había detectado la falla semanas antes del lanzamiento."
+      }
+    ]
+  },
+  {
+    "slug": "b2-past-perfect-continuous-background",
+    "title": "Past Perfect Continuous for Background Causes & Duration",
+    "explanation_md": "El **Past Perfect Continuous** (`had been + verbo-ing`) expresa cuánto tiempo llevaba ocurriendo una actividad **antes** de otro punto pasado, o explica la **causa prolongada** de un estado pasado:\n- Estructura: **sujeto + had been (`'d been`) + verbo-ing**.\n- Contraste clave con *Past Perfect Simple*: usa **Continuous** para enfatizar el proceso ininterrumpido o esfuerzo físico/mental (*Scientists had been searching for years before they achieved a breakthrough*), y **Simple** para acciones puntuales, verbos estáticos (*had known*) o cantidades cerradas (*had published four studies*).",
+    "examples": [
+      {
+        "en": "Passengers were furious because they had been sitting on the runway for four hours.",
+        "es": "Los pasajeros estaban furiosos porque llevaban cuatro horas sentados en la pista."
+      },
+      {
+        "en": "The team had been investigating the leak for months when the truth finally unfolded.",
+        "es": "El equipo llevaba meses investigando la filtración cuando por fin se reveló la verdad."
+      }
+    ]
+  },
+  {
+    "slug": "b2-third-conditional",
+    "title": "Third Conditional (Counterfactual Past)",
+    "explanation_md": "Usamos el **Third Conditional** para imaginar un pasado alternativo (algo que **ya no puede cambiarse**) y evaluar sus consecuencias hipotéticas:\n- Estructura estándar: **If + sujeto + had (`'d`) + participio, sujeto + would / could / might + have + participio**.\n- Matices en la cláusula principal:\n  - **would have + V3**: resultado seguro (*we would have avoided bankruptcy*).\n  - **could have + V3**: posibilidad o capacidad perdida (*they could have foreseen the crisis*).\n  - **might have + V3**: resultado probable pero incierto.\n- ¡Error crítico a evitar! **Nunca** uses *would have* dentro de la cláusula con **if** (*If I had known*, jamás *If I would have known*).\n- En registro formal B2/C1 puede invertirse omitiendo *if*: **Had we acted sooner, the outcome would have been different.**",
+    "examples": [
+      {
+        "en": "If they had safeguarded their backups, the cyberattack wouldn't have paralyzed the hospital.",
+        "es": "Si hubieran protegido sus copias de seguridad, el ciberataque no habría paralizado el hospital."
+      },
+      {
+        "en": "The accident could have been preventable if management hadn't ignored the warning signs.",
+        "es": "El accidente podría haber sido evitable si la dirección no hubiera ignorado las señales de alerta."
+      },
+      {
+        "en": "Had she not taken that grant, her career might have gone in a completely different direction.",
+        "es": "Si ella no hubiera aceptado esa beca, su carrera podría haber tomado un rumbo totalmente distinto."
+      }
+    ]
+  },
+  {
+    "slug": "b2-mixed-conditionals",
+    "title": "Mixed Conditionals (Past-Present & Present-Past)",
+    "explanation_md": "Cuando la condición y el resultado pertenecen a **tiempos distintos**, combinamos el segundo y el tercer condicional:\n1. **Condición pasada -> Resultado presente** (`If + Past Perfect, would + verbo base`): explica cómo una decisión pasada afecta nuestra realidad **hoy** (*If he hadn't jeopardized the deal last year, we would be market leaders now*).\n2. **Condición presente general -> Resultado pasado** (`If + Past Simple, would have + participio`): explica cómo un rasgo permanente o situación actual impidió o causó algo **ayer** (*If I weren't so risk-averse, I would have invested in that startup in 2020*).",
+    "examples": [
+      {
+        "en": "If the company had diversified earlier, it wouldn't be bankrupt today.",
+        "es": "Si la empresa se hubiera diversificado antes, hoy no estaría en quiebra."
+      },
+      {
+        "en": "If she spoke Mandarin fluently, they would have offered her the Shanghai post last month.",
+        "es": "Si ella hablara mandarín con fluidez, le habrían ofrecido el puesto en Shanghái el mes pasado."
+      },
+      {
+        "en": "We wouldn't feel so confident now if we hadn't run thorough simulations.",
+        "es": "No nos sentiríamos tan seguros ahora si no hubiéramos realizado simulaciones exhaustivas."
+      }
+    ]
+  },
+  {
+    "slug": "b2-wish-if-only-present-past",
+    "title": "Wishes & Regrets: 'wish' and 'if only'",
+    "explanation_md": "Tanto **I wish** como **If only** (más enfático y emotivo: *¡Ojalá...!*) retroceden un tiempo verbal para marcar distancia con la realidad:\n- **Deseo sobre el presente** (`wish / if only + Past Simple / Past Continuous`): lamentamos cómo son las cosas **ahora**. Con *to be* se prefiere **were** para todas las personas en estilo cuidado (*I wish housing were more affordable*).\n- **Arrepentimiento sobre el pasado** (`wish / if only + Past Perfect`): lamentamos algo que hicimos o dejamos de hacer (*If only I had spoken up during the meeting!*).\n- Recuerda: después de *wish* para hechos irreales **no** usamos presente ni *would have* (*I wish I knew*, nunca *I wish I know*).",
+    "examples": [
+      {
+        "en": "I wish my daily commute didn't take nearly two hours.",
+        "es": "Ojalá mi viaje diario al trabajo no tomara casi dos horas."
+      },
+      {
+        "en": "If only we hadn't put off buying the tickets until the last minute!",
+        "es": "¡Ojalá no hubiéramos pospuesto la compra de los pasajes hasta último momento!"
+      },
+      {
+        "en": "She wishes she could work from home twice a week.",
+        "es": "Ella desearía poder trabajar desde casa dos veces por semana."
+      }
+    ]
+  },
+  {
+    "slug": "b2-wish-would-high-time-rather",
+    "title": "Complaints & Urgency: 'wish + would', 'it's high time' & 'would rather'",
+    "explanation_md": "Para expresar fastidio, preferencias sobre otros o cambios urgentes disponemos de tres estructuras clave:\n- **wish / if only + sujeto + would + verbo base**: expresa **molestia o impaciencia** ante el hábito de otra persona o situación externa que queremos que cambie (*I wish my neighbors wouldn't play loud music at midnight*). **Regla de oro:** el sujeto de *wish* y el de *would* **no pueden ser el mismo** (nunca digas *I wish I would...*).\n- **It's (high / about) time + sujeto + Past Simple**: indica que algo **ya debería haberse hecho** con urgencia (*It's high time the city addressed the traffic crisis*).\n- **would rather + sujeto distinto + Past Simple (presente/futuro) o Past Perfect (pasado)**: expresa qué preferimos que haga **otra persona** (*I'd rather you didn't mention this yet*).",
+    "examples": [
+      {
+        "en": "I wish people wouldn't be so inconsiderate on public transport.",
+        "es": "Ojalá la gente no fuera tan desconsiderada en el transporte público."
+      },
+      {
+        "en": "It's high time we addressed these overdue repairs.",
+        "es": "Ya es hora de que nos ocupemos de estas reparaciones atrasadas."
+      },
+      {
+        "en": "Frankly, I'd rather you told me the truth before signing the contract.",
+        "es": "Francamente, preferiría que me dijeras la verdad antes de firmar el contrato."
+      }
+    ]
+  },
+  {
+    "slug": "b2-past-modals-deduction",
+    "title": "Past Modals of Deduction (must, can't, might/could have)",
+    "explanation_md": "Cuando analizamos pistas o evidencias actuales sobre **qué ocurrió en el pasado**, elegimos el modal según nuestro grado de certeza:\n- **must have + participio** (~95% seguro de que **sí** ocurrió): *The server crashed right at noon; the update must have triggered a bug.*\n- **can't / couldn't have + participio** (~95% seguro de que es **imposible** que haya ocurrido): *She can't have leaked the document — she didn't even have access!* (**¡Cuidado!** El opuesto deductivo de *must have* es **can't have**, nunca *mustn't have*).\n- **might / may / could have + participio** (posibilidad abierta o suposición plausible): *They might have misunderstood the instructions.*",
+    "examples": [
+      {
+        "en": "He must have overlooked that clause when reviewing the draft.",
+        "es": "Él debe de haber pasado por alto esa cláusula al revisar el borrador."
+      },
+      {
+        "en": "You can't have seen Clara in Madrid yesterday; she's in Tokyo all week!",
+        "es": "Es imposible que hayas visto a Clara en Madrid ayer; ¡está en Tokio toda la semana!"
+      },
+      {
+        "en": "Someone might have left the back door unlocked by mistake.",
+        "es": "Alguien podría haber dejado la puerta trasera sin llave por error."
+      }
+    ]
+  },
+  {
+    "slug": "b2-past-modals-criticism-necessity",
+    "title": "Past Criticism & Unnecessary Actions: 'should have' vs. 'needn't have'",
+    "explanation_md": "Evaluamos decisiones pasadas con precisión diferenciando estas estructuras:\n- **should(n't) have / ought(n't) to have + participio**: crítica, consejo tardío o expectativa incumplida (*You should have double-checked the figures before presenting*).\n- **needn't have + participio** vs. **didn't need to + verbo base** (distinción clásica de examen B2):\n  - **needn't have + V3**: la acción **se realizó**, pero resultó innecesaria (*We needn't have rushed to the gate; the flight was delayed two hours* — corrimos en vano).\n  - **didn't need to + base**: no era necesario, por lo que normalmente **ni siquiera se hizo** (*I didn't need to bring my laptop because they provided computers*).",
+    "examples": [
+      {
+        "en": "They shouldn't have jumped to conclusions without solid evidence.",
+        "es": "No deberían haber sacado conclusiones precipitadas sin pruebas sólidas."
+      },
+      {
+        "en": "I needn't have printed thirty copies — everyone read the report on their tablets.",
+        "es": "No hacía falta que imprimiera treinta copias (las imprimí en vano); todos leyeron el informe en sus tabletas."
+      },
+      {
+        "en": "We didn't need to pay an entrance fee because admission was free on Sundays.",
+        "es": "No tuvimos necesidad de pagar entrada porque el acceso era gratuito los domingos."
+      }
+    ]
+  },
+  {
+    "slug": "b2-impersonal-personal-passive",
+    "title": "Impersonal & Personal Reporting Passive",
+    "explanation_md": "En periodismo, textos académicos e informes corporativos evitamos atribuir afirmaciones no confirmadas usando verbos como *say, believe, rumor, estimate, claim, report, allege* en dos estructuras pasivas:\n1. **Impersonal:** **It + is/was + participio + that + cláusula** (*It is rumored that the firm will outsource customer support*).\n2. **Personal (sujeto adelantado):** **Sujeto + is/are/was + participio + infinitivo**:\n   - Acción simultánea o futura -> **to + verbo base** / **to be + -ing**: *The CEO is believed to be negotiating a merger.*\n   - Acción anterior al reporte -> **to have + participio** (infinitivo perfecto): *The hackers are alleged to have stolen confidential records last May.*",
+    "examples": [
+      {
+        "en": "It is estimated that over two million viewers watched the debate live.",
+        "es": "Se estima que más de dos millones de espectadores vieron el debate en vivo."
+      },
+      {
+        "en": "The painting is rumored to have been hidden in an attic for decades.",
+        "es": "Se rumorea que el cuadro estuvo escondido en un desván durante décadas."
+      },
+      {
+        "en": "Several officials are reported to be under investigation.",
+        "es": "Se informa que varios funcionarios están bajo investigación."
+      }
+    ]
+  },
+  {
+    "slug": "b2-causative-have-get",
+    "title": "Causative Structures: 'have / get something done'",
+    "explanation_md": "En español solemos decir *Corté el pelo* o *Arreglamos el techo* aunque hayamos contratado a un profesional. En inglés eso implicaría que lo hicimos con nuestras propias manos; para delegar un servicio usamos la **estructura causativa**:\n- **have + objeto + participio pasado** (registro estándar/formal): *We are having our kitchen renovated next month.*\n- **get + objeto + participio pasado** (más conversacional o con matiz de lograr terminar algo): *I need to get my passport renewed before Friday.*\n- También se usa **have + objeto + V3** para incidentes desafortunados sufridos involuntariamente: *He had his bike stolen outside the station.*\n- Causativa activa con personas: **have + alguien + verbo base** (*I'll have my assistant verify the valuation*) vs. **get + alguien + to + verbo base** (*She got the landlord to replace the boiler*).",
+    "examples": [
+      {
+        "en": "We had the electrical wiring inspected before buying the apartment.",
+        "es": "Hicimos inspeccionar la instalación eléctrica antes de comprar el departamento."
+      },
+      {
+        "en": "Where did you get that tailor-made suit cleaned?",
+        "es": "¿Dónde mandaste a limpiar ese traje hecho a medida?"
+      },
+      {
+        "en": "The editor had the reporter verify every single source.",
+        "es": "La editora hizo que el periodista verificara cada una de las fuentes."
+      }
+    ]
+  },
+  {
+    "slug": "b2-future-continuous",
+    "title": "Future Continuous (will be + -ing)",
+    "explanation_md": "El **Future Continuous** (`will be + verbo-ing`) proyecta la cámara hacia un momento específico del futuro:\n- **Acción en progreso en un punto futuro:** *This time next Monday, we will be presenting our prototype in Berlin.*\n- **Eventos previstos como parte del curso normal o agenda oficial:** *Professor Kim will be leading the seminar next semester.*\n- **Preguntas corteses sin presionar al interlocutor:** preguntar *Will you be using the projector this afternoon?* suena mucho más diplomático que *Will you use...?* porque consulta planes ya existentes en lugar de pedir un favor directo.",
+    "examples": [
+      {
+        "en": "Don't call around eight; we'll be having dinner with the investors.",
+        "es": "No llames alrededor de las ocho; estaremos cenando con los inversores."
+      },
+      {
+        "en": "Will you be attending the renewable energy summit on Thursday?",
+        "es": "¿Vas a asistir (dentro de tus planes) a la cumbre de energías renovables el jueves?"
+      },
+      {
+        "en": "Within a decade, autonomous shuttles will be operating across the district.",
+        "es": "Dentro de una década, vehículos autónomos estarán operando por todo el distrito."
+      }
+    ]
+  },
+  {
+    "slug": "b2-future-perfect-simple-continuous",
+    "title": "Future Perfect Simple & Future Perfect Continuous",
+    "explanation_md": "Ambos miran **hacia atrás desde una fecha límite futura** (típicamente acompañados por **by**, **by the time + Present Simple** o **within**):\n- **Future Perfect Simple** (`will have + participio`): indica que una meta estará **completada** antes de ese límite (*By 2030, the country will have phased out coal plants*).\n- **Future Perfect Continuous** (`will have been + verbo-ing`): enfatiza **cuánto tiempo acumulado** llevará en marcha una actividad al llegar a ese hito futuro (*By December, she will have been leading the lab for ten years*).\n- ¡Ojo! En cláusulas temporales con *by the time*, el verbo va en **Present Simple**, nunca con *will* (*By the time the deadline arrives...*).",
+    "examples": [
+      {
+        "en": "By Friday afternoon, our team will have implemented all security patches.",
+        "es": "Para el viernes por la tarde, nuestro equipo habrá implementado todos los parches de seguridad."
+      },
+      {
+        "en": "By next June, I will have been living in Dublin for five years.",
+        "es": "Para junio próximo, llevaré cinco años viviendo en Dublín."
+      },
+      {
+        "en": "By the time the transition ends, solar power will have surpassed gas.",
+        "es": "Para cuando termine la transición, la energía solar habrá superado al gas."
+      }
+    ]
+  },
+  {
+    "slug": "b2-gerund-infinitive-meaning-shifts",
+    "title": "Gerund vs. Infinitive: Radical Meaning Shifts",
+    "explanation_md": "Ciertos verbos admiten tanto **verbo-ing** como **to + verbo base**, pero el significado cambia por completo:\n- **remember / forget + -ing** = recordar u olvidar un recuerdo **pasado** (*I clearly remember locking the door*).\n- **remember / forget + to + base** = acordarse u olvidarse de cumplir una **tarea pendiente** (*Don't forget to lock the door*).\n- **stop + -ing** = abandonar o interrumpir una actividad (*He stopped checking emails late at night*).\n- **stop + to + base** = detener la marcha **con el propósito de** hacer otra cosa (*She stopped to tie her shoelaces*).\n- **regret + -ing** = arrepentirse de algo pasado vs. **regret + to inform/say/announce** = lamentar dar una mala noticia formal ahora.\n- **try + -ing** = probar un método o experimento para ver si funciona vs. **try + to + base** = hacer un esfuerzo difícil.\n- **go on + -ing** = continuar con lo mismo vs. **go on + to + base** = pasar a una etapa nueva.",
+    "examples": [
+      {
+        "en": "I'll never forget meeting the author in Lisbon, so I won't forget to buy her new novel.",
+        "es": "Nunca olvidaré haber conocido a la autora en Lisboa, así que no me olvidaré de comprar su nueva novela."
+      },
+      {
+        "en": "We regret to inform applicants that the scholarship deadline has passed.",
+        "es": "Lamentamos informar a los postulantes que el plazo de la beca ha vencido."
+      },
+      {
+        "en": "If the screen freezes again, try restarting the router.",
+        "es": "Si la pantalla se vuelve a congelar, prueba reiniciar el rúter."
+      }
+    ]
+  },
+  {
+    "slug": "b2-participle-clauses",
+    "title": "Participle Clauses (-ing, Past Participle & Having + V3)",
+    "explanation_md": "Las **cláusulas de participio** permiten condensar causas, condiciones o secuencias temporales con elegancia escrita (siempre que **compartan el mismo sujeto** que la oración principal):\n- **Present Participle (`Verbo-ing`)** — sentido activo simultáneo o causal: *Knowing how unwilling he was to compromise, she prepared solid data* (= *Because she knew...*).\n- **Past Participle (`V3`)** — sentido **pasivo**: *Built in 1890, the theater offers stunning acoustics* (= *Which was built in 1890...*).\n- **Perfect Participle (`Having + V3` / `Having been + V3`)** — subraya que la primera acción terminó **antes** que la principal: *Having acknowledged the mistake, the board issued an apology.*\n- Evita el error de *dangling participle*: el sujeto tras la coma debe ser quien realiza o recibe la acción del participio.",
+    "examples": [
+      {
+        "en": "Having worked on behalf of refugees for years, she understood their legal hurdles.",
+        "es": "Habiendo trabajado en representación de refugiados durante años, comprendía sus obstáculos legales."
+      },
+      {
+        "en": "Exhausted after the twelve-hour shift, the nurses headed straight home.",
+        "es": "Agotados tras el turno de doce horas, los enfermeros se fueron directo a casa."
+      },
+      {
+        "en": "Not wanting to bring up a sensitive topic, he changed the subject.",
+        "es": "Al no querer sacar a colación un tema delicado, cambió de conversación."
+      }
+    ]
+  },
+  {
+    "slug": "b2-it-cleft-sentences",
+    "title": "Contrastive Focus with 'It'-Cleft Sentences",
+    "explanation_md": "Cuando queremos corregir un malentendido o resaltar **exactamente quién, cuándo, dónde o por qué** ocurrió algo, dividimos la oración con una **It-cleft sentence**:\n- Estructura: **It + is / was + [elemento enfatizado] + that / who + resto de la cláusula**.\n- Usamos **who** (o **that**) para personas, y **that** para objetos, lugares, momentos o cláusulas causales con *because*.\n- Ejemplo de contraste: de la oración neutra *Elena pointed out the flaw on Tuesday*, podemos enfocar a la persona (*It was Elena who pointed out the flaw*) o el día (*It was on Tuesday that Elena pointed out the flaw*).",
+    "examples": [
+      {
+        "en": "It wasn't the budget that delayed the launch, but the lack of consensus.",
+        "es": "No fue el presupuesto lo que retrasó el lanzamiento, sino la falta de consenso."
+      },
+      {
+        "en": "It was Dr. Morales who first pointed out the underlying risk.",
+        "es": "Fue la Dra. Morales quien señaló por primera vez el riesgo subyacente."
+      },
+      {
+        "en": "It is only when trust breaks down that teams stop sharing ideas.",
+        "es": "Es recién cuando se rompe la confianza que los equipos dejan de compartir ideas."
+      }
+    ]
+  },
+  {
+    "slug": "b2-wh-cleft-emphatic-do",
+    "title": "'Wh'-Cleft Sentences ('What... is...') & Emphatic 'do'",
+    "explanation_md": "En presentaciones, negociaciones y ensayos persuasivos destacamos el mensaje central con dos recursos de alto impacto:\n- **Wh-clefts (`What` / `All` / `The reason why`)**: colocan la necesidad o foco al inicio y la solución después de *be*:\n  - **What + sujeto + verbo + is/was + (to) verbo base / sustantivo / cláusula**: *What we urgently need is transparent communication.*\n  - **All (that) + cláusula + is/was...** (*Lo único que...*): *All I'm asking for is a fair deadline.*\n- **Auxiliar enfático `do / does / did` en afirmativas**: se antepone al verbo base para contrastar o reafirmar con fuerza una verdad (*We didn't win the bid, but we did build a compelling prototype* / *I do appreciate your honesty*).",
+    "examples": [
+      {
+        "en": "What makes her proposal stand out is its realistic timeline.",
+        "es": "Lo que hace que su propuesta se destaque es su cronograma realista."
+      },
+      {
+        "en": "All we want is to tackle the root cause rather than the symptoms.",
+        "es": "Lo único que queremos es abordar la causa de raíz en lugar de los síntomas."
+      },
+      {
+        "en": "Although the talk started late, the speaker did deliver a compelling argument.",
+        "es": "Aunque la charla empezó tarde, el orador sí presentó un argumento convincente."
+      }
+    ]
+  },
+  {
+    "slug": "b2-concession-prepositions-clauses",
+    "title": "Concession: 'although / even though' vs. 'despite / in spite of'",
+    "explanation_md": "Uno de los puntos más evaluados en exámenes B2 es la diferencia sintáctica entre conjunciones y preposiciones concesivas:\n- **although / even though / though** son **conjunciones**: van seguidas obligatoriamente de **sujeto + verbo conjugado** (*Even though the plan was controversial, it proved beneficial*).\n- **despite / in spite of** son **preposiciones**: van seguidas de **sustantivo**, **pronombre** o **verbo-ing** (*Despite the drawbacks...* / *In spite of facing widespread criticism...*).\n- **¡Trampa clásica!** Nunca escribas *despite of* (es **despite** sin *of*, o **in spite of**). Si necesitas meter sujeto + verbo tras *despite*, inserta el puente **the fact that**: *Despite the fact that costs rose, the project remained feasible.*",
+    "examples": [
+      {
+        "en": "Despite having minor drawbacks, the new policy proved widely beneficial.",
+        "es": "A pesar de tener inconvenientes menores, la nueva política resultó ampliamente beneficiosa."
+      },
+      {
+        "en": "In spite of the fact that attendance wasn't compulsory, the hall was packed.",
+        "es": "A pesar del hecho de que la asistencia no era obligatoria, el auditorio estaba lleno."
+      },
+      {
+        "en": "Even though they disagreed at first, both sides reached a fair compromise.",
+        "es": "Aunque al principio no estaban de acuerdo, ambas partes llegaron a un acuerdo mutuo justo."
+      }
+    ]
+  },
+  {
+    "slug": "b2-contrast-discourse-markers",
+    "title": "Formal Contrast & Discourse Linkers (whereas, nevertheless, yet)",
+    "explanation_md": "Para cohesionar ensayos argumentativos y comparaciones de nivel B2, distinguimos el alcance y la puntuación de cada conector:\n- **whereas / while** (contraste directo entre dos realidades dentro de la misma oración, separado por coma): *Northern regions rely on wind power, whereas the south invests heavily in solar.*\n- **nevertheless / nonetheless / however** (conectores adverbiales de concesión formal entre oraciones o tras punto y coma, seguidos de coma): *The initial investment is high; nevertheless, the benefits outweigh the risks.*\n- **yet / still** (giro sorprendente tras coma o al inicio): *The solution seems simple, yet few cities have implemented it.*\n- **furthermore / moreover** suman argumentos del mismo signo, mientras que **on the other hand** introduce la cara opuesta de un debate.",
+    "examples": [
+      {
+        "en": "Traditional courses follow a rigid pace, whereas online modules offer flexibility.",
+        "es": "Los cursos tradicionales siguen un ritmo rígido, mientras que los módulos en línea ofrecen flexibilidad."
+      },
+      {
+        "en": "The proposal faces budget constraints; nevertheless, its social benefits outweigh the costs.",
+        "es": "La propuesta enfrenta restricciones presupuestarias; no obstante, sus beneficios sociales superan los costos."
+      },
+      {
+        "en": "Furthermore, urban planners must take into account long-term demographic shifts.",
+        "es": "Además, los urbanistas deben tener en cuenta los cambios demográficos a largo plazo."
+      }
+    ]
+  }
+]

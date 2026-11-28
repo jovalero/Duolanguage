@@ -1,0 +1,294 @@
+[
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbio de atenuación epistémica más apropiado para una tesis académica equilibrada.",
+    "content": {
+      "sentence": "Decentralized microgrids represent ___ the most resilient response to extreme weather events.",
+      "hint": "'podría sostenerse que / posiblemente'",
+      "options": ["arguably", "utterly", "scarcely", "henceforth"]
+    },
+    "answer": "arguably",
+    "accepted_answers": [],
+    "explanation_md": "**Arguably** suaviza un superlativo absoluto indicando que la afirmación es defendible con sólidos argumentos sin presentarse como dogma indiscutible.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "arguably"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Atenúa esta afirmación categórica transformándola al registro académico con la palabra clave.",
+    "content": {
+      "original_sentence": "Ice-core samples prove that volcanic aerosols caused the cooling episode.",
+      "keyword": "CORROBORATE"
+    },
+    "answer": "Ice-core samples appear to corroborate the view that volcanic aerosols caused the cooling episode.",
+    "accepted_answers": [
+      "Ice-core samples appear to corroborate that volcanic aerosols caused the cooling episode.",
+      "Ice-core samples seem to corroborate that volcanic aerosols caused the cooling episode."
+    ],
+    "explanation_md": "En prosa científica reemplazamos *prove* por marcos cautelares como **appear / seem to corroborate**.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "corroborate"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error preposicional en la expresión idiomática de cuestionamiento académico.",
+    "content": {
+      "incorrect_sentence": "Subsequent clinical meta-analyses cast doubt over the initial efficacy claims.",
+      "hint": "La colocación fija exige la preposición 'on' (o 'upon'), no 'over'."
+    },
+    "answer": "Subsequent clinical meta-analyses cast doubt on the initial efficacy claims.",
+    "accepted_answers": [
+      "Subsequent clinical meta-analyses cast doubt upon the initial efficacy claims."
+    ],
+    "explanation_md": "La colocación exacta en inglés académico es **cast doubt on / upon something** (*poner en duda algo*).",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "cast doubt on"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar una conclusión científica provisional con salvedad.",
+    "content": {
+      "words": ["findings", "remain", "crucial", "tentative", "with", "one", "These", "caveat"],
+      "translation": "Estos hallazgos siguen siendo tentativos con una salvedad crucial."
+    },
+    "answer": "These findings remain tentative with one crucial caveat.",
+    "accepted_answers": ["These findings remain tentative with one crucial caveat"],
+    "explanation_md": "**Remain tentative** y **crucial caveat** delimitan con honestidad metodológica el alcance de un estudio.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "caveat"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario de revisión por pares y elige la opción exacta.",
+    "content": {
+      "audio_text": "While the dataset appears to corroborate their model, one methodological caveat remains.",
+      "options": [
+        "While the dataset appears to corroborate their model, one methodological caveat remains.",
+        "While the dataset proves beyond doubt their model, no methodological caveat remains.",
+        "While the dataset appears corroborating their model, one methodological caveat remains."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "While the dataset appears to corroborate their model, one methodological caveat remains.",
+    "accepted_answers": [],
+    "explanation_md": "**Appear** va seguido de **to-infinitive** (*appears to corroborate*), nunca de gerundio.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "tentative"
+  },
+
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adjetivo modal que indica propensión hacia un error o resultado adverso.",
+    "content": {
+      "sentence": "Forecasts extrapolated from a single quarter are ___ to distort seasonal trends.",
+      "hint": "significa 'propenso a (algo negativo)'",
+      "options": ["liable", "reluctant", "imperative", "stringent"]
+    },
+    "answer": "liable",
+    "accepted_answers": [],
+    "explanation_md": "**Be liable to + infinitivo** señala una tendencia recurrente a producir fallos o consecuencias indeseadas.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "liable"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reformula la hipótesis enfatizando su carácter meramente especulativo mediante la palabra clave.",
+    "content": {
+      "original_sentence": "Without archival records, any estimate of early guild membership is just guesswork.",
+      "keyword": "CONJECTURE"
+    },
+    "answer": "Without archival records, any estimate of early guild membership remains a matter of conjecture.",
+    "accepted_answers": [
+      "Without archival records, any estimate of early guild membership is pure conjecture.",
+      "Without archival records, any estimate of early guild membership remains mere conjecture."
+    ],
+    "explanation_md": "**Mere / pure conjecture** o **a matter of conjecture** sustituye a *just guesswork* en ensayos formales.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "conjecture"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés matizando la posibilidad con 'could conceivably' y 'plausible'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esa hipótesis plausible podría concebiblemente explicar la anomalía."
+    },
+    "answer": "That plausible hypothesis could conceivably explain the anomaly.",
+    "accepted_answers": [
+      "That plausible hypothesis could conceivably account for the anomaly.",
+      "This plausible hypothesis could conceivably explain the anomaly."
+    ],
+    "explanation_md": "**Could conceivably + verbo base** expresa que un escenario es teóricamente factible sin darlo por probado.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "conceivably"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe con exactitud la oración epistémica.",
+    "content": {
+      "audio_text": "At first glance, their explanation seems plausible, yet empirical proof is lacking.",
+      "audio_asset_id": null,
+      "hint": "Contraste entre verosimilitud inicial y falta de pruebas"
+    },
+    "answer": "At first glance, their explanation seems plausible, yet empirical proof is lacking.",
+    "accepted_answers": ["At first glance their explanation seems plausible yet empirical proof is lacking"],
+    "explanation_md": "**Seems plausible, yet...** concede verosimilitud aparente antes de señalar el déficit empírico.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "plausible"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término epistémico de nivel C1 con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "conceivably", "es": "concebiblemente" },
+        { "en": "plausible", "es": "verosímil" },
+        { "en": "conjecture", "es": "conjetura" },
+        { "en": "caveat", "es": "salvedad" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro piezas clave para calibrar el compromiso del autor con la verdad proposicional.",
+    "grammar": null,
+    "vocab": "plausible"
+  },
+
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reseña metodológica sobre productividad y trabajo híbrido y contesta las preguntas.",
+    "content": {
+      "passage_md": "Popular commentary often treats remote work as either an unqualified triumph or an organizational disaster. Such binary framing rests on a methodological fallacy, for productivity metrics vary markedly across sectors. Recent longitudinal surveys appear to substantiate modest efficiency gains in individual coding tasks; however, the evidence regarding spontaneous cross-team innovation remains far more tenuous. Analysts who extrapolate universal prescriptions from a single tech cohort are liable to misjudge manufacturing or clinical workflows. What is needed is a more nuanced assessment attentive to task interdependence.",
+      "questions": [
+        {
+          "prompt": "Why does the author criticize popular commentary on remote work?",
+          "options": [
+            "Because it relies on a false either-or framing that ignores sectoral differences",
+            "Because longitudinal surveys have proved remote work reduces coding output",
+            "Because manufacturing firms refuse to share productivity data"
+          ],
+          "answer": "Because it relies on a false either-or framing that ignores sectoral differences"
+        },
+        {
+          "prompt": "In which area does empirical evidence remain comparatively weak ('tenuous')?",
+          "options": [
+            "Spontaneous cross-team innovation",
+            "Individual software coding efficiency",
+            "Clinical record digitization"
+          ],
+          "answer": "Spontaneous cross-team innovation"
+        },
+        {
+          "prompt": "What risk arises from generalizing results from a single technology cohort?",
+          "options": [
+            "Analysts are liable to misjudge sectors with different workflows",
+            "Tech firms are bound to abandon hybrid arrangements immediately",
+            "Survey respondents will deliberately falsify task interdependence"
+          ],
+          "answer": "Analysts are liable to misjudge sectors with different workflows"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto ejemplifica cómo la prosa académica C1 contrasta hallazgos respaldados (*appear to substantiate*) con vínculos endebles (*tenuous*) evitando falacias binarias.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "nuanced"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la construcción incorrecta con el adjetivo epistémico 'bound'.",
+    "content": {
+      "incorrect_sentence": "Ignoring demographic aging is bound eroding pension sustainability over time.",
+      "hint": "'bound' con valor de certeza futura exige 'to + infinitivo'."
+    },
+    "answer": "Ignoring demographic aging is bound to erode pension sustainability over time.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura correcta de certeza deductiva es **be bound to + infinitivo** (**is bound to erode**).",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "fallacy"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la crítica metodológica usando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "There is only a very weak connection between screen time alone and civic disengagement.",
+      "keyword": "TENUOUS"
+    },
+    "answer": "The connection between screen time alone and civic disengagement appears tenuous at best.",
+    "accepted_answers": [
+      "There is only a tenuous connection between screen time alone and civic disengagement.",
+      "The link between screen time alone and civic disengagement is tenuous."
+    ],
+    "explanation_md": "**Tenuous** (*endeble / tenue*) califica con exactitud correlaciones débiles o insuficientemente probadas.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "tenuous"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando vocabulario académico de prueba empírica.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se necesitan más datos empíricos para fundamentar una conclusión tan matizada."
+    },
+    "answer": "Further empirical data are needed to substantiate such a nuanced conclusion.",
+    "accepted_answers": [
+      "More empirical data are needed to substantiate such a nuanced conclusion.",
+      "More empirical data is needed to substantiate such a nuanced conclusion.",
+      "Further empirical data is needed to substantiate such a nuanced conclusion."
+    ],
+    "explanation_md": "**Substantiate a nuanced conclusion** refleja colocaciones académicas de primer orden (nota: *data* admite concordancia plural o singular en inglés moderno).",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "substantiate"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un ensayo breve académico (120-200 palabras) evaluando si las herramientas de inteligencia artificial mejoran o empobrecen el pensamiento crítico universitario. Evita posturas absolutas mediante hedging y modalidad epistémica.",
+    "content": {
+      "rubric_focus": [
+        "Empleo consistente de hedging (arguably, appear to, tend to, to some extent, caveat)",
+        "Uso preciso de modalidad epistémica (liable to, bound to, conceivably, plausible)",
+        "Argumentación matizada (nuanced) que rehúye falsas dicotomías"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "Claiming that generative artificial intelligence inevitably erodes university scholarship rests on a sweeping fallacy. Available evidence suggests a far more nuanced picture, albeit with several methodological caveats.\n\nWhen deployed uncritically as a shortcut for drafting essays, automated tools are undeniably liable to weaken students' analytical stamina. Novices who delegate literature synthesis entirely to algorithms tend to accept plausible prose without verifying primary sources. Nevertheless, early classroom trials appear to corroborate substantial benefits when AI is used as an interrogative sparring partner rather than an authorial substitute.\n\nIn seminars that require learners to critique machine-generated conjectures and substantiate counterarguments with archival data, technology could conceivably sharpen sceptical inquiry. Ultimately, educational outcomes are bound to depend less on the software itself than on assessment design."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El ensayo modelo demuestra cómo sostener una postura propia firme mientras se matizan alcances con *liable to*, *tend to*, *appear to corroborate* y *could conceivably*.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "fallacy"
+  }
+]

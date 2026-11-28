@@ -1,0 +1,292 @@
+[
+  {
+    "lesson_slug": "b1-u10-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con la forma verbal que exige el verbo 'avoid'.",
+    "content": {
+      "sentence": "To protect marine life, tourists should avoid ___ single-use plastic bags.",
+      "hint": "'avoid' va siempre seguido de gerundio (-ing)",
+      "options": ["buying", "to buy", "buy"]
+    },
+    "answer": "buying",
+    "accepted_answers": [],
+    "explanation_md": "Verbos como **avoid, enjoy, mind, suggest** y **keep** exigen **verbo + -ing** (**avoid buying**).",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "environment"
+  },
+  {
+    "lesson_slug": "b1-u10-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre iniciativas ecológicas.",
+    "content": {
+      "words": ["decided", "Our", "school", "to", "recycle", "paper", "and", "glass"],
+      "translation": "Nuestra escuela decidió reciclar papel y vidrio."
+    },
+    "answer": "Our school decided to recycle paper and glass",
+    "accepted_answers": [],
+    "explanation_md": "Después de **decide, plan, hope, promise** y **manage** usamos **to + infinitivo** (**decided to recycle**).",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "recycle"
+  },
+  {
+    "lesson_slug": "b1-u10-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Plantar más árboles ayuda a reducir la contaminación del aire.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Plantar más árboles ayuda a reducir la contaminación del aire."
+    },
+    "answer": "Planting more trees helps reduce air pollution.",
+    "accepted_answers": [
+      "Planting more trees helps to reduce air pollution."
+    ],
+    "explanation_md": "Cuando un verbo funciona como **sujeto** de la oración (*Plantar más árboles...*), en inglés natural usamos el gerundio: **Planting more trees...**",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "pollution"
+  },
+  {
+    "lesson_slug": "b1-u10-l1",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón verbal después de 'suggested'.",
+    "content": {
+      "incorrect_sentence": "She suggested to choose a more sustainable transport option.",
+      "hint": "'suggest' nunca va seguido directamente de 'to + infinitivo'."
+    },
+    "answer": "She suggested choosing a more sustainable transport option.",
+    "accepted_answers": ["She suggested that we choose a more sustainable transport option."],
+    "explanation_md": "¡Error frecuente! Decimos **suggest + -ing** (**suggested choosing**), nunca *suggested to choose*.",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "sustainable"
+  },
+  {
+    "lesson_slug": "b1-u10-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la propuesta ambiental y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Instead of driving alone, many commuters have started sharing rides to reduce emissions.",
+      "options": [
+        "Instead of driving alone, many commuters have started sharing rides to reduce emissions.",
+        "Instead of cycling alone, few residents have stopped driving cars to reduce noise.",
+        "Before driving downtown, drivers must pay a fee to reduce traffic."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Instead of driving alone, many commuters have started sharing rides to reduce emissions.",
+    "accepted_answers": [],
+    "explanation_md": "Después de la preposición **of** (*Instead of*) siempre va **-ing** (**driving**).",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "reduce"
+  },
+
+  {
+    "lesson_slug": "b1-u10-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura correcta para expresar propósito ('para').",
+    "content": {
+      "sentence": "We booked our accommodation months ahead ___ get a better rate.",
+      "hint": "Conector formal/estándar de propósito seguido de verbo base",
+      "options": ["in order to", "despite", "for"]
+    },
+    "answer": "in order to",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar el propósito de una acción usamos **to** o **in order to + verbo base** (nunca *for get* ni *for getting*).",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "accommodation"
+  },
+  {
+    "lesson_slug": "b1-u10-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Une las dos oraciones expresando propósito con la palabra clave.",
+    "content": {
+      "original_sentence": "Visitors read about local customs. They didn't want to offend anyone.",
+      "keyword": "order"
+    },
+    "answer": "Visitors read about local customs in order not to offend anyone.",
+    "accepted_answers": [
+      "Visitors read about local customs in order to avoid offending anyone."
+    ],
+    "explanation_md": "El propósito negativo (*para no ofender*) se construye de forma impecable con **in order not to + verbo base**.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "custom"
+  },
+  {
+    "lesson_slug": "b1-u10-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Staying in family-run guesthouses supports the local community.",
+      "audio_asset_id": null,
+      "hint": "Sujeto en gerundio ('Staying...') + verbo en singular ('supports')"
+    },
+    "answer": "Staying in family-run guesthouses supports the local community.",
+    "accepted_answers": [],
+    "explanation_md": "Un sujeto encabezado por un gerundio (**Staying...**) concuerda siempre con verbo en **tercera persona singular** (**supports**).",
+    "grammar": "b1-gerunds-vs-infinitives",
+    "vocab": "community"
+  },
+  {
+    "lesson_slug": "b1-u10-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Relaciona el vocabulario de turismo responsable con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "destination", "es": "destino" },
+        { "en": "accommodation", "es": "alojamiento" },
+        { "en": "custom", "es": "costumbre local" },
+        { "en": "community", "es": "comunidad" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la doble *c* y doble *m* en **accommodation**.",
+    "grammar": null,
+    "vocab": "destination"
+  },
+  {
+    "lesson_slug": "b1-u10-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Elegimos un destino cercano para reducir nuestra huella.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Elegimos un destino cercano para reducir nuestra huella."
+    },
+    "answer": "We chose a nearby destination in order to reduce our footprint.",
+    "accepted_answers": [
+      "We chose a nearby destination to reduce our footprint.",
+      "We chose a close destination to reduce our footprint."
+    ],
+    "explanation_md": "**Chose** es el pasado irregular de *choose*, seguido de **(in order) to reduce**.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "destination"
+  },
+
+  {
+    "lesson_slug": "b1-u10-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo de opinión sobre turismo consciente y responde las preguntas.",
+    "content": {
+      "passage_md": "Over the past decade, budget flights have made international travel accessible to millions. **However**, mass tourism has also created housing shortages and waste problems in fragile historic cities. **Although** some travelers assume that sustainable trips are boring or unaffordable, small changes have a real **impact**. **Despite** having a limited budget, you can travel off-season, choose train routes **in order to** cut emissions, and buy crafts directly from local artisans instead of souvenir chains. Traveling responsibly doesn't mean staying home; it means caring about the places we visit.",
+      "questions": [
+        {
+          "prompt": "What negative impact of mass tourism is mentioned in the article?",
+          "options": [
+            "Housing shortages and waste problems in historic cities",
+            "A complete lack of trains between cities",
+            "Local artisans closing all museums in winter"
+          ],
+          "answer": "Housing shortages and waste problems in historic cities"
+        },
+        {
+          "prompt": "Why is 'having' in the -ing form after 'Despite'?",
+          "options": [
+            "Because 'despite' is a preposition and requires a noun or -ing form",
+            "Because it expresses Past Continuous",
+            "Because 'despite' means the same as 'will'"
+          ],
+          "answer": "Because 'despite' is a preposition and requires a noun or -ing form"
+        },
+        {
+          "prompt": "Which practical action does the writer recommend?",
+          "options": [
+            "Traveling off-season, taking trains, and buying directly from local artisans",
+            "Never leaving your hometown again",
+            "Buying souvenirs only at airport chains"
+          ],
+          "answer": "Traveling off-season, taking trains, and buying directly from local artisans"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto ejemplifica el uso impecable de **However,** (oración nueva), **Although + sujeto + verbo** y **Despite + -ing**.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "impact"
+  },
+  {
+    "lesson_slug": "b1-u10-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error preposicional muy común con 'despite'.",
+    "content": {
+      "incorrect_sentence": "Despite of the high prices, the coastal hotels were fully booked.",
+      "hint": "No mezcles 'despite' con 'in spite of'."
+    },
+    "answer": "Despite the high prices, the coastal hotels were fully booked.",
+    "accepted_answers": ["In spite of the high prices, the coastal hotels were fully booked."],
+    "explanation_md": "Decimos **despite + sustantivo** o **in spite of + sustantivo**, pero **nunca `despite of`**.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "despite"
+  },
+  {
+    "lesson_slug": "b1-u10-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe el contraste usando la palabra clave sin cambiar el significado.",
+    "content": {
+      "original_sentence": "Although it was raining heavily, hundreds of volunteers cleaned the park.",
+      "keyword": "despite"
+    },
+    "answer": "Despite the heavy rain, hundreds of volunteers cleaned the park.",
+    "accepted_answers": [
+      "Hundreds of volunteers cleaned the park despite the heavy rain.",
+      "Despite it raining heavily, hundreds of volunteers cleaned the park."
+    ],
+    "explanation_md": "*Although + sujeto + verbo* (*Although it was raining*) pasa a **Despite + frase nominal** (**Despite the heavy rain**).",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "although"
+  },
+  {
+    "lesson_slug": "b1-u10-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el argumento y elige la opción exacta.",
+    "content": {
+      "audio_text": "Solar panels require an initial investment. However, they lower electricity bills for decades.",
+      "options": [
+        "Solar panels require an initial investment. However, they lower electricity bills for decades.",
+        "Solar panels have no environmental impact. Therefore, nobody installs them nowadays.",
+        "Although solar panels are free, they increase electricity bills every winter."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Solar panels require an initial investment. However, they lower electricity bills for decades.",
+    "accepted_answers": [],
+    "explanation_md": "**However,** introduce un contraste fuerte al comienzo de la segunda oración.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "however"
+  },
+  {
+    "lesson_slug": "b1-u10-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacción integradora B1 (50–90 palabras): escribe un breve texto de opinión sobre cómo podemos viajar o vivir en la ciudad de manera más sostenible. Usa al menos dos conectores ('although', 'despite', 'however' o 'in order to') y cuida los patrones verbales ('-ing' vs. 'to + infinitivo').",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de conectores de contraste ('although', 'despite', 'however')",
+        "Expresión clara de propósito ('to' / 'in order to + verbo')",
+        "Patrones verbales correctos ('avoid + -ing', 'decide + to', 'instead of + -ing')",
+        "Vocabulario temático B1 (environment, sustainable, pollution, community, impact)"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "Although many people feel that individual actions are too small, daily habits have a real impact on the environment. In cities, we can decide to use public transport or bicycles in order to reduce air pollution. Similarly, when we travel, avoiding single-use plastics and supporting local businesses helps host communities thrive. Sustainable choices require a bit of planning. However, they protect the places we love for future generations."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Excelente cierre pre-examen! Argumentar conectando ideas con **Although**, **in order to** y **However** refleja plena madurez comunicativa de nivel B1.",
+    "grammar": "b1-connectors-contrast-purpose",
+    "vocab": "however"
+  }
+]

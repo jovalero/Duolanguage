@@ -1,0 +1,285 @@
+[
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Focaliza la oración mediante una pseudo-hendida encabezada por 'What' y la palabra clave.",
+    "content": {
+      "original_sentence": "The sudden opacity of their offshore subsidiaries deserves closer investigation.",
+      "keyword": "WARRANTS"
+    },
+    "answer": "What warrants closer investigation is the sudden opacity of their offshore subsidiaries.",
+    "accepted_answers": [
+      "What warrants closer scrutiny is the sudden opacity of their offshore subsidiaries."
+    ],
+    "explanation_md": "**What warrants... is + foco nominal** desplaza el elemento clave al final de la oración (*end-focus*) para maximizar su prominencia.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "warrant"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración hendida exclusiva encabezada por 'All'.",
+    "content": {
+      "sentence": "All the archival team sought ___ to foreground forgotten testimonies from dockworkers.",
+      "hint": "verbo copulativo singular en pasado",
+      "options": ["was", "were", "did", "had"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "Las hendidas con **All + sujeto + verbo** concuerdan en singular (**was / is**) cuando el foco es una acción en infinitivo.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "foreground"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el conector relativo incorrecto en esta oración hendida inferencial con 'It'.",
+    "content": {
+      "incorrect_sentence": "It is not funding shortages what lie at the crux of the dispute, but governance.",
+      "hint": "En las 'It-clefts' el relativo es 'that' (o 'which/who'), nunca 'what'."
+    },
+    "answer": "It is not funding shortages that lie at the crux of the dispute, but governance.",
+    "accepted_answers": [],
+    "explanation_md": "¡Error típico de interferencia del español (*No es X lo que...*)! En una **It-cleft** siempre usamos **It is X that...**, jamás *It is X what...*.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "crux"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una pseudo-hendida con 'What' y el verbo 'underscore'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo que estos apagones subrayan es la fragilidad de la red."
+    },
+    "answer": "What these blackouts underscore is the fragility of the grid.",
+    "accepted_answers": [
+      "What these power outages underscore is the fragility of the grid.",
+      "What these blackouts underscore is the grid's fragility."
+    ],
+    "explanation_md": "**What + sujeto + underscore(s) + is...** es una estructura predilecta en editoriales y ensayos argumentativos C1.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "underscore"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la aclaración del mediador y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "It is not tariff rates that remain the main bone of contention, but origin rules.",
+      "options": [
+        "It is not tariff rates that remain the main bone of contention, but origin rules.",
+        "It is not tariff rates what remain the main bone of contention, but origin rules.",
+        "What is not tariff rates that remain the main bone of contention, but origin rules."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is not tariff rates that remain the main bone of contention, but origin rules.",
+    "accepted_answers": [],
+    "explanation_md": "La hendida contrastiva **It is not X that..., but Y** corrige malentendidos con nitidez quirúrgica.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "contention"
+  },
+
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Antepón el predicado para enfatizar la envergadura del fenómeno usando la palabra clave.",
+    "content": {
+      "original_sentence": "The magnitude of the cyberattack was so great that customs terminals halted nationwide.",
+      "keyword": "SUCH"
+    },
+    "answer": "Such was the magnitude of the cyberattack that customs terminals halted nationwide.",
+    "accepted_answers": [],
+    "explanation_md": "**Such + be + sintagma nominal + that...** invierte el verbo *be* y el sujeto para lograr un comienzo de gran fuerza retórica.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "magnitude"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una anteposición enfática con 'So + adjetivo'.",
+    "content": {
+      "words": ["were", "disconcerting", "resigned", "revelations", "So", "the", "that", "ministers"],
+      "translation": "Tan desconcertantes fueron las revelaciones que varios ministros renunciaron."
+    },
+    "answer": "So disconcerting were the revelations that ministers resigned.",
+    "accepted_answers": ["So disconcerting were the revelations that ministers resigned"],
+    "explanation_md": "Al anteponer **So + adjetivo**, invertimos el verbo copulativo (**were**) antes del sujeto (**the revelations**).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "disconcerting"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura con predicado adjetival antepuesto.",
+    "content": {
+      "sentence": "Pivotal to the peace accord ___ the envoy's quiet diplomatic gravitas.",
+      "hint": "concordancia con el sujeto pospuesto singular 'gravitas'",
+      "options": ["was", "were", "did", "had"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "En construcciones con predicado antepuesto (**Pivotal to X is/was Y**), el verbo concuerda con el sujeto real pospuesto (*gravitas*, incontable singular).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "gravitas"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa con anteposición participial.",
+    "content": {
+      "audio_text": "Gone are the days when monopolies could ignore environmental accountability.",
+      "audio_asset_id": null,
+      "hint": "Participio antepuesto 'Gone' + inversión de 'to be'"
+    },
+    "answer": "Gone are the days when monopolies could ignore environmental accountability.",
+    "accepted_answers": ["Gone are the days when monopolies could ignore environmental accountability"],
+    "explanation_md": "**Gone are the days when...** (*Atrás quedaron los días en que...*) es un clásico recurso de apertura en ensayos C1.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "pivotal"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de énfasis analítico con su traducción precisa al español.",
+    "content": {
+      "pairs": [
+        { "en": "pivotal", "es": "decisivo" },
+        { "en": "gravitas", "es": "aplomo solemne" },
+        { "en": "disconcerting", "es": "inquietante" },
+        { "en": "crux", "es": "meollo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario de alto impacto frecuente en estructuras de focalización y anteposición.",
+    "grammar": null,
+    "vocab": "pivotal"
+  },
+
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el extracto de un discurso inaugural sobre política científica y responde las preguntas.",
+    "content": {
+      "passage_md": "Gone are the days when basic research could rely solely on short-term corporate patronage. What the semiconductor shortage underscored was how indispensable public laboratories remain as a catalyst for foundational breakthroughs. It is not commercial application that scientists disdain; rather, it is the demand for quarterly returns that stifles curiosity-driven inquiry. Equally salient to our overarching national strategy is talent mobility: such is the global competition for quantum physicists that visa bottlenecks now pose a direct threat to industrial sovereignty.",
+      "questions": [
+        {
+          "prompt": "What lesson did the semiconductor shortage highlight according to the speaker?",
+          "options": [
+            "Public laboratories remain indispensable catalysts for foundational breakthroughs",
+            "Private corporations should take over all curiosity-driven inquiry",
+            "Basic research no longer requires specialized quantum physicists"
+          ],
+          "answer": "Public laboratories remain indispensable catalysts for foundational breakthroughs"
+        },
+        {
+          "prompt": "What precisely stifles curiosity-driven inquiry in the speaker's view?",
+          "options": [
+            "Pressure to deliver short-term quarterly returns",
+            "Scientists' hostility toward any commercial application",
+            "Excessive mobility of international researchers"
+          ],
+          "answer": "Pressure to deliver short-term quarterly returns"
+        },
+        {
+          "prompt": "Why are visa bottlenecks described as a threat to industrial sovereignty?",
+          "options": [
+            "Because global competition for quantum physicists is extraordinarily intense",
+            "Because domestic universities have abolished physics departments",
+            "Because foreign patents cannot be licensed across borders"
+          ],
+          "answer": "Because global competition for quantum physicists is extraordinarily intense"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El discurso entrelaza *Gone are the days*, *What X underscored was*, *It is not X that...* y *Equally salient is / such is* para sostener la atención del auditorio.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "catalyst"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error de concordancia en la anteposición de predicado adjetival.",
+    "content": {
+      "incorrect_sentence": "Equally salient to the inquiry was the three undisclosed offshore transfers.",
+      "hint": "El sujeto pospuesto 'the three undisclosed offshore transfers' es plural."
+    },
+    "answer": "Equally salient to the inquiry were the three undisclosed offshore transfers.",
+    "accepted_answers": [],
+    "explanation_md": "Al invertir un adjetivo predicativo frontal, el verbo debe concordar en plural (**were**) con el sujeto pospuesto (**transfers**).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "salient"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "type": "rephrase",
+    "position": 3,
+    "prompt": "Reescribe usando una oración hendida con 'It' para resaltar el rol detonante del informe.",
+    "content": {
+      "original_sentence": "The whistleblower's dossier acted as a catalyst for overarching judicial reform.",
+      "keyword": "CATALYST"
+    },
+    "answer": "It was the whistleblower's dossier that acted as a catalyst for overarching judicial reform.",
+    "accepted_answers": [
+      "What acted as a catalyst for overarching judicial reform was the whistleblower's dossier."
+    ],
+    "explanation_md": "Tanto la **It-cleft** (*It was X that...*) como la **What-cleft** aíslan con nitidez el agente detonante.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "overarching"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando anteposición enfática con 'Indispensable to'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Indispensable para nuestro objetivo general es una prensa independiente."
+    },
+    "answer": "Indispensable to our overarching goal is an independent press.",
+    "accepted_answers": [
+      "Indispensable to our overarching objective is an independent press."
+    ],
+    "explanation_md": "Anteponer **Indispensable to X is Y** otorga cierre enfático al concepto nuevo (*an independent press*).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "indispensable"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una reseña crítica o columna de opinión (120-200 palabras) sobre un documental, libro o reforma educativa reciente que haya cambiado el debate público. Utiliza al menos dos oraciones hendidas ('What / All / It is... that') y una anteposición enfática ('Such was... / So... / Central to...').",
+    "content": {
+      "rubric_focus": [
+        "Control de hendidas (What..., All..., It is not X that...) para dirigir el foco argumentativo",
+        "Inclusión de al menos una estructura de predicado antepuesto con inversión (Such was, So + adj, Pivotal/Salient to)",
+        "Riqueza léxica C1 (underscore, crux, catalyst, overarching, disconcerting)"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "Few documentaries this decade have reshaped civic debate as decisively as Silent Estuaries. What sets Sofia Marin's film apart from conventional environmental journalism is its forensic restraint: all the director does is foreground municipal water ledgers alongside interviews with coastal engineers.\n\nIt is not industrial growth itself that the documentary condemns, but the regulatory opacity surrounding chemical discharge permits. So disconcerting were the archival findings presented in the final act that regional prosecutors opened a formal inquiry within forty-eight hours of the premiere.\n\nCentral to the film's overarching message is an indispensable truth: ecological restoration hinges on public access to real-time data. Such has been its resonance across university campuses that Silent Estuaries may well prove a lasting catalyst for transparency legislation."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En una reseña CAE C1, alternar hendidas y anteposiciones evita la monotonía de oraciones declarativas planas (*Sujeto + Verbo + Objeto*).",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "salient"
+  }
+]

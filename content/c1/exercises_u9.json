@@ -1,0 +1,292 @@
+[
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error sintáctico tras la conjunción concesiva culta 'albeit'.",
+    "content": {
+      "incorrect_sentence": "The vaccine candidate showed promising efficacy, albeit it required ultra-cold storage.",
+      "hint": "'Albeit' no admite sujeto + verbo conjugado; usa 'although' o reduce tras 'albeit' a sintagma participial/preposicional."
+    },
+    "answer": "The vaccine candidate showed promising efficacy, albeit with ultra-cold storage requirements.",
+    "accepted_answers": [
+      "The vaccine candidate showed promising efficacy, although it required ultra-cold storage."
+    ],
+    "explanation_md": "**Albeit** solo introduce adjetivos, adverbios o sintagmas no finitos (*albeit slowly*, *albeit with caveats*), jamás una oración finita completa.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "albeit"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la concesión inicial en registro jurídico-académico usando la preposición indicada.",
+    "content": {
+      "original_sentence": "Despite intense diplomatic pressure, the tribunal upheld its ruling.",
+      "keyword": "NOTWITHSTANDING"
+    },
+    "answer": "Notwithstanding intense diplomatic pressure, the tribunal upheld its ruling.",
+    "accepted_answers": [
+      "Intense diplomatic pressure notwithstanding, the tribunal upheld its ruling."
+    ],
+    "explanation_md": "**Notwithstanding** puede preceder o posponerse al sintagma nominal sin preposición *of*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "notwithstanding"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el conector que delimita con precisión la medida exacta en que es válido el argumento.",
+    "content": {
+      "sentence": "Their critique is useful ___ it exposes gaps in rural broadband coverage.",
+      "hint": "'en la medida en que / dado que'",
+      "options": ["inasmuch as", "whereas", "albeit", "lest"]
+    },
+    "answer": "inasmuch as",
+    "accepted_answers": [],
+    "explanation_md": "**Inasmuch as** acota la validez de una proposición al aspecto específico que sigue.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "inasmuch as"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la comparación macroeconómica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Export manufacturing rebounded briskly, whereas domestic retail remained sluggish, albeit stable.",
+      "options": [
+        "Export manufacturing rebounded briskly, whereas domestic retail remained sluggish, albeit stable.",
+        "Export manufacturing rebounded briskly, albeit domestic retail remained sluggish, whereas stable.",
+        "Export manufacturing rebounded briskly, notwithstanding domestic retail remained sluggish."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Export manufacturing rebounded briskly, whereas domestic retail remained sluggish, albeit stable.",
+    "accepted_answers": [],
+    "explanation_md": "**Whereas** contrasta dos cláusulas finitas completas, mientras **albeit** matiza únicamente el adjetivo *stable*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "whereas"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada conector o adjetivo contrastivo con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "albeit", "es": "si bien" },
+        { "en": "notwithstanding", "es": "no obstante" },
+        { "en": "inasmuch as", "es": "en la medida en que" },
+        { "en": "counterintuitive", "es": "contraintuitivo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Herramientas indispensables para matizar concesiones y límites argumentativos.",
+    "grammar": null,
+    "vocab": "counterintuitive"
+  },
+
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Antepón el adjetivo en estructura concesiva invertida usando la palabra clave.",
+    "content": {
+      "original_sentence": "Although her keynote was compelling, skeptical delegates demanded audited figures.",
+      "keyword": "THOUGH"
+    },
+    "answer": "Compelling though her keynote was, skeptical delegates demanded audited figures.",
+    "accepted_answers": [
+      "Compelling though her keynote may have been, skeptical delegates demanded audited figures."
+    ],
+    "explanation_md": "El patrón **Adjetivo + though / as + sujeto + verbo** realza la cualidad concedida antes de introducir el contrapunto.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "compelling"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para construir una concesiva verbal antepuesta con 'Try as'.",
+    "content": {
+      "words": ["might", "could", "surmount", "Try", "they", "negotiators", "as", "not", "deadlock"],
+      "translation": "Por más que lo intentaron, los negociadores no pudieron superar el estancamiento."
+    },
+    "answer": "Try as they might, negotiators could not surmount deadlock.",
+    "accepted_answers": ["Try as they might negotiators could not surmount deadlock"],
+    "explanation_md": "**Try as they might** (*Por más que lo intentaron*) antepone el infinitivo base seguido de `as + sujeto + may/might`.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "surmount"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la concesiva inicial que acompaña a un verbo de aprecio o respeto.",
+    "content": {
+      "sentence": "___ as I admire the architect's audacity, the acoustics remain flawed.",
+      "hint": "'Por mucho que admire...'",
+      "options": ["Much", "Although", "Despite", "However"]
+    },
+    "answer": "Much",
+    "accepted_answers": [],
+    "explanation_md": "Ante verbos como *admire, respect, appreciate* o *regret*, la fórmula correcta es **Much as + sujeto + verbo** (o *Much though...*).",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "formidable"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración concesiva antepuesta.",
+    "content": {
+      "audio_text": "Paradoxical as it may seem, stricter building codes lowered insurance costs.",
+      "audio_asset_id": null,
+      "hint": "Adjetivo inicial + as it may seem"
+    },
+    "answer": "Paradoxical as it may seem, stricter building codes lowered insurance costs.",
+    "accepted_answers": ["Paradoxical as it may seem stricter building codes lowered insurance costs"],
+    "explanation_md": "**Paradoxical as / though it may seem** prepara al lector para un hallazgo contraintuitivo.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "paradoxical"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando adjetivo antepuesto con 'though' y 'formidable'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por imponentes que sean los obstáculos, debemos superarlos."
+    },
+    "answer": "Formidable though the obstacles may be, we must surmount them.",
+    "accepted_answers": [
+      "Formidable though the obstacles are, we must surmount them.",
+      "Formidable as the obstacles may be, we must surmount them."
+    ],
+    "explanation_md": "**Formidable though/as the obstacles may be** ofrece una cadencia ensayística muy superior a *Although the obstacles are formidable*.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "formidable"
+  },
+
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo dialéctico sobre política industrial verde y responde las preguntas.",
+    "content": {
+      "passage_md": "Debates over industrial decarbonization often degenerate into a sterile dichotomy between laissez-faire orthodoxy and heavy-handed protectionism. Compelling though free-market critiques of poorly targeted subsidies may be, historical evidence stands in stark contrast to the claim that price signals alone can transform energy grids in time. Virtually every major clean-tech breakthrough—solar photovoltaics included—benefited from early public procurement, albeit alongside fierce private competition. Critics must therefore concede that state coordination plays a vital role, inasmuch as private capital rarely underwrites forty-year transmission horizons on its own. Notwithstanding formidable fiscal constraints, smart green industrial policy complements market discipline rather than replacing it.",
+      "questions": [
+        {
+          "prompt": "What framing of the decarbonization debate does the author reject?",
+          "options": [
+            "A false dichotomy between pure laissez-faire and heavy-handed protectionism",
+            "The view that solar photovoltaics benefited from private competition",
+            "The claim that fiscal constraints exist in modern economies"
+          ],
+          "answer": "A false dichotomy between pure laissez-faire and heavy-handed protectionism"
+        },
+        {
+          "prompt": "Why does the author argue that state coordination is necessary?",
+          "options": [
+            "Because private capital seldom finances forty-year transmission horizons alone",
+            "Because private competition slows down clean-tech breakthroughs",
+            "Because price signals have no influence on energy consumption"
+          ],
+          "answer": "Because private capital seldom finances forty-year transmission horizons alone"
+        },
+        {
+          "prompt": "How did solar photovoltaics develop according to the passage?",
+          "options": [
+            "Through early public procurement combined with intense private competition",
+            "Exclusively through state monopolies shielded from rivals",
+            "Without any public funding or procurement incentives"
+          ],
+          "answer": "Through early public procurement combined with intense private competition"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto modela la estructura dialéctica C1: concede puntos válidos al adversario (*Compelling though... may be*) antes de refutar su premisa (*stands in stark contrast*, *inasmuch as*, *Notwithstanding*).",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "dichotomy"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura concesiva mal formada al inicio de la oración.",
+    "content": {
+      "incorrect_sentence": "Although much we concede their good intentions, the stark disparity persists.",
+      "hint": "Sustituye 'Although much' por la fórmula idiomática correcta 'Much as' (o 'Much though')."
+    },
+    "answer": "Much as we concede their good intentions, the stark disparity persists.",
+    "accepted_answers": [
+      "Much though we concede their good intentions, the stark disparity persists."
+    ],
+    "explanation_md": "En inglés no existe *Although much + S + V*; la estructura fija es **Much as / Much though + sujeto + verbo**.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "concede"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Expresa oposición marcada entre ambos resultados utilizando la colocación con la palabra clave.",
+    "content": {
+      "original_sentence": "Rural literacy rose sharply, which contrasts dramatically with the stagnation seen in peri-urban districts.",
+      "keyword": "STARK"
+    },
+    "answer": "Rural literacy rose sharply, in stark contrast to the stagnation seen in peri-urban districts.",
+    "accepted_answers": [
+      "The sharp rise in rural literacy stands in stark contrast to the stagnation seen in peri-urban districts."
+    ],
+    "explanation_md": "**(Stand) in stark contrast to** es una colocación de referencia obligada en ensayos comparativos de nivel C1.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "stark"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'albeit' y el sustantivo 'dichotomy'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El libro supera esa falsa dicotomía, si bien de forma tentativa."
+    },
+    "answer": "The book surmounts that false dichotomy, albeit tentatively.",
+    "accepted_answers": [
+      "The book overcomes that false dichotomy, albeit tentatively.",
+      "The book surmounts that false dichotomy, albeit in a tentative manner."
+    ],
+    "explanation_md": "**Albeit tentatively** demuestra el uso exacto de *albeit* ante un adverbio sin verbo finito.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "dichotomy"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Redacta un ensayo argumentativo CAE (120-200 palabras) sobre si el crecimiento económico y la preservación ecológica son irreconciliables o complementarios. Incluye al menos dos conectores formales ('albeit', 'notwithstanding', 'whereas', 'inasmuch as') y una concesiva invertida ('Adj + though/as', 'Much as', 'Try as').",
+    "content": {
+      "rubric_focus": [
+        "Uso impecable de 'albeit' (sin verbo finito) y 'notwithstanding' o 'inasmuch as'",
+        "Inclusión de al menos una concesiva con anteposición ('Compelling though...', 'Much as...')",
+        "Estructura contraargumentativa equilibrada que supere una falsa dicotomía"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "Framing ecological stewardship and economic prosperity as mutually exclusive rests on an outdated dichotomy. Compelling though degrowth critiques of extractive industries may be, historical experience demonstrates that rising living standards need not hinge on resource depletion.\n\nIn nineteenth-century industrial centers, output expanded through coal combustion, whereas contemporary productivity gains increasingly stem from grid electrification, circular materials, and software optimization. Critics rightly point out that green transitions entail formidable upfront investment; even proponents must concede that displaced mining regions face stark adjustment costs, albeit temporary ones if retraining is well funded.\n\nNotwithstanding short-term fiscal pressures, delaying decarbonization proves far costlier inasmuch as climate disruption destroys agricultural and coastal capital alike. Much as vested interests resist regulatory reform, clean innovation remains our most viable engine of durable growth."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El ensayo integra *Compelling though... may be*, *whereas*, *concede*, *albeit temporary ones*, *Notwithstanding*, *inasmuch as* y *Much as*.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "stark"
+  }
+]

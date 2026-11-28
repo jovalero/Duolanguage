@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "a2-past-simple-regular-irregular",
+    "title": "Past Simple — Regular (-ed) & Irregular Verbs",
+    "explanation_md": "Usamos el **Past Simple** para acciones terminadas en un momento definido del pasado (*yesterday, last year, two days ago*). La forma afirmativa es **igual para todos los sujetos**:\n- **Regulares:** agregan **-ed** (*stay -> stayed*, *arrive -> arrived*, *try -> tried*, *stop -> stopped*).\n- **Irregulares frecuentes:** cambian su raíz y deben memorizarse: `leave -> left`, `lose -> lost`, `find -> found`, `meet -> met`, `forget -> forgot`, `go -> went`, `buy -> bought`.",
+    "examples": [
+      { "en": "We arrived in Cusco late at night.", "es": "Llegamos a Cusco tarde a la noche." },
+      { "en": "I lost my luggage at the airport, but they found it.", "es": "Perdí mi equipaje en el aeropuerto, pero lo encontraron." },
+      { "en": "She met her best friend five years ago.", "es": "Ella conoció a su mejor amiga hace cinco años." }
+    ]
+  },
+  {
+    "slug": "a2-past-simple-neg-questions",
+    "title": "Past Simple — Negatives, Questions (did / didn't) & 'ago'",
+    "explanation_md": "Para negar y preguntar en pasado con cualquier verbo (salvo *was/were* y modales) usamos el auxiliar **did**. ¡Atención! Cuando aparece **did** o **didn't**, el verbo principal vuelve a su **forma base**:\n- **Negación:** `I didn't miss the flight.` (nunca *didn't missed*).\n- **Pregunta:** `Did you stay in a hostel?` / `Where did they go?`\n- **ago** (*hace...*) se ubica **después** del período de tiempo: *three days ago* (*hace tres días*).",
+    "examples": [
+      { "en": "He didn't forget the tickets.", "es": "Él no olvidó los pasajes." },
+      { "en": "Did you visit the museum two days ago?", "es": "¿Visitaste el museo hace dos días?" },
+      { "en": "When did your flight leave?", "es": "¿Cuándo salió tu vuelo?" }
+    ]
+  },
+  {
+    "slug": "a2-comparative-adjectives",
+    "title": "Comparatives (-er than, more ... than & as ... as)",
+    "explanation_md": "Para comparar dos lugares, personas o cosas:\n- **Adjetivos cortos (1 sílaba o 2 terminados en `-y`):** agregan **-er + than** (*quiet -> quieter than*, *safe -> safer than*, *noisy -> noisier than*, *big -> bigger than*).\n- **Adjetivos largos (2+ sílabas):** usan **more + adjetivo + than** (*more modern than*, *more comfortable than*).\n- **Irregulares:** `good -> better`, `bad -> worse`, `far -> further`.\n- **Igualdad:** **(not) as + adjetivo base + as** (*The bus isn't as fast as the subway*).",
+    "examples": [
+      { "en": "This neighborhood is quieter than downtown.", "es": "Este barrio es más tranquilo que el centro." },
+      { "en": "Trains are more comfortable than buses.", "es": "Los trenes son más cómodos que los colectivos." },
+      { "en": "Walking isn't as stressful as driving in traffic.", "es": "Caminar no es tan estresante como manejar en el tránsito." }
+    ]
+  },
+  {
+    "slug": "a2-superlative-adjectives",
+    "title": "Superlatives (the -est / the most ...) & Irregulars",
+    "explanation_md": "El **superlativo** destaca un elemento dentro de un grupo de tres o más. Siempre lleva el artículo **the**:\n- **Adjetivos cortos:** **the + adjetivo-est** (*the safest*, *the busiest*, *the oldest*).\n- **Adjetivos largos:** **the most + adjetivo** (*the most popular*, *the most dangerous*).\n- **Irregulares:** `good -> the best`, `bad -> the worst`, `far -> the furthest`.\n- Con lugares usamos la preposición **in** (no *of*): *the tallest building **in** the city*.",
+    "examples": [
+      { "en": "This is the most popular square in the city.", "es": "Esta es la plaza más popular de la ciudad." },
+      { "en": "Subway Line B is the fastest way to get downtown.", "es": "La línea B de subte es la forma más rápida de llegar al centro." },
+      { "en": "What is the best restaurant in your neighborhood?", "es": "¿Cuál es el mejor restaurante de tu barrio?" }
+    ]
+  },
+  {
+    "slug": "a2-should-advice",
+    "title": "Giving Advice with 'should' & 'shouldn't'",
+    "explanation_md": "Usamos el verbo modal **should** (*deberías*) y **shouldn't** (*no deberías*) para dar consejos, sugerencias o recomendaciones de salud:\n- Es invariable para todas las personas y va seguido del **verbo base sin `to`**: `You should rest.` (nunca *should to rest* ni *should rests*).\n- Para pedir consejo usamos **Should I...?** o **What should I do?**",
+    "examples": [
+      { "en": "You have a high fever; you should see a doctor.", "es": "Tienes fiebre alta; deberías ver a un médico." },
+      { "en": "He shouldn't drink cold water with a sore throat.", "es": "Él no debería tomar agua fría con dolor de garganta." },
+      { "en": "Should I make an appointment today?", "es": "¿Debería pedir un turno hoy?" }
+    ]
+  },
+  {
+    "slug": "a2-have-to-must",
+    "title": "Obligation & Rules (have to, don't have to & mustn't)",
+    "explanation_md": "Expresamos normas y obligaciones con matices muy distintos en negativo:\n- **have to / has to + verbo base:** obligación externa o regla (*She has to take this medicine twice a day*).\n- **don't / doesn't have to:** **ausencia de necesidad** (*no hace falta que...*, pero puedes hacerlo si quieres).\n- **mustn't** (*must not*): **prohibición estricta** (*está prohibido / no debes hacerlo bajo ningún concepto*).",
+    "examples": [
+      { "en": "You need a prescription: you have to visit the clinic.", "es": "Necesitas receta médica: tienes que visitar la clínica." },
+      { "en": "We don't have to pay today; the consultation is free.", "es": "No tenemos que pagar hoy; la consulta es gratuita." },
+      { "en": "Patients mustn't smoke inside the hospital.", "es": "Los pacientes no deben fumar dentro del hospital." }
+    ]
+  },
+  {
+    "slug": "a2-present-perfect-ever-never",
+    "title": "Present Perfect for Life Experiences (ever & never)",
+    "explanation_md": "Usamos el **Present Perfect** (**have / has + participio pasado**) para hablar de experiencias de vida en cualquier momento hasta hoy, **sin mencionar cuándo ocurrieron**:\n- **Participios:** regulares en **-ed** (*climbed, tried*); irregulares propios (*be -> been*, *go -> gone*, *win -> won*, *eat -> eaten*, *see -> seen*).\n- **ever** (*¿alguna vez?*) en preguntas: `Have you ever traveled abroad?`\n- **never** (*nunca*) con verbo afirmativo: `She has never seen the ocean.`",
+    "examples": [
+      { "en": "Have you ever climbed a mountain?", "es": "¿Alguna vez has escalado una montaña?" },
+      { "en": "I've never tried Japanese food.", "es": "Nunca he probado la comida japonesa." },
+      { "en": "My brother has won two photography prizes.", "es": "Mi hermano ha ganado dos premios de fotografía." }
+    ]
+  },
+  {
+    "slug": "a2-present-perfect-vs-past-simple",
+    "title": "Present Perfect vs. Past Simple",
+    "explanation_md": "La diferencia clave para hispanohablantes depende de si el tiempo está **abierto** o **cerrado**:\n- **Present Perfect:** importa la experiencia o cuántas veces ocurrió hasta hoy (*ever, never, once, twice*), sin fecha: *I've been to an island twice.*\n- **Past Simple:** usamos fecha o momento terminado (*yesterday, in 2022, last summer, when I was ten*): *I went there in 2022.*\n- Nota: **been to** = fue y ya regresó; **gone to** = fue y sigue allá.",
+    "examples": [
+      { "en": "I've been to Brazil twice. I went to Rio last year.", "es": "He estado en Brasil dos veces. Fui a Río el año pasado." },
+      { "en": "Have you ever been to a rock concert? Yes, I saw Coldplay in 2023.", "es": "¿Alguna vez fuiste a un recital de rock? Sí, vi a Coldplay en 2023." }
+    ]
+  },
+  {
+    "slug": "a2-quantifiers-lot-few-little",
+    "title": "Quantifiers: a lot of, much, many, a few & a little",
+    "explanation_md": "Elegimos el cuantificador según si el sustantivo es **contable plural** (*customers, coins*) o **incontable** (*cash, time*):\n- **Gran cantidad:** **a lot of** sirve para ambos en oraciones afirmativas. En negativas y preguntas preferimos **many** (contables) y **much** (incontables).\n- **Pequeña cantidad positiva:** **a few** (*unos pocos* + contable plural) vs. **a little** (*un poco de* + incontable).",
+    "examples": [
+      { "en": "There are a lot of customers in the queue today.", "es": "Hay muchos clientes en la fila hoy." },
+      { "en": "I only have a little cash in my wallet.", "es": "Solo tengo un poco de efectivo en mi billetera." },
+      { "en": "She bought a few shirts on sale.", "es": "Ella compró unas pocas camisas en oferta." }
+    ]
+  },
+  {
+    "slug": "a2-too-and-enough",
+    "title": "Degree & Sufficiency: too, too much/many & (not) enough",
+    "explanation_md": "Para explicar problemas al comprar o evaluar si algo alcanza:\n- **Exceso (siempre con matiz negativo de problema):**\n  - **too + adjetivo**: *These jeans are **too tight**.*\n  - **too much + incontable** / **too many + contable plural**: *too much money*, *too many people*.\n- **Suficiencia (¡cuidado con el orden!):**\n  - **adjetivo + enough**: *big enough* (*lo suficientemente grande*).\n  - **enough + sustantivo**: *enough cash* (*suficiente efectivo*).",
+    "examples": [
+      { "en": "This jacket isn't loose enough for me.", "es": "Esta campera no es lo suficientemente holgada para mí." },
+      { "en": "I don't have enough money to buy it without a discount.", "es": "No tengo suficiente dinero para comprarlo sin descuento." },
+      { "en": "Don't spend too much cash on souvenirs.", "es": "No gastes demasiado efectivo en recuerdos." }
+    ]
+  },
+  {
+    "slug": "a2-will-predictions-decisions",
+    "title": "Future with 'will / won't' — Predictions, Offers & Decisions",
+    "explanation_md": "Usamos el modal **will** (`'ll`) y su negativo **won't** (*will not*) + **verbo base** en tres casos principales:\n1. **Decisiones espontáneas** tomadas en el momento de hablar: *I'm thirsty — I'll get some water.*\n2. **Promesas y ofrecimientos:** *I'll lend you my umbrella.* / *I promise I won't be late.*\n3. **Predicciones basadas en opinión** (frecuente con *I think, I hope, probably*): *She'll probably get the job.*",
+    "examples": [
+      { "en": "Don't worry, I'll help you prepare for the interview.", "es": "No te preocupes, te ayudaré a prepararte para la entrevista." },
+      { "en": "I think our company will open a new office soon.", "es": "Creo que nuestra empresa abrirá una nueva oficina pronto." },
+      { "en": "I promise I won't tell anyone.", "es": "Prometo que no le diré a nadie." }
+    ]
+  },
+  {
+    "slug": "a2-will-vs-going-to",
+    "title": "'will' vs. 'be going to' & Present Continuous for Arrangements",
+    "explanation_md": "En inglés elegimos la forma de futuro según el grado de planificación:\n- **will:** decisión en el acto u opinión (*I think it'll rain*).\n- **be going to + verbo:** intención decidida previamente o predicción con evidencia visible (*I'm going to move next year*).\n- **Present Continuous con referencia futura:** citas y acuerdos ya agendados con otras personas, hora o lugar confirmado (*I'm having an interview at 10 a.m. tomorrow*).",
+    "examples": [
+      { "en": "She's going to study software engineering after she graduates.", "es": "Ella va a estudiar ingeniería de software después de graduarse." },
+      { "en": "We're celebrating Leo's birthday on Saturday night.", "es": "Festejamos el cumpleaños de Leo el sábado a la noche (ya organizado)." },
+      { "en": "Oh, my bag is heavy! — Wait, I'll carry it for you.", "es": "¡Uy, mi bolso está pesado! — Espera, yo te lo llevo." }
+    ]
+  },
+  {
+    "slug": "a2-past-continuous",
+    "title": "Past Continuous (was / were + verb-ing)",
+    "explanation_md": "El **Past Continuous** describe una acción que estaba **en progreso** en un momento específico del pasado o sirve para ambientar una escena al comenzar un relato:\n- **I / he / she / it + was (wasn't) + verbo-ing**\n- **you / we / they + were (weren't) + verbo-ing**\n- Pregunta: `What were you doing at eight last night?`",
+    "examples": [
+      { "en": "The sun was shining and children were laughing in the park.", "es": "El sol brillaba y los niños se reían en el parque." },
+      { "en": "It wasn't snowing when we left the hotel.", "es": "No estaba nevando cuando salimos del hotel." },
+      { "en": "Were you waiting for the bus at seven?", "es": "¿Estabas esperando el colectivo a las siete?" }
+    ]
+  },
+  {
+    "slug": "a2-past-continuous-when-while",
+    "title": "Past Continuous vs. Past Simple (when & while)",
+    "explanation_md": "Al contar anécdotas combinamos ambos tiempos pasados:\n- **Acción larga de fondo:** **Past Continuous** (suele ir precedida por **while**, *mientras*).\n- **Acción corta que interrumpe:** **Past Simple** (suele ir precedida por **when**, *cuando*).\n- Ejemplo modelo: *While I **was walking** home, my phone **rang**.* (Si *while/when* encabeza la oración, separamos las cláusulas con coma).",
+    "examples": [
+      { "en": "I was carrying two bags when I suddenly slipped and fell.", "es": "Estaba llevando dos bolsas cuando de repente resbalé y me caí." },
+      { "en": "While we were having dinner, the storm started.", "es": "Mientras estábamos cenando, empezó la tormenta." },
+      { "en": "She dropped her keys while she was running to the station.", "es": "Se le cayeron las llaves mientras corría hacia la estación." }
+    ]
+  },
+  {
+    "slug": "a2-first-conditional",
+    "title": "First Conditional (If + Present Simple, will + verb)",
+    "explanation_md": "Usamos el **First Conditional** para causas y consecuencias reales o probables en el futuro:\n- Estructura: **If + Present Simple**, **will / won't + verbo base**.\n- ¡Error típico del español a evitar! Nunca uses *will* dentro de la cláusula con **if**: decimos *If we **recycle** more...* (nunca *If we will recycle*).\n- También podemos invertir el orden sin coma: *We'll save energy if we turn off the screen.*",
+    "examples": [
+      { "en": "If we recycle plastic, we'll reduce pollution.", "es": "Si reciclamos plástico, reduciremos la contaminación." },
+      { "en": "If you don't charge your laptop, the battery will die.", "es": "Si no cargas tu computadora portátil, la batería se agotará." },
+      { "en": "What will happen if we waste too much water?", "es": "¿Qué pasará si desperdiciamos demasiada agua?" }
+    ]
+  },
+  {
+    "slug": "a2-infinitive-of-purpose-might",
+    "title": "Infinitive of Purpose (to + verb) & Possibility with 'might'",
+    "explanation_md": "- **Infinitivo de propósito (`to + verbo base`):** en español decimos *para + infinitivo* (*para proteger*), pero en inglés usamos **to** y **nunca** *for to*: *I use a strong password **to protect** my account.*\n- **Posibilidad futura (`might / might not + verbo base`):** expresa algo posible pero no seguro (*quizás / tal vez*, ~50% de certeza): *Take a jacket; it **might** get cold tonight.*",
+    "examples": [
+      { "en": "She downloaded the app to practice English on the train.", "es": "Ella descargó la aplicación para practicar inglés en el tren." },
+      { "en": "I might buy a new device next month, but I'm not sure yet.", "es": "Quizás compre un dispositivo nuevo el mes que viene, pero aún no estoy seguro." },
+      { "en": "We walk to work to save energy.", "es": "Caminamos al trabajo para ahorrar energía." }
+    ]
+  }
+]

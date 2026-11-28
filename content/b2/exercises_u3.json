@@ -1,0 +1,298 @@
+[
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la hipótesis sobre un evento pasado que ya no puede modificarse.",
+    "content": {
+      "sentence": "If the engineers ___ the pressure valve earlier, the leak would have been completely preventable.",
+      "hint": "cláusula 'if' del Third Conditional",
+      "options": ["had replaced", "would have replaced", "replaced", "have replaced"]
+    },
+    "answer": "had replaced",
+    "accepted_answers": [],
+    "explanation_md": "En el **Third Conditional**, la condición lleva **If + Past Perfect** (**had replaced**); jamás uses *would have* dentro de la cláusula con *if*.",
+    "grammar": "b2-third-conditional",
+    "vocab": "preventable"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando el condicional contrafactual con la palabra clave en mayúsculas (comienza con 'If we...'):",
+    "content": {
+      "original_sentence": "We didn't foresee the supply shortage, so we missed the launch window.",
+      "keyword": "FORESEEN"
+    },
+    "answer": "If we had foreseen the supply shortage, we wouldn't have missed the launch window.",
+    "accepted_answers": [
+      "If we'd foreseen the supply shortage, we wouldn't have missed the launch window.",
+      "If we had foreseen the supply shortage, we would not have missed the launch window."
+    ],
+    "explanation_md": "Al invertir la polaridad de dos hechos reales en pasado (*didn't foresee -> missed*), construimos **If we had foreseen..., we wouldn't have missed...**",
+    "grammar": "b2-third-conditional",
+    "vocab": "foresee"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para evaluar un desenlace pasado en retrospectiva.",
+    "content": {
+      "words": ["different", "hindsight", "been", "In", "could", "the", "outcome", "have"],
+      "translation": "En retrospectiva, el desenlace podría haber sido diferente."
+    },
+    "answer": "In hindsight the outcome could have been different",
+    "accepted_answers": ["The outcome could have been different in hindsight"],
+    "explanation_md": "**Could have been** suaviza la certeza de *would have been*, expresando una posibilidad real que se perdió en el pasado.",
+    "grammar": "b2-third-conditional",
+    "vocab": "hindsight"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis post-proyecto y elige la opción exacta.",
+    "content": {
+      "audio_text": "If they hadn't rushed the beta release, users might have forgiven the minor bugs.",
+      "options": [
+        "If they hadn't rushed the beta release, users might have forgiven the minor bugs.",
+        "If they didn't rush the beta release, users would forgive the minor bugs.",
+        "If they had rushed the beta release, users might have forgotten the minor bugs."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If they hadn't rushed the beta release, users might have forgiven the minor bugs.",
+    "accepted_answers": [],
+    "explanation_md": "**Might have forgiven** expresa una consecuencia probable (aunque no garantizada) bajo una condición pasada hipotética.",
+    "grammar": "b2-third-conditional",
+    "vocab": "outcome"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de análisis retrospectivo con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "hindsight", "es": "retrospectiva tras los hechos" },
+        { "en": "outcome", "es": "resultado o desenlace" },
+        { "en": "preventable", "es": "evitable o prevenible" },
+        { "en": "foresee", "es": "prever o anticipar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estas palabras aparecen constantemente junto al tercer condicional en auditorías, ensayos e informes ejecutivos.",
+    "grammar": null,
+    "vocab": "hindsight"
+  },
+
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico en la cláusula condicional de pasado.",
+    "content": {
+      "incorrect_sentence": "If the board would have been more decisive, the campaign wouldn't have backfired.",
+      "hint": "Elimina el modal condicional dentro de la cláusula introducida por 'If'."
+    },
+    "answer": "If the board had been more decisive, the campaign wouldn't have backfired.",
+    "accepted_answers": [
+      "If the board'd been more decisive, the campaign wouldn't have backfired.",
+      "If the board had been more decisive, the campaign would not have backfired.",
+      "Had the board been more decisive, the campaign wouldn't have backfired."
+    ],
+    "explanation_md": "Nunca uses *would have* después de **if**: la estructura correcta es **If the board had been...** (o con inversión formal **Had the board been...**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "decisive"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando inversión formal sin 'if': Si hubiéramos considerado las consecuencias, el plan no habría salido mal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si hubiéramos considerado las consecuencias, el plan no habría salido mal."
+    },
+    "answer": "Had we considered the consequences, the plan wouldn't have backfired.",
+    "accepted_answers": [
+      "Had we considered the consequences, the plan would not have backfired.",
+      "If we had considered the consequences, the plan wouldn't have backfired.",
+      "If we had considered the consequences, the plan would not have backfired."
+    ],
+    "explanation_md": "La inversión **Had + sujeto + participio** reemplaza a *If we had considered...* aportando un tono formal muy valorado en escritura B2.",
+    "grammar": "b2-third-conditional",
+    "vocab": "backfire"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe con inversión formal usando la palabra clave al inicio (comienza con 'Had...'):",
+    "content": {
+      "original_sentence": "If she hadn't accepted that fellowship, she wouldn't have reached such a turning point.",
+      "keyword": "HAD"
+    },
+    "answer": "Had she not accepted that fellowship, she wouldn't have reached such a turning point.",
+    "accepted_answers": [
+      "Had she not accepted that fellowship, she would not have reached such a turning point."
+    ],
+    "explanation_md": "En inversiones negativas formales nunca contraemos *hadn't*: colocamos **not** después del sujeto (**Had she not accepted...**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "turning point"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración condicional invertida.",
+    "content": {
+      "audio_text": "Had they tested the update thoroughly, it wouldn't have caused severe consequences.",
+      "audio_asset_id": null,
+      "hint": "Inversión 'Had they...' + 'consequences'"
+    },
+    "answer": "Had they tested the update thoroughly, it wouldn't have caused severe consequences.",
+    "accepted_answers": [
+      "Had they tested the update thoroughly, it would not have caused severe consequences."
+    ],
+    "explanation_md": "**Had they tested...** equivale a *If they had tested...* en registro formal.",
+    "grammar": "b2-third-conditional",
+    "vocab": "consequence"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Selecciona la opción que completa correctamente la inversión condicional.",
+    "content": {
+      "sentence": "___ the warning earlier, the captain could have steered clear of the reef.",
+      "hint": "inversión formal equivalente a 'If the crew had received'",
+      "options": ["Had the crew received", "If had the crew received", "Would the crew receive", "Did the crew receive"]
+    },
+    "answer": "Had the crew received",
+    "accepted_answers": [],
+    "explanation_md": "Al invertir *the crew had received*, omitimos *if* y anteponemos **Had**: **Had the crew received...**",
+    "grammar": "b2-third-conditional",
+    "vocab": "turning point"
+  },
+
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el estudio de caso sobre dos empresas editoriales y responde.",
+    "content": {
+      "passage_md": "Ten years ago, two rival book publishers faced the rise of audiobooks. NorthStar Media **took** its loyal print readers **for granted** and refused to invest in digital studios. **If** its directors **had diversified** back then, the firm **wouldn't be bankrupt** today. By contrast, Harbor Press acted decisively to **safeguard** its catalog by training voice actors early; **otherwise**, it **would be struggling** to survive right now too. Interestingly, Harbor's CEO admits that **if** she **weren't** an avid commuter herself, she **might never have noticed** how quickly audio habits were changing in the first place.",
+      "questions": [
+        {
+          "prompt": "Why is NorthStar Media bankrupt today according to the passage?",
+          "options": [
+            "Because it assumed print readers would never leave and ignored audiobooks.",
+            "Because it spent too much money training voice actors ten years ago.",
+            "Because its CEO commuted by train every morning."
+          ],
+          "answer": "Because it assumed print readers would never leave and ignored audiobooks."
+        },
+        {
+          "prompt": "What does 'If its directors had diversified back then, the firm wouldn't be bankrupt today' link?",
+          "options": [
+            "An unreal past decision with its present consequence.",
+            "Two habitual actions in the present.",
+            "A future prediction with an ongoing action."
+          ],
+          "answer": "An unreal past decision with its present consequence."
+        },
+        {
+          "prompt": "What kind of conditional is 'if she weren't an avid commuter..., she might never have noticed...'?",
+          "options": [
+            "Present state condition leading to a past result.",
+            "Past action leading to a future milestone.",
+            "Zero conditional expressing a scientific law."
+          ],
+          "answer": "Present state condition leading to a past result."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto ejemplifica ambos **Mixed Conditionals**: pasado -> presente (*had diversified -> wouldn't be*) y presente general -> pasado (*weren't -> might never have noticed*).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "bankrupt"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal del resultado para expresar cómo nos afecta HOY una decisión del año pasado.",
+    "content": {
+      "incorrect_sentence": "If they hadn't jeopardized client trust last year, our agency wouldn't have been in crisis right now.",
+      "hint": "'Right now' indica un resultado PRESENTE, no pasado."
+    },
+    "answer": "If they hadn't jeopardized client trust last year, our agency wouldn't be in crisis right now.",
+    "accepted_answers": [
+      "If they had not jeopardized client trust last year, our agency wouldn't be in crisis right now.",
+      "If they hadn't jeopardized client trust last year, our agency would not be in crisis right now."
+    ],
+    "explanation_md": "En un condicional mixto **Pasado -> Presente** (*right now*), la cláusula principal lleva **would(n't) + verbo base** (**wouldn't be**), no *wouldn't have been*.",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "jeopardize"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para usar 'otherwise' como conector condicional implícito.",
+    "content": {
+      "words": ["encrypted", "backups", "have", "we", "otherwise", "everything", "lost", "We", "would"],
+      "translation": "Ciframos las copias de seguridad; de lo contrario, habríamos perdido todo."
+    },
+    "answer": "We encrypted backups otherwise we would have lost everything",
+    "accepted_answers": [],
+    "explanation_md": "**Otherwise** (*de lo contrario / si no lo hubiéramos hecho*) reemplaza una cláusula con *if* y va seguido del condicional correspondiente (**would have lost**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "otherwise"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe conectando la situación pasada con la consecuencia presente mediante la palabra clave (comienza con 'If Marcos...'):",
+    "content": {
+      "original_sentence": "Marcos took his scholarship for granted, so he isn't studying in Vienna this semester.",
+      "keyword": "GRANTED"
+    },
+    "answer": "If Marcos hadn't taken his scholarship for granted, he would be studying in Vienna this semester.",
+    "accepted_answers": [
+      "If Marcos had not taken his scholarship for granted, he would be studying in Vienna this semester.",
+      "If Marcos hadn't taken his scholarship for granted, he'd be studying in Vienna this semester."
+    ],
+    "explanation_md": "Causa pasada irreal (**If Marcos hadn't taken... for granted**) + consecuencia actual en progreso (**he would be studying... this semester**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "take for granted"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe una reflexión (80–140 palabras) sobre un punto de inflexión personal, académico o histórico: explica qué habría pasado si se hubiera tomado otra decisión en aquel momento y cómo sería el presente hoy.",
+    "content": {
+      "rubric_focus": [
+        "Uso preciso de al menos un Third Conditional y un Mixed Conditional",
+        "Inclusión opcional de inversión formal (Had...) o conector 'otherwise'",
+        "Vocabulario B2 (turning point, hindsight, outcome, consequence, foresee, take for granted)",
+        "Claridad argumentativa entre pasado irreal y presente actual"
+      ],
+      "min_words": 80,
+      "max_words": 140,
+      "target_level": "B2",
+      "sample_answer": "Looking back, accepting a six-month internship in Cork was a decisive turning point in my life. At the time I nearly turned it down because I was afraid of living abroad on a tight budget. Had I stayed in my hometown, I wouldn't have met the mentors who encouraged me to specialize in data ethics, and I certainly wouldn't be leading international projects today. In hindsight, nobody could have foreseen how valuable that leap would prove. That experience taught me never to take growth opportunities for granted; otherwise, fear ends up shaping every outcome."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Excelente integración de **Had I stayed... wouldn't have met** (Third Conditional invertido) con **wouldn't be leading... today** (Mixed Conditional).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "safeguard"
+  }
+]

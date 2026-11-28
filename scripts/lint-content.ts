@@ -618,15 +618,31 @@ function validateExercisesFile(
       return;
     }
 
-    if (ex.type === 'match_pairs') {
+    if (
+      ex.type === 'match_pairs' ||
+      ex.type === 'reading_comprehension' ||
+      ex.type === 'writing_prompt'
+    ) {
       if (ex.answer !== null) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.answer`,
-          message: 'match_pairs exercises must have answer: null.',
+          message: `${ex.type} exercises must have answer: null.`,
         });
       }
+    } else {
+      if (typeof ex.answer !== 'string' || ex.answer.trim().length === 0) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.answer`,
+          message: `${ex.type} exercise must have a non-empty string answer.`,
+        });
+      }
+    }
+
+    if (ex.type === 'match_pairs') {
       if (!Array.isArray(content.pairs) || content.pairs.length < 2) {
         errors.push({
           severity: 'error',
@@ -635,13 +651,118 @@ function validateExercisesFile(
           message: 'match_pairs must include at least 2 pairs.',
         });
       }
-    } else if (ex.type !== 'writing_prompt' && ex.type !== 'reading_comprehension') {
-      if (typeof ex.answer !== 'string' || ex.answer.trim().length === 0) {
+    }
+
+    if (ex.type === 'reading_comprehension') {
+      if (typeof content.passage_md !== 'string' || !content.passage_md.trim()) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.content.passage_md`,
+          message: 'reading_comprehension requires non-empty content.passage_md.',
+        });
+      }
+      if (!Array.isArray(content.questions) || content.questions.length < 2) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.content.questions`,
+          message: 'reading_comprehension requires at least 2 sub-questions.',
+        });
+      } else {
+        content.questions.forEach((q: unknown, qIdx: number) => {
+          const qObj = q as {
+            prompt?: unknown;
+            options?: unknown;
+            answer?: unknown;
+          };
+          if (
+            !qObj ||
+            typeof qObj.prompt !== 'string' ||
+            !Array.isArray(qObj.options) ||
+            qObj.options.length < 2 ||
+            typeof qObj.answer !== 'string'
+          ) {
+            errors.push({
+              severity: 'error',
+              file: fileRelPath,
+              path: `${base}.content.questions[${qIdx}]`,
+              message:
+                'Each reading_comprehension question requires prompt, options (>=2), and answer.',
+            });
+          } else {
+            const normOpts = qObj.options.map((o) => normalizeAnswer(String(o)));
+            if (!normOpts.includes(normalizeAnswer(qObj.answer))) {
+              errors.push({
+                severity: 'error',
+                file: fileRelPath,
+                path: `${base}.content.questions[${qIdx}].answer`,
+                message: `Sub-question answer "${qObj.answer}" must match one of its options.`,
+              });
+            }
+          }
+        });
+      }
+    }
+
+    if (ex.type === 'error_correction') {
+      if (
+        typeof content.incorrect_sentence !== 'string' ||
+        !content.incorrect_sentence.trim()
+      ) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.content.incorrect_sentence`,
+          message:
+            'error_correction requires non-empty content.incorrect_sentence.',
+        });
+      }
+    }
+
+    if (ex.type === 'rephrase') {
+      if (
+        typeof content.original_sentence !== 'string' ||
+        !content.original_sentence.trim() ||
+        typeof content.keyword !== 'string' ||
+        !content.keyword.trim()
+      ) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.content`,
+          message:
+            'rephrase requires non-empty content.original_sentence and content.keyword.',
+        });
+      } else if (
+        typeof ex.answer === 'string' &&
+        !ex.answer.toLowerCase().includes(content.keyword.trim().toLowerCase())
+      ) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.answer`,
-          message: `${ex.type} exercise must have a non-empty string answer.`,
+          message: `rephrase answer "${ex.answer}" must contain keyword "${content.keyword}".`,
+        });
+      }
+    }
+
+    if (ex.type === 'writing_prompt') {
+      if (
+        !Array.isArray(content.rubric_focus) ||
+        content.rubric_focus.length === 0 ||
+        typeof content.min_words !== 'number' ||
+        typeof content.max_words !== 'number' ||
+        content.min_words <= 0 ||
+        content.max_words < content.min_words ||
+        !['B1', 'B2', 'C1'].includes(String(content.target_level))
+      ) {
+        errors.push({
+          severity: 'error',
+          file: fileRelPath,
+          path: `${base}.content`,
+          message:
+            'writing_prompt requires rubric_focus[], min_words, max_words, and target_level (B1|B2|C1).',
         });
       }
     }

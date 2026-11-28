@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "code": "C1",
+  "title": "Avanzado (MCER C1)",
+  "can_do": [
+    "Comprender una amplia variedad de textos extensos, académicos y ejecutivos de alta exigencia, reconociendo sentidos implícitos, ironía y matices epistémicos.",
+    "Expresarse con fluidez, espontaneidad y precisión léxica sin muestras evidentes de esfuerzo para encontrar la expresión adecuada en ámbitos profesionales y sociales.",
+    "Emplear con dominio estructuras de inversión enfática y condicional, subjuntivo mandativo, nominalización, cláusulas absolutas y recursos de distanciamiento evidencial.",
+    "Producir textos claros, bien estructurados y cohesionados sobre temas complejos, modulando estratégicamente el registro y la fuerza retórica según la audiencia."
+  ],
+  "passing_score": 80
+}

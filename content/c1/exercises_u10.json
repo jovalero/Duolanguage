@@ -1,0 +1,288 @@
+[
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el phrasal verb metafórico que expresa dependencia decisiva.",
+    "content": {
+      "sentence": "Whether the merger clears antitrust review ___ on divesting two regional terminals.",
+      "hint": "'depende crucialmente de'",
+      "options": ["hinges", "weeds", "phases", "irons"]
+    },
+    "answer": "hinges",
+    "accepted_answers": [],
+    "explanation_md": "**Hinge on / upon** significa que el éxito o fracaso de todo un proceso gira en torno a una condición crítica.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "hinge on"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe con el verbo fraseal analítico que indica esencia última usando la palabra clave.",
+    "content": {
+      "original_sentence": "At the most fundamental level, the disagreement is really just a question of who controls patent royalties.",
+      "keyword": "BOILS"
+    },
+    "answer": "Ultimately, the disagreement boils down to who controls patent royalties.",
+    "accepted_answers": [
+      "At the most fundamental level, the disagreement boils down to who controls patent royalties."
+    ],
+    "explanation_md": "**Boil down to** destila una controversia compleja hasta su núcleo decisivo.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "boil down to"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige la posición del pronombre objeto en este phrasal verb separable.",
+    "content": {
+      "incorrect_sentence": "A few contractual discrepancies remain, but legal counsel expects to iron out them before Friday.",
+      "hint": "Cuando el complemento directo de 'iron out' es un pronombre ('them'), debe colocarse entre el verbo y la partícula."
+    },
+    "answer": "A few contractual discrepancies remain, but legal counsel expects to iron them out before Friday.",
+    "accepted_answers": [],
+    "explanation_md": "En los *phrasal verbs* transitivos separables (**iron out**, **weed out**, **phase out**), los pronombres personales van siempre en posición media: **iron them out**.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "iron out"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la explicación regulatoria y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Stricter vetting was introduced to weed out fraudulent grant applications early.",
+      "options": [
+        "Stricter vetting was introduced to weed out fraudulent grant applications early.",
+        "Stricter vetting was introduced to stem out fraudulent grant applications early.",
+        "Stricter vetting was introduced to hinge out fraudulent grant applications early."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Stricter vetting was introduced to weed out fraudulent grant applications early.",
+    "accepted_answers": [],
+    "explanation_md": "**Weed out** significa filtrar y eliminar elementos defectuosos o fraudulentos dentro de un conjunto.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "weed out"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Empareja cada phrasal verb abstracto de nivel C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "stem from", "es": "originarse en" },
+        { "en": "hinge on", "es": "depender crucialmente de" },
+        { "en": "phase out", "es": "retirar gradualmente" },
+        { "en": "iron out", "es": "limar discrepancias" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos fraseales plenamente integrados en el discurso académico, económico y periodístico serio.",
+    "grammar": null,
+    "vocab": "phase out"
+  },
+
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la intervención estratégica con el modismo ejecutivo apropiado.",
+    "content": {
+      "sentence": "Allow me to play ___ advocate for a moment: what if our main supplier defaults?",
+      "hint": "posesivo singular con apóstrofo recto",
+      "options": ["devil's", "devils", "devil", "the devil"]
+    },
+    "answer": "devil's",
+    "accepted_answers": [],
+    "explanation_md": "La expresión canónica es **play devil's advocate** (*hacer de abogado del diablo*, sin artículo *the* en inglés moderno estándar o con genitivo sajón `'s`).",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "play devil's advocate"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un dilema tecnológico mediante un modismo clásico.",
+    "content": {
+      "words": ["remains", "automation", "sword", "Predictive", "a", "double-edged", "clinicians", "for"],
+      "translation": "La automatización predictiva sigue siendo un arma de doble filo para los médicos."
+    },
+    "answer": "Predictive automation remains a double-edged sword for clinicians.",
+    "accepted_answers": ["Predictive automation remains a double-edged sword for clinicians"],
+    "explanation_md": "**A double-edged sword** condensa una innovación que aporta eficiencia pero entraña riesgos simétricos.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "double-edged sword"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reformula la oración usando la expresión idiomática correspondiente a la palabra clave.",
+    "content": {
+      "original_sentence": "Experienced analysts inferred the implicit rate warning even though the governor never stated it openly.",
+      "keyword": "LINES"
+    },
+    "answer": "Experienced analysts read between the lines of the governor's statement.",
+    "accepted_answers": [
+      "Experienced analysts were able to read between the lines of what the governor said."
+    ],
+    "explanation_md": "**Read between the lines** significa captar el mensaje implícito detrás de una formulación diplomática.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "read between the lines"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la oración idiomática.",
+    "content": {
+      "audio_text": "Coalition partners had to walk on eggshells during the budget debate.",
+      "audio_asset_id": null,
+      "hint": "Modismo sobre cautela extrema ('walk on eggshells')"
+    },
+    "answer": "Coalition partners had to walk on eggshells during the budget debate.",
+    "accepted_answers": ["Coalition partners had to walk on eggshells during the budget debate"],
+    "explanation_md": "**Walk on eggshells** describe la tensión diplomática en la que cualquier palabra en falso puede romper un acuerdo.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "walk on eggshells"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando 'stem from' y 'double-edged sword'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esos riesgos se originan en el uso de algoritmos como un arma de doble filo."
+    },
+    "answer": "Those risks stem from using algorithms as a double-edged sword.",
+    "accepted_answers": [
+      "These risks stem from using algorithms as a double-edged sword.",
+      "Those risks stem from the use of algorithms as a double-edged sword."
+    ],
+    "explanation_md": "**Stem from + -ing / sintagma nominal** enlaza causas estructurales con naturalidad académica.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "stem from"
+  },
+
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo de análisis empresarial sobre aviación regional y responde las preguntas.",
+    "content": {
+      "passage_md": "When fuel prices spiked three years ago, regional airlines faced a stark choice. Several low-cost entrants attempted to cut corners on ground maintenance and crew scheduling—a short-sighted gamble that ultimately backfired when safety regulators grounded half their fleets. By contrast, Nordic Commuter Air weathered the storm by phasing out fuel-hungry turboprops while ironing out revenue-sharing agreements with municipal airports. During board deliberations, its chief risk officer famously played devil's advocate against rapid route expansion, arguing that profitability boiled down to dispatch reliability rather than headline passenger volume.",
+      "questions": [
+        {
+          "prompt": "Why were several low-cost entrants' fleets grounded by regulators?",
+          "options": [
+            "Because they cut corners on ground maintenance and crew scheduling",
+            "Because municipal airports cancelled all revenue-sharing contracts",
+            "Because they phased out older turboprops too rapidly"
+          ],
+          "answer": "Because they cut corners on ground maintenance and crew scheduling"
+        },
+        {
+          "prompt": "How did Nordic Commuter Air manage to weather the crisis?",
+          "options": [
+            "By phasing out inefficient aircraft and ironing out airport agreements",
+            "By doubling headline passenger routes across southern Europe",
+            "By lobbying regulators to relax ground maintenance inspections"
+          ],
+          "answer": "By phasing out inefficient aircraft and ironing out airport agreements"
+        },
+        {
+          "prompt": "What did the chief risk officer argue profitability ultimately depended on?",
+          "options": [
+            "Dispatch reliability rather than sheer passenger volume",
+            "Aggressive ticket discounting on long-haul routes",
+            "Eliminating all municipal airport partnerships"
+          ],
+          "answer": "Dispatch reliability rather than sheer passenger volume"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo *cut corners*, *weathered the storm*, *phasing out*, *ironing out*, *played devil's advocate* y *boiled down to* se integran sin restar seriedad analítica.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "weather the storm"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error preposicional en el phrasal verb causal 'stem from'.",
+    "content": {
+      "incorrect_sentence": "Many structural defects stem out of contractors cutting corners on concrete curing.",
+      "hint": "El verbo 'stem' rige únicamente 'from', no 'out of'."
+    },
+    "answer": "Many structural defects stem from contractors cutting corners on concrete curing.",
+    "accepted_answers": [],
+    "explanation_md": "La combinación correcta es **stem from** (*originarse en / derivar de*), nunca *stem out of*.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "cut corners"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Sustituye la expresión subrayada en sentido empleando el modismo con la palabra clave.",
+    "content": {
+      "original_sentence": "Strong cooperative banks survived the financial crisis without state bailouts.",
+      "keyword": "STORM"
+    },
+    "answer": "Strong cooperative banks weathered the storm without state bailouts.",
+    "accepted_answers": [
+      "Strong cooperative banks weathered the financial storm without state bailouts."
+    ],
+    "explanation_md": "**Weather the storm** expresa superar con resiliencia una turbulencia económica o institucional grave.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "weather the storm"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'phase out' y 'cut corners'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Debemos retirar gradualmente los equipos antiguos sin escatimar calidad en seguridad."
+    },
+    "answer": "We must phase out legacy equipment without cutting corners on safety.",
+    "accepted_answers": [
+      "We must phase out old equipment without cutting corners on safety.",
+      "We have to phase out older equipment without cutting corners on safety."
+    ],
+    "explanation_md": "**Phase out** + objeto y **without cutting corners on** constituyen colocaciones naturales de gestión industrial.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "cut corners"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un artículo de opinión profesional (120-200 palabras) sobre por qué las organizaciones fracasan cuando priorizan el ahorro inmediato sobre la calidad a largo plazo. Incluye al menos tres phrasal verbs metafóricos ('stem from', 'hinge on', 'boil down to', 'weed out', 'iron out', 'phase out') y dos expresiones idiomáticas C1.",
+    "content": {
+      "rubric_focus": [
+        "Integración orgánica de al menos tres phrasal verbs abstractos sin caer en tono coloquial",
+        "Uso pertinente de al menos dos modismos C1 (cut corners, double-edged sword, weather the storm, play devil's advocate)",
+        "Cohesión argumentativa y progresión temática clara"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "Cost discipline is widely praised in corporate governance, yet aggressive austerity often proves a double-edged sword. Most high-profile product recalls do not arise from unforeseeable bad luck; rather, they stem from leadership incentives that silently reward managers who cut corners on testing and supplier audits.\n\nWhen quarterly margins tighten, executives are tempted to phase out senior quality-assurance specialists before ironing out underlying workflow bottlenecks. Rarely does anyone in the boardroom dare to play devil's advocate when short-term earnings surge, leaving middle managers to walk on eggshells.\n\nUltimately, institutional longevity boils down to trust. Organizations that weather the storm during economic downturns are those whose leaders recognize that sustainable profitability hinges on weeding out systemic shortcuts before they escalate into reputational disasters."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo los modismos y *phrasal verbs* abstractos aportan vigor expresivo y fluidez idiomática genuinamente C1.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "boil down to"
+  }
+]

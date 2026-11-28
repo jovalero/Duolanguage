@@ -1,0 +1,285 @@
+[
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Condensa la cláusula temporal-causal usando un participio perfecto activo y la palabra clave.",
+    "content": {
+      "original_sentence": "After she had spearheaded the grid modernization program, Elena joined the regulatory board.",
+      "keyword": "SPEARHEADED"
+    },
+    "answer": "Having spearheaded the grid modernization program, Elena joined the regulatory board.",
+    "accepted_answers": [],
+    "explanation_md": "**Having + participio pasado** expresa anterioridad respecto del verbo principal cuando ambos comparten sujeto (*Elena*).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "spearhead"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error de negación en la cláusula de participio inicial.",
+    "content": {
+      "incorrect_sentence": "Wishing not to prolong the diplomatic stalemate, both envoys signed an interim protocol.",
+      "hint": "En cláusulas de participio, 'Not' encabeza toda la construcción antes del gerundio."
+    },
+    "answer": "Not wishing to prolong the diplomatic stalemate, both envoys signed an interim protocol.",
+    "accepted_answers": [],
+    "explanation_md": "La negación de un participio adjunto es **Not + V-ing / Not having + V-ed** (**Not wishing to...**).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "stalemate"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la forma participial pasiva correcta al inicio de la oración.",
+    "content": {
+      "sentence": "___ of sensationalist spin, the white paper appears devoid of fresh fiscal proposals.",
+      "hint": "participio pasado pasivo ('Despojado de...')",
+      "options": ["Stripped", "Stripping", "Having stripping", "To strip"]
+    },
+    "answer": "Stripped",
+    "accepted_answers": [],
+    "explanation_md": "**the white paper** recibe la acción de ser despojado, por lo que requiere el participio pasado pasivo **Stripped of...**",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "devoid of"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la crónica financiera y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Having culminated in a tense stalemate, the talks left credit markets unscathed.",
+      "options": [
+        "Having culminated in a tense stalemate, the talks left credit markets unscathed.",
+        "Been culminated in a tense stalemate, the talks left credit markets unscathed.",
+        "Having culminating in a tense stalemate, the talks left credit markets unscathed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Having culminated in a tense stalemate, the talks left credit markets unscathed.",
+    "accepted_answers": [],
+    "explanation_md": "*Culminate* es intransitivo y forma el participio perfecto activo **Having culminated**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "unscathed"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada término analítico de la unidad con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "spearhead", "es": "encabezar" },
+        { "en": "stalemate", "es": "punto muerto" },
+        { "en": "devoid of", "es": "carente por completo de" },
+        { "en": "unscathed", "es": "indemne" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico habitual en crónicas diplomáticas y evaluaciones estratégicas.",
+    "grammar": null,
+    "vocab": "culminate"
+  },
+
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Condensa la subordinada causal con sujeto propio mediante una construcción absoluta con 'With' y la palabra clave.",
+    "content": {
+      "original_sentence": "Because municipal reserves were depleted, the council postponed stadium renovations.",
+      "keyword": "DEPLETED"
+    },
+    "answer": "With municipal reserves depleted, the council postponed stadium renovations.",
+    "accepted_answers": [
+      "Municipal reserves having been depleted, the council postponed stadium renovations."
+    ],
+    "explanation_md": "Como el sujeto de la causa (*municipal reserves*) difiere del principal (*the council*), empleamos **With + sustantivo + participio** para evitar un *dangling participle*.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "deplete"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con construcción absoluta evaluativa inicial.",
+    "content": {
+      "words": ["considered", "smoothly", "things", "transition", "All", "the", "proceeded"],
+      "translation": "Considerándolo todo, la transición transcurrió sin contratiempos."
+    },
+    "answer": "All things considered, the transition proceeded smoothly.",
+    "accepted_answers": ["All things considered the transition proceeded smoothly"],
+    "explanation_md": "**All things considered** es una cláusula absoluta nominativa fosilizada que introduce un balance global.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "all things considered"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula absoluta nominativa condicional fija.",
+    "content": {
+      "sentence": "Funding ___, field excavations in Patagonia will resume in November.",
+      "hint": "equivalente formal de 'si la financiación lo permite'",
+      "options": ["permitting", "permitted", "permits", "to permit"]
+    },
+    "answer": "permitting",
+    "accepted_answers": [],
+    "explanation_md": "Las cláusulas absolutas activas como **Weather / Time / Funding permitting** emplean el participio de presente.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "hamper"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con construcción absoluta.",
+    "content": {
+      "audio_text": "With freight routes hampered by the ensuing storm, exports stalled.",
+      "audio_asset_id": null,
+      "hint": "With + objeto + participio pasado"
+    },
+    "answer": "With freight routes hampered by the ensuing storm, exports stalled.",
+    "accepted_answers": ["With freight routes hampered by the ensuing storm exports stalled"],
+    "explanation_md": "**With freight routes hampered...** expresa la circunstancia causal concurrente con concisión periodística.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "ensuing"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una construcción absoluta nominativa ('All else being equal').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En igualdad de condiciones, los aranceles más bajos impulsan el comercio."
+    },
+    "answer": "All else being equal, lower tariffs bolster trade.",
+    "accepted_answers": [
+      "All else being equal, lower tariffs boost trade.",
+      "Other things being equal, lower tariffs bolster trade."
+    ],
+    "explanation_md": "**All else being equal** (*ceteris paribus*) es una cláusula absoluta nominativa indispensable en economía y ciencias sociales.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "bolster"
+  },
+
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Corrige el participio colgante (*dangling participle*) restableciendo un sujeto coherente.",
+    "content": {
+      "incorrect_sentence": "Having depleted its emergency cash reserves, insolvency seemed impending to observers.",
+      "hint": "¿Quién agotó sus reservas? Convierte la cláusula principal para que 'the retailer' sea el sujeto."
+    },
+    "answer": "Having depleted its emergency cash reserves, the retailer faced impending insolvency.",
+    "accepted_answers": [],
+    "explanation_md": " *Insolvency* no puede ser el sujeto implícito de *Having depleted*; el sujeto de la cláusula matriz debe ser la entidad agente (**the retailer**).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "impending"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 2,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica sobre la reestructuración portuaria de Valparaíso-Norte y responde las preguntas.",
+    "content": {
+      "passage_md": "Having culminated in a six-week customs stalemate, last autumn's logistics crisis tested regional exporters severely. With cold-storage capacity depleted and perishable harvests at risk, agricultural cooperatives spearheaded an emergency rail corridor across the mountains. Stripped of bureaucratic red tape during the state of exception, freight clearance times fell by half. All things considered, while smaller shipping brokers did not emerge entirely unscathed, the reforms enacted in the aftermath of the strike have significantly bolstered port resilience against impending Pacific storms.",
+      "questions": [
+        {
+          "prompt": "Why did agricultural cooperatives establish an emergency rail corridor?",
+          "options": [
+            "Cold-storage capacity was depleted and perishable harvests were endangered",
+            "Mountain highways had been permanently closed by Pacific storms",
+            "Smaller shipping brokers refused to handle agricultural cargo"
+          ],
+          "answer": "Cold-storage capacity was depleted and perishable harvests were endangered"
+        },
+        {
+          "prompt": "What caused freight clearance times to drop by fifty percent?",
+          "options": [
+            "The temporary removal of bureaucratic red tape",
+            "A sharp decline in regional agricultural harvests",
+            "The privatization of all mountain rail terminals"
+          ],
+          "answer": "The temporary removal of bureaucratic red tape"
+        },
+        {
+          "prompt": "What is the author's overall assessment of the post-strike reforms?",
+          "options": [
+            "They have bolstered port resilience despite losses among smaller brokers",
+            "They left every participant completely unscathed",
+            "They remain devoid of practical value against future storms"
+          ],
+          "answer": "They have bolstered port resilience despite losses among smaller brokers"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje combina *Having culminated*, *With... depleted*, *Stripped of...* y *All things considered* con total fluidez narrativa.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "aftermath"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe uniendo ambas ideas mediante una construcción absoluta encabezada por 'With' y la palabra clave.",
+    "content": {
+      "original_sentence": "Because an audit was impending, the treasury moved swiftly to bolster its compliance unit.",
+      "keyword": "IMPENDING"
+    },
+    "answer": "With an audit impending, the treasury moved swiftly to bolster its compliance unit.",
+    "accepted_answers": [
+      "With an impending audit looming, the treasury moved swiftly to bolster its compliance unit."
+    ],
+    "explanation_md": "**With an audit impending** condensa con elegancia la presión temporal externa.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "bolster"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando 'in the aftermath of' y un participio inicial.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tras encabezar el rescate, el banco salió indemne en el período posterior a la crisis."
+    },
+    "answer": "Having spearheaded the bailout, the bank emerged unscathed in the aftermath of the crisis.",
+    "accepted_answers": [
+      "Having spearheaded the rescue, the bank emerged unscathed in the aftermath of the crisis."
+    ],
+    "explanation_md": "**Having spearheaded** + sujeto coincidente (**the bank**) + **emerged unscathed in the aftermath of** reúne tres rasgos distintivos del nivel C1.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "aftermath"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un informe retrospectivo (120-200 palabras) evaluando cómo una ciudad o institución gestionó una crisis climática o logística reciente y qué reformas quedaron vigentes después. Incluye al menos dos cláusulas de participio y dos construcciones absolutas.",
+    "content": {
+      "rubric_focus": [
+        "Concordancia estricta de sujeto en cláusulas de participio (cero 'dangling participles')",
+        "Uso fluido de construcciones absolutas nominativas o con 'With' (p. ej. With reserves depleted, All things considered)",
+        "Precisión léxica (spearhead, hamper, aftermath, bolster, unscathed)"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "POST-INCIDENT REVIEW: METROPOLITAN HEATWAVE RESPONSE\n\nHaving endured three consecutive weeks above forty degrees last July, our metropolitan transit network confronted unprecedented thermal and mechanical strain. With ageing substation transformers overheating and peak electricity reserves rapidly depleted, daytime commuter rail services were severely hampered across densely populated southern districts.\n\nNot wishing to risk a cascading regional grid blackout, municipal engineers spearheaded a staggered industrial load-shedding protocol within twelve hours of the alert. Stripped of non-essential commercial signage and decorative lighting, hospital corridors, emergency shelters, and water pumping stations remained fully operational throughout the ensuing seventy-two-hour crisis.\n\nAll things considered, although suburban freight timetables did not emerge entirely unscathed from the stalemate, decisive cross-agency coordination averted a far graver breakdown. Parliamentary funding permitting, the underground ventilation retrofits enacted in the aftermath of July's heatwave will substantially bolster infrastructure resilience against impending summer extremes."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa la variedad estructural: *Having endured*, *With... overheating and... depleted*, *Not wishing*, *Stripped of*, *All things considered* y *approval permitting*.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "hamper"
+  }
+]

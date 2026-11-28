@@ -1,0 +1,306 @@
+[
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración expresando propósito correctamente.",
+    "content": {
+      "sentence": "I use a long password ___ keep my bank account safe.",
+      "hint": "infinitivo de propósito ('para mantener')",
+      "options": ["to", "for to", "for"]
+    },
+    "answer": "to",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar la finalidad de una acción (*para + infinitivo*), en inglés usamos **to + verbo base** (**to keep**), nunca *for to*.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "password"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Necesito cargar mi computadora portátil.",
+    "content": { "direction": "es-en", "source_text": "Necesito cargar mi computadora portátil." },
+    "answer": "I need to charge my laptop.",
+    "accepted_answers": ["I have to charge my laptop."],
+    "explanation_md": "**charge** se usa para cargar baterías de teléfonos, notebooks y vehículos eléctricos.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "charge"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar por qué descargaste una app.",
+    "content": {
+      "words": ["downloaded", "practice", "to", "app", "this", "She", "English"],
+      "translation": "Ella descargó esta app para practicar inglés."
+    },
+    "answer": "She downloaded this app to practice English",
+    "accepted_answers": ["She downloaded this app to practise English"],
+    "explanation_md": "**to practice English** indica el propósito por el cual descargó la aplicación.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "download"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo digital y elige la opción exacta.",
+    "content": {
+      "audio_text": "Turn off the laptop screen to rest your eyes.",
+      "options": [
+        "Turn off the laptop screen to rest your eyes.",
+        "Download the new file to your laptop.",
+        "Don't share your password with anyone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Turn off the laptop screen to rest your eyes.",
+    "accepted_answers": [],
+    "explanation_md": "**laptop screen** es un sustantivo compuesto donde *laptop* modifica a *screen* (*pantalla de la portátil*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "screen"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "He bought a new laptop to work from home.",
+      "audio_asset_id": null
+    },
+    "answer": "He bought a new laptop to work from home.",
+    "accepted_answers": ["He bought a new laptop to work from home"],
+    "explanation_md": "Combina pasado irregular (**bought**) con infinitivo de propósito (**to work from home**).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "laptop"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término tecnológico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "laptop", "es": "computadora portátil" },
+        { "en": "screen", "es": "pantalla" },
+        { "en": "password", "es": "contraseña" },
+        { "en": "download", "es": "descargar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial de tecnología cotidiana.",
+    "grammar": null,
+    "vocab": "laptop"
+  },
+
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la condición real (First Conditional) con el verbo adecuado.",
+    "content": {
+      "sentence": "If we ___ more plastic, we'll keep the oceans cleaner.",
+      "hint": "en la cláusula con 'if' va Present Simple, nunca 'will'",
+      "options": ["recycle", "will recycle", "recycled"]
+    },
+    "answer": "recycle",
+    "accepted_answers": [],
+    "explanation_md": "En el **First Conditional**, después de **If** siempre usamos **Present Simple** (**If we recycle**), aunque nos refiramos al futuro.",
+    "grammar": "a2-first-conditional",
+    "vocab": "recycle"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si plantamos árboles, protegeremos nuestro planeta.",
+    "content": { "direction": "es-en", "source_text": "Si plantamos árboles, protegeremos nuestro planeta." },
+    "answer": "If we plant trees, we'll protect our planet.",
+    "accepted_answers": [
+      "If we plant trees, we will protect our planet.",
+      "If we plant trees we'll protect our planet",
+      "If we plant trees we will protect our planet"
+    ],
+    "explanation_md": "Estructura completa del First Conditional: **If + Present Simple**, **will ('ll) + verbo base**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "planet"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar un condicional invertido.",
+    "content": {
+      "words": ["pollution", "reduce", "we", "walk", "We'll", "if", "more"],
+      "translation": "Reduciremos la contaminación si caminamos más."
+    },
+    "answer": "We'll reduce pollution if we walk more",
+    "accepted_answers": ["We will reduce pollution if we walk more"],
+    "explanation_md": "Cuando la cláusula con **if** va en segundo lugar, no hace falta escribir coma entre ambas partes.",
+    "grammar": "a2-first-conditional",
+    "vocab": "pollution"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "If shops stop giving plastic bags, people will bring their own.",
+      "options": [
+        "If shops stop giving plastic bags, people will bring their own.",
+        "Shops stopped using plastic bags two years ago.",
+        "People won't buy plastic bottles if water is free."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If shops stop giving plastic bags, people will bring their own.",
+    "accepted_answers": [],
+    "explanation_md": "Observa **If shops stop** (Present Simple) seguido del resultado probable **people will bring**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "plastic"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "Everyone should help protect the planet.",
+      "audio_asset_id": null
+    },
+    "answer": "Everyone should help protect the planet.",
+    "accepted_answers": ["Everyone should help to protect the planet.", "Everyone should help protect the planet"],
+    "explanation_md": "Después del verbo **help** podemos usar el verbo directamente (**help protect**) o con *to* (*help to protect*).",
+    "grammar": "a2-first-conditional",
+    "vocab": "protect"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término ambiental con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "recycle", "es": "reciclar" },
+        { "en": "plastic", "es": "plástico" },
+        { "en": "pollution", "es": "contaminación" },
+        { "en": "protect", "es": "proteger" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para hablar del cuidado del medioambiente.",
+    "grammar": "a2-first-conditional",
+    "vocab": "pollution"
+  },
+
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración para expresar una posibilidad futura (~50%).",
+    "content": {
+      "sentence": "I'm not sure about Sunday yet; we ___ go hiking in nature.",
+      "hint": "modal de posibilidad ('quizás vayamos')",
+      "options": ["might", "have to", "mustn't"]
+    },
+    "answer": "might",
+    "accepted_answers": [],
+    "explanation_md": "Cuando no estamos seguros (*I'm not sure*), usamos **might + verbo base** (*quizás / tal vez*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "nature"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si apagamos las luces, ahorraremos energía.",
+    "content": { "direction": "es-en", "source_text": "Si apagamos las luces, ahorraremos energía." },
+    "answer": "If we turn off the lights, we'll save energy.",
+    "accepted_answers": [
+      "If we turn off the lights, we will save energy.",
+      "If we switch off the lights, we'll save energy.",
+      "If we switch off the lights, we will save energy."
+    ],
+    "explanation_md": "Excelente integración de phrasal verb (**turn off**) y **First Conditional**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "energy"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una advertencia ambiental.",
+    "content": {
+      "words": ["shouldn't", "water", "waste", "We", "clean"],
+      "translation": "No deberíamos desperdiciar agua limpia."
+    },
+    "answer": "We shouldn't waste clean water",
+    "accepted_answers": ["We should not waste clean water"],
+    "explanation_md": "Integra el modal de consejo **shouldn't** con el verbo **waste** (*desperdiciar*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "waste"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión y marca la frase exacta.",
+    "content": {
+      "audio_text": "Smart devices might change our homes completely.",
+      "options": [
+        "Smart devices might change our homes completely.",
+        "Old devices waste too much electricity at night.",
+        "We changed our internet company last month."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Smart devices might change our homes completely.",
+    "accepted_answers": [],
+    "explanation_md": "**might change** expresa una predicción posible pero no garantizada.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "device"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 5,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración final antes del examen.",
+    "content": {
+      "audio_text": "If you practice every day, your English will change fast.",
+      "audio_asset_id": null
+    },
+    "answer": "If you practice every day, your English will change fast.",
+    "accepted_answers": [
+      "If you practise every day, your English will change fast.",
+      "If you practice every day your English will change fast"
+    ],
+    "explanation_md": "¡Felicitaciones! Ya dominas el **First Conditional** y todas las estructuras del nivel **MCER A2**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "change"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra final del nivel A2 con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "energy", "es": "energía" },
+        { "en": "waste", "es": "desperdiciar" },
+        { "en": "nature", "es": "naturaleza" },
+        { "en": "device", "es": "dispositivo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Último grupo de vocabulario antes de rendir el Examen Final de Certificación A2.",
+    "grammar": null,
+    "vocab": "energy"
+  }
+]

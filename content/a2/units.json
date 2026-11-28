@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "a2-u1-past-experiences",
+    "position": 1,
+    "title": "Recuerdos, Viajes y Experiencias Pasadas",
+    "description": "Narra viajes y eventos terminados en el pasado con verbos regulares ('-ed') e irregulares esenciales, preguntas con 'did' y expresiones con 'ago'."
+  },
+  {
+    "slug": "a2-u2-city-comparisons",
+    "position": 2,
+    "title": "Vida Urbana, Barrios y Comparaciones",
+    "description": "Compara barrios, medios de transporte y ciudades usando adjetivos comparativos, igualdad con 'as ... as' y superlativos."
+  },
+  {
+    "slug": "a2-u3-health-advice",
+    "position": 3,
+    "title": "Salud, Bienestar y Obligaciones",
+    "description": "Expresa síntomas médicos, da recomendaciones con 'should / shouldn't' y distingue obligaciones o prohibiciones con 'have to', 'don't have to' y 'mustn't'."
+  },
+  {
+    "slug": "a2-u4-life-experiences",
+    "position": 4,
+    "title": "Experiencias de Vida: ¿Alguna Vez...?",
+    "description": "Habla de logros y vivencias sin fecha específica mediante el Present Perfect ('ever / never') y contrástalo con el Past Simple."
+  },
+  {
+    "slug": "a2-u5-shopping-quantifiers",
+    "position": 5,
+    "title": "Consumo, Tiendas y Cantidades",
+    "description": "Domina cuantificadores cotidianos ('a lot of, a few, a little') y expresa exceso o suficiencia al comprar con 'too', 'too much/many' y 'enough'."
+  },
+  {
+    "slug": "a2-u6-plans-predictions",
+    "position": 6,
+    "title": "Planes, Acuerdos y Predicciones",
+    "description": "Diferencia decisiones espontáneas y predicciones con 'will / won't' frente a intenciones con 'going to' y citas confirmadas en Present Continuous."
+  },
+  {
+    "slug": "a2-u7-storytelling-past",
+    "position": 7,
+    "title": "Anécdotas, Relatos e Imprevistos",
+    "description": "Ambienta historias con el Past Continuous y conecta acciones en progreso con interrupciones puntuales usando 'when' y 'while'."
+  },
+  {
+    "slug": "a2-u8-tech-environment-exam",
+    "position": 8,
+    "title": "Tecnología, Naturaleza y Examen Final A2",
+    "description": "Expresa propósito con 'to + verbo', posibilidades con 'might' y causas reales con el First Conditional antes de rendir el examen certificador A2."
+  }
+]

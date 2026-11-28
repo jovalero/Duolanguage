@@ -1,0 +1,292 @@
+[
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adverbio adecuado para una pregunta en Present Perfect.",
+    "content": {
+      "sentence": "Have you received a reply from the university ___?",
+      "hint": "Va al final en preguntas y significa '¿ya?'",
+      "options": ["yet", "already", "just"]
+    },
+    "answer": "yet",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **yet** al final de preguntas (*¿ya?*) y oraciones negativas (*todavía*) en Present Perfect.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "yet"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar algo que acaba de ocurrir.",
+    "content": {
+      "words": ["achieved", "She", "just", "has", "her", "first", "goal"],
+      "translation": "Ella acaba de alcanzar su primera meta."
+    },
+    "answer": "She has just achieved her first goal",
+    "accepted_answers": ["She's just achieved her first goal"],
+    "explanation_md": "Tanto **just** como **already** se ubican entre el auxiliar **have / has** y el participio pasado (**achieved**).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "achieve"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ya hemos compartido nuestra experiencia con el grupo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ya hemos compartido nuestra experiencia con el grupo."
+    },
+    "answer": "We have already shared our experience with the group.",
+    "accepted_answers": [
+      "We've already shared our experience with the group.",
+      "We have shared our experience with the group already."
+    ],
+    "explanation_md": "Con **we** usamos **have ('ve) + already + participio** (*shared*) para indicar que algo ya sucedió.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "experience"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico en el uso de 'yet' y 'already'.",
+    "content": {
+      "incorrect_sentence": "I haven't already finished the application form.",
+      "hint": "En oraciones negativas usamos otro adverbio al final de la frase."
+    },
+    "answer": "I haven't finished the application form yet.",
+    "accepted_answers": ["I have not finished the application form yet."],
+    "explanation_md": "**Already** se emplea en oraciones afirmativas; para expresar *todavía no* usamos **haven't / hasn't ... yet** al final.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "already"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Have you spoken to any former students recently?",
+      "options": [
+        "Have you spoken to any former students recently?",
+        "Did you speak to any foreign students recently?",
+        "Have you written to any former students already?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Have you spoken to any former students recently?",
+    "accepted_answers": [],
+    "explanation_md": "**Recently** (*hace poco / recientemente*) combina de forma muy natural con el **Present Perfect** (*Have you spoken...*).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "recently"
+  },
+
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta para indicar el punto de inicio.",
+    "content": {
+      "sentence": "Tomas has worked abroad ___ he graduated from university.",
+      "hint": "Introduce el momento exacto en que comenzó la acción",
+      "options": ["since", "for", "ago"]
+    },
+    "answer": "since",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **since** delante de un punto de inicio o cláusula en pasado (*since 2021, since he graduated*), y **for** delante de una duración.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "since"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado y usando la palabra clave.",
+    "content": {
+      "original_sentence": "Elena moved to Toronto three years ago, and she still lives there.",
+      "keyword": "for"
+    },
+    "answer": "Elena has lived in Toronto for three years.",
+    "accepted_answers": [
+      "Elena's lived in Toronto for three years.",
+      "Elena has been living in Toronto for three years."
+    ],
+    "explanation_md": "Si la acción comenzó hace tres años y **continúa hoy**, pasamos de Past Simple + *ago* a **Present Perfect + for**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "abroad"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "My English has improved a lot since January.",
+      "audio_asset_id": null,
+      "hint": "Present Perfect con 'improve' + punto de inicio"
+    },
+    "answer": "My English has improved a lot since January.",
+    "accepted_answers": ["My English's improved a lot since January."],
+    "explanation_md": "Para describir un progreso acumulado desde un mes hasta hoy usamos **has improved ... since January**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "improve"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de nivel B1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "abroad", "es": "en el extranjero" },
+        { "en": "opportunity", "es": "oportunidad" },
+        { "en": "improve", "es": "mejorar" },
+        { "en": "since", "es": "desde" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente para describir estudios, viajes e hitos personales.",
+    "grammar": null,
+    "vocab": "opportunity"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés (evitando el presente simple del español): Conozco a Clara desde hace diez años.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Conozco a Clara desde hace diez años."
+    },
+    "answer": "I have known Clara for ten years.",
+    "accepted_answers": ["I've known Clara for ten years."],
+    "explanation_md": "¡Falso paralelo clave! En español decimos *Conozco desde hace...*, pero en inglés es obligatorio **I have known ... for**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "since"
+  },
+
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el testimonio de Mateo y responde las preguntas.",
+    "content": {
+      "passage_md": "Three years ago, I accepted a scholarship in Cork, Ireland. At first, understanding fast conversations was a huge **challenge**, and I often felt nervous in seminars. However, I joined a local hiking club in my second month, and I've made wonderful friends there **since** then. We've explored dozens of coastal trails together, and last summer we climbed Carrauntoohil, which was a truly **memorable** day. I haven't finished my master's thesis **yet**, but I've become much more **confident** in both academic and everyday English.",
+      "questions": [
+        {
+          "prompt": "When did Mateo start his scholarship in Cork?",
+          "options": [
+            "Three years ago",
+            "Last summer",
+            "Two months ago"
+          ],
+          "answer": "Three years ago"
+        },
+        {
+          "prompt": "Why is Present Perfect used in 'I've made wonderful friends there since then'?",
+          "options": [
+            "Because he joined the club in the past and still has those friendships today",
+            "Because he already left Ireland three years ago",
+            "Because it refers only to one specific day last summer"
+          ],
+          "answer": "Because he joined the club in the past and still has those friendships today"
+        },
+        {
+          "prompt": "What does Mateo still need to complete?",
+          "options": [
+            "His master's thesis",
+            "His hiking club registration",
+            "His climb up Carrauntoohil"
+          ],
+          "answer": "His master's thesis"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa cómo el texto usa **Past Simple** con fechas cerradas (*Three years ago, last summer*) y **Present Perfect** para procesos vigentes (*I've made, I haven't finished... yet*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "memorable"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal según el marcador de tiempo cerrado.",
+    "content": {
+      "incorrect_sentence": "We have had a memorable trip to Peru in 2021.",
+      "hint": "'in 2021' es un período terminado; no puede ir con Present Perfect."
+    },
+    "answer": "We had a memorable trip to Peru in 2021.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando mencionamos cuándo ocurrió algo en un tiempo finalizado (**in 2021**), usamos **Past Simple** (**had**), nunca *have had*.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "memorable"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la palabra clave sin cambiar el sentido.",
+    "content": {
+      "original_sentence": "I finished reading your report two minutes ago.",
+      "keyword": "just"
+    },
+    "answer": "I have just finished reading your report.",
+    "accepted_answers": [
+      "I've just finished reading your report.",
+      "I have just read your report.",
+      "I've just read your report."
+    ],
+    "explanation_md": "Una acción ocurrida hace instantes (*two minutes ago*) se reformula con **have/has + just + participio** (sin *ago*).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "goal"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la oración y elige la opción que oyes.",
+    "content": {
+      "audio_text": "Overcoming that challenge has made her much more confident.",
+      "options": [
+        "Overcoming that challenge has made her much more confident.",
+        "Overcoming that challenge made her much less confident.",
+        "Avoiding that challenge has made her much more comfortable."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Overcoming that challenge has made her much more confident.",
+    "accepted_answers": [],
+    "explanation_md": "El resultado visible en el presente (*más segura hoy*) justifica el uso de **has made**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "confident"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Escribe un párrafo breve (50–90 palabras) sobre una meta personal o habilidad en la que hayas trabajado recientemente. Menciona cuándo empezaste (Past Simple), cuánto tiempo llevas practicando (Present Perfect con 'for' o 'since') y algo que aún no hayas hecho ('yet').",
+    "content": {
+      "rubric_focus": [
+        "Contraste correcto entre Past Simple (inicio fechado) y Present Perfect",
+        "Uso preciso de 'for' o 'since' para duración/origen",
+        "Inclusión de 'already', 'just' o 'yet' en la posición adecuada",
+        "Vocabulario de logros y aprendizaje (goal, improve, challenge, confident)"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "Two years ago, I decided to learn photography because I wanted a creative hobby. I have practiced every weekend since then, and my skills have already improved a lot. At first, adjusting the manual settings was a real challenge, but now I feel much more confident. I have taken portraits for several friends recently. However, I haven't exhibited my photos in a local gallery yet, which is my main goal for next year."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Un buen texto B1 alterna **Past Simple** para el origen puntual (*Two years ago, I decided...*) con **Present Perfect** para el recorrido hasta hoy (*I have practiced... since then*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "challenge"
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la concesión retórica empleando el auxiliar enfático en pasado.",
+    "content": {
+      "sentence": "While the 1997 summit failed to bind all emitters, it ___ establish a historic diplomatic watershed.",
+      "hint": "auxiliar enfático afirmativo de Past Simple",
+      "options": ["did", "was", "had", "would"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "**Did + infinitivo base** en oraciones afirmativas subraya un logro real en contraposición a una limitación previa (*While X failed..., it **did** establish...*).",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "watershed"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la ruptura de paralelismo sintáctico en esta tríada retórica.",
+    "content": {
+      "incorrect_sentence": "Her keynote stood out for its forensic rigor, refreshing candor, and being remarkably eloquent.",
+      "hint": "Los tres elementos coordinados deben ser sintagmas nominales ('extraordinary eloquence' / 'remarkable eloquence')."
+    },
+    "answer": "Her keynote stood out for its forensic rigor, refreshing candor, and remarkable eloquence.",
+    "accepted_answers": [
+      "Her keynote stood out for its forensic rigour, refreshing candour, and remarkable eloquence."
+    ],
+    "explanation_md": "La regla de oro del paralelismo exige coordinar categorías idénticas: **adjetivo + sustantivo** en los tres miembros de la serie.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "eloquence"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Construye una afirmación enfática de oposición total empleando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Secretive patronage is the exact opposite of accountable public administration.",
+      "keyword": "ANTITHESIS"
+    },
+    "answer": "Secretive patronage is the very antithesis of accountable public administration.",
+    "accepted_answers": [
+      "Secretive patronage represents the antithesis of accountable public administration."
+    ],
+    "explanation_md": "**Be the (very) antithesis of** eleva *be the exact opposite of* a un registro ensayístico y oratorio C1.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "antithesis"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento de discurso inaugural y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "What gave her address lasting resonance was not partisan zeal, but unflinching candor.",
+      "options": [
+        "What gave her address lasting resonance was not partisan zeal, but unflinching candor.",
+        "What gave her address lasting resonance was not partisan zeal, else unflinching candor.",
+        "That gave her address lasting resonance was not partisan zeal, but unflinching candor."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "What gave her address lasting resonance was not partisan zeal, but unflinching candor.",
+    "accepted_answers": [],
+    "explanation_md": "Combina una pseudo-hendida inicial (*What gave... was*) con la antítesis correlativa **not X, but Y**.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "resonance"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada concepto retórico de nivel C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "eloquence", "es": "elocuencia" },
+        { "en": "antithesis", "es": "antítesis" },
+        { "en": "candor", "es": "franqueza" },
+        { "en": "watershed", "es": "punto de inflexión" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario fundamental para analizar y desplegar oratoria persuasiva.",
+    "grammar": null,
+    "vocab": "candor"
+  },
+
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 1,
+    "type": "rephrase",
+    "prompt": "Transforma el adjetivo llano en una lítote diplomática de alto registro usando la palabra clave.",
+    "content": {
+      "original_sentence": "Unifying nineteen regional pension systems proved extremely complicated.",
+      "keyword": "STRAIGHTFORWARD"
+    },
+    "answer": "Unifying nineteen regional pension systems proved far from straightforward.",
+    "accepted_answers": [],
+    "explanation_md": "**Far from straightforward** es una lítote clásica que expresa alta complejidad con elegancia contenida.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "far from straightforward"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formular una crítica jurídica firme pero diplomática.",
+    "content": {
+      "words": ["position", "become", "counsel", "that", "noted", "Tactful", "their", "had", "untenable"],
+      "translation": "Una asesoría letrada llena de tacto señaló que su postura se había vuelto insostenible."
+    },
+    "answer": "Tactful counsel noted that their position had become untenable.",
+    "accepted_answers": ["Tactful counsel noted that their position had become untenable"],
+    "explanation_md": "Reemplazar *totally wrong* por **had become untenable** permite objetar con máxima autoridad profesional.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "untenable"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el sustantivo que nombra la figura retórica de atenuación irónica.",
+    "content": {
+      "sentence": "Describing a forty-percent market plunge as 'a mild correction' was the ___ of the year.",
+      "hint": "'atenuación irónica / quedarse corto'",
+      "options": ["understatement", "antithesis", "obsolescence", "retraction"]
+    },
+    "answer": "understatement",
+    "accepted_answers": [],
+    "explanation_md": "**Understatement** designa la minimización deliberada de un hecho grave con efecto irónico o flema diplomática.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "understatement"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 4,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la recomendación estilística.",
+    "content": {
+      "audio_text": "Replace colloquial phrasing with tactful understatement in diplomatic cables.",
+      "audio_asset_id": null,
+      "hint": "Contrasta 'colloquial phrasing' y 'tactful understatement'"
+    },
+    "answer": "Replace colloquial phrasing with tactful understatement in diplomatic cables.",
+    "accepted_answers": ["Replace colloquial phrasing with tactful understatement in diplomatic cables"],
+    "explanation_md": "El dominio C1 consiste en elegir conscientemente entre expresividad coloquial y contención diplomática según el género textual.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "colloquial"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando lítote con doble negación ('not inconsiderable') y 'far from straightforward'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La tarea dista mucho de ser sencilla y entraña un riesgo nada desdeñable."
+    },
+    "answer": "The task is far from straightforward and entails a not inconsiderable risk.",
+    "accepted_answers": [
+      "The task is far from straightforward and involves a not inconsiderable risk.",
+      "The task is far from straightforward and carries a not inconsiderable risk."
+    ],
+    "explanation_md": "**Far from straightforward** + **a not inconsiderable risk** ilustra la sutileza pragmática más alta del inglés formal.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "tactful"
+  },
+
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo de síntesis sobre liderazgo institucional en tiempos de polarización y responde las preguntas.",
+    "content": {
+      "passage_md": "Seldom has public leadership demanded greater rhetorical discipline than in an age of algorithmic outrage. Viral platforms reward colloquial hyperbole, whereas durable governance hinges on the ability to articulate complex trade-offs without alienating sceptical citizens. Compelling though uncompromising slogans may sound at a rally, governing pluralistic societies remains far from straightforward. Had post-war negotiators refused pragmatic compromise, scarcely any multilateral institution would stand today. Effective statesmanship therefore requires neither technocratic coldness nor populist theatrics, but a rare synthesis: candor regarding fiscal limits, empathy toward displaced communities, and tactful resolve when defending constitutional norms whose erosion has become wholly untenable.",
+      "questions": [
+        {
+          "prompt": "What contrast does the author draw between viral platforms and durable governance?",
+          "options": [
+            "Viral platforms reward hyperbole, whereas governance hinges on articulating complex trade-offs",
+            "Viral platforms favor technocratic coldness, whereas governance relies on slogans",
+            "Both depend primarily on colloquial understatement to win elections"
+          ],
+          "answer": "Viral platforms reward hyperbole, whereas governance hinges on articulating complex trade-offs"
+        },
+        {
+          "prompt": "Why does the author invoke post-war negotiators?",
+          "options": [
+            "To show that without pragmatic compromise, multilateral institutions would not exist today",
+            "To argue that constitutional norms were far simpler in the twentieth century",
+            "To criticize them for abandoning fiscal candor"
+          ],
+          "answer": "To show that without pragmatic compromise, multilateral institutions would not exist today"
+        },
+        {
+          "prompt": "Which three-part synthesis defines effective statesmanship at the close of the passage?",
+          "options": [
+            "Fiscal candor, empathy for displaced communities, and tactful resolve",
+            "Uncompromising slogans, algorithmic reach, and rapid deregulation",
+            "Technocratic detachment, strict secrecy, and rhetorical understatement"
+          ],
+          "answer": "Fiscal candor, empathy for displaced communities, and tactful resolve"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Este pasaje integrador reúne inversión (*Seldom has*, *Had... refused*), contraste (*whereas*, *Compelling though*), lítote (*far from straightforward*) y tríada retórica paralela.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "articulate"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Eleva esta oración coloquial a registro ejecutivo C1 utilizando la palabra clave.",
+    "content": {
+      "original_sentence": "The mediator managed to explain clearly a realistic solution that satisfied both unions.",
+      "keyword": "ARTICULATE"
+    },
+    "answer": "The mediator managed to articulate a pragmatic solution that satisfied both unions.",
+    "accepted_answers": [
+      "The mediator was able to articulate a pragmatic solution that satisfied both unions."
+    ],
+    "explanation_md": "**Articulate a pragmatic solution** condensa con exactitud ejecutiva *explain clearly a realistic solution*.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "pragmatic"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el desajuste de registro y estructura en esta conclusión formal de informe.",
+    "content": {
+      "incorrect_sentence": "Not only the current subsidy scheme is untenable, but it also leaves lots of stuff unsolved.",
+      "hint": "Invierte 'is' tras 'Not only' y sustituye 'lots of stuff unsolved' por un giro formal como 'crucial disparities unresolved'."
+    },
+    "answer": "Not only is the current subsidy scheme untenable, but it also leaves crucial disparities unresolved.",
+    "accepted_answers": [],
+    "explanation_md": "En nivel C1 convergen la corrección gramatical (**Not only is...**) y la coherencia de registro (evitar *lots of stuff* en textos formales).",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "untenable"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés integrando 'did', 'pragmatic' y 'articulate'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si bien el informe no resolvió todo, sí articuló una hoja de ruta pragmática."
+    },
+    "answer": "While the report did not resolve everything, it did articulate a pragmatic roadmap.",
+    "accepted_answers": [
+      "Although the report did not solve everything, it did articulate a pragmatic roadmap.",
+      "While the report did not solve everything, it did articulate a pragmatic roadmap."
+    ],
+    "explanation_md": "El contraste entre **did not resolve** y el auxiliar enfático **it did articulate** produce un cierre equilibrado de altísimo nivel.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "pragmatic"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Tarea integradora pre-examen C1 (120-200 palabras): redacta un discurso de apertura o artículo de fondo sobre cómo las universidades o empresas deben equilibrar innovación tecnológica y responsabilidad ética. Integra al menos tres estructuras distintivas del curso (inversión, subjuntivo mandativo, hendida, concesiva avanzada o lítote) junto con paralelismo retórico.",
+    "content": {
+      "rubric_focus": [
+        "Despliegue natural de múltiples estructuras C1 (inversión, hendidas, concesión con 'albeit/though', subjuntivo o cláusulas absolutas)",
+        "Arquitectura retórica persuasiva (paralelismo, antítesis, lítote 'far from straightforward' o 'do' enfático)",
+        "Precisión léxica y control sostenido del registro formal"
+      ],
+      "min_words": 120,
+      "max_words": 200,
+      "target_level": "C1",
+      "sample_answer": "Seldom have research institutions confronted a more consequential watershed than today's convergence of biotechnology and artificial intelligence. Compelling though calls for unrestricted experimentation may appear to venture investors, history warns that innovation devoid of ethical guardrails is a double-edged sword.\n\nIt is not scientific ambition that warrants restraint, but the temptation to cut corners on transparency. Reconciling rapid discovery with public trust remains far from straightforward; nevertheless, universities must articulate a pragmatic framework whereby independent oversight accompanies every clinical deployment. In particular, it is imperative that proprietary algorithms not be exempted from peer scrutiny lest unsubstantiated claims erode civic confidence.\n\nWhile ethical governance does entail modest compliance costs, doing so bolsters long-term legitimacy. Progress worthy of the name demands intellectual candor, institutional humility, and unwavering accountability."
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Esta pieza final sintetiza el repertorio completo del nivel MCER C1 con fluidez, cohesión y fuerza retórica.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "articulate"
+  }
+]

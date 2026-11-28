@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "b2-u1-l1",
+    "unit_slug": "b2-u1-aspect-stative-shifts",
+    "position": 1,
+    "title": "Duración frente a Logro Concreto",
+    "intro_md": "Distingue cuándo enfatizar el proceso sostenido con **have been doing** y cuándo resaltar resultados cuantificables con **have done**.",
+    "is_level_exam": false,
+    "grammar": ["b2-present-perfect-simple-vs-continuous"],
+    "vocab": ["burnout", "juggle", "workload", "overwhelmed"]
+  },
+  {
+    "slug": "b2-u1-l2",
+    "unit_slug": "b2-u1-aspect-stative-shifts",
+    "position": 2,
+    "title": "Efectos Visibles y Ritmo Sostenido",
+    "intro_md": "Expresa cuánto tiempo llevas haciendo frente a exigencias laborales y conecta actividades recientes con señales visibles en el presente.",
+    "is_level_exam": false,
+    "grammar": ["b2-present-perfect-simple-vs-continuous"],
+    "vocab": ["keep up with", "cope with", "take a toll on", "consistently"]
+  },
+  {
+    "slug": "b2-u1-l3",
+    "unit_slug": "b2-u1-aspect-stative-shifts",
+    "position": 3,
+    "title": "Verbos Camaleónicos: Estado vs. Acción",
+    "intro_md": "Domina el cambio de significado de **think, see, have, appear** y **be** al pasar de estados permanentes a procesos dinámicos en `-ing`.",
+    "is_level_exam": false,
+    "grammar": ["b2-stative-dynamic-meaning-shifts", "b2-present-perfect-simple-vs-continuous"],
+    "vocab": ["mindset", "shift", "sustainable", "reluctant", "assess"]
+  },
+
+  {
+    "slug": "b2-u2-l1",
+    "unit_slug": "b2-u2-narrative-tenses",
+    "position": 1,
+    "title": "Escena en Curso e Interrupción",
+    "intro_md": "Construye la atmósfera de una crónica combinando **Past Continuous** para el telón de fondo y **Past Simple** para los giros de la acción.",
+    "is_level_exam": false,
+    "grammar": ["b2-narrative-past-continuous-perfect"],
+    "vocab": ["eyewitness", "unfold", "spot", "chaos"]
+  },
+  {
+    "slug": "b2-u2-l2",
+    "unit_slug": "b2-u2-narrative-tenses",
+    "position": 2,
+    "title": "Flashbacks con Past Perfect",
+    "intro_md": "Rompe el orden lineal del relato con **had + participio**, **by the time** y **prior to** para aclarar qué ocurrió antes del evento central.",
+    "is_level_exam": false,
+    "grammar": ["b2-narrative-past-continuous-perfect"],
+    "vocab": ["by the time", "prior to", "call off", "turn out"]
+  },
+  {
+    "slug": "b2-u2-l3",
+    "unit_slug": "b2-u2-narrative-tenses",
+    "position": 3,
+    "title": "Causas Prolongadas en el Pasado",
+    "intro_md": "Integra **Past Perfect Continuous** (**had been + -ing**) con todos los tiempos narrativos para explicar procesos previos a un hallazgo o crisis.",
+    "is_level_exam": false,
+    "grammar": ["b2-past-perfect-continuous-background", "b2-narrative-past-continuous-perfect"],
+    "vocab": ["breakthrough", "trigger", "aftermath", "stranded", "thorough"]
+  },
+
+  {
+    "slug": "b2-u3-l1",
+    "unit_slug": "b2-u3-third-mixed-conditionals",
+    "position": 1,
+    "title": "El Pasado Alternativo (Third Conditional)",
+    "intro_md": "Evalúa escenarios pasados irreales con **If + had + V3** y matiza sus desenlaces con **would have, could have** y **might have**.",
+    "is_level_exam": false,
+    "grammar": ["b2-third-conditional"],
+    "vocab": ["hindsight", "outcome", "preventable", "foresee"]
+  },
+  {
+    "slug": "b2-u3-l2",
+    "unit_slug": "b2-u3-third-mixed-conditionals",
+    "position": 2,
+    "title": "Inversión Formal y Decisiones Críticas",
+    "intro_md": "Eleva tu registro escrito invirtiendo el tercer condicional (**Had we known...**) y analiza estrategias que salieron mal.",
+    "is_level_exam": false,
+    "grammar": ["b2-third-conditional"],
+    "vocab": ["backfire", "turning point", "decisive", "consequence"]
+  },
+  {
+    "slug": "b2-u3-l3",
+    "unit_slug": "b2-u3-third-mixed-conditionals",
+    "position": 3,
+    "title": "Puentes Temporales: Condicionales Mixtos",
+    "intro_md": "Conecta causas pasadas con realidades actuales (**If + had V3, would + base**) y rasgos permanentes con efectos en el pasado.",
+    "is_level_exam": false,
+    "grammar": ["b2-mixed-conditionals", "b2-third-conditional"],
+    "vocab": ["jeopardize", "bankrupt", "take for granted", "otherwise", "safeguard"]
+  },
+
+  {
+    "slug": "b2-u4-l1",
+    "unit_slug": "b2-u4-wishes-regrets",
+    "position": 1,
+    "title": "Deseos sobre la Realidad Actual",
+    "intro_md": "Expresa qué cambiarías de tu presente urbano o profesional usando **I wish** e **If only** seguidos de **Past Simple** o **were**.",
+    "is_level_exam": false,
+    "grammar": ["b2-wish-if-only-present-past"],
+    "vocab": ["commute", "affordable", "settle for", "miss out on"]
+  },
+  {
+    "slug": "b2-u4-l2",
+    "unit_slug": "b2-u4-wishes-regrets",
+    "position": 2,
+    "title": "Remordimientos y Oportunidades Perdidas",
+    "intro_md": "Formula arrepentimientos precisos sobre decisiones pasadas mediante **wish / if only + Past Perfect** sin caer en calcos del español.",
+    "is_level_exam": false,
+    "grammar": ["b2-wish-if-only-present-past"],
+    "vocab": ["remorse", "second thoughts", "speak up", "put off"]
+  },
+  {
+    "slug": "b2-u4-l3",
+    "unit_slug": "b2-u4-wishes-regrets",
+    "position": 3,
+    "title": "Quejas y Urgencia (wish + would / high time)",
+    "intro_md": "Reclama cambios de conducta ajena con **wish + would**, establece límites con **would rather** y marca urgencia con **It's high time**.",
+    "is_level_exam": false,
+    "grammar": ["b2-wish-would-high-time-rather", "b2-wish-if-only-present-past"],
+    "vocab": ["inconsiderate", "bother", "overdue", "address", "frankly"]
+  },
+
+  {
+    "slug": "b2-u5-l1",
+    "unit_slug": "b2-u5-past-modals-deduction",
+    "position": 1,
+    "title": "Certeza Lógica e Imposibilidad Pasada",
+    "intro_md": "Deduce qué ocurrió a partir de pruebas usando **must have + V3** para certezas afirmativas y **can't / couldn't have + V3** para imposibilidades.",
+    "is_level_exam": false,
+    "grammar": ["b2-past-modals-deduction"],
+    "vocab": ["evidence", "clues", "plausible", "rule out"]
+  },
+  {
+    "slug": "b2-u5-l2",
+    "unit_slug": "b2-u5-past-modals-deduction",
+    "position": 2,
+    "title": "Hipótesis Abiertas en Auditorías y Misterios",
+    "intro_md": "Sopesa explicaciones alternativas en el pasado con **might have, may have** y **could have + participio**.",
+    "is_level_exam": false,
+    "grammar": ["b2-past-modals-deduction"],
+    "vocab": ["overlook", "misunderstand", "leak", "deliberately"]
+  },
+  {
+    "slug": "b2-u5-l3",
+    "unit_slug": "b2-u5-past-modals-deduction",
+    "position": 3,
+    "title": "Crítica Pasada y Esfuerzos en Vano",
+    "intro_md": "Evalúa errores con **should / ought to have** y domina el contraste clásico entre **needn't have done** y **didn't need to do**.",
+    "is_level_exam": false,
+    "grammar": ["b2-past-modals-criticism-necessity", "b2-past-modals-deduction"],
+    "vocab": ["jump to conclusions", "reckless", "double-check", "accountable", "assumption"]
+  },
+
+  {
+    "slug": "b2-u6-l1",
+    "unit_slug": "b2-u6-impersonal-passive-causative",
+    "position": 1,
+    "title": "Distancia Periodística: Pasiva Impersonal",
+    "intro_md": "Reporta rumores, estimaciones y afirmaciones con objetividad usando **It is rumored / estimated / claimed that...**",
+    "is_level_exam": false,
+    "grammar": ["b2-impersonal-personal-passive"],
+    "vocab": ["rumor", "allegedly", "claim", "estimate"]
+  },
+  {
+    "slug": "b2-u6-l2",
+    "unit_slug": "b2-u6-impersonal-passive-causative",
+    "position": 2,
+    "title": "Pasiva Personal con Infinitivo Perfecto",
+    "intro_md": "Transforma reportes en estructuras de sujeto adelantado (**She is said to be... / They are alleged to have done...**).",
+    "is_level_exam": false,
+    "grammar": ["b2-impersonal-personal-passive"],
+    "vocab": ["coverage", "biased", "reliable", "verify"]
+  },
+  {
+    "slug": "b2-u6-l3",
+    "unit_slug": "b2-u6-impersonal-passive-causative",
+    "position": 3,
+    "title": "Delegación Profesional: Have & Get Something Done",
+    "intro_md": "Expresa encargos técnicos, refacciones y servicios tercerizados mediante **have / get + objeto + participio** y **have someone do**.",
+    "is_level_exam": false,
+    "grammar": ["b2-causative-have-get", "b2-impersonal-personal-passive"],
+    "vocab": ["renovate", "inspect", "outsource", "valuation", "tailor-made"]
+  },
+
+  {
+    "slug": "b2-u7-l1",
+    "unit_slug": "b2-u7-future-continuous-perfect",
+    "position": 1,
+    "title": "Tendencias en Curso y Consultas Diplomáticas",
+    "intro_md": "Proyecta actividades en desarrollo en un momento futuro y formula preguntas corteses con **will be + verbo-ing**.",
+    "is_level_exam": false,
+    "grammar": ["b2-future-continuous"],
+    "vocab": ["forecast", "automation", "pace", "cutting-edge"]
+  },
+  {
+    "slug": "b2-u7-l2",
+    "unit_slug": "b2-u7-future-continuous-perfect",
+    "position": 2,
+    "title": "Metas Cumplidas antes del Plazo (Future Perfect)",
+    "intro_md": "Anuncia qué objetivos se habrán alcanzado antes de una fecha clave usando **will have + participio** junto con **by** y **by the time**.",
+    "is_level_exam": false,
+    "grammar": ["b2-future-perfect-simple-continuous"],
+    "vocab": ["milestone", "deadline", "phase out", "implement"]
+  },
+  {
+    "slug": "b2-u7-l3",
+    "unit_slug": "b2-u7-future-continuous-perfect",
+    "position": 3,
+    "title": "Horizontes de Largo Plazo y Duración Futura",
+    "intro_md": "Contrasta **will be doing**, **will have done** y **will have been doing** para analizar la transición energética y tecnológica.",
+    "is_level_exam": false,
+    "grammar": ["b2-future-perfect-simple-continuous", "b2-future-continuous"],
+    "vocab": ["renewable", "transition", "surpass", "obsolete", "in the long run"]
+  },
+
+  {
+    "slug": "b2-u8-l1",
+    "unit_slug": "b2-u8-gerund-infinitive-participles",
+    "position": 1,
+    "title": "Recuerdos vs. Deberes: Gerundio o Infinitivo",
+    "intro_md": "Domina el giro semántico de **remember, forget, stop, try, regret** y **go on** según vayan seguidos de **-ing** o **to + infinitivo**.",
+    "is_level_exam": false,
+    "grammar": ["b2-gerund-infinitive-meaning-shifts"],
+    "vocab": ["hesitate", "postpone", "pursue", "convince"]
+  },
+  {
+    "slug": "b2-u8-l2",
+    "unit_slug": "b2-u8-gerund-infinitive-participles",
+    "position": 2,
+    "title": "Cláusulas de Participio Presente y Perfecto",
+    "intro_md": "Sintetiza causas y secuencias de acciones con **Verbo-ing** y **Having + participio** manteniendo la coherencia de sujeto.",
+    "is_level_exam": false,
+    "grammar": ["b2-participle-clauses", "b2-gerund-infinitive-meaning-shifts"],
+    "vocab": ["acknowledge", "bring up", "unwilling", "commitment"]
+  },
+  {
+    "slug": "b2-u8-l3",
+    "unit_slug": "b2-u8-gerund-infinitive-participles",
+    "position": 3,
+    "title": "Participios Pasivos y Redacción Concisa",
+    "intro_md": "Emplea cláusulas encabezadas por participios pasados (**Exhausted..., Built in...**) para lograr una prosa ágil y sofisticada.",
+    "is_level_exam": false,
+    "grammar": ["b2-participle-clauses"],
+    "vocab": ["exhausted", "stunning", "struggle", "determined", "on behalf of"]
+  },
+
+  {
+    "slug": "b2-u9-l1",
+    "unit_slug": "b2-u9-cleft-sentences-emphasis",
+    "position": 1,
+    "title": "Foco Contrastivo: It-Cleft Sentences",
+    "intro_md": "Corrige ideas erróneas aislando al responsable, el momento o la causa mediante **It is / was... who / that...**",
+    "is_level_exam": false,
+    "grammar": ["b2-it-cleft-sentences"],
+    "vocab": ["point out", "misconception", "underlying", "lack"]
+  },
+  {
+    "slug": "b2-u9-l2",
+    "unit_slug": "b2-u9-cleft-sentences-emphasis",
+    "position": 2,
+    "title": "Lo Que Realmente Importa: Wh-Clefts",
+    "intro_md": "Estructura mensajes ejecutivos claros encabezando tus ideas con **What... is...** y **All... is...**",
+    "is_level_exam": false,
+    "grammar": ["b2-wh-cleft-emphatic-do"],
+    "vocab": ["crucial", "priority", "transparent", "stand out"]
+  },
+  {
+    "slug": "b2-u9-l3",
+    "unit_slug": "b2-u9-cleft-sentences-emphasis",
+    "position": 3,
+    "title": "Persuasión y Auxiliar Enfático (do / does / did)",
+    "intro_md": "Refuerza concesiones y afirmaciones persuasivas combinando oraciones hendidas con el auxiliar enfático **do / does / did**.",
+    "is_level_exam": false,
+    "grammar": ["b2-wh-cleft-emphatic-do", "b2-it-cleft-sentences"],
+    "vocab": ["emphasize", "compelling", "consensus", "genuinely", "tackle"]
+  },
+
+  {
+    "slug": "b2-u10-l1",
+    "unit_slug": "b2-u10-concession-linkers-exam",
+    "position": 1,
+    "title": "Concesión sin Errores: Despite vs. Although",
+    "intro_md": "Alterna con precisión quirúrgica entre **although / even though + cláusula** y **despite / in spite of + sustantivo, -ing o the fact that**.",
+    "is_level_exam": false,
+    "grammar": ["b2-concession-prepositions-clauses"],
+    "vocab": ["despite", "drawback", "beneficial", "feasible"]
+  },
+  {
+    "slug": "b2-u10-l2",
+    "unit_slug": "b2-u10-concession-linkers-exam",
+    "position": 2,
+    "title": "Contraste Académico: Whereas y Nevertheless",
+    "intro_md": "Equilibra posturas opuestas y suma argumentos sólidos empleando **whereas, while, nevertheless** y **furthermore**.",
+    "is_level_exam": false,
+    "grammar": ["b2-contrast-discourse-markers"],
+    "vocab": ["whereas", "nevertheless", "furthermore", "outweigh"]
+  },
+  {
+    "slug": "b2-u10-l3",
+    "unit_slug": "b2-u10-concession-linkers-exam",
+    "position": 3,
+    "title": "Síntesis Argumentativa y Negociación B2",
+    "intro_md": "Integra conectores de concesión, oraciones hendidas, modales pasados y condicionales para redactar y evaluar ensayos de nivel B2.",
+    "is_level_exam": false,
+    "grammar": ["b2-concession-prepositions-clauses", "b2-contrast-discourse-markers"],
+    "vocab": ["controversial", "widespread", "compulsory", "take into account", "compromise"]
+  },
+  {
+    "slug": "b2-u10-l4",
+    "unit_slug": "b2-u10-concession-linkers-exam",
+    "position": 4,
+    "title": "Examen Final de Certificación B2",
+    "intro_md": "Evaluación integradora del nivel **MCER B2**. Selecciona dinámicamente ejercicios de las 10 unidades mediante `get_level_exam` (aprobación mínima: 75%).",
+    "is_level_exam": true,
+    "grammar": [
+      "b2-present-perfect-simple-vs-continuous",
+      "b2-narrative-past-continuous-perfect",
+      "b2-third-conditional",
+      "b2-mixed-conditionals",
+      "b2-wish-if-only-present-past",
+      "b2-past-modals-deduction",
+      "b2-impersonal-personal-passive",
+      "b2-causative-have-get",
+      "b2-future-perfect-simple-continuous",
+      "b2-gerund-infinitive-meaning-shifts",
+      "b2-it-cleft-sentences",
+      "b2-concession-prepositions-clauses"
+    ],
+    "vocab": []
+  }
+]

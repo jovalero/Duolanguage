@@ -17,13 +17,18 @@ import {
 } from 'lucide-react';
 import {
   checkAnswer,
+  normalizeAnswer,
   type DictationContent,
+  type ErrorCorrectionContent,
   type ExerciseType,
   type FillBlankContent,
   type ListenChooseContent,
   type MatchPairsContent,
+  type ReadingComprehensionContent,
+  type RephraseContent,
   type TranslateWriteContent,
   type WordOrderContent,
+  type WritingPromptContent,
 } from '@duolanguage/shared';
 import { createClient } from '@/lib/supabase/client';
 import { playEnglishAudio, stopAudio } from '@/lib/audio';
@@ -109,6 +114,9 @@ export function LessonPlayerClient({
   const [textInput, setTextInput] = useState('');
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [selectedTokens, setSelectedTokens] = useState<WordToken[]>([]);
+  const [readingAnswers, setReadingAnswers] = useState<Record<number, string>>(
+    {}
+  );
 
   // Match-pairs states
   const [matchedEn, setMatchedEn] = useState<Set<string>>(new Set());
@@ -128,6 +136,7 @@ export function LessonPlayerClient({
     setTextInput('');
     setSelectedOption(null);
     setSelectedTokens([]);
+    setReadingAnswers({});
     setMatchedEn(new Set());
     setPickedEn(null);
     setPickedEs(null);
@@ -255,18 +264,67 @@ export function LessonPlayerClient({
         return selectedTokens.length > 0;
       case 'match_pairs':
         return false; // Auto-completes when all pairs are matched
+      case 'reading_comprehension': {
+        const c =
+          currentExercise.content as unknown as ReadingComprehensionContent;
+        const qs = c.questions ?? [];
+        return (
+          qs.length > 0 &&
+          qs.every((_, idx) => Boolean(readingAnswers[idx]?.trim()))
+        );
+      }
+      case 'error_correction':
+      case 'rephrase':
+        return textInput.trim().length > 0;
+      case 'writing_prompt': {
+        const c = currentExercise.content as unknown as WritingPromptContent;
+        const wordCount = textInput.trim().split(/\s+/).filter(Boolean).length;
+        return wordCount >= Math.max(10, Math.floor((c.min_words || 40) * 0.6));
+      }
       default:
         return textInput.trim().length > 0;
     }
-  }, [currentExercise, status, textInput, selectedOption, selectedTokens]);
+  }, [
+    currentExercise,
+    status,
+    textInput,
+    selectedOption,
+    selectedTokens,
+    readingAnswers,
+  ]);
 
   const handleCheck = () => {
     if (!currentExercise || status !== 'answering') return;
 
+    if (currentExercise.type === 'reading_comprehension') {
+      const c =
+        currentExercise.content as unknown as ReadingComprehensionContent;
+      const allOk = (c.questions ?? []).every(
+        (q, idx) =>
+          normalizeAnswer(readingAnswers[idx] ?? '') ===
+          normalizeAnswer(q.answer)
+      );
+      if (allOk) {
+        setCorrectCount((prev) => prev + 1);
+        setStatus('correct');
+      } else {
+        setStatus('wrong');
+      }
+      return;
+    }
+
+    if (currentExercise.type === 'writing_prompt') {
+      setCorrectCount((prev) => prev + 1);
+      setStatus('correct');
+      return;
+    }
+
     let candidate = '';
     if (
       currentExercise.type === 'translate_write' ||
-      currentExercise.type === 'dictation'
+      currentExercise.type === 'dictation' ||
+      currentExercise.type === 'error_correction' ||
+      currentExercise.type === 'rephrase'
     ) {
       candidate = textInput;
     } else if (currentExercise.type === 'fill_blank') {
@@ -666,6 +724,56 @@ export function LessonPlayerClient({
                   setPickedEs(esVal === pickedEs ? null : esVal);
                 }
               }}
+            />
+          ) : null}
+
+          {/* 7. reading_comprehension */}
+          {currentExercise.type === 'reading_comprehension' ? (
+            <ReadingComprehensionRenderer
+              content={
+                currentExercise.content as unknown as ReadingComprehensionContent
+              }
+              answers={readingAnswers}
+              status={status}
+              onSelect={(qIdx, opt) =>
+                setReadingAnswers((prev) => ({ ...prev, [qIdx]: opt }))
+              }
+            />
+          ) : null}
+
+          {/* 8. error_correction */}
+          {currentExercise.type === 'error_correction' ? (
+            <ErrorCorrectionRenderer
+              content={
+                currentExercise.content as unknown as ErrorCorrectionContent
+              }
+              value={textInput}
+              disabled={status !== 'answering'}
+              onChange={setTextInput}
+              onSubmit={handleCheck}
+            />
+          ) : null}
+
+          {/* 9. rephrase */}
+          {currentExercise.type === 'rephrase' ? (
+            <RephraseRenderer
+              content={currentExercise.content as unknown as RephraseContent}
+              value={textInput}
+              disabled={status !== 'answering'}
+              onChange={setTextInput}
+              onSubmit={handleCheck}
+            />
+          ) : null}
+
+          {/* 10. writing_prompt */}
+          {currentExercise.type === 'writing_prompt' ? (
+            <WritingPromptRenderer
+              content={
+                currentExercise.content as unknown as WritingPromptContent
+              }
+              value={textInput}
+              status={status}
+              onChange={setTextInput}
             />
           ) : null}
         </div>
@@ -1202,6 +1310,240 @@ function MatchPairsRenderer({
           );
         })}
       </div>
+    </div>
+  );
+}
+
+function ReadingComprehensionRenderer({
+  content,
+  answers,
+  status,
+  onSelect,
+}: {
+  content: ReadingComprehensionContent;
+  answers: Record<number, string>;
+  status: 'answering' | 'correct' | 'wrong';
+  onSelect: (qIdx: number, opt: string) => void;
+}) {
+  return (
+    <div className="space-y-5">
+      <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-2xs">
+        <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+          Reading Passage
+        </span>
+        <RichText markdown={content.passage_md} className="mt-2" />
+      </article>
+
+      <div className="space-y-4">
+        {content.questions.map((q, qIdx) => {
+          const chosen = answers[qIdx];
+          return (
+            <div
+              key={qIdx}
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs"
+            >
+              <p className="text-sm font-bold text-slate-900">
+                {qIdx + 1}. {q.prompt}
+              </p>
+              <div className="mt-3 space-y-2">
+                {q.options.map((opt) => {
+                  const isPicked = chosen === opt;
+                  const isAnswer =
+                    normalizeAnswer(opt) === normalizeAnswer(q.answer);
+                  let style =
+                    'border-slate-200 bg-slate-50 text-slate-800 hover:border-slate-300';
+                  if (status === 'answering' && isPicked) {
+                    style = 'border-emerald-600 bg-emerald-50 text-emerald-900';
+                  } else if (status !== 'answering') {
+                    if (isAnswer) {
+                      style =
+                        'border-emerald-600 bg-emerald-50 text-emerald-900';
+                    } else if (isPicked) {
+                      style = 'border-rose-500 bg-rose-50 text-rose-900';
+                    }
+                  }
+
+                  return (
+                    <button
+                      key={opt}
+                      type="button"
+                      disabled={status !== 'answering'}
+                      onClick={() => onSelect(qIdx, opt)}
+                      className={`w-full rounded-xl border-2 px-3.5 py-2.5 text-left text-sm font-semibold transition ${style}`}
+                    >
+                      {opt}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function ErrorCorrectionRenderer({
+  content,
+  value,
+  disabled,
+  onChange,
+  onSubmit,
+}: {
+  content: ErrorCorrectionContent;
+  value: string;
+  disabled: boolean;
+  onChange: (val: string) => void;
+  onSubmit: () => void;
+}) {
+  return (
+    <div className="space-y-4">
+      <div className="rounded-2xl border border-rose-200 bg-rose-50/60 p-4">
+        <span className="text-[11px] font-bold uppercase tracking-wider text-rose-700">
+          Oración con error
+        </span>
+        <p className="mt-1 text-base font-semibold text-rose-950 line-through decoration-rose-400/70">
+          {content.incorrect_sentence}
+        </p>
+        {content.hint ? (
+          <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-amber-800">
+            <Lightbulb className="h-3.5 w-3.5 text-amber-600" />
+            Pista: {content.hint}
+          </p>
+        ) : null}
+      </div>
+
+      <textarea
+        rows={3}
+        disabled={disabled}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault();
+            if (value.trim()) onSubmit();
+          }
+        }}
+        placeholder="Escribí la oración corregida en inglés..."
+        autoCapitalize="sentences"
+        autoCorrect="off"
+        spellCheck={false}
+        className="w-full resize-none rounded-2xl border border-slate-300 bg-white p-4 text-base text-slate-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 disabled:bg-slate-100"
+      />
+    </div>
+  );
+}
+
+function RephraseRenderer({
+  content,
+  value,
+  disabled,
+  onChange,
+  onSubmit,
+}: {
+  content: RephraseContent;
+  value: string;
+  disabled: boolean;
+  onChange: (val: string) => void;
+  onSubmit: () => void;
+}) {
+  return (
+    <div className="space-y-4">
+      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
+        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+          Oración original
+        </span>
+        <p className="mt-1 text-base font-semibold text-slate-900">
+          {content.original_sentence}
+        </p>
+        <div className="mt-3 inline-flex items-center gap-2 rounded-xl bg-indigo-50 px-3 py-1.5 text-xs font-bold text-indigo-800">
+          <span>PALABRA CLAVE OBLIGATORIA:</span>
+          <span className="rounded bg-indigo-600 px-2 py-0.5 text-white uppercase">
+            {content.keyword}
+          </span>
+        </div>
+      </div>
+
+      <textarea
+        rows={3}
+        disabled={disabled}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault();
+            if (value.trim()) onSubmit();
+          }
+        }}
+        placeholder={`Reescribí la oración incluyendo "${content.keyword}"...`}
+        autoCapitalize="sentences"
+        autoCorrect="off"
+        spellCheck={false}
+        className="w-full resize-none rounded-2xl border border-slate-300 bg-white p-4 text-base text-slate-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 disabled:bg-slate-100"
+      />
+    </div>
+  );
+}
+
+function WritingPromptRenderer({
+  content,
+  value,
+  status,
+  onChange,
+}: {
+  content: WritingPromptContent;
+  value: string;
+  status: 'answering' | 'correct' | 'wrong';
+  onChange: (val: string) => void;
+}) {
+  const words = value.trim().split(/\s+/).filter(Boolean).length;
+
+  return (
+    <div className="space-y-4">
+      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-xs font-bold uppercase tracking-wide text-emerald-700">
+            Criterios de evaluación ({content.target_level})
+          </span>
+          <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+            {content.min_words}–{content.max_words} palabras
+          </span>
+        </div>
+        <ul className="mt-2 space-y-1 text-xs text-slate-600">
+          {content.rubric_focus.map((criterion, idx) => (
+            <li key={idx} className="flex items-start gap-2">
+              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-600" />
+              <span>{criterion}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <textarea
+          rows={6}
+          disabled={status !== 'answering'}
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          placeholder="Write your response in English..."
+          className="w-full rounded-2xl border border-slate-300 bg-white p-4 text-base text-slate-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 disabled:bg-slate-100"
+        />
+        <p className="mt-1 text-right text-xs font-semibold text-slate-500">
+          {words} palabras escritas
+        </p>
+      </div>
+
+      {status !== 'answering' && content.sample_answer ? (
+        <div className="rounded-2xl border border-emerald-200 bg-white p-4">
+          <p className="text-xs font-bold uppercase tracking-wide text-emerald-700">
+            Respuesta modelo de referencia
+          </p>
+          <p className="mt-1.5 text-sm leading-relaxed text-slate-800">
+            {content.sample_answer}
+          </p>
+        </div>
+      ) : null}
     </div>
   );
 }

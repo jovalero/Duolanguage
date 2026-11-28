@@ -1,0 +1,290 @@
+[
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Deduce qué es imposible según la evidencia dada.",
+    "content": {
+      "sentence": "That ___ be Mr. Gomez at the door—he flew to Tokyo this morning!",
+      "hint": "Imposibilidad lógica en presente (95% seguro de que no)",
+      "options": ["can't", "mustn't", "must"]
+    },
+    "answer": "can't",
+    "accepted_answers": ["cannot"],
+    "explanation_md": "Para expresar que algo es **lógicamente imposible** usamos **can't** (**That can't be...**), nunca *mustn't* (que solo expresa prohibición).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "evidence"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la deducción afirmativa.",
+    "content": {
+      "words": ["must", "These", "keys", "belong", "to", "our", "guest"],
+      "translation": "Estas llaves deben de pertenecerle a nuestro huésped."
+    },
+    "answer": "These keys must belong to our guest",
+    "accepted_answers": [],
+    "explanation_md": "**Must + verbo base** expresa una deducción casi segura, y **belong** lleva siempre la preposición **to** (**belong to**).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "belong"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Es obvio que la puerta trasera está cerrada con llave.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es obvio que la puerta trasera está cerrada con llave."
+    },
+    "answer": "It's obvious that the back door is locked.",
+    "accepted_answers": [
+      "It is obvious that the back door is locked.",
+      "It's obvious the back door is locked."
+    ],
+    "explanation_md": "En inglés nunca omitimos el sujeto impersonal **It**: **It's obvious that...**",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "locked"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo modal usado erróneamente para una deducción negativa.",
+    "content": {
+      "incorrect_sentence": "She just had a big lunch, so she mustn't be hungry right now.",
+      "hint": "¿Qué modal usamos para 'no puede tener hambre'?"
+    },
+    "answer": "She just had a big lunch, so she can't be hungry right now.",
+    "accepted_answers": ["She just had a big lunch, so she cannot be hungry right now."],
+    "explanation_md": "El opuesto deductivo de *she must be hungry* es **she can't be hungry**, nunca *mustn't be*.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "obvious"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario detectivesco y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "This receipt is an important clue; the suspect must live nearby.",
+      "options": [
+        "This receipt is an important clue; the suspect must live nearby.",
+        "This ticket is an obvious clue; the suspect can't live nearby.",
+        "There isn't any evidence; the suspect might live abroad."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This receipt is an important clue; the suspect must live nearby.",
+    "accepted_answers": [],
+    "explanation_md": "**Must live** refleja una conclusión firme basada en la pista (*clue*) hallada.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "clue"
+  },
+
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el modal que expresa posibilidad sin certeza.",
+    "content": {
+      "sentence": "Take a light sweater—it ___ get cool near the river tonight.",
+      "hint": "50% de posibilidad en presente o futuro cercano",
+      "options": ["might", "can't", "mustn't"]
+    },
+    "answer": "might",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **might**, **may** o **could** cuando algo es posible pero no seguro.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "likely"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando posibilidad con la palabra clave.",
+    "content": {
+      "original_sentence": "Perhaps Paula is in a meeting right now.",
+      "keyword": "could"
+    },
+    "answer": "Paula could be in a meeting right now.",
+    "accepted_answers": [],
+    "explanation_md": "*Perhaps + is* equivale a **could / might / may + be** para indicar posibilidad presente.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "doubt"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 3,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración prestando atención al falso amigo.",
+    "content": {
+      "audio_text": "Comparing prices before buying is a very sensible habit.",
+      "audio_asset_id": null,
+      "hint": "'sensible' = sensato / razonable"
+    },
+    "answer": "Comparing prices before buying is a very sensible habit.",
+    "accepted_answers": [],
+    "explanation_md": "¡Falso amigo clave! **Sensible** significa *sensato o prudente* (mientras que *sensible/emocional* en español se dice *sensitive*).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "sensible"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Conecta cada palabra con su equivalente exacto en español.",
+    "content": {
+      "pairs": [
+        { "en": "sensible", "es": "sensato" },
+        { "en": "curious", "es": "curioso" },
+        { "en": "likely", "es": "probable" },
+        { "en": "doubt", "es": "duda" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Dominar matices como **sensible** y **likely** eleva notablemente tu comprensión en B1.",
+    "grammar": null,
+    "vocab": "curious"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Él podría no saber el nuevo código de entrada.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Él podría no saber el nuevo código de entrada."
+    },
+    "answer": "He might not know the new entry code.",
+    "accepted_answers": [
+      "He may not know the new entry code.",
+      "He might not know the new entrance code."
+    ],
+    "explanation_md": "Para **posibilidad negativa** (*quizás no*) usamos **might not** o **may not** (no *couldn't*, que significa *es imposible que*).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "doubt"
+  },
+
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee las normas de visita al observatorio astronómico y responde las preguntas.",
+    "content": {
+      "passage_md": "**Night Tour Guidelines — Cerro Azul Observatory**\n\nWelcome! To protect our telescopes, visitors **mustn't** use flash photography or bright phone screens near the dome—even a brief flash can ruin a long exposure. However, you **don't have to** bring your own binoculars, as we provide equipment at every station. Because mountain temperatures drop fast after sunset, you **ought to** wear a thermal jacket; it **must** be below five degrees outside right now! Finally, children under twelve **have to** stay with an adult at all times.",
+      "questions": [
+        {
+          "prompt": "What is strictly prohibited near the observatory dome?",
+          "options": [
+            "Using flash photography or bright phone screens",
+            "Bringing your own thermal jacket",
+            "Asking questions to the astronomers"
+          ],
+          "answer": "Using flash photography or bright phone screens"
+        },
+        {
+          "prompt": "What does 'you don't have to bring your own binoculars' mean?",
+          "options": [
+            "It isn't necessary because the observatory provides equipment",
+            "Binoculars are completely forbidden inside the park",
+            "Only children under twelve can use binoculars"
+          ],
+          "answer": "It isn't necessary because the observatory provides equipment"
+        },
+        {
+          "prompt": "What piece of advice does the guide give visitors?",
+          "options": [
+            "They ought to wear a thermal jacket because of the cold",
+            "They should leave before sunset",
+            "They ought to take flash photos of the sky"
+          ],
+          "answer": "They ought to wear a thermal jacket because of the cold"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto contrasta prohibición (**mustn't**), ausencia de necesidad (**don't have to**), consejo (**ought to**) y deducción (**must be**).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "rule"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical con 'ought'.",
+    "content": {
+      "incorrect_sentence": "You ought avoid driving when you feel sleepy.",
+      "hint": "'ought' siempre va acompañado de una partícula antes del verbo base."
+    },
+    "answer": "You ought to avoid driving when you feel sleepy.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *should*, el modal de consejo es siempre **ought to + verbo base** (**ought to avoid**).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "avoid"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe indicando que no es necesario usando la palabra clave.",
+    "content": {
+      "original_sentence": "It isn't necessary for members to book a table on Tuesdays.",
+      "keyword": "have"
+    },
+    "answer": "Members don't have to book a table on Tuesdays.",
+    "accepted_answers": [
+      "Members do not have to book a table on Tuesdays."
+    ],
+    "explanation_md": "*It isn't necessary to...* equivale a **don't / doesn't have to + verbo base**.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "require"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia de seguridad y elige la opción exacta.",
+    "content": {
+      "audio_text": "Lifeguards warn visitors that they mustn't swim near the rocks.",
+      "options": [
+        "Lifeguards warn visitors that they mustn't swim near the rocks.",
+        "Lifeguards tell visitors that they don't have to swim today.",
+        "Guides warn tourists that they shouldn't climb the old walls."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Lifeguards warn visitors that they mustn't swim near the rocks.",
+    "accepted_answers": [],
+    "explanation_md": "**Mustn't swim** expresa prohibición por seguridad.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "warn"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 5,
+    "type": "writing_prompt",
+    "prompt": "Imagina que un amigo extranjero viene por primera vez a tu ciudad o lugar de estudio. Escríbele una nota de 50–90 palabras con consejos y reglas prácticas usando 'should / ought to', 'don't have to', 'mustn't' y una deducción ('must' o 'might').",
+    "content": {
+      "rubric_focus": [
+        "Diferencia clara entre 'mustn't' (prohibición) y 'don't have to' (opcional)",
+        "Al menos un consejo con 'should' u 'ought to'",
+        "Una deducción natural con 'must', 'might' o 'can't'",
+        "Tono cercano y vocabulario pertinente (rule, avoid, sensible)"
+      ],
+      "min_words": 50,
+      "max_words": 90,
+      "target_level": "B1",
+      "sample_answer": "Welcome to Buenos Aires! You must be excited after planning this trip for months. First, you ought to get a SUBE card to ride the subway and buses easily. You don't have to carry much cash because most cafes accept cards, though keeping a little is sensible. Also, you mustn't leave your phone on outdoor tables on busy avenues. Tonight might be windy, so bring a jacket!"
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Combinar deducciones empáticas (*You must be excited*) con consejos y normas prácticas produce mensajes claros y naturales.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "sensible"
+  }
+]

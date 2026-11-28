@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "b1-present-perfect-just-already-yet",
+    "title": "Present Perfect with 'just', 'already', and 'yet'",
+    "explanation_md": "Formamos el **Present Perfect** con **have / has + participio pasado** para conectar acciones recientes con el presente:\n- **just** (*acabar de*): va entre *have/has* y el participio. ¡Evita traducir literalmente *finish to*! Ej.: **I've just arrived** (*Acabo de llegar*).\n- **already** (*ya*, antes de lo esperado): en afirmativas va entre *have/has* y el participio: **She has already sent the email**.\n- **yet** (*aún / todavía* en negativas; *¿ya?* en preguntas): va siempre **al final** de la oración: **Have you finished yet?** / **We haven't booked the tickets yet**.",
+    "examples": [
+      { "en": "I've just spoken to the manager.", "es": "Acabo de hablar con el gerente." },
+      { "en": "She has already achieved her main goal for this year.", "es": "Ella ya ha alcanzado su meta principal para este año." },
+      { "en": "Have you unpacked your bags yet?", "es": "¿Ya desarmaste tus valijas?" }
+    ]
+  },
+  {
+    "slug": "b1-present-perfect-for-since-vs-past",
+    "title": "Present Perfect ('for' / 'since') vs. Past Simple",
+    "explanation_md": "Uno de los errores más frecuentes de los hispanohablantes es usar el presente simple para acciones que empezaron en el pasado y continúan hoy (*Vivo acá desde 2020*):\n- En inglés es obligatorio el **Present Perfect** con **for** (+ duración: *for three years, for a long time*) o **since** (+ punto de inicio: *since 2020, since Monday*): **I've lived here since 2020**.\n- ¿Cuándo usamos **Past Simple**? Cuando el período de tiempo **ya terminó** (*yesterday, in 2019, two weeks ago, when I was a student*): **I lived in Lima for two years, and then I moved to Bogota**.",
+    "examples": [
+      { "en": "We have known each other since university.", "es": "Nos conocemos desde la universidad." },
+      { "en": "He has worked abroad for five years.", "es": "Él trabaja en el extranjero desde hace cinco años." },
+      { "en": "Did you visit Rome when you went to Italy in 2022?", "es": "¿Visitaste Roma cuando fuiste a Italia en 2022?" }
+    ]
+  },
+  {
+    "slug": "b1-past-continuous-vs-past-simple",
+    "title": "Narrative Tenses: Past Continuous vs. Past Simple",
+    "explanation_md": "Al contar una historia o anécdota combinamos dos planos en el pasado:\n- **Past Continuous** (**was / were + verbo-ing**): describe la acción en progreso o el contexto de fondo (*It was raining heavily*).\n- **Past Simple**: expresa la acción puntual que interrumpe o hace avanzar el relato (*suddenly the lights went out*).\n- Usamos **while** antes de la acción larga (*While I was waiting...*) y **when** generalmente antes de la acción corta (*...when I noticed a strange bag*).",
+    "examples": [
+      { "en": "While we were walking to the gate, they announced a flight delay.", "es": "Mientras caminábamos hacia la puerta de embarque, anunciaron una demora del vuelo." },
+      { "en": "I was looking for my passport when I suddenly found my old ticket.", "es": "Estaba buscando mi pasaporte cuando de repente encontré mi boleto viejo." },
+      { "en": "What were you doing when the storm started?", "es": "¿Qué estabas haciendo cuando empezó la tormenta?" }
+    ]
+  },
+  {
+    "slug": "b1-past-perfect-simple",
+    "title": "Past Perfect Simple ('had + past participle')",
+    "explanation_md": "El **Past Perfect** (**had + participio pasado**, igual para todas las personas, contracción `'d`) es el **pasado del pasado**.\n- Lo usamos cuando estamos narrando en pasado y queremos aclarar que otra acción ocurrió **antes** de ese momento: **When we arrived at the station, the train had already left**.\n- ¡Atención! No lo uses solo porque algo pasó hace mucho tiempo; úsalo para marcar **anterioridad** respecto de otro evento pasado (*realized, noticed, arrived, by the time*).",
+    "examples": [
+      { "en": "When I reached the airport, I realized I had left my passport at home.", "es": "Cuando llegué al aeropuerto, me di cuenta de que había dejado mi pasaporte en casa." },
+      { "en": "She was exhausted because she hadn't slept during the journey.", "es": "Ella estaba agotada porque no había dormido durante el viaje." },
+      { "en": "Had they met before they started working together?", "es": "¿Se habían conocido antes de empezar a trabajar juntos?" }
+    ]
+  },
+  {
+    "slug": "b1-used-to-and-would",
+    "title": "Past Habits & States: 'used to' and 'would'",
+    "explanation_md": "Para hablar de hábitos o estados del pasado que **ya no ocurren** en el presente:\n- **used to + verbo base** sirve tanto para **acciones repetidas** como para **estados** (*be, live, have, like, know*): **I used to live in the countryside**.\n- ¡Cuidado con la negación y la pregunta! Al llevar **didn't** o **Did...?**, pierde la *-d*: **I didn't use to like coffee** / **Did you use to walk to school?**\n- **would + verbo base** también describe costumbres nostálgicas repetidas, pero **nunca** se usa con verbos de estado (decimos *We used to have a dog*, nunca *We would have a dog* para posesión pasada).\n- Para hábitos del **presente**, usa **usually + Present Simple** (nunca *I use to*).",
+    "examples": [
+      { "en": "I used to be very shy in my childhood, but I've changed.", "es": "Solía ser muy tímido en mi infancia, pero he cambiado." },
+      { "en": "Every summer, my grandparents would take us to the lake.", "es": "Cada verano, mis abuelos solían llevarnos al lago." },
+      { "en": "Did you use to play in the street with your friends?", "es": "¿Solías jugar en la calle con tus amigos?" }
+    ]
+  },
+  {
+    "slug": "b1-be-used-to-get-used-to",
+    "title": "'Be used to' & 'Get used to' + '-ing' / Noun",
+    "explanation_md": "¡No confundas **used to + verbo base** (*solía hacer*) con estas dos estructuras donde *used* es un adjetivo y *to* es una **preposición**!\n- **be used to + sustantivo / verbo-ing** = *estar acostumbrado a*: **I'm used to waking up early** (*Estoy acostumbrado a despertarme temprano*).\n- **get used to + sustantivo / verbo-ing** = *acostumbrarse a* (el proceso de adaptación): **It took me months to get used to the cold weather**.\n- Como *to* es preposición aquí, el verbo que sigue va **obligatoriamente con `-ing`** (nunca *I'm used to wake up*).",
+    "examples": [
+      { "en": "She lives in London now, so she's used to driving on the left.", "es": "Ella vive en Londres ahora, así que está acostumbrada a manejar por la izquierda." },
+      { "en": "I'm gradually getting used to my new routine.", "es": "Me estoy acostumbrando gradualmente a mi nueva rutina." },
+      { "en": "He still isn't used to living alone.", "es": "Él todavía no está acostumbrado a vivir solo." }
+    ]
+  },
+  {
+    "slug": "b1-future-forms-contrast",
+    "title": "Future Forms in Context ('will', 'going to', Present Continuous)",
+    "explanation_md": "En nivel B1 elegimos la forma de futuro según la **intención comunicativa**:\n- **Present Continuous** (*am/is/are + -ing*): compromisos confirmados con fecha, hora o lugar en agenda (*I'm having a job interview tomorrow at 10*).\n- **be going to + verbo**: intenciones previas o predicciones basadas en **evidencia visible** (*Look at the time! We're going to miss the meeting*).\n- **will ('ll / won't) + verbo**: decisiones espontáneas tomadas en el momento de hablar, promesas, ofrecimientos y predicciones generales con *think, believe, probably* (*Don't worry, I'll help you prepare your CV*).",
+    "examples": [
+      { "en": "I'm meeting the new project manager at three o'clock.", "es": "Me reúno con la nueva líder de proyecto a las tres en punto." },
+      { "en": "She's going to apply for a remote position next month.", "es": "Ella va a postularse a un puesto remoto el mes que viene." },
+      { "en": "That box looks heavy—I'll carry it for you.", "es": "Esa caja parece pesada; yo te la llevo." }
+    ]
+  },
+  {
+    "slug": "b1-future-time-clauses",
+    "title": "Future Time Clauses ('when', 'as soon as', 'until', 'before')",
+    "explanation_md": "En español usamos subjuntivo para hablar del futuro después de conectores temporales (*Cuando llegue, te llamaré*). En inglés usamos el **Present Simple** (o *Present Perfect*), **¡nunca `will` dentro de la cláusula temporal!**:\n- Conectores clave: **when** (*cuando*), **as soon as** (*en cuanto / tan pronto como*), **until** (*hasta que*), **before** (*antes de que*), **after** (*después de que*).\n- Estructura: **As soon as + Present Simple, Sujeto + will + verbo base**.",
+    "examples": [
+      { "en": "I'll call you as soon as the interview finishes.", "es": "Te llamaré en cuanto termine la entrevista." },
+      { "en": "We won't sign the contract until we check every detail.", "es": "No firmaremos el contrato hasta que revisemos cada detalle." },
+      { "en": "Before she leaves the office, she'll send the updated schedule.", "es": "Antes de que ella salga de la oficina, enviará el cronograma actualizado." }
+    ]
+  },
+  {
+    "slug": "b1-second-conditional",
+    "title": "Second Conditional ('If + Past Simple, would + verb')",
+    "explanation_md": "Usamos el **Second Conditional** para hablar de situaciones **hipotéticas, improbables o imaginarias** en el presente o futuro:\n- Estructura: **If + Sujeto + Past Simple, Sujeto + would ('d) / wouldn't + verbo base** (también podemos usar **could** o **might** en el resultado).\n- Con el verbo *to be*, en registros formales y en consejos fijos usamos **were** para todas las personas: **If I were you, I would take that opportunity** (*Si yo fuera vos/tú, aprovecharía esa oportunidad*).\n- ¡Nunca pongas *would* en la parte del **if**!",
+    "examples": [
+      { "en": "If I won the lottery, I would travel around the world.", "es": "Si ganara la lotería, viajaría por todo el mundo." },
+      { "en": "If I were you, I'd be honest with the team.", "es": "Si yo fuera vos, sería sincero con el equipo." },
+      { "en": "What would you do if you could change one law?", "es": "¿Qué harías si pudieras cambiar una ley?" }
+    ]
+  },
+  {
+    "slug": "b1-first-vs-second-conditional-wish",
+    "title": "First vs. Second Conditional, 'unless' & 'I wish + Past Simple'",
+    "explanation_md": "- **First Conditional** (**If + Present Simple, will + verbo**): situaciones **reales y probables** (*If I finish early today, I'll join you*).\n- **Second Conditional** (**If + Past Simple, would + verbo**): situaciones **imaginarias o poco probables** (*If I had more free time, I'd volunteer at the shelter*).\n- **unless** equivale a **if ... not** (*a menos que*): **You won't improve unless you practice**.\n- **I wish + Past Simple / could**: expresa el deseo de que el presente fuera diferente (*¡Ojalá tuviera...! / Desearía poder...*): **I wish I lived closer to the sea**.",
+    "examples": [
+      { "en": "We won't find a solution unless everyone cooperates.", "es": "No encontraremos una solución a menos que todos cooperen." },
+      { "en": "I wish I could afford an electric car right now.", "es": "Ojalá pudiera pagar un auto eléctrico ahora mismo." },
+      { "en": "I wish it weren't so noisy in this building.", "es": "Ojalá no hubiera tanto ruido en este edificio." }
+    ]
+  },
+  {
+    "slug": "b1-modals-of-deduction-present",
+    "title": "Modals of Present Deduction ('must', 'might / could', 'can't')",
+    "explanation_md": "Cuando deducimos algo sobre el presente a partir de pistas o evidencia:\n- **must + verbo base** (95% seguro de que **sí**): *Sus luces están encendidas* -> **She must be at home**.\n- **might / may / could + verbo base** (50% posible, duda): **He might be stuck in traffic** (en negativo para posibilidad usamos **might not**, no *couldn't*).\n- **can't + verbo base** (95% seguro de que **no**, es imposible): **¡Ojo!** El opuesto deductivo de *must be* es **can't be**, nunca *mustn't be*: **That can't be Sofia; she's in Madrid this week!**",
+    "examples": [
+      { "en": "You've worked for ten hours—you must be exhausted!", "es": "Has trabajado diez horas: ¡debes de estar agotado!" },
+      { "en": "This jacket might belong to Leo, but I'm not sure.", "es": "Esta campera podría pertenecerle a Leo, pero no estoy seguro." },
+      { "en": "The restaurant can't be open; all the doors are locked.", "es": "El restaurante no puede estar abierto; todas las puertas están cerradas con llave." }
+    ]
+  },
+  {
+    "slug": "b1-modals-obligation-advice",
+    "title": "Obligation, Prohibition & Advice ('have to', 'mustn't', 'should', 'ought to')",
+    "explanation_md": "Diferenciar negaciones de obligación en inglés es clave en B1:\n- **must / have to**: obligación necesaria (*Visitors have to wear a badge*).\n- **mustn't** = **prohibición estricta** (*no debes / está prohibido*): **You mustn't share your password**.\n- **don't have to / doesn't have to** = **ausencia de obligación** (*no hace falta*, es opcional): **You don't have to pay today; admission is free**.\n- **should / shouldn't** y **ought to** = consejos y recomendaciones sensatas (**You ought to back up your files**).",
+    "examples": [
+      { "en": "Passengers mustn't leave their bags unattended.", "es": "Los pasajeros no deben dejar sus bolsos sin supervisión." },
+      { "en": "You don't have to print the ticket; the QR code is enough.", "es": "No hace falta que imprimas la entrada; el código QR alcanza." },
+      { "en": "You ought to check the weather forecast before hiking.", "es": "Deberías revisar el pronóstico del tiempo antes de salir de caminata." }
+    ]
+  },
+  {
+    "slug": "b1-passive-present-and-past",
+    "title": "The Passive Voice: Present Simple & Past Simple",
+    "explanation_md": "En inglés la **voz pasiva** es muchísimo más frecuente que en español (donde solemos usar *se vende* o *descubrieron*). La usamos cuando importa más **qué ocurre** que quién lo hace, especialmente en noticias, ciencia y procesos:\n- Estructura: **to be + participio pasado** (+ **by** si mencionamos al agente).\n- **Present Simple Passive** (**am / is / are + participio**): *Millions of smartphones are manufactured every year.*\n- **Past Simple Passive** (**was / were + participio**): *Penicillin was discovered by Alexander Fleming in 1928.*",
+    "examples": [
+      { "en": "Spanish is spoken in more than twenty countries.", "es": "El español se habla en más de veinte países." },
+      { "en": "The first telephone was invented in the nineteenth century.", "es": "El primer teléfono fue inventado en el siglo diecinueve." },
+      { "en": "Were these devices tested in the laboratory?", "es": "¿Fueron probados estos dispositivos en el laboratorio?" }
+    ]
+  },
+  {
+    "slug": "b1-passive-present-perfect-modals",
+    "title": "Passive with Present Perfect & Modals ('has been done', 'can be seen')",
+    "explanation_md": "Ampliamos la voz pasiva a anuncios recientes y posibilidades:\n- **Present Perfect Passive** (**have / has + been + participio**): ideal para noticias e investigaciones recientes (*A major breakthrough has just been announced*).\n- **Modal Passive** (**can / must / should / might + be + participio**): muy común en instrucciones, ciencia y reglamentos (*Plastic waste can be recycled into new fibers*).",
+    "examples": [
+      { "en": "The results of the experiment have already been published.", "es": "Los resultados del experimento ya han sido publicados." },
+      { "en": "The live concert will be broadcast worldwide tonight.", "es": "El concierto en vivo será transmitido a todo el mundo esta noche." },
+      { "en": "Reliable sources must be checked before sharing a headline.", "es": "Deben verificarse fuentes confiables antes de compartir un titular." }
+    ]
+  },
+  {
+    "slug": "b1-reported-speech-statements",
+    "title": "Reported Speech: Statements, Tense Backshift & 'say' vs. 'tell'",
+    "explanation_md": "Al contar lo que otra persona dijo (**Reported Speech**), el verbo suele retroceder un tiempo (**backshift**) y ajustamos pronombres y referencias temporales:\n- `Present Simple -> Past Simple` (*\"I need help\" -> She said she needed help*).\n- `Present Continuous -> Past Continuous` | `Past Simple / Present Perfect -> Past Perfect` (*had + participio*).\n- `will -> would` | `can -> could` | `today -> that day` | `tomorrow -> the next day`.\n- **¡Regla de oro `say` vs. `tell`!** **say** nunca lleva objeto directo de persona sin *to* (*He said (that) he was tired*); **tell** **siempre** exige mencionar a quién (*He told **me** (that) he was tired*, nunca *He told that...*).",
+    "examples": [
+      { "en": "Clara told me that she had already confirmed the reservation.", "es": "Clara me dijo que ya había confirmado la reserva." },
+      { "en": "He said he would send the official statement the next day.", "es": "Él dijo que enviaría el comunicado oficial al día siguiente." },
+      { "en": "They admitted that they couldn't explain the delay.", "es": "Admitieron que no podían explicar la demora." }
+    ]
+  },
+  {
+    "slug": "b1-reported-questions-commands",
+    "title": "Reported Questions ('if / whether', WH-) & Requests ('ask / tell + to')",
+    "explanation_md": "- **Preguntas indirectas (Reported Questions):** al pasar una pregunta a estilo indirecto deja de ser pregunta: **no lleva `do/does/did` ni signo `?`**, y vuelve al orden afirmativo (**sujeto + verbo**):\n  - Preguntas con *WH-*: *\"Where do you live?\"* -> **She asked me where I lived** (nunca *where did I live*).\n  - Preguntas cerradas (*Yes/No*): usamos **if** o **whether**: *\"Are you ready?\"* -> **He asked if/whether I was ready**.\n- **Pedidos e instrucciones:** usamos **ask / tell + persona + (not) to + verbo base**: *\"Please don't be late\"* -> **She asked us not to be late**.",
+    "examples": [
+      { "en": "The journalist asked the director why the flight had been canceled.", "es": "La periodista le preguntó al director por qué se había cancelado el vuelo." },
+      { "en": "My friend asked me whether I wanted to join the club.", "es": "Mi amigo me preguntó si quería sumarme al club." },
+      { "en": "The guide told the tourists not to touch the paintings.", "es": "El guía les indicó a los turistas que no tocaran las pinturas." }
+    ]
+  },
+  {
+    "slug": "b1-defining-non-defining-relatives",
+    "title": "Defining & Non-Defining Relative Clauses",
+    "explanation_md": "Unimos oraciones con pronombres relativos: **who** (personas), **which** (cosas/ideas), **that** (personas o cosas), **whose** (*cuyo/a*, posesión) y **where** (lugares):\n- **Defining Relative Clauses** (sin comas): identifican exactamente de quién o qué hablamos. Podemos usar **that** en lugar de *who/which*, e incluso **omitir** el pronombre si no es el sujeto de la cláusula: *The neighbor (who/that) I met yesterday is an architect.*\n- **Non-Defining Relative Clauses** (entre comas): agregan información extra no esencial. **¡Prohibido usar `that` después de coma y prohibido omitir el pronombre!**: *My sister, who speaks fluent French, works in Montreal.*",
+    "examples": [
+      { "en": "That's the woman whose startup won the innovation prize.", "es": "Esa es la mujer cuya startup ganó el premio de innovación." },
+      { "en": "This is the cafe where we first met five years ago.", "es": "Este es el café donde nos conocimos por primera vez hace cinco años." },
+      { "en": "The museum, which opened in 1920, is free on Wednesdays.", "es": "El museo, que abrió en 1920, es gratuito los miércoles." }
+    ]
+  },
+  {
+    "slug": "b1-phrasal-verbs-separable-inseparable",
+    "title": "B1 Phrasal Verbs: Separable vs. Inseparable Patterns",
+    "explanation_md": "Los **phrasal verbs** combinan un verbo con una o dos partículas (*up, out, off, down*) cambiando su significado:\n- **Separables transitivos** (*turn down, put off, pick up, set up, give up*): si el objeto es un sustantivo, puede ir antes o después de la partícula (*turn down the offer* / *turn the offer down*). **¡Regla clave!** Si el objeto es un **pronombre** (*it, them, me*), va **obligatoriamente en el medio**: **turn it down** (nunca *turn down it*).\n- **Inseparables y de tres palabras** (*look forward to, run out of, get along with, carry on*): el objeto siempre va al final. Atención: en **look forward to**, *to* es preposición -> **I look forward to seeing you**.",
+    "examples": [
+      { "en": "The meeting was too late, so they decided to put it off.", "es": "La reunión era demasiado tarde, así que decidieron posponerla." },
+      { "en": "We've run out of coffee—can you pick some up on your way home?", "es": "Nos quedamos sin café; ¿puedes comprar un poco camino a casa?" },
+      { "en": "I'm really looking forward to visiting Bariloche next month.", "es": "Tengo muchísimas ganas de visitar Bariloche el mes que viene." }
+    ]
+  },
+  {
+    "slug": "b1-connectors-contrast-purpose",
+    "title": "Connectors of Contrast & Purpose ('although', 'despite', 'however', 'in order to')",
+    "explanation_md": "Para escribir y argumentar con nivel B1 debemos dominar la gramática exacta de cada conector:\n- **although / even though + sujeto + verbo** (*aunque*): *Although the hotel was small, it was very comfortable.*\n- **despite / in spite of + sustantivo o verbo-ing** (*a pesar de*; **¡nunca `despite of`!**): *Despite the heavy rain, we enjoyed the tour.*\n- **however** (*sin embargo*): inicia una nueva oración o va tras punto y coma, seguido de **coma**: *The trip was expensive. However, it was worth it.*\n- **Propósito (*para*):** usamos **to / in order to / so as (not) to + verbo base** (nunca *for + verbo-ing* para propósito personal: *We recycle in order to reduce waste*).",
+    "examples": [
+      { "en": "Although sustainable accommodation costs a bit more, it protects local communities.", "es": "Aunque el alojamiento sostenible cuesta un poco más, protege a las comunidades locales." },
+      { "en": "Despite feeling tired, they joined the beach cleanup.", "es": "A pesar de sentirse cansados, se sumaron a la limpieza de la playa." },
+      { "en": "Many cities build bike lanes in order to reduce air pollution.", "es": "Muchas ciudades construyen bicisendas para reducir la contaminación del aire." }
+    ]
+  },
+  {
+    "slug": "b1-gerunds-vs-infinitives",
+    "title": "Verb Patterns: Gerund ('-ing') vs. 'to + Infinitive'",
+    "explanation_md": "Cuando un verbo sigue a otro en inglés, el primero determina la forma del segundo:\n- **Verbo + `-ing` (Gerund):** después de **avoid, enjoy, mind, suggest, finish, keep, give up** y después de **cualquier preposición** (*interested in learning, instead of driving, good at speaking*).\n- **Verbo + `to + infinitivo`:** después de **decide, plan, hope, afford, promise, refuse, manage, offer, want** y después de **adjetivos** (*It's important to recycle* / *happy to help*).",
+    "examples": [
+      { "en": "Local residents suggested planting more trees in the square.", "es": "Los vecinos sugirieron plantar más árboles en la plaza." },
+      { "en": "We decided to take the train instead of flying.", "es": "Decidimos tomar el tren en lugar de volar." },
+      { "en": "You should avoid using single-use plastics while traveling.", "es": "Deberías evitar usar plásticos de un solo uso mientras viajas." }
+    ]
+  }
+]
