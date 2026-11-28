@@ -2,5 +2,30 @@
   "name": "@duolanguage/web",
   "version": "0.1.0",
   "private": true,
-  "description": "Next.js (App Router) serverless API & Admin panel on Vercel — Phase 5"
+  "type": "module",
+  "description": "Duolanguage Web & Installable Mobile PWA (Next.js App Router + Supabase)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@duolanguage/shared": "*",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.119.2",
+    "lucide-react": "1.82.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2"
+  }
 }

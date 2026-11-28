@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkAnswer, normalizeAnswer } from './answer.js';
+import { checkAnswer, normalizeAnswer } from './answer';
 
 describe('normalizeAnswer & checkAnswer', () => {
   it('normalizes whitespace, case, trailing punctuation, and typographic apostrophes', () => {

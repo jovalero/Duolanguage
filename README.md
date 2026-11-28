@@ -1,45 +1,37 @@
 # Duolanguage
 
-Plataforma serverless de aprendizaje de inglés alineada al MCER (**Niveles A1 a C1**).
+Plataforma web e **instalable como App móvil (PWA)** de aprendizaje de inglés alineada al MCER (**Niveles A1 a C1**).
 
-## Arquitectura
+## Arquitectura (100% Web + PWA Serverless)
 
 ```text
 duolanguage/
 ├── apps/
-│   ├── mobile/          # App móvil React Native con Expo (TypeScript) — Fase 3
-│   └── web/             # Next.js (App Router) en Vercel (API IA + Panel Admin) — Fase 5
+│   └── web/             # Next.js 16 (App Router) + PWA instalable (Android/iOS) + API en Vercel
 ├── packages/
-│   └── shared/          # Tipos compartidos, esquemas JSON y normalizador checkAnswer()
+│   └── shared/          # Tipos compartidos, database.types.ts y normalizador checkAnswer()
 ├── content/
-│   └── a1/              # Currículo relacional basado en slugs (A1 -> C1)
+│   └── a1/              # Currículo MCER A1 completo (8 unidades, 34 lecciones, 198 ejercicios)
 ├── scripts/
-│   ├── lint-content.ts  # Validador estricto de integridad referencial y apóstrofos
-│   └── seed.ts          # Pipeline idempotente de upsert hacia Supabase
+│   ├── lint-content.ts  # Validador estricto de integridad referencial, fichas y apóstrofos
+│   └── seed.ts          # Pipeline idempotente de upsert hacia Supabase (--dry-run / --emit-sql)
 └── supabase/
     ├── config.toml      # Configuración del proyecto Supabase
-    └── migrations/      # Esquema PostgreSQL, índices, políticas RLS y RPC get_level_exam
+    └── migrations/      # Esquema PostgreSQL, índices, políticas RLS, Storage y RPC get_level_exam
 ```
 
-## Requisitos Previos
+## Cómo instalar como App en el celular (PWA)
 
-- **Node.js** `>= 20`
-- Proyecto activo en **Supabase** (`Duolanguage`, región `sa-east-1`)
-
-## Configuración
-
-1. Instalar dependencias:
-   ```bash
-   npm install
-   ```
-2. Copiar `.env.example` a `.env` y completar `SUPABASE_SERVICE_ROLE_KEY` (desde *Supabase Dashboard → Project Settings → API Keys*) para ejecutar el seed de contenido.
+- **Android (Chrome / Edge):** Abrir la web y tocar el banner **Instalar** (o menú `⋮` → *Instalar aplicación*).
+- **iPhone / iPad (Safari):** Tocar **Compartir** (`⬆️`) → **Agregar a inicio**. Se ejecuta a pantalla completa (`display: standalone`) con ícono propio y sin barras del navegador.
 
 ## Comandos Principales
 
 | Comando | Descripción |
 | :--- | :--- |
-| `npm run lint:content` | Valida todos los JSONs en `/content` (claves naturales, slugs, lemmas duplicados y apóstrofos rectos `'`). |
-| `npm run seed:dry-run` | Ejecuta el linter y simula el plan de carga sin escribir en la base de datos. |
-| `npm run seed` | Inserta/actualiza de forma idempotente `levels → units → grammar_points → vocab_items → lessons → lesson_grammar → lesson_vocab → exercises`. |
-| `npm run typecheck` | Verifica tipos TypeScript en `scripts/` y `packages/shared`. |
+| `npm run dev` | Inicia la aplicación web/PWA en `http://localhost:3000`. |
+| `npm run build` | Compila la build de producción de Next.js. |
+| `npm run typecheck` | Verifica tipos TypeScript en `scripts/`, `packages/shared` y `apps/web`. |
+| `npm run lint:content` | Valida todos los JSONs en `/content`. |
+| `npm run seed` | Sincroniza de forma idempotente `/content` hacia Supabase. |
 | `npm test` | Ejecuta tests unitarios del motor `normalizeAnswer` / `checkAnswer`. |

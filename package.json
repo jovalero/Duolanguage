@@ -3,20 +3,23 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "English learning platform (CEFR A1 to C1) — Expo Mobile, Next.js Serverless, and Supabase",
+  "description": "English learning platform (CEFR A1 to C1) — Installable Next.js PWA & Supabase",
   "workspaces": [
     "apps/*",
     "packages/*"
   ],
   "scripts": {
+    "dev": "npm run dev --workspace=@duolanguage/web",
+    "build": "npm run build --workspace=@duolanguage/web",
+    "start": "npm run start --workspace=@duolanguage/web",
     "lint:content": "tsx scripts/lint-content.ts",
     "seed": "tsx scripts/seed.ts",
     "seed:dry-run": "tsx scripts/seed.ts --dry-run",
     "test": "tsx --test packages/shared/src/answer.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit && npm run typecheck --workspace=@duolanguage/web"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.119.2",

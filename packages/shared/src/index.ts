@@ -1,3 +1,3 @@
-export * from './types.js';
-export * from './answer.js';
-export * from './database.types.js';
+export * from './types';
+export * from './answer';
+export * from './database.types';

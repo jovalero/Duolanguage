@@ -342,6 +342,7 @@ export type Database = {
           current_level_code: string;
           expo_push_token: string | null;
           last_activity_date: string | null;
+          push_subscription: Json | null;
           streak_count: number;
           timezone: string;
           updated_at: string;
@@ -352,6 +353,7 @@ export type Database = {
           current_level_code?: string;
           expo_push_token?: string | null;
           last_activity_date?: string | null;
+          push_subscription?: Json | null;
           streak_count?: number;
           timezone?: string;
           updated_at?: string;
@@ -362,6 +364,7 @@ export type Database = {
           current_level_code?: string;
           expo_push_token?: string | null;
           last_activity_date?: string | null;
+          push_subscription?: Json | null;
           streak_count?: number;
           timezone?: string;
           updated_at?: string;
