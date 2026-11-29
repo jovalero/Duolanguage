@@ -12,6 +12,7 @@
     "dev": "npm run dev --workspace=@duolanguage/web",
     "build": "npm run build --workspace=@duolanguage/web",
     "start": "npm run start --workspace=@duolanguage/web",
+    "lint": "npm run lint:content && npm run typecheck",
     "lint:content": "tsx scripts/lint-content.ts",
     "seed": "tsx scripts/seed.ts",
     "seed:dry-run": "tsx scripts/seed.ts --dry-run",

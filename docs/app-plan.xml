@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<duolanguage_project_plan version="1.0" generated_at="2026-11-28">
+  <overview>
+    <name>Duolanguage</name>
+    <description>Web app progresiva (PWA instalable) para aprender inglés orientada específicamente a hispanohablantes, estructurada por niveles del MCER (A1 a C1).</description>
+    <target_audience>Hispanohablantes de cualquier nivel (desde principiante absoluto A1 hasta avanzado C1).</target_audience>
+    <key_differentiators>
+      <differentiator>Ruta ordenada y progresiva por nivel con examen final de certificación interna (80% requerido).</differentiator>
+      <differentiator>Sección 'Mi gramática': diagnóstico visual de puntos dominados, en aprendizaje y nuevos.</differentiator>
+      <differentiator>Recuperación activa: el usuario escribe y produce lenguaje en lugar de solo seleccionar opciones.</differentiator>
+      <differentiator>Repetición espaciada inteligente (FSRS) estilo Anki para vocabulario y estructuras gramaticales.</differentiator>
+      <differentiator>Explicaciones e interfaz íntegramente en español neutro con retroalimentación correctiva inmediata.</differentiator>
+    </key_differentiators>
+  </overview>
+
+  <tech_stack>
+    <frontend>
+      <framework>Next.js 16.4.6 (App Router con Turbopack)</framework>
+      <ui_library>React 19</ui_library>
+      <styling>Tailwind CSS 4</styling>
+      <icons>lucide-react</icons>
+      <language>TypeScript estricto</language>
+      <mobile_first_design min_width="360px" touch_target=">= 44px" safe_areas="iOS y Android" />
+    </frontend>
+    <backend>
+      <platform>Supabase</platform>
+      <database>PostgreSQL (sa-east-1)</database>
+      <security>Row Level Security (RLS) estricto en todas las tablas de usuario</security>
+      <auth>@supabase/ssr con cookies de sesión y middleware en proxy.ts</auth>
+      <storage>Bucket público 'audio-lessons'</storage>
+    </backend>
+    <algorithms_and_logic>
+      <srs_algorithm>ts-fsrs (Free Spaced Repetition Scheduler)</srs_algorithm>
+      <answer_checker>Normalización pura en packages/shared (apóstrofos rectos, puntuación, colapso de espacios, accepted_answers)</answer_checker>
+      <streak_calculation>Cálculo por huso horario del usuario (America/Argentina/Buenos_Aires por defecto)</streak_calculation>
+    </algorithms_and_logic>
+  </tech_stack>
+
+  <pwa_architecture>
+    <manifest>
+      <display>standalone</display>
+      <theme_color>#059669</theme_color>
+      <background_color>#ffffff</background_color>
+      <orientation>portrait</orientation>
+      <icons>
+        <icon size="180x180" purpose="apple-touch-icon">/apple-touch-icon.png</icon>
+        <icon size="192x192" purpose="any">/icons/icon-192.png</icon>
+        <icon size="512x512" purpose="maskable">/icons/icon-512.png</icon>
+      </icons>
+    </manifest>
+    <service_worker version="duolanguage-pwa-v1">
+      <strategy>Network-first para navegación con fallback a caché; Stale-while-revalidate para estáticos</strategy>
+      <app_shell>
+        <resource>/</resource>
+        <resource>/manifest.webmanifest</resource>
+        <resource>/icons/icon-192.png</resource>
+        <resource>/icons/icon-512.png</resource>
+      </app_shell>
+      <install_banner>
+        <android>Captura evento beforeinstallprompt con botón de instalación directo</android>
+        <ios>Instrucciones gráficas paso a paso para 'Agregar a pantalla de inicio' en Safari</ios>
+      </install_banner>
+    </service_worker>
+  </pwa_architecture>
+
+  <authentication_and_profiles>
+    <guest_mode>
+      <access>Acceso libre al nivel A1 completo sin requerir cuenta</access>
+      <storage>localStorage (clave: duolanguage:guest:v1)</storage>
+      <stored_data>Progreso de lecciones con mejor puntaje y racha de días</stored_data>
+      <migration_on_signup>Sube el progreso acumulado a Supabase y limpia el almacenamiento local</migration_on_signup>
+      <restriction>Niveles A2 a C1 muestran candado y solicitan inicio de sesión</restriction>
+    </guest_mode>
+    <registered_users>
+      <method>Email y contraseña (mínimo 6 caracteres)</method>
+      <confirmation>Correo electrónico de confirmación manejado en /auth/callback</confirmation>
+      <profile_creation>Trigger handle_new_user crea perfil y desbloquea lección 1 de la unidad 1</profile_creation>
+    </registered_users>
+  </authentication_and_profiles>
+
+  <content_curriculum>
+    <totals>
+      <total_units>48</total_units>
+      <total_lessons>165</total_lessons>
+      <total_grammar_points>110</total_grammar_points>
+      <total_vocab_items>1058</total_vocab_items>
+      <total_exercises>1052</total_exercises>
+    </totals>
+    <levels>
+      <level code="A1" status="oficial_completo" passing_score="80">
+        <name>Acceso Inicial (A1)</name>
+        <units_count>8</units_count>
+        <lessons_count>41</lessons_count>
+        <grammar_count>30</grammar_count>
+        <vocab_count>528</vocab_count>
+        <exercises_count>428</exercises_count>
+        <exam_slug>u8-l6</exam_slug>
+        <units_breakdown>
+          <unit number="1" slug="u1" title="Hola, mucho gusto">Saludos, presentaciones, verbo be (am/is/are), pronombres personales y preguntas básicas.</unit>
+          <unit number="2" slug="u2" title="Números, fechas y hora">Alfabeto, números 0-100, edad con be, días, meses y hora (telling time).</unit>
+          <unit number="3" slug="u3" title="Personas y familia">Familia, posesivos ('s / my / your), artículos a/an/the, plurales y demostrativos.</unit>
+          <unit number="4" slug="u4" title="Mi casa y mis cosas">Partes de la casa, muebles, there is / there are, preposiciones de lugar y adjetivos descriptivos.</unit>
+          <unit number="5" slug="u5" title="Mi rutina diaria">Presente simple (I/you/we/they y he/she/it), adverbios de frecuencia y preposiciones de tiempo (at/in/on).</unit>
+          <unit number="6" slug="u6" title="Comida y compras">Sustantivos contables/incontables, some/any, how much / how many y preguntas de compra.</unit>
+          <unit number="7" slug="u7" title="La ciudad y el transporte">Lugares públicos, pedir y dar direcciones, preposiciones de movimiento e imperativos.</unit>
+          <unit number="8" slug="u8" title="Gustos, trabajo y clima">Profesiones, habilidades con can/can't, gustos con like/love/hate y examen final de nivel A1.</unit>
+        </units_breakdown>
+      </level>
+
+      <level code="A2" status="requiere_revision_humana" passing_score="80">
+        <name>Plataforma Elemental (A2)</name>
+        <units_count>8</units_count>
+        <lessons_count>25</lessons_count>
+        <grammar_count>16</grammar_count>
+        <vocab_count>120</vocab_count>
+        <exercises_count>144</exercises_count>
+        <exam_slug>a2-u8-l3</exam_slug>
+        <core_topics>Pasado simple (regular/irregular), pasado continuo, comparativos, superlativos, futuro con be going to, presente continuo para futuro, modales básicos (should, must, have to).</core_topics>
+      </level>
+
+      <level code="B1" status="requiere_revision_humana" passing_score="80">
+        <name>Intermedio Umbral (B1)</name>
+        <units_count>10</units_count>
+        <lessons_count>31</lessons_count>
+        <grammar_count>20</grammar_count>
+        <vocab_count>130</vocab_count>
+        <exercises_count>150</exercises_count>
+        <exam_slug>b1-u10-l3</exam_slug>
+        <core_topics>Presente perfecto simple y continuo, primer y segundo condicional, voz pasiva presente/pasado, cláusulas relativas, modales de deducción, estilo indirecto básico.</core_topics>
+      </level>
+
+      <level code="B2" status="requiere_revision_humana" passing_score="80">
+        <name>Intermedio Avanzado (B2)</name>
+        <units_count>10</units_count>
+        <lessons_count>31</lessons_count>
+        <grammar_count>20</grammar_count>
+        <vocab_count>130</vocab_count>
+        <exercises_count>150</exercises_count>
+        <exam_slug>b2-u10-l3</exam_slug>
+        <core_topics>Tercer condicional y mixtos, pasiva avanzada y causativos, modales pasados (should have), verbos seguidos de gerundio/infinitivo con cambio de significado, conectores de discurso.</core_topics>
+      </level>
+
+      <level code="C1" status="requiere_revision_humana" passing_score="80">
+        <name>Dominio Operativo Eficaz (C1)</name>
+        <units_count>12</units_count>
+        <lessons_count>37</lessons_count>
+        <grammar_count>24</grammar_count>
+        <vocab_count>150</vocab_count>
+        <exercises_count>180</exercises_count>
+        <exam_slug>c1-u12-l3</exam_slug>
+        <core_topics>Inversión enfática (not only, rarely, under no circumstances), oraciones hendidas (cleft sentences), subjuntivo en inglés formal, expresiones idiomáticas y colocaciones avanzadas.</core_topics>
+      </level>
+    </levels>
+  </content_curriculum>
+
+  <exercise_engine>
+    <supported_exercise_types>
+      <exercise_type name="translate_write" levels="A1-C1">
+        <description>Traducción activa escrita (español a inglés o inglés a español) con comparación contra respuesta principal y respuestas alternativas aceptadas.</description>
+      </exercise_type>
+      <exercise_type name="fill_blank" levels="A1-C1">
+        <description>Completar oraciones con hueco (___), admitiendo selección táctil de banco de palabras o teclado directo.</description>
+      </exercise_type>
+      <exercise_type name="word_order" levels="A1-C1">
+        <description>Ordenamiento sintáctico de oraciones mediante fichas interactivas tocables (agregar/remover con animación).</description>
+      </exercise_type>
+      <exercise_type name="listen_choose" levels="A1-C1">
+        <description>Audición comprensiva con síntesis de voz (TTS) o archivo grabado y selección de opción múltiple.</description>
+      </exercise_type>
+      <exercise_type name="dictation" levels="A1-C1">
+        <description>Dictado de oraciones completas con dos velocidades de audio (normal y lenta) y escritura fiel.</description>
+      </exercise_type>
+      <exercise_type name="match_pairs" levels="A1-C1">
+        <description>Emparejamiento de vocabulario EN-ES en dos columnas; reproduce audio al tocar la columna en inglés.</description>
+      </exercise_type>
+      <exercise_type name="reading_comprehension" levels="B1-C1">
+        <description>Lectura de textos en formato Markdown con preguntas encadenadas de opción múltiple.</description>
+      </exercise_type>
+      <exercise_type name="error_correction" levels="B1-C1">
+        <description>Identificación y reescritura de oraciones en inglés que contienen un error gramatical o léxico.</description>
+      </exercise_type>
+      <exercise_type name="rephrase" levels="B2-C1">
+        <description>Transformación oracional (key word transformation) preservando el significado exacto.</description>
+      </exercise_type>
+      <exercise_type name="writing_prompt" levels="B1-C1">
+        <description>Producción escrita guiada con rúbrica, contador de palabras y modelo de respuesta para autoevaluación.</description>
+      </exercise_type>
+    </supported_exercise_types>
+
+    <progression_and_mastery_rules>
+      <lesson_pass_threshold>70% de aciertos mínimos para aprobar y desbloquear la siguiente lección.</lesson_pass_threshold>
+      <level_exam_threshold>80% de aciertos mínimos en el examen final de nivel.</level_exam_threshold>
+      <level_exam_sampling>RPC Postgres get_level_exam genera un examen de 24 ejercicios con distribución equilibrada entre todas las unidades.</level_exam_sampling>
+      <feedback_panel>Panel deslizante con estado (correcto/incorrecto), botón de reproducción de audio, respuesta esperada y explicación gramatical en Markdown.</feedback_panel>
+      <lesson_intro>Pantalla previa interactiva (intro_md) con los objetivos comunicativos y gramaticales antes del primer ejercicio.</lesson_intro>
+    </progression_and_mastery_rules>
+  </exercise_engine>
+
+  <audio_subsystem>
+    <architecture>
+      <primary_storage>Archivos de audio de alta fidelidad en Supabase Storage (bucket audio-lessons).</primary_storage>
+      <fallback_engine>Web Speech API nativa del navegador con selección de voces en inglés estadounidense y británico.</fallback_engine>
+      <playback_rates normal="0.94" slow="0.68" mp3_slow="0.75" />
+      <preferred_voices>
+        <voice>Google US English</voice>
+        <voice>Samantha</voice>
+        <voice>Microsoft Aria Online</voice>
+        <voice>Microsoft Jenny Online</voice>
+        <voice>Daniel</voice>
+      </preferred_voices>
+    </architecture>
+  </audio_subsystem>
+
+  <database_schema>
+    <content_tables>
+      <table name="levels">Niveles del MCER, descripciones, orden y puntajes de aprobación.</table>
+      <table name="units">Unidades temáticas por nivel con orden secuencial y objetivos comunicativos.</table>
+      <table name="lessons">Lecciones individuales con título, slug, orden e intro_md pedagógica.</table>
+      <table name="grammar_points">Puntos gramaticales, explicaciones en Markdown, tablas y ejemplos EN-ES.</table>
+      <table name="lesson_grammar">Relación muchos a muchos entre lecciones y puntos de gramática enseñados.</table>
+      <table name="vocab_items">Lemas, traducciones, categorías gramaticales y oraciones de ejemplo.</table>
+      <table name="lesson_vocab">Relación lección-vocabulario para generación de tarjetas de estudio.</table>
+      <table name="exercises">Banco de ejercicios clasificados por tipo, contenido JSON, respuesta y retroalimentación.</table>
+    </content_tables>
+    <user_tables>
+      <table name="user_profiles">Datos de usuario, nivel actual, racha (streak), última actividad y preferencias.</table>
+      <table name="user_lesson_progress">Registro de lecciones completadas, mejor puntaje, intentos y estado de aprobación.</table>
+      <table name="user_vocab_srs">Estado de repetición espaciada FSRS por palabra y usuario (dificultad, estabilidad, fecha de próximo repaso).</table>
+      <table name="user_writing_submissions">Historial de redacciones libres presentadas por el usuario.</table>
+    </user_tables>
+  </database_schema>
+
+  <development_phases>
+    <phase id="1" name="Fundación, Arquitectura y A1 Oficial" status="completada">
+      <deliverable>Next.js 16 App Router con Tailwind CSS y TypeScript estricto.</deliverable>
+      <deliverable>Integración oficial del paquete A1 (8 unidades, 41 lecciones, 30 puntos gramaticales, 528 palabras y 428 ejercicios).</deliverable>
+      <deliverable>Linter de contenido estricto (npm run lint:content) y normalizador de respuestas con pruebas unitarias.</deliverable>
+      <deliverable>Ruta de aprendizaje interactiva con bloqueo/desbloqueo de lecciones y modo invitado en localStorage.</deliverable>
+      <deliverable>Examen de nivel dinámico por RPC en Supabase con aprobación al 80%.</deliverable>
+    </phase>
+
+    <phase id="2" name="PWA y Experiencia Móvil" status="completada">
+      <deliverable>Web App Manifest completo e instalable con iconos optimizados.</deliverable>
+      <deliverable>Service Worker para caché de App Shell y navegación sin conexión del esqueleto.</deliverable>
+      <deliverable>Banners táctiles de instalación nativa para Android (beforeinstallprompt) e iOS (Safari Compartir).</deliverable>
+      <deliverable>Motor de audio dual (Supabase Storage + Web Speech API con velocidad normal y lenta).</deliverable>
+    </phase>
+
+    <phase id="3" name="Ampliación de Contenido para Unidades Iniciales" status="en_progreso">
+      <goal>Aumentar el banco de ejercicios en las Unidades 1, 2 y 3 para dar mayor práctica intensiva.</goal>
+      <pending_action>Validar junto al usuario los nuevos tipos de ejercicios, vocabulario adicional y explicaciones teóricas deseadas.</pending_action>
+    </phase>
+
+    <phase id="4" name="Mi Gramática y Sistema de Tarjetas FSRS" status="pendiente">
+      <goal>Implementar la visualización del dominio gramatical del usuario y el repaso espaciado de vocabulario.</goal>
+      <subtasks>
+        <task>Pantalla 'Mi gramática' con clasificación en tiempo real: Dominado (>=5 aciertos y >=80% precisión), Aprendiendo y Nuevo.</task>
+        <task>Motor de tarjetas tipo Anki con biblioteca ts-fsrs (calificaciones: Otra vez, Difícil, Bien, Fácil).</task>
+        <task>Creación automática de tarjetas de vocabulario al terminar cada lección.</task>
+        <task>Meta de tarjetas nuevas por día configurable (5 a 50, por defecto 15).</task>
+      </subtasks>
+    </phase>
+
+    <phase id="5" name="Revisión Humana A2-C1 y Despliegue en Producción" status="pendiente">
+      <goal>Validación pedagógica exhaustiva de los niveles intermedios y avanzados, y despliegue público en Vercel.</goal>
+      <subtasks>
+        <task>Revisión humana del contenido generado para A2, B1, B2 y C1.</task>
+        <task>Pruebas en dispositivos móviles reales (iOS y Android) para audio, instalación y repaso.</task>
+        <task>Configuración de variables de entorno de producción en Vercel y limpieza física de registros en Supabase con service_role.</task>
+      </subtasks>
+    </phase>
+  </development_phases>
+
+  <backlog_unimplemented>
+    <item priority="alta">Sección 'Mi gramática' interactiva con medidores de dominio.</item>
+    <item priority="alta">Pantalla de repaso con tarjetas Anki / FSRS activadas desde user_vocab_srs.</item>
+    <item priority="alta">Ampliación pedagógica guiada de ejercicios en Unidades 1 a 3.</item>
+    <item priority="media">Notificaciones push y recordatorios de racha diaria.</item>
+    <item priority="media">Test de nivelación inicial automático al ingresar por primera vez.</item>
+    <item priority="media">Autenticación OAuth (Google / Apple) y recuperación de contraseña.</item>
+    <item priority="baja">Archivos de audio pregrabados en Supabase Storage (reemplazo del sintetizador).</item>
+  </backlog_unimplemented>
+</duolanguage_project_plan>

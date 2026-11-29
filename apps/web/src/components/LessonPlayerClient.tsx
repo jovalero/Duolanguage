@@ -18,6 +18,7 @@ import {
 import {
   checkAnswer,
   normalizeAnswer,
+  normalizeMatchPair,
   type DictationContent,
   type ErrorCorrectionContent,
   type ExerciseType,
@@ -48,6 +49,7 @@ export interface PlayableExercise {
 }
 
 interface LessonPlayerProps {
+  levelCode?: string;
   lesson: {
     id: string;
     slug: string;
@@ -94,6 +96,7 @@ function deterministicShuffle<T>(items: T[], seedStr: string): T[] {
 }
 
 export function LessonPlayerClient({
+  levelCode = 'A1',
   lesson,
   passingScore,
   exercises,
@@ -195,7 +198,10 @@ export function LessonPlayerClient({
       return { enList: [], esList: [], mapEnToEs: new Map<string, string>() };
     }
     const c = currentExercise.content as unknown as MatchPairsContent;
-    const pairs = c.pairs ?? [];
+    const rawPairs = c.pairs ?? [];
+    const pairs = rawPairs
+      .map((p) => normalizeMatchPair(p))
+      .filter((p): p is { en: string; es: string } => p !== null);
     const mapEnToEs = new Map<string, string>();
     for (const p of pairs) {
       mapEnToEs.set(p.en, p.es);
@@ -484,7 +490,7 @@ export function LessonPlayerClient({
           <h1 className="mt-5 text-2xl font-extrabold text-slate-900">
             {passed
               ? lesson.is_level_exam
-                ? '¡Nivel A1 Certificado!'
+                ? `¡Nivel ${levelCode} Certificado!`
                 : '¡Lección Completada!'
               : '¡Buen intento!'}
           </h1>
@@ -615,7 +621,7 @@ export function LessonPlayerClient({
         <div className="mb-1 flex items-center gap-2">
           <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-emerald-800">
             {lesson.is_level_exam
-              ? 'Examen Final A1'
+              ? `Examen Final ${levelCode}`
               : `Lección ${lesson.unitPosition}.${lesson.lessonPosition}`}
           </span>
           <span className="truncate text-xs font-medium text-slate-500">
@@ -623,7 +629,13 @@ export function LessonPlayerClient({
           </span>
         </div>
 
-        <h1 className="mt-2 text-lg font-extrabold leading-snug text-slate-900 sm:text-xl">
+        {currentIndex === 0 && lesson.intro_md.trim() ? (
+          <div className="mt-2.5 rounded-2xl border border-emerald-200/80 bg-emerald-50/60 px-3.5 py-2.5">
+            <RichText markdown={lesson.intro_md} />
+          </div>
+        ) : null}
+
+        <h1 className="mt-2.5 text-lg font-extrabold leading-snug text-slate-900 sm:text-xl">
           {currentExercise.prompt}
         </h1>
 
@@ -833,9 +845,11 @@ export function LessonPlayerClient({
                 </p>
               ) : null}
 
-              <div className="rounded-2xl bg-white/85 p-3">
-                <RichText markdown={currentExercise.explanation_md} />
-              </div>
+              {currentExercise.explanation_md.trim() ? (
+                <div className="rounded-2xl bg-white/85 p-3">
+                  <RichText markdown={currentExercise.explanation_md} />
+                </div>
+              ) : null}
             </div>
           ) : null}
 
@@ -893,18 +907,21 @@ function TranslateWriteRenderer({
   onChange: (val: string) => void;
   onSubmit: () => void;
 }) {
+  const colonIdx = prompt.indexOf(':');
   const source =
     content.source_text ||
-    prompt.replace(/^Traduce al ingl[eé]s:\s*/i, '');
+    (colonIdx !== -1 ? prompt.slice(colonIdx + 1).trim() : '');
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
-        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          {content.direction === 'en-es' ? 'Inglés → Español' : 'Español → Inglés'}
-        </span>
-        <p className="mt-1 text-base font-semibold text-slate-900">{source}</p>
-      </div>
+      {source ? (
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
+          <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+            {content.direction === 'en-es' ? 'Inglés → Español' : 'Español → Inglés'}
+          </span>
+          <p className="mt-1 text-base font-semibold text-slate-900">{source}</p>
+        </div>
+      ) : null}
 
       <textarea
         rows={3}

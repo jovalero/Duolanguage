@@ -1,5 +1,8 @@
 import React from 'react';
-import type { GrammarExampleJson } from '@duolanguage/shared';
+import {
+  normalizeGrammarExample,
+  type GrammarExampleJson,
+} from '@duolanguage/shared';
 import { createClient } from '@/lib/supabase/server';
 import {
   LearningPathClient,
@@ -120,7 +123,9 @@ export default async function HomePage({
       title: gp.title,
       explanation_md: gp.explanation_md,
       examples: Array.isArray(gp.examples)
-        ? (gp.examples as unknown as GrammarExampleJson[])
+        ? (gp.examples as Array<Record<string, unknown>>).map(
+            (ex): GrammarExampleJson => normalizeGrammarExample(ex)
+          )
         : [],
     });
   }
@@ -164,16 +169,17 @@ export default async function HomePage({
       }
     }
 
-    return {
-      id: u.id,
-      slug: u.slug,
-      position: u.position,
-      title: u.title,
-      description: u.description,
-      lessons: unitLessons,
-      grammarPoints: unitGrammar,
-    };
-  });
+      return {
+        id: u.id,
+        slug: u.slug,
+        position: u.position,
+        title: u.title,
+        description: u.description,
+        lessons: unitLessons,
+        grammarPoints: unitGrammar,
+      };
+    })
+    .filter((u) => u.lessons.length > 0);
 
   const canDo = Array.isArray(level?.can_do)
     ? (level.can_do as string[])

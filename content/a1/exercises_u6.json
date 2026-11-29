@@ -1,393 +1,969 @@
 [
-  {
-    "lesson_slug": "u6-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa la oración con el verbo base después de 'can'.",
-    "content": {
-      "sentence": "My sister can ___ Italian food very well.",
-      "hint": "después de 'can' el verbo va sin 'to' ni '-s'",
-      "options": ["cook", "cooks", "to cook"]
-    },
-    "answer": "cook",
-    "accepted_answers": [],
-    "explanation_md": "Después del modal **can** siempre usamos el verbo en su forma base: **can cook** (nunca *can cooks* ni *can to cook*).",
-    "grammar": "a1-can-ability",
-    "vocab": "cook"
+ {
+  "lesson": "u6-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "bread",
+     "pan"
+    ],
+    [
+     "milk",
+     "leche"
+    ],
+    [
+     "rice",
+     "arroz"
+    ],
+    [
+     "cheese",
+     "queso"
+    ],
+    [
+     "chicken",
+     "pollo"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u6-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Todavía no sé manejar un auto.",
-    "content": { "direction": "es-en", "source_text": "Todavía no sé manejar un auto." },
-    "answer": "I can't drive a car yet.",
-    "accepted_answers": ["I cannot drive a car yet."],
-    "explanation_md": "Para habilidades aprendidas (*saber nadar, saber manejar*) en inglés usamos **can / can't**, no *know*.",
-    "grammar": "a1-can-ability",
-    "vocab": "drive"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "bread"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I need two ___.",
+   "hint": "plural de apple"
   },
-  {
-    "lesson_slug": "u6-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para expresar dos habilidades.",
-    "content": {
-      "words": ["sing", "dance", "can", "and", "She"],
-      "translation": "Ella sabe cantar y bailar."
-    },
-    "answer": "She can sing and dance",
-    "accepted_answers": ["She can dance and sing"],
-    "explanation_md": "**Can** no cambia en tercera persona singular (*She can*).",
-    "grammar": "a1-can-ability",
-    "vocab": "sing"
+  "answer": "apples",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "apple"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I drink ___ water.",
+   "hint": "some / a"
   },
-  {
-    "lesson_slug": "u6-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "He can swim fast, but he can't paint.",
-      "options": [
-        "He can swim fast, but he can't paint.",
-        "He can't swim fast, but he can paint.",
-        "She can swim fast, and she can paint."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "He can swim fast, but he can't paint.",
-    "accepted_answers": [],
-    "explanation_md": "Presta atención a la diferencia auditiva entre **can** (vocal débil) y **can't** (vocal fuerte y *-t* final).",
-    "grammar": "a1-can-ability",
-    "vocab": "swim"
+  "answer": "some",
+  "accepted_answers": [],
+  "explanation_md": "*Water* es incontable: no lleva *a* ni plural.",
+  "grammar": "countable-uncountable",
+  "vocab": "water"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito pan.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "My grandmother can paint very well.",
-      "audio_asset_id": null
-    },
-    "answer": "My grandmother can paint very well.",
-    "accepted_answers": [],
-    "explanation_md": "**Very well** (*muy bien*) se ubica al final de la oración.",
-    "grammar": "a1-can-ability",
-    "vocab": "paint"
+  "answer": "I need some bread",
+  "accepted_answers": [
+   "I need bread"
+  ],
+  "explanation_md": "*Bread* es incontable: no se dice *a bread* ni *breads*.",
+  "grammar": "countable-uncountable",
+  "vocab": "bread"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I like coffee",
+   "options": [
+    "Me gusta el café",
+    "Me gusta el té",
+    "Me gusta la leche"
+   ]
   },
-  {
-    "lesson_slug": "u6-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada verbo de habilidad con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "swim", "es": "nadar" },
-        { "en": "drive", "es": "manejar" },
-        { "en": "cook", "es": "cocinar" },
-        { "en": "dance", "es": "bailar" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Verbos frecuentes acompañados de *can / can't*.",
-    "grammar": null,
-    "vocab": "dance"
+  "answer": "Me gusta el café",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "coffee"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "milk",
+    "some",
+    "have",
+    "We"
+   ]
   },
-
-  {
-    "lesson_slug": "u6-l2",
-    "position": 1,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar si alguien toca la guitarra.",
-    "content": {
-      "words": ["guitar", "play", "you", "the", "Can"],
-      "translation": "¿Sabes tocar la guitarra?"
-    },
-    "answer": "Can you play the guitar",
-    "accepted_answers": [],
-    "explanation_md": "Con instrumentos musicales usamos **play + the** (*play the guitar, play the piano*).",
-    "grammar": "a1-can-ability",
-    "vocab": "guitar"
+  "answer": "We have some milk",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "milk"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I eat ___ egg for breakfast.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u6-l2",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa la oración sobre deportes (atención al uso del artículo).",
-    "content": {
-      "sentence": "We ___ tennis in the park on Saturdays.",
-      "hint": "jugar (con nosotros)",
-      "options": ["play", "plays", "playing"]
-    },
-    "answer": "play",
-    "accepted_answers": [],
-    "explanation_md": "Con deportes (**play tennis, play football**) en inglés **no** se usa *the*.",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "play"
+  "answer": "an",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "egg"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quiero dos huevos.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l2",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: ¿Los niños saben andar en bicicleta?",
-    "content": { "direction": "es-en", "source_text": "¿Los niños saben andar en bicicleta?" },
-    "answer": "Can the children ride a bike?",
-    "accepted_answers": ["Can the children ride bikes?", "Can the children ride a bicycle?"],
-    "explanation_md": "Invertimos **Can + sujeto + verbo base**: *Can the children ride a bike?*",
-    "grammar": "a1-can-ability",
-    "vocab": "ride"
+  "answer": "I want two eggs",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "egg"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 9,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "juice",
+     "jugo"
+    ],
+    [
+     "tea",
+     "té"
+    ],
+    [
+     "salt",
+     "sal"
+    ],
+    [
+     "sugar",
+     "azúcar"
+    ],
+    [
+     "soup",
+     "sopa"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u6-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y elige la opción exacta.",
-    "content": {
-      "audio_text": "Running is an easy sport, and you can run anywhere.",
-      "options": [
-        "Running is an easy sport, and you can run anywhere.",
-        "Swimming is a hard sport, and you can't swim here.",
-        "Running is my hobby, but I can't run fast."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Running is an easy sport, and you can run anywhere.",
-    "accepted_answers": [],
-    "explanation_md": "**Running** funciona como sustantivo (*correr / el running*) al inicio de la oración.",
-    "grammar": "a1-can-ability",
-    "vocab": "sport"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "juice"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I drink tea and coffee"
   },
-  {
-    "lesson_slug": "u6-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la pregunta y respuesta corta.",
-    "content": {
-      "audio_text": "Can Leo run ten kilometers? Yes, he can.",
-      "audio_asset_id": null
-    },
-    "answer": "Can Leo run ten kilometers? Yes, he can.",
-    "accepted_answers": ["Can Leo run 10 kilometers? Yes, he can."],
-    "explanation_md": "En respuestas cortas con *can*, repetimos el modal: **Yes, he can** / **No, he can't**.",
-    "grammar": "a1-can-ability",
-    "vocab": "run"
+  "answer": "I drink tea and coffee",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "tea"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How ___ milk do you want?",
+   "hint": "much / many"
   },
-  {
-    "lesson_slug": "u6-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Une cada palabra deportiva o musical con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "play", "es": "jugar / tocar" },
-        { "en": "guitar", "es": "guitarra" },
-        { "en": "sport", "es": "deporte" },
-        { "en": "ride", "es": "andar en" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Términos clave de deportes e instrumentos.",
-    "grammar": null,
-    "vocab": "play"
+  "answer": "much",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "milk"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How ___ eggs do you want?",
+   "hint": "much / many"
   },
-
-  {
-    "lesson_slug": "u6-l3",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con la forma verbal correcta después de 'love'.",
-    "content": {
-      "sentence": "I love ___ to music on the train.",
-      "hint": "love + verbo-ing",
-      "options": ["listening", "listen", "listens"]
-    },
-    "answer": "listening",
-    "accepted_answers": [],
-    "explanation_md": "Después de **love / like / enjoy / hate** usamos **verbo + -ing**, y *listen* siempre lleva **to** antes del objeto (*listening to music*).",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "listen"
+  "answer": "many",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "egg"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuánta agua bebes?",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l3",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Me gusta leer un buen libro a la noche.",
-    "content": { "direction": "es-en", "source_text": "Me gusta leer un buen libro a la noche." },
-    "answer": "I like reading a good book at night.",
-    "accepted_answers": ["I like to read a good book at night."],
-    "explanation_md": "**Like reading** expresa un disfrute habitual.",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "read"
+  "answer": "How much water do you drink",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "water"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuántas manzanas hay?",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l3",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar sobre cine.",
-    "content": {
-      "words": ["movies", "watching", "like", "you", "Do"],
-      "translation": "¿Te gusta mirar películas?"
-    },
-    "answer": "Do you like watching movies",
-    "accepted_answers": [],
-    "explanation_md": "Para pantallas (cine, TV, series) usamos **watch** (*watching movies*).",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "watch"
+  "answer": "How many apples are there",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "apple"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There aren't ___ tomatoes.",
+   "hint": "some / any"
   },
-  {
-    "lesson_slug": "u6-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "She hates waking up early, but she loves reading.",
-      "options": [
-        "She hates waking up early, but she loves reading.",
-        "She likes waking up early, and she hates reading.",
-        "He hates working late, but he loves music."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "She hates waking up early, but she loves reading.",
-    "accepted_answers": [],
-    "explanation_md": "Observa que al agregar *-ing* a *wake*, cae la *-e* muda: **waking up**.",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "book"
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "tomato"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I want ___ onions.",
+   "hint": "some / any"
   },
-  {
-    "lesson_slug": "u6-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
-    "content": {
-      "audio_text": "Let's watch a movie tonight!",
-      "audio_asset_id": null
-    },
-    "answer": "Let's watch a movie tonight!",
-    "accepted_answers": ["Let's watch a movie tonight", "Let us watch a movie tonight."],
-    "explanation_md": "**Let's + verbo base** se usa para proponer un plan conjunto (*¡Miremos una película!*).",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "movie"
+  "answer": "some",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "onion"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "How many bananas?",
+   "options": [
+    "¿Cuántas bananas?",
+    "¿Cuánta banana?",
+    "¿Qué bananas?"
+   ]
   },
-  {
-    "lesson_slug": "u6-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Relaciona cada palabra cultural con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "read", "es": "leer" },
-        { "en": "watch", "es": "mirar" },
-        { "en": "music", "es": "música" },
-        { "en": "book", "es": "libro" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Actividades culturales frecuentes.",
-    "grammar": null,
-    "vocab": "music"
+  "answer": "¿Cuántas bananas?",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "banana"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "much",
+    "How",
+    "is",
+    "it"
+   ]
   },
-
-  {
-    "lesson_slug": "u6-l4",
-    "position": 1,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: ¿Qué haces en tu tiempo libre?",
-    "content": { "direction": "es-en", "source_text": "¿Qué haces en tu tiempo libre?" },
-    "answer": "What do you do in your free time?",
-    "accepted_answers": ["What do you do in your free time"],
-    "explanation_md": "Usamos la preposición **in** en la expresión fija **in your free time**.",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "free time"
+  "answer": "How much is it",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 9,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "bottle",
+     "botella"
+    ],
+    [
+     "cup",
+     "taza"
+    ],
+    [
+     "kilo",
+     "kilo"
+    ],
+    [
+     "carrot",
+     "zanahoria"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u6-l4",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa la oración con la ortografía correcta en '-ing'.",
-    "content": {
-      "sentence": "We enjoy ___ in the lake in summer.",
-      "hint": "swim -> dobla la 'm' final",
-      "options": ["swimming", "swiming", "to swim"]
-    },
-    "answer": "swimming",
-    "accepted_answers": [],
-    "explanation_md": "Los verbos cortos consonante-vocal-consonante (*swim, run*) duplican la consonante final: **swimming**.",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "swim"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "bottle"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I need a kilo of potatoes"
   },
-  {
-    "lesson_slug": "u6-l4",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para hablar de una actividad compartida.",
-    "content": {
-      "words": ["together", "love", "cooking", "dinner", "We"],
-      "translation": "Nos encanta cocinar la cena juntos."
-    },
-    "answer": "We love cooking dinner together",
-    "accepted_answers": [],
-    "explanation_md": "**Together** (*juntos*) suele colocarse después del objeto directo.",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "together"
+  "answer": "I need a kilo of potatoes",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "kilo"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No tengo azúcar.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l4",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "Painting is a relaxing hobby for my free time.",
-      "options": [
-        "Painting is a relaxing hobby for my free time.",
-        "Dancing is an active sport for the weekend.",
-        "Cooking isn't a relaxing hobby for me."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Painting is a relaxing hobby for my free time.",
-    "accepted_answers": [],
-    "explanation_md": "Cualquier verbo en **-ing** puede actuar como sujeto de la oración (**Painting is...**).",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "hobby"
+  "answer": "I don't have any sugar",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "sugar"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I ___ like a coffee, please.",
+   "hint": "would / will"
   },
-  {
-    "lesson_slug": "u6-l4",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "They enjoy playing music together.",
-      "audio_asset_id": null
-    },
-    "answer": "They enjoy playing music together.",
-    "accepted_answers": [],
-    "explanation_md": "**Enjoy** admite únicamente verbo con **-ing** (nunca *enjoy to play*).",
-    "grammar": "a1-like-love-hate-ing",
-    "vocab": "together"
+  "answer": "would",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "coffee"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera una pizza, por favor.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u6-l4",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta las expresiones de ocio con su significado.",
-    "content": {
-      "pairs": [
-        { "en": "hobby", "es": "pasatiempo" },
-        { "en": "together", "es": "juntos" },
-        { "en": "free time", "es": "tiempo libre" },
-        { "en": "paint", "es": "pintar" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Cierre léxico de la Unidad 6.",
-    "grammar": null,
-    "vocab": "hobby"
-  }
+  "answer": "I would like a pizza, please",
+  "accepted_answers": [
+   "I'd like a pizza, please",
+   "I would like a pizza please",
+   "I'd like a pizza please"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "pizza"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Quieres agua?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Would you like some water",
+  "accepted_answers": [
+   "Would you like water"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "water"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 4,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "the",
+    "I",
+    "bill",
+    "can",
+    "have"
+   ]
+  },
+  "answer": "Can I have the bill",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "bill"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Can I see the menu, please?",
+   "options": [
+    "¿Puedo ver el menú, por favor?",
+    "¿Puedo pagar la cuenta?",
+    "¿Puedo pedir la comida?"
+   ]
+  },
+  "answer": "¿Puedo ver el menú, por favor?",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "menu"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Would you ___ some tea?",
+   "hint": "like / want"
+  },
+  "answer": "like",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "tea"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 7,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "waiter",
+     "mozo"
+    ],
+    [
+     "bill",
+     "cuenta"
+    ],
+    [
+     "dessert",
+     "postre"
+    ],
+    [
+     "starter",
+     "entrada"
+    ],
+    [
+     "tip",
+     "propina"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "waiter"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera un helado.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like an ice cream",
+  "accepted_answers": [
+   "I'd like an ice cream",
+   "I would like ice cream",
+   "I'd like ice cream"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "ice cream"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I'd like a table for two"
+  },
+  "answer": "I'd like a table for two",
+  "accepted_answers": [
+   "I would like a table for two"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "table"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: La cuenta, por favor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The bill, please",
+  "accepted_answers": [
+   "Can I have the bill, please",
+   "Can I have the bill please",
+   "The bill please"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "bill"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I'd like a ___ pizza.",
+   "hint": "vegetariana"
+  },
+  "answer": "vegetarian",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "vegetarian"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 1,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuánto cuesta esto?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How much is this",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "price"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuánto cuestan estos zapatos?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How much are these shoes",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "shoes"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How much ___ that jacket?",
+   "hint": "is / are"
+  },
+  "answer": "is",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "jacket"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How much ___ those trousers?",
+   "hint": "is / are"
+  },
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "trousers"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It's very expensive",
+   "options": [
+    "Es muy caro",
+    "Es muy barato",
+    "Es muy grande"
+   ]
+  },
+  "answer": "Es muy caro",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "expensive"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera esta camisa.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like this shirt",
+  "accepted_answers": [
+   "I'd like this shirt"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "shirt"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "size",
+    "What",
+    "your",
+    "is"
+   ]
+  },
+  "answer": "What is your size",
+  "accepted_answers": [
+   "What's your size"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "size"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 8,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "cheap",
+     "barato"
+    ],
+    [
+     "expensive",
+     "caro"
+    ],
+    [
+     "cash",
+     "efectivo"
+    ],
+    [
+     "pay",
+     "pagar"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "cheap"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Can I pay in cash"
+  },
+  "answer": "Can I pay in cash",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "cash"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 10,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I'd like to ___.",
+   "hint": "pagar"
+  },
+  "answer": "pay",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": "pay"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estos zapatos son baratos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "These shoes are cheap",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "cheap"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How ___ sugar do you want?",
+   "hint": "much / many"
+  },
+  "answer": "much",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How ___ tomatoes do you need?",
+   "hint": "much / many"
+  },
+  "answer": "many",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera un té, por favor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like a tea, please",
+  "accepted_answers": [
+   "I'd like a tea, please",
+   "I would like tea, please",
+   "I'd like tea, please",
+   "I would like a tea please",
+   "I'd like a tea please"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuánto cuesta esa camisa?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How much is that shirt",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I don't have any money",
+   "options": [
+    "No tengo nada de dinero",
+    "Tengo mucho dinero",
+    "No quiero dinero"
+   ]
+  },
+  "answer": "No tengo nada de dinero",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There isn't ___ milk.",
+   "hint": "some / any"
+  },
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "like",
+    "Would",
+    "some",
+    "you",
+    "water"
+   ]
+  },
+  "answer": "Would you like some water",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito dos botellas de agua.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I need two bottles of water",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "countable-uncountable",
+  "vocab": "bottle"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Can I have the menu, please"
+  },
+  "answer": "Can I have the menu, please",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "restaurant",
+     "restaurante"
+    ],
+    [
+     "supermarket",
+     "supermercado"
+    ],
+    [
+     "market",
+     "mercado"
+    ],
+    [
+     "shop",
+     "tienda"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "restaurant"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "These shoes ___ cheap.",
+   "hint": "is / are"
+  },
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ }
 ]

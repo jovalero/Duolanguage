@@ -40,6 +40,31 @@ export const POS_TYPES = [
 
 export type PosType = (typeof POS_TYPES)[number];
 
+export const SHORT_POS_MAP: Record<string, PosType> = {
+  n: 'noun',
+  v: 'verb',
+  adj: 'adjective',
+  adv: 'adverb',
+  pron: 'pronoun',
+  prep: 'preposition',
+  conj: 'conjunction',
+  interj: 'interjection',
+  det: 'determiner',
+  num: 'number',
+  phrase: 'phrase',
+};
+
+export function normalizePosType(raw: string): PosType | null {
+  const trimmed = raw.trim().toLowerCase();
+  if (trimmed in SHORT_POS_MAP) {
+    return SHORT_POS_MAP[trimmed]!;
+  }
+  if ((POS_TYPES as readonly string[]).includes(trimmed)) {
+    return trimmed as PosType;
+  }
+  return null;
+}
+
 // =============================================================================
 // Content JSON Pipeline Types (/content/<level>/*.json)
 // =============================================================================
@@ -47,9 +72,22 @@ export type PosType = (typeof POS_TYPES)[number];
 export interface LevelJson {
   language: string;
   code: LevelCode;
+  position?: number;
   title: string;
+  description?: string;
   can_do: string[];
   passing_score: number;
+}
+
+export interface RawLevelJson {
+  language: string;
+  code: LevelCode;
+  position?: number;
+  title: string;
+  description?: string;
+  can_do: string[];
+  passing_score?: number;
+  pass_score?: number;
 }
 
 export interface UnitJson {
@@ -64,8 +102,32 @@ export interface GrammarExampleJson {
   es: string;
 }
 
+export type RawGrammarExampleJson =
+  | { en: string; es: string }
+  | { target: string; native: string };
+
+export function normalizeGrammarExample(
+  raw: RawGrammarExampleJson | Record<string, unknown>
+): GrammarExampleJson {
+  const rec = raw as Record<string, unknown>;
+  const en =
+    typeof rec.en === 'string'
+      ? rec.en
+      : typeof rec.target === 'string'
+        ? rec.target
+        : '';
+  const es =
+    typeof rec.es === 'string'
+      ? rec.es
+      : typeof rec.native === 'string'
+        ? rec.native
+        : '';
+  return { en, es };
+}
+
 export interface GrammarPointJson {
   slug: string;
+  position?: number;
   title: string;
   explanation_md: string;
   examples: GrammarExampleJson[];
@@ -80,6 +142,9 @@ export interface VocabItemJson {
   frequency_rank: number | null;
   audio_asset_id: string | null;
 }
+
+/** Tuple format used in grouped vocab.json: [lemma, translation, pos, example_en, example_es] */
+export type VocabTupleJson = [string, string, string, string, string];
 
 export interface LessonJson {
   slug: string;
@@ -122,8 +187,29 @@ export interface DictationContent {
   hint?: string | null;
 }
 
+export type RawMatchPair = { en: string; es: string } | [string, string];
+
+export function normalizeMatchPair(
+  pair: RawMatchPair | unknown
+): { en: string; es: string } | null {
+  if (Array.isArray(pair) && pair.length >= 2) {
+    const [en, es] = pair;
+    if (typeof en === 'string' && typeof es === 'string') {
+      return { en, es };
+    }
+    return null;
+  }
+  if (pair && typeof pair === 'object') {
+    const rec = pair as Record<string, unknown>;
+    if (typeof rec.en === 'string' && typeof rec.es === 'string') {
+      return { en: rec.en, es: rec.es };
+    }
+  }
+  return null;
+}
+
 export interface MatchPairsContent {
-  pairs: Array<{ en: string; es: string }>;
+  pairs: RawMatchPair[];
 }
 
 export interface ReadingComprehensionContent {

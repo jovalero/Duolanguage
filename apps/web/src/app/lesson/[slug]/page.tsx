@@ -58,7 +58,9 @@ export default async function LessonPage({
     .single();
 
   const levelCode = level?.code ?? 'A1';
-  const passingScore = level?.passing_score ?? 70;
+  const passingScore = lesson.is_level_exam
+    ? (level?.passing_score ?? 80)
+    : 70;
 
   // Fetch exercises (dynamic RPC for level exam, ordered query for standard lessons)
   const exercisesRaw = lesson.is_level_exam
@@ -140,6 +142,7 @@ export default async function LessonPage({
 
   return (
     <LessonPlayerClient
+      levelCode={levelCode}
       lesson={{
         id: lesson.id,
         slug: lesson.slug,

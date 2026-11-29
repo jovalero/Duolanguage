@@ -21,10 +21,20 @@ function sqlJsonb(value: unknown): string {
 }
 
 export function buildLevelSeedSql(bundle: LoadedLevelContent): string {
-  const { level, units, grammarPoints, vocabItems, lessons, exercises } = bundle;
+  const {
+    level,
+    units,
+    grammarPoints,
+    vocabItems,
+    lessonVocabPairs,
+    lessons,
+    exercises,
+  } = bundle;
 
   const lgPairs: Array<{ lesson_slug: string; grammar: string }> = [];
-  const lvPairs: Array<{ lesson_slug: string; vocab: string }> = [];
+  const lvPairs: Array<{ lesson_slug: string; vocab: string }> = [
+    ...lessonVocabPairs,
+  ];
 
   for (const ls of lessons) {
     for (const g of ls.grammar) {
@@ -44,169 +54,248 @@ export function buildLevelSeedSql(bundle: LoadedLevelContent): string {
   }
 
   return `
-with lvl_input as (
-  select * from jsonb_to_record(${sqlJsonb(level)}) as x(
-    language text,
-    code text,
-    title text,
-    can_do jsonb,
-    passing_score int
-  )
-),
-lvl as (
-  insert into public.levels (language, code, title, can_do, passing_score)
-  select language, code, title, can_do, passing_score from lvl_input
-  on conflict (language, code) do update
-    set title = excluded.title,
-        can_do = excluded.can_do,
-        passing_score = excluded.passing_score
-  returning id, code
-),
-u_ins as (
-  insert into public.units (level_id, slug, position, title, description)
-  select lvl.id, u.slug, u.position, u.title, u.description
-  from lvl,
-  jsonb_to_recordset(${sqlJsonb(units)}) as u(
-    slug text,
-    position int,
-    title text,
-    description text
-  )
-  on conflict (slug) do update
-    set level_id = excluded.level_id,
-        position = excluded.position,
-        title = excluded.title,
-        description = excluded.description
-  returning id, slug
-),
-gp_ins as (
-  insert into public.grammar_points (level_id, slug, title, explanation_md, examples)
-  select lvl.id, g.slug, g.title, g.explanation_md, g.examples
-  from lvl,
-  jsonb_to_recordset(${sqlJsonb(grammarPoints)}) as g(
-    slug text,
-    title text,
-    explanation_md text,
-    examples jsonb
-  )
-  on conflict (slug) do update
-    set level_id = excluded.level_id,
-        title = excluded.title,
-        explanation_md = excluded.explanation_md,
-        examples = excluded.examples
-  returning id, slug
-),
-v_ins as (
-  insert into public.vocab_items (
-    level_id, lemma, translation, pos_type, example_en, example_es, frequency_rank, audio_asset_id
-  )
-  select
-    lvl.id, v.lemma, v.translation, v.pos_type, v.example_en, v.example_es, v.frequency_rank, v.audio_asset_id
-  from lvl,
-  jsonb_to_recordset(${sqlJsonb(vocabItems)}) as v(
-    lemma text,
-    translation text,
-    pos_type text,
-    example_en text,
-    example_es text,
-    frequency_rank int,
-    audio_asset_id text
-  )
-  on conflict (level_id, lemma) do update
-    set translation = excluded.translation,
-        pos_type = excluded.pos_type,
-        example_en = excluded.example_en,
-        example_es = excluded.example_es,
-        frequency_rank = excluded.frequency_rank,
-        audio_asset_id = coalesce(excluded.audio_asset_id, public.vocab_items.audio_asset_id)
-  returning id, lemma
-),
-ls_ins as (
-  insert into public.lessons (unit_id, slug, position, title, intro_md, is_level_exam)
-  select u.id, l.slug, l.position, l.title, l.intro_md, l.is_level_exam
-  from jsonb_to_recordset(${sqlJsonb(lessons)}) as l(
-    slug text,
-    unit_slug text,
-    position int,
-    title text,
-    intro_md text,
-    is_level_exam boolean
-  )
-  join u_ins u on u.slug = l.unit_slug
-  on conflict (slug) do update
-    set unit_id = excluded.unit_id,
-        position = excluded.position,
-        title = excluded.title,
-        intro_md = excluded.intro_md,
-        is_level_exam = excluded.is_level_exam
-  returning id, slug
-),
-lg_ins as (
-  insert into public.lesson_grammar (lesson_id, grammar_point_id)
-  select distinct ls.id, g.id
-  from jsonb_to_recordset(${sqlJsonb(lgPairs)}) as p(lesson_slug text, grammar text)
-  join ls_ins ls on ls.slug = p.lesson_slug
-  join gp_ins g on g.slug = p.grammar
-  on conflict (lesson_id, grammar_point_id) do nothing
-  returning lesson_id
-),
-lv_ins as (
-  insert into public.lesson_vocab (lesson_id, vocab_item_id)
-  select distinct ls.id, v.id
-  from jsonb_to_recordset(${sqlJsonb(lvPairs)}) as p(lesson_slug text, vocab text)
-  join ls_ins ls on ls.slug = p.lesson_slug
-  join v_ins v on v.lemma = p.vocab
-  on conflict (lesson_id, vocab_item_id) do nothing
-  returning lesson_id
-),
-ex_ins as (
-  insert into public.exercises (
-    lesson_id, position, type, prompt, content, answer, accepted_answers, explanation_md, grammar_point_id, vocab_item_id
-  )
-  select
-    ls.id,
-    x.position,
-    x.type,
-    x.prompt,
-    x.content,
-    x.answer,
-    coalesce(x.accepted_answers, '{}'::text[]),
-    x.explanation_md,
-    g.id,
-    v.id
-  from jsonb_to_recordset(${sqlJsonb(exercises)}) as x(
-    lesson_slug text,
-    position int,
-    type text,
-    prompt text,
-    content jsonb,
-    answer text,
-    accepted_answers text[],
-    explanation_md text,
-    grammar text,
-    vocab text
-  )
-  join ls_ins ls on ls.slug = x.lesson_slug
-  left join gp_ins g on g.slug = x.grammar
-  left join v_ins v on v.lemma = x.vocab
-  on conflict (lesson_id, position) do update
-    set type = excluded.type,
-        prompt = excluded.prompt,
-        content = excluded.content,
-        answer = excluded.answer,
-        accepted_answers = excluded.accepted_answers,
-        explanation_md = excluded.explanation_md,
-        grammar_point_id = excluded.grammar_point_id,
-        vocab_item_id = excluded.vocab_item_id
-  returning id
+begin;
+
+-- 1. Upsert level
+insert into public.levels (language, code, title, can_do, passing_score)
+select language, code, title, can_do, passing_score
+from jsonb_to_record(${sqlJsonb(level)}) as x(
+  language text,
+  code text,
+  title text,
+  can_do jsonb,
+  passing_score int
+)
+on conflict (language, code) do update
+  set title = excluded.title,
+      can_do = excluded.can_do,
+      passing_score = excluded.passing_score;
+
+-- 2. Shift positions on units & lessons of this level to avoid unique(level_id, position) / unique(unit_id, position) collisions during slug rename/reorder
+update public.units u
+set position = u.position + 10000
+from public.levels lv
+where u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and u.position < 10000;
+
+update public.lessons ls
+set position = ls.position + 10000
+from public.units u
+join public.levels lv on lv.id = u.level_id
+where ls.unit_id = u.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and ls.position < 10000;
+
+-- 3. Upsert units
+insert into public.units (level_id, slug, position, title, description)
+select lv.id, u.slug, u.position, u.title, u.description
+from public.levels lv
+cross join jsonb_to_recordset(${sqlJsonb(units)}) as u(
+  slug text,
+  position int,
+  title text,
+  description text
+)
+where lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+on conflict (slug) do update
+  set level_id = excluded.level_id,
+      position = excluded.position,
+      title = excluded.title,
+      description = excluded.description;
+
+-- 4. Upsert grammar_points
+insert into public.grammar_points (level_id, slug, title, explanation_md, examples)
+select lv.id, g.slug, g.title, g.explanation_md, g.examples
+from public.levels lv
+cross join jsonb_to_recordset(${sqlJsonb(grammarPoints)}) as g(
+  slug text,
+  title text,
+  explanation_md text,
+  examples jsonb
+)
+where lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+on conflict (slug) do update
+  set level_id = excluded.level_id,
+      title = excluded.title,
+      explanation_md = excluded.explanation_md,
+      examples = excluded.examples;
+
+-- 5. Upsert vocab_items
+insert into public.vocab_items (
+  level_id, lemma, translation, pos_type, example_en, example_es, frequency_rank, audio_asset_id
 )
 select
-  (select code from lvl) as level_code,
-  (select count(*) from u_ins) as units_upserted,
-  (select count(*) from gp_ins) as grammar_upserted,
-  (select count(*) from v_ins) as vocab_upserted,
-  (select count(*) from ls_ins) as lessons_upserted,
-  (select count(*) from ex_ins) as exercises_upserted;
+  lv.id, v.lemma, v.translation, v.pos_type, v.example_en, v.example_es, v.frequency_rank, v.audio_asset_id
+from public.levels lv
+cross join jsonb_to_recordset(${sqlJsonb(vocabItems)}) as v(
+  lemma text,
+  translation text,
+  pos_type text,
+  example_en text,
+  example_es text,
+  frequency_rank int,
+  audio_asset_id text
+)
+where lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+on conflict (level_id, lemma) do update
+  set translation = excluded.translation,
+      pos_type = excluded.pos_type,
+      example_en = excluded.example_en,
+      example_es = excluded.example_es,
+      frequency_rank = excluded.frequency_rank,
+      audio_asset_id = coalesce(excluded.audio_asset_id, public.vocab_items.audio_asset_id);
+
+-- 6. Upsert lessons
+insert into public.lessons (unit_id, slug, position, title, intro_md, is_level_exam)
+select u.id, l.slug, l.position, l.title, l.intro_md, l.is_level_exam
+from jsonb_to_recordset(${sqlJsonb(lessons)}) as l(
+  slug text,
+  unit_slug text,
+  position int,
+  title text,
+  intro_md text,
+  is_level_exam boolean
+)
+join public.units u on u.slug = l.unit_slug
+on conflict (slug) do update
+  set unit_id = excluded.unit_id,
+      position = excluded.position,
+      title = excluded.title,
+      intro_md = excluded.intro_md,
+      is_level_exam = excluded.is_level_exam;
+
+-- 7. Refresh lesson_grammar for this level's lessons
+delete from public.lesson_grammar lg
+using public.lessons ls, public.units u, public.levels lv
+where lg.lesson_id = ls.id
+  and ls.unit_id = u.id
+  and u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}';
+
+insert into public.lesson_grammar (lesson_id, grammar_point_id)
+select distinct ls.id, gp.id
+from jsonb_to_recordset(${sqlJsonb(lgPairs)}) as p(lesson_slug text, grammar text)
+join public.lessons ls on ls.slug = p.lesson_slug
+join public.grammar_points gp on gp.slug = p.grammar
+on conflict (lesson_id, grammar_point_id) do nothing;
+
+-- 8. Refresh lesson_vocab for this level's lessons
+delete from public.lesson_vocab lv_rel
+using public.lessons ls, public.units u, public.levels lv
+where lv_rel.lesson_id = ls.id
+  and ls.unit_id = u.id
+  and u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}';
+
+insert into public.lesson_vocab (lesson_id, vocab_item_id)
+select distinct ls.id, v.id
+from jsonb_to_recordset(${sqlJsonb(lvPairs)}) as p(lesson_slug text, vocab text)
+join public.lessons ls on ls.slug = p.lesson_slug
+join public.units u on u.id = ls.unit_id
+join public.vocab_items v on v.level_id = u.level_id and v.lemma = p.vocab
+on conflict (lesson_id, vocab_item_id) do nothing;
+
+-- 9. Upsert exercises & prune stale exercise positions
+insert into public.exercises (
+  lesson_id, position, type, prompt, content, answer, accepted_answers, explanation_md, grammar_point_id, vocab_item_id
+)
+select
+  ls.id,
+  x.position,
+  x.type,
+  x.prompt,
+  x.content,
+  x.answer,
+  coalesce(x.accepted_answers, '{}'::text[]),
+  coalesce(x.explanation_md, ''),
+  gp.id,
+  v.id
+from jsonb_to_recordset(${sqlJsonb(exercises)}) as x(
+  lesson_slug text,
+  position int,
+  type text,
+  prompt text,
+  content jsonb,
+  answer text,
+  accepted_answers text[],
+  explanation_md text,
+  grammar text,
+  vocab text
+)
+join public.lessons ls on ls.slug = x.lesson_slug
+join public.units u on u.id = ls.unit_id
+left join public.grammar_points gp on gp.slug = x.grammar
+left join public.vocab_items v on v.level_id = u.level_id and v.lemma = x.vocab
+on conflict (lesson_id, position) do update
+  set type = excluded.type,
+      prompt = excluded.prompt,
+      content = excluded.content,
+      answer = excluded.answer,
+      accepted_answers = excluded.accepted_answers,
+      explanation_md = excluded.explanation_md,
+      grammar_point_id = excluded.grammar_point_id,
+      vocab_item_id = excluded.vocab_item_id;
+
+delete from public.exercises e
+using public.lessons ls, public.units u, public.levels lv
+where e.lesson_id = ls.id
+  and ls.unit_id = u.id
+  and u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and not exists (
+    select 1
+    from jsonb_to_recordset(${sqlJsonb(exercises)}) as je(lesson_slug text, position int)
+    where je.lesson_slug = ls.slug and je.position = e.position
+  );
+
+-- 10. Prune stale lessons, units, grammar_points, and vocab_items for this level
+delete from public.lessons ls
+using public.units u, public.levels lv
+where ls.unit_id = u.id
+  and u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and ls.slug not in (
+    select slug from jsonb_to_recordset(${sqlJsonb(lessons)}) as jl(slug text)
+  );
+
+delete from public.units u
+using public.levels lv
+where u.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and u.slug not in (
+    select slug from jsonb_to_recordset(${sqlJsonb(units)}) as ju(slug text)
+  );
+
+delete from public.grammar_points gp
+using public.levels lv
+where gp.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and gp.slug not in (
+    select slug from jsonb_to_recordset(${sqlJsonb(grammarPoints)}) as jg(slug text)
+  );
+
+delete from public.vocab_items v
+using public.levels lv
+where v.level_id = lv.id
+  and lv.language = ${sqlJsonb(level.language)}#>>'{}'
+  and lv.code = ${sqlJsonb(level.code)}#>>'{}'
+  and v.lemma not in (
+    select lemma from jsonb_to_recordset(${sqlJsonb(vocabItems)}) as jv(lemma text)
+  );
+
+commit;
 `.trim();
 }
 
@@ -222,7 +311,15 @@ async function seedLevel(
   supabase: SupabaseClient,
   bundle: LoadedLevelContent
 ): Promise<void> {
-  const { level, units, grammarPoints, vocabItems, lessons, exercises } = bundle;
+  const {
+    level,
+    units,
+    grammarPoints,
+    vocabItems,
+    lessonVocabPairs,
+    lessons,
+    exercises,
+  } = bundle;
   console.log(`\nSeeding Level ${level.code} (${level.title})...`);
 
   // 1. Upsert levels (natural key: language, code)
@@ -246,6 +343,25 @@ async function seedLevel(
   }
   const levelId = levelRow.id as string;
   console.log(`  1/8 levels          -> ${level.code} (${levelId})`);
+
+  // Move any pre-existing units/lessons positions temporarily if position unique constraints conflict
+  const { data: existingUnits } = await supabase
+    .from('units')
+    .select('id, slug, position')
+    .eq('level_id', levelId);
+
+  const activeUnitSlugs = new Set(units.map((u) => u.slug));
+  const staleUnits = (existingUnits ?? []).filter(
+    (u) => !activeUnitSlugs.has(u.slug as string)
+  );
+
+  for (let i = 0; i < staleUnits.length; i++) {
+    const stale = staleUnits[i]!;
+    await supabase
+      .from('units')
+      .update({ position: 1000 + i })
+      .eq('id', stale.id);
+  }
 
   // 2. Upsert units (natural key: slug)
   const unitSlugToId = new Map<string, string>();
@@ -361,7 +477,65 @@ async function seedLevel(
   }
   console.log(`  5/8 lessons         -> ${lessonSlugToId.size} upserted`);
 
-  // 6. Upsert lesson_grammar (composite PK: lesson_id, grammar_point_id)
+  // Prune stale units, lessons, grammar_points, and vocab_items for this level
+  const allLevelUnitIds = [
+    ...unitSlugToId.values(),
+    ...staleUnits.map((u) => u.id as string),
+  ];
+  if (allLevelUnitIds.length > 0) {
+    const { data: dbLessons } = await supabase
+      .from('lessons')
+      .select('id, slug')
+      .in('unit_id', allLevelUnitIds);
+    const staleLessonIds = (dbLessons ?? [])
+      .filter((l) => !lessonSlugToId.has(l.slug as string))
+      .map((l) => l.id as string);
+    if (staleLessonIds.length > 0) {
+      await supabase.from('lessons').delete().in('id', staleLessonIds);
+    }
+  }
+
+  if (staleUnits.length > 0) {
+    await supabase
+      .from('units')
+      .delete()
+      .in(
+        'id',
+        staleUnits.map((u) => u.id as string)
+      );
+  }
+
+  const { data: dbGps } = await supabase
+    .from('grammar_points')
+    .select('id, slug')
+    .eq('level_id', levelId);
+  const staleGpIds = (dbGps ?? [])
+    .filter((g) => !grammarSlugToId.has(g.slug as string))
+    .map((g) => g.id as string);
+  if (staleGpIds.length > 0) {
+    await supabase.from('grammar_points').delete().in('id', staleGpIds);
+  }
+
+  const { data: dbVocab } = await supabase
+    .from('vocab_items')
+    .select('id, lemma')
+    .eq('level_id', levelId);
+  const staleVocabIds = (dbVocab ?? [])
+    .filter((v) => !vocabLemmaToId.has(v.lemma as string))
+    .map((v) => v.id as string);
+  for (const chunk of chunkArray(staleVocabIds, BATCH_SIZE)) {
+    await supabase.from('vocab_items').delete().in('id', chunk);
+  }
+
+  // 6. Replace lesson_grammar cleanly for this level's lessons
+  const activeLessonIds = [...lessonSlugToId.values()];
+  if (activeLessonIds.length > 0) {
+    await supabase
+      .from('lesson_grammar')
+      .delete()
+      .in('lesson_id', activeLessonIds);
+  }
+
   const lessonGrammarKeys = new Set<string>();
   const lessonGrammarPayload: Array<{
     lesson_id: string;
@@ -403,7 +577,14 @@ async function seedLevel(
   }
   console.log(`  6/8 lesson_grammar  -> ${lessonGrammarPayload.length} upserted`);
 
-  // 7. Upsert lesson_vocab (composite PK: lesson_id, vocab_item_id)
+  // 7. Replace lesson_vocab cleanly for this level's lessons
+  if (activeLessonIds.length > 0) {
+    await supabase
+      .from('lesson_vocab')
+      .delete()
+      .in('lesson_id', activeLessonIds);
+  }
+
   const lessonVocabKeys = new Set<string>();
   const lessonVocabPayload: Array<{
     lesson_id: string;
@@ -424,6 +605,9 @@ async function seedLevel(
     }
   };
 
+  for (const pair of lessonVocabPairs) {
+    addLessonVocab(pair.lesson_slug, pair.vocab);
+  }
   for (const ls of lessons) {
     if (Array.isArray(ls.vocab)) {
       for (const lemma of ls.vocab) {
@@ -449,6 +633,10 @@ async function seedLevel(
 
   // 8. Upsert exercises (natural key: lesson_id, position) & prune removed positions
   const maxPosByLessonId = new Map<string, number>();
+  for (const lessonId of activeLessonIds) {
+    maxPosByLessonId.set(lessonId, 0);
+  }
+
   const exercisePayload = exercises.map((ex) => {
     const lessonId = lessonSlugToId.get(ex.lesson_slug);
     if (!lessonId) {
@@ -481,7 +669,7 @@ async function seedLevel(
     }
   }
 
-  // Clean up any stale exercise positions beyond current lesson length
+  // Clean up any stale exercise positions beyond current lesson length (including 0 for exam lessons)
   for (const [lessonId, maxPos] of maxPosByLessonId.entries()) {
     const { error: pruneErr } = await supabase
       .from('exercises')
@@ -541,7 +729,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  const supabaseUrl = process.env.SUPABASE_URL;
+  const supabaseUrl = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
   if (!supabaseUrl || !serviceRoleKey) {

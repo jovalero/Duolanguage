@@ -4,15 +4,18 @@ import { fileURLToPath } from 'node:url';
 import {
   EXERCISE_TYPES,
   LEVEL_CODES,
-  POS_TYPES,
   normalizeAnswer,
+  normalizeGrammarExample,
+  normalizeMatchPair,
+  normalizePosType,
   type ExerciseJson,
   type ExerciseType,
+  type GrammarExampleJson,
   type GrammarPointJson,
   type LessonJson,
   type LevelCode,
   type LevelJson,
-  type PosType,
+  type RawLevelJson,
   type UnitJson,
   type VocabItemJson,
 } from '../packages/shared/src/index.js';
@@ -23,6 +26,7 @@ export interface LoadedLevelContent {
   units: UnitJson[];
   grammarPoints: GrammarPointJson[];
   vocabItems: VocabItemJson[];
+  lessonVocabPairs: Array<{ lesson_slug: string; vocab: string }>;
   lessons: LessonJson[];
   exercises: ExerciseJson[];
   exerciseFiles: string[];
@@ -44,7 +48,6 @@ export interface LintResult {
 
 const TYPOGRAPHIC_APOSTROPHE_REGEX = /[\u2018\u2019\u02BC]/;
 const VALID_LEVELS = new Set<string>(LEVEL_CODES);
-const VALID_POS = new Set<string>(POS_TYPES);
 const VALID_EXERCISE_TYPES = new Set<string>(EXERCISE_TYPES);
 
 /**
@@ -127,6 +130,115 @@ function tokenizeForWordOrder(text: string): string[] {
     .sort();
 }
 
+function parseVocabData(
+  rawVocab: unknown,
+  vocabRel: string,
+  errors: LintIssue[]
+): {
+  vocabItems: VocabItemJson[];
+  lessonVocabPairs: Array<{ lesson_slug: string; vocab: string }>;
+} {
+  const vocabItems: VocabItemJson[] = [];
+  const lessonVocabPairs: Array<{ lesson_slug: string; vocab: string }> = [];
+
+  if (Array.isArray(rawVocab)) {
+    rawVocab.forEach((entry, idx) => {
+      const rec = entry as Record<string, unknown>;
+      const rawPos = typeof rec.pos_type === 'string' ? rec.pos_type : '';
+      const pos = normalizePosType(rawPos);
+      if (!pos) {
+        errors.push({
+          severity: 'error',
+          file: vocabRel,
+          path: `$[${idx}].pos_type`,
+          message: `Invalid pos_type "${String(rec.pos_type)}" for lemma "${String(rec.lemma)}".`,
+        });
+      }
+      vocabItems.push({
+        lemma: typeof rec.lemma === 'string' ? rec.lemma : '',
+        translation: typeof rec.translation === 'string' ? rec.translation : '',
+        pos_type: pos ?? 'noun',
+        example_en: typeof rec.example_en === 'string' ? rec.example_en : null,
+        example_es: typeof rec.example_es === 'string' ? rec.example_es : null,
+        frequency_rank:
+          typeof rec.frequency_rank === 'number' ? rec.frequency_rank : null,
+        audio_asset_id:
+          typeof rec.audio_asset_id === 'string' ? rec.audio_asset_id : null,
+      });
+    });
+    return { vocabItems, lessonVocabPairs };
+  }
+
+  if (rawVocab && typeof rawVocab === 'object') {
+    for (const [lessonKey, list] of Object.entries(
+      rawVocab as Record<string, unknown>
+    )) {
+      if (lessonKey.startsWith('_')) continue;
+      if (!Array.isArray(list)) {
+        errors.push({
+          severity: 'error',
+          file: vocabRel,
+          path: `$.${lessonKey}`,
+          message: `Expected array of vocab tuples for lesson "${lessonKey}".`,
+        });
+        continue;
+      }
+
+      list.forEach((tuple, idx) => {
+        if (!Array.isArray(tuple) || tuple.length < 5) {
+          errors.push({
+            severity: 'error',
+            file: vocabRel,
+            path: `$.${lessonKey}[${idx}]`,
+            message:
+              'Expected 5-element vocab tuple: [lemma, translation, pos, example_en, example_es].',
+          });
+          return;
+        }
+        const [lemma, translation, rawPos, exampleEn, exampleEs] = tuple as [
+          unknown,
+          unknown,
+          unknown,
+          unknown,
+          unknown,
+        ];
+        const pos =
+          typeof rawPos === 'string' ? normalizePosType(rawPos) : null;
+        if (!pos) {
+          errors.push({
+            severity: 'error',
+            file: vocabRel,
+            path: `$.${lessonKey}[${idx}][2]`,
+            message: `Invalid part_of_speech "${String(rawPos)}" for lemma "${String(lemma)}".`,
+          });
+        }
+        const lemmaStr = typeof lemma === 'string' ? lemma : '';
+        vocabItems.push({
+          lemma: lemmaStr,
+          translation: typeof translation === 'string' ? translation : '',
+          pos_type: pos ?? 'noun',
+          example_en: typeof exampleEn === 'string' ? exampleEn : null,
+          example_es: typeof exampleEs === 'string' ? exampleEs : null,
+          frequency_rank: null,
+          audio_asset_id: null,
+        });
+        if (lemmaStr) {
+          lessonVocabPairs.push({ lesson_slug: lessonKey, vocab: lemmaStr });
+        }
+      });
+    }
+    return { vocabItems, lessonVocabPairs };
+  }
+
+  errors.push({
+    severity: 'error',
+    file: vocabRel,
+    path: '$',
+    message: 'vocab.json must be either an array or a lesson-keyed object.',
+  });
+  return { vocabItems, lessonVocabPairs };
+}
+
 export function lintContentDirectory(
   contentRoot: string,
   filterLevel?: string
@@ -175,7 +287,7 @@ export function lintContentDirectory(
     const levelDir = path.join(contentRoot, dirName);
     const expectedCode = dirName.toUpperCase() as LevelCode;
 
-    const level = readJsonFile<LevelJson>(
+    const rawLevel = readJsonFile<RawLevelJson>(
       path.join(levelDir, 'level.json'),
       repoRoot,
       errors
@@ -185,17 +297,17 @@ export function lintContentDirectory(
       repoRoot,
       errors
     );
-    const grammarPoints = readJsonFile<GrammarPointJson[]>(
+    const rawGrammarPoints = readJsonFile<Array<Record<string, unknown>>>(
       path.join(levelDir, 'grammar_points.json'),
       repoRoot,
       errors
     );
-    const vocabItems = readJsonFile<VocabItemJson[]>(
+    const rawVocab = readJsonFile<unknown>(
       path.join(levelDir, 'vocab.json'),
       repoRoot,
       errors
     );
-    const lessons = readJsonFile<LessonJson[]>(
+    const rawLessons = readJsonFile<Array<Record<string, unknown>>>(
       path.join(levelDir, 'lessons.json'),
       repoRoot,
       errors
@@ -212,18 +324,18 @@ export function lintContentDirectory(
 
     const exercises: ExerciseJson[] = [];
     for (const exFile of exerciseFiles) {
-      const parsedEx = readJsonFile<ExerciseJson[]>(
+      const parsedEx = readJsonFile<Array<Record<string, unknown>>>(
         path.join(levelDir, exFile),
         repoRoot,
         errors
       );
       if (Array.isArray(parsedEx)) {
-        validateExercisesFile(
+        const normalizedExs = normalizeAndValidateExercisesFile(
           parsedEx,
           `content/${dirName}/${exFile}`,
           errors
         );
-        exercises.push(...parsedEx);
+        exercises.push(...normalizedExs);
       } else if (parsedEx !== null) {
         errors.push({
           severity: 'error',
@@ -234,12 +346,30 @@ export function lintContentDirectory(
       }
     }
 
-    if (!level || !units || !grammarPoints || !vocabItems || !lessons) {
+    if (
+      !rawLevel ||
+      !units ||
+      !rawGrammarPoints ||
+      rawVocab === null ||
+      !rawLessons
+    ) {
       continue;
     }
 
-    // 1. Validate level.json
+    // 1. Normalize & validate level.json
     const levelRel = `content/${dirName}/level.json`;
+    const resolvedPassingScore =
+      rawLevel.passing_score ?? rawLevel.pass_score ?? NaN;
+    const level: LevelJson = {
+      language: rawLevel.language,
+      code: rawLevel.code,
+      position: rawLevel.position,
+      title: rawLevel.title,
+      description: rawLevel.description,
+      can_do: rawLevel.can_do,
+      passing_score: resolvedPassingScore,
+    };
+
     if (!VALID_LEVELS.has(level.code) || level.code !== expectedCode) {
       errors.push({
         severity: 'error',
@@ -258,6 +388,7 @@ export function lintContentDirectory(
     }
     if (
       typeof level.passing_score !== 'number' ||
+      Number.isNaN(level.passing_score) ||
       level.passing_score < 0 ||
       level.passing_score > 100
     ) {
@@ -265,7 +396,8 @@ export function lintContentDirectory(
         severity: 'error',
         file: levelRel,
         path: '$.passing_score',
-        message: 'level.passing_score must be an integer between 0 and 100.',
+        message:
+          'level.passing_score (or pass_score) must be an integer between 0 and 100.',
       });
     }
 
@@ -305,11 +437,12 @@ export function lintContentDirectory(
       unitPositions.add(unit.position);
     });
 
-    // 3. Validate grammar_points.json
+    // 3. Normalize & validate grammar_points.json
     const grammarRel = `content/${dirName}/grammar_points.json`;
     const grammarSlugs = new Set<string>();
-    grammarPoints.forEach((gp, idx) => {
-      if (!gp.slug) {
+    const grammarPoints: GrammarPointJson[] = rawGrammarPoints.map((gp, idx) => {
+      const slug = typeof gp.slug === 'string' ? gp.slug : '';
+      if (!slug) {
         errors.push({
           severity: 'error',
           file: grammarRel,
@@ -317,29 +450,63 @@ export function lintContentDirectory(
           message: 'Grammar point slug cannot be empty.',
         });
       } else {
-        if (grammarSlugs.has(gp.slug) || globalGrammarSlugs.has(gp.slug)) {
+        if (grammarSlugs.has(slug) || globalGrammarSlugs.has(slug)) {
           errors.push({
             severity: 'error',
             file: grammarRel,
             path: `$[${idx}].slug`,
-            message: `Duplicate grammar_point slug "${gp.slug}".`,
+            message: `Duplicate grammar_point slug "${slug}".`,
           });
         }
-        grammarSlugs.add(gp.slug);
-        globalGrammarSlugs.add(gp.slug);
+        grammarSlugs.add(slug);
+        globalGrammarSlugs.add(slug);
       }
-      if (!Array.isArray(gp.examples) || gp.examples.length === 0) {
+
+      const rawExamples = Array.isArray(gp.examples) ? gp.examples : [];
+      if (rawExamples.length === 0) {
         errors.push({
           severity: 'error',
           file: grammarRel,
           path: `$[${idx}].examples`,
-          message: `Grammar point "${gp.slug}" must include at least 1 example.`,
+          message: `Grammar point "${slug}" must include at least 1 example.`,
         });
       }
+      const examples: GrammarExampleJson[] = rawExamples.map(
+        (rawEx: unknown, exIdx: number) => {
+          const norm = normalizeGrammarExample(
+            (rawEx && typeof rawEx === 'object'
+              ? rawEx
+              : {}) as Record<string, unknown>
+          );
+          if (!norm.en.trim() || !norm.es.trim()) {
+            errors.push({
+              severity: 'error',
+              file: grammarRel,
+              path: `$[${idx}].examples[${exIdx}]`,
+              message: `Grammar point "${slug}" example must provide non-empty en/es (or target/native).`,
+            });
+          }
+          return norm;
+        }
+      );
+
+      return {
+        slug,
+        position: typeof gp.position === 'number' ? gp.position : idx + 1,
+        title: typeof gp.title === 'string' ? gp.title : '',
+        explanation_md:
+          typeof gp.explanation_md === 'string' ? gp.explanation_md : '',
+        examples,
+      };
     });
 
-    // 4. Validate vocab.json (no duplicate lemmas, valid pos_type, complete examples)
+    // 4. Parse & validate vocab.json (supports lesson-grouped tuples or flat array)
     const vocabRel = `content/${dirName}/vocab.json`;
+    const { vocabItems, lessonVocabPairs } = parseVocabData(
+      rawVocab,
+      vocabRel,
+      errors
+    );
     const vocabLemmasExact = new Set<string>();
     const vocabLemmasNormalized = new Set<string>();
 
@@ -367,15 +534,6 @@ export function lintContentDirectory(
         vocabLemmasNormalized.add(lowerLemma);
       }
 
-      if (!VALID_POS.has(item.pos_type as PosType)) {
-        errors.push({
-          severity: 'error',
-          file: vocabRel,
-          path: `$[${idx}].pos_type`,
-          message: `Invalid pos_type "${String(item.pos_type)}" for lemma "${item.lemma}".`,
-        });
-      }
-
       if (!item.example_en?.trim() || !item.example_es?.trim()) {
         errors.push({
           severity: 'error',
@@ -386,14 +544,30 @@ export function lintContentDirectory(
       }
     });
 
-    // 5. Validate lessons.json (unit_slug, grammar[], vocab[])
+    // 5. Normalize & validate lessons.json (supports unit_slug or unit)
     const lessonsRel = `content/${dirName}/lessons.json`;
     const lessonSlugs = new Set<string>();
     const examLessonSlugs = new Set<string>();
     const unitLessonPos = new Set<string>();
 
-    lessons.forEach((lesson, idx) => {
-      if (!lesson.slug) {
+    const lessons: LessonJson[] = rawLessons.map((rawLs, idx) => {
+      const slug = typeof rawLs.slug === 'string' ? rawLs.slug : '';
+      const unitSlug =
+        typeof rawLs.unit_slug === 'string'
+          ? rawLs.unit_slug
+          : typeof rawLs.unit === 'string'
+            ? rawLs.unit
+            : '';
+      const position = typeof rawLs.position === 'number' ? rawLs.position : 0;
+      const isLevelExam = Boolean(rawLs.is_level_exam);
+      const grammar = Array.isArray(rawLs.grammar)
+        ? (rawLs.grammar as string[])
+        : [];
+      const vocab = Array.isArray(rawLs.vocab)
+        ? (rawLs.vocab as string[])
+        : undefined;
+
+      if (!slug) {
         errors.push({
           severity: 'error',
           file: lessonsRel,
@@ -401,74 +575,97 @@ export function lintContentDirectory(
           message: 'Lesson slug cannot be empty.',
         });
       } else {
-        if (lessonSlugs.has(lesson.slug) || globalLessonSlugs.has(lesson.slug)) {
+        if (lessonSlugs.has(slug) || globalLessonSlugs.has(slug)) {
           errors.push({
             severity: 'error',
             file: lessonsRel,
             path: `$[${idx}].slug`,
-            message: `Duplicate lesson slug "${lesson.slug}".`,
+            message: `Duplicate lesson slug "${slug}".`,
           });
         }
-        lessonSlugs.add(lesson.slug);
-        globalLessonSlugs.add(lesson.slug);
-        if (lesson.is_level_exam) {
-          examLessonSlugs.add(lesson.slug);
+        lessonSlugs.add(slug);
+        globalLessonSlugs.add(slug);
+        if (isLevelExam) {
+          examLessonSlugs.add(slug);
         }
       }
 
-      if (!unitSlugs.has(lesson.unit_slug)) {
+      if (!unitSlugs.has(unitSlug)) {
         errors.push({
           severity: 'error',
           file: lessonsRel,
-          path: `$[${idx}].unit_slug`,
-          message: `Lesson "${lesson.slug}" references unknown unit_slug "${lesson.unit_slug}".`,
+          path: `$[${idx}].unit`,
+          message: `Lesson "${slug}" references unknown unit "${unitSlug}".`,
         });
       }
 
-      const posKey = `${lesson.unit_slug}:${lesson.position}`;
+      const posKey = `${unitSlug}:${position}`;
       if (unitLessonPos.has(posKey)) {
         errors.push({
           severity: 'error',
           file: lessonsRel,
           path: `$[${idx}].position`,
-          message: `Duplicate lesson position ${lesson.position} inside unit "${lesson.unit_slug}".`,
+          message: `Duplicate lesson position ${position} inside unit "${unitSlug}".`,
         });
       }
       unitLessonPos.add(posKey);
 
-      if (!Array.isArray(lesson.grammar)) {
+      if (!Array.isArray(rawLs.grammar)) {
         errors.push({
           severity: 'error',
           file: lessonsRel,
           path: `$[${idx}].grammar`,
-          message: `Lesson "${lesson.slug}" must define a grammar[] array.`,
+          message: `Lesson "${slug}" must define a grammar[] array.`,
         });
       } else {
-        lesson.grammar.forEach((gSlug, gIdx) => {
+        grammar.forEach((gSlug, gIdx) => {
           if (!grammarSlugs.has(gSlug)) {
             errors.push({
               severity: 'error',
               file: lessonsRel,
               path: `$[${idx}].grammar[${gIdx}]`,
-              message: `Lesson "${lesson.slug}" references unknown grammar slug "${gSlug}".`,
+              message: `Lesson "${slug}" references unknown grammar slug "${gSlug}".`,
             });
           }
         });
       }
 
-      if (Array.isArray(lesson.vocab)) {
-        lesson.vocab.forEach((vLemma, vIdx) => {
+      if (vocab) {
+        vocab.forEach((vLemma, vIdx) => {
           if (!vocabLemmasExact.has(vLemma)) {
             errors.push({
               severity: 'error',
               file: lessonsRel,
               path: `$[${idx}].vocab[${vIdx}]`,
-              message: `Lesson "${lesson.slug}" references unknown vocab lemma "${vLemma}".`,
+              message: `Lesson "${slug}" references unknown vocab lemma "${vLemma}".`,
             });
           }
         });
       }
+
+      return {
+        slug,
+        unit_slug: unitSlug,
+        position,
+        title: typeof rawLs.title === 'string' ? rawLs.title : '',
+        intro_md: typeof rawLs.intro_md === 'string' ? rawLs.intro_md : '',
+        is_level_exam: isLevelExam,
+        grammar,
+        vocab,
+      };
     });
+
+    // Validate grouped vocab lesson keys reference valid lessons
+    for (const pair of lessonVocabPairs) {
+      if (!lessonSlugs.has(pair.lesson_slug)) {
+        errors.push({
+          severity: 'error',
+          file: vocabRel,
+          path: `$.${pair.lesson_slug}`,
+          message: `vocab.json groups words under unknown lesson slug "${pair.lesson_slug}".`,
+        });
+      }
+    }
 
     // 6. Cross-reference exercises against lessons, grammar_points, and vocab
     const lessonExercisePos = new Set<string>();
@@ -549,6 +746,7 @@ export function lintContentDirectory(
       units,
       grammarPoints,
       vocabItems,
+      lessonVocabPairs,
       lessons,
       exercises,
       exerciseFiles,
@@ -563,24 +761,34 @@ export function lintContentDirectory(
   };
 }
 
-function validateExercisesFile(
-  exercises: ExerciseJson[],
+function normalizeAndValidateExercisesFile(
+  rawExercises: Array<Record<string, unknown>>,
   fileRelPath: string,
   errors: LintIssue[]
-): void {
-  exercises.forEach((ex, idx) => {
+): ExerciseJson[] {
+  const result: ExerciseJson[] = [];
+
+  rawExercises.forEach((rawEx, idx) => {
     const base = `$[${idx}]`;
-    if (!VALID_EXERCISE_TYPES.has(ex.type as ExerciseType)) {
+    const exType = rawEx.type as ExerciseType;
+    if (!VALID_EXERCISE_TYPES.has(exType)) {
       errors.push({
         severity: 'error',
         file: fileRelPath,
         path: `${base}.type`,
-        message: `Invalid exercise type "${String(ex.type)}".`,
+        message: `Invalid exercise type "${String(rawEx.type)}".`,
       });
       return;
     }
 
-    if (!ex.prompt || typeof ex.prompt !== 'string') {
+    const lessonSlug =
+      typeof rawEx.lesson_slug === 'string'
+        ? rawEx.lesson_slug
+        : typeof rawEx.lesson === 'string'
+          ? rawEx.lesson
+          : '';
+
+    if (typeof rawEx.prompt !== 'string' || !rawEx.prompt.trim()) {
       errors.push({
         severity: 'error',
         file: fileRelPath,
@@ -589,26 +797,34 @@ function validateExercisesFile(
       });
     }
 
-    if (!ex.explanation_md || typeof ex.explanation_md !== 'string') {
+    if (
+      rawEx.explanation_md !== null &&
+      rawEx.explanation_md !== undefined &&
+      typeof rawEx.explanation_md !== 'string'
+    ) {
       errors.push({
         severity: 'error',
         file: fileRelPath,
         path: `${base}.explanation_md`,
-        message: 'Exercise explanation_md must be a non-empty string.',
+        message: 'Exercise explanation_md must be a string or null.',
       });
     }
 
-    if (!Array.isArray(ex.accepted_answers)) {
+    if (
+      rawEx.accepted_answers !== null &&
+      rawEx.accepted_answers !== undefined &&
+      !Array.isArray(rawEx.accepted_answers)
+    ) {
       errors.push({
         severity: 'error',
         file: fileRelPath,
         path: `${base}.accepted_answers`,
-        message: 'accepted_answers must be an array of strings.',
+        message: 'accepted_answers must be an array of strings or null.',
       });
     }
 
-    const content = ex.content as Record<string, unknown>;
-    if (!content || typeof content !== 'object') {
+    const rawContent = rawEx.content as Record<string, unknown>;
+    if (!rawContent || typeof rawContent !== 'object') {
       errors.push({
         severity: 'error',
         file: fileRelPath,
@@ -618,31 +834,37 @@ function validateExercisesFile(
       return;
     }
 
+    const content: Record<string, unknown> = { ...rawContent };
+    const answer =
+      rawEx.answer === null || rawEx.answer === undefined
+        ? null
+        : String(rawEx.answer);
+
     if (
-      ex.type === 'match_pairs' ||
-      ex.type === 'reading_comprehension' ||
-      ex.type === 'writing_prompt'
+      exType === 'match_pairs' ||
+      exType === 'reading_comprehension' ||
+      exType === 'writing_prompt'
     ) {
-      if (ex.answer !== null) {
+      if (answer !== null) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.answer`,
-          message: `${ex.type} exercises must have answer: null.`,
+          message: `${exType} exercises must have answer: null.`,
         });
       }
     } else {
-      if (typeof ex.answer !== 'string' || ex.answer.trim().length === 0) {
+      if (typeof answer !== 'string' || answer.trim().length === 0) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.answer`,
-          message: `${ex.type} exercise must have a non-empty string answer.`,
+          message: `${exType} exercise must have a non-empty string answer.`,
         });
       }
     }
 
-    if (ex.type === 'match_pairs') {
+    if (exType === 'match_pairs') {
       if (!Array.isArray(content.pairs) || content.pairs.length < 2) {
         errors.push({
           severity: 'error',
@@ -650,10 +872,27 @@ function validateExercisesFile(
           path: `${base}.content.pairs`,
           message: 'match_pairs must include at least 2 pairs.',
         });
+      } else {
+        const normalizedPairs: Array<{ en: string; es: string }> = [];
+        content.pairs.forEach((rawPair: unknown, pIdx: number) => {
+          const norm = normalizeMatchPair(rawPair);
+          if (!norm || !norm.en.trim() || !norm.es.trim()) {
+            errors.push({
+              severity: 'error',
+              file: fileRelPath,
+              path: `${base}.content.pairs[${pIdx}]`,
+              message:
+                'Each match_pairs item must be [en, es] or { en, es } with non-empty strings.',
+            });
+          } else {
+            normalizedPairs.push(norm);
+          }
+        });
+        content.pairs = normalizedPairs;
       }
     }
 
-    if (ex.type === 'reading_comprehension') {
+    if (exType === 'reading_comprehension') {
       if (typeof content.passage_md !== 'string' || !content.passage_md.trim()) {
         errors.push({
           severity: 'error',
@@ -705,7 +944,7 @@ function validateExercisesFile(
       }
     }
 
-    if (ex.type === 'error_correction') {
+    if (exType === 'error_correction') {
       if (
         typeof content.incorrect_sentence !== 'string' ||
         !content.incorrect_sentence.trim()
@@ -720,7 +959,7 @@ function validateExercisesFile(
       }
     }
 
-    if (ex.type === 'rephrase') {
+    if (exType === 'rephrase') {
       if (
         typeof content.original_sentence !== 'string' ||
         !content.original_sentence.trim() ||
@@ -735,19 +974,19 @@ function validateExercisesFile(
             'rephrase requires non-empty content.original_sentence and content.keyword.',
         });
       } else if (
-        typeof ex.answer === 'string' &&
-        !ex.answer.toLowerCase().includes(content.keyword.trim().toLowerCase())
+        typeof answer === 'string' &&
+        !answer.toLowerCase().includes(content.keyword.trim().toLowerCase())
       ) {
         errors.push({
           severity: 'error',
           file: fileRelPath,
           path: `${base}.answer`,
-          message: `rephrase answer "${ex.answer}" must contain keyword "${content.keyword}".`,
+          message: `rephrase answer "${answer}" must contain keyword "${content.keyword}".`,
         });
       }
     }
 
-    if (ex.type === 'writing_prompt') {
+    if (exType === 'writing_prompt') {
       if (
         !Array.isArray(content.rubric_focus) ||
         content.rubric_focus.length === 0 ||
@@ -767,7 +1006,7 @@ function validateExercisesFile(
       }
     }
 
-    if (ex.type === 'fill_blank') {
+    if (exType === 'fill_blank') {
       if (typeof content.sentence !== 'string' || !content.sentence.includes('___')) {
         errors.push({
           severity: 'error',
@@ -776,20 +1015,20 @@ function validateExercisesFile(
           message: 'fill_blank content.sentence must include "___" placeholder.',
         });
       }
-      if (Array.isArray(content.options) && typeof ex.answer === 'string') {
+      if (Array.isArray(content.options) && typeof answer === 'string') {
         const normalizedOpts = content.options.map((o) => normalizeAnswer(String(o)));
-        if (!normalizedOpts.includes(normalizeAnswer(ex.answer))) {
+        if (!normalizedOpts.includes(normalizeAnswer(answer))) {
           errors.push({
             severity: 'error',
             file: fileRelPath,
             path: `${base}.content.options`,
-            message: `fill_blank answer "${ex.answer}" is missing from content.options.`,
+            message: `fill_blank answer "${answer}" is missing from content.options.`,
           });
         }
       }
     }
 
-    if (ex.type === 'listen_choose') {
+    if (exType === 'listen_choose') {
       if (typeof content.audio_text !== 'string' || !content.audio_text.trim()) {
         errors.push({
           severity: 'error',
@@ -805,20 +1044,20 @@ function validateExercisesFile(
           path: `${base}.content.options`,
           message: 'listen_choose requires at least 2 options.',
         });
-      } else if (typeof ex.answer === 'string') {
+      } else if (typeof answer === 'string') {
         const normalizedOpts = content.options.map((o) => normalizeAnswer(String(o)));
-        if (!normalizedOpts.includes(normalizeAnswer(ex.answer))) {
+        if (!normalizedOpts.includes(normalizeAnswer(answer))) {
           errors.push({
             severity: 'error',
             file: fileRelPath,
             path: `${base}.content.options`,
-            message: `listen_choose answer "${ex.answer}" is missing from content.options.`,
+            message: `listen_choose answer "${answer}" is missing from content.options.`,
           });
         }
       }
     }
 
-    if (ex.type === 'dictation') {
+    if (exType === 'dictation') {
       if (typeof content.audio_text !== 'string' || !content.audio_text.trim()) {
         errors.push({
           severity: 'error',
@@ -829,7 +1068,7 @@ function validateExercisesFile(
       }
     }
 
-    if (ex.type === 'word_order') {
+    if (exType === 'word_order') {
       if (!Array.isArray(content.words) || content.words.length < 2) {
         errors.push({
           severity: 'error',
@@ -837,20 +1076,38 @@ function validateExercisesFile(
           path: `${base}.content.words`,
           message: 'word_order requires content.words array with at least 2 tokens.',
         });
-      } else if (typeof ex.answer === 'string') {
+      } else if (typeof answer === 'string') {
         const wordTokens = tokenizeForWordOrder(content.words.join(' '));
-        const answerTokens = tokenizeForWordOrder(ex.answer);
+        const answerTokens = tokenizeForWordOrder(answer);
         if (wordTokens.join('|') !== answerTokens.join('|')) {
           errors.push({
             severity: 'error',
             file: fileRelPath,
             path: `${base}.content.words`,
-            message: `word_order tokens [${content.words.join(', ')}] do not match answer "${ex.answer}".`,
+            message: `word_order tokens [${content.words.join(', ')}] do not match answer "${answer}".`,
           });
         }
       }
     }
+
+    result.push({
+      lesson_slug: lessonSlug,
+      position: typeof rawEx.position === 'number' ? rawEx.position : idx + 1,
+      type: exType,
+      prompt: typeof rawEx.prompt === 'string' ? rawEx.prompt : '',
+      content,
+      answer,
+      accepted_answers: Array.isArray(rawEx.accepted_answers)
+        ? (rawEx.accepted_answers as string[])
+        : [],
+      explanation_md:
+        typeof rawEx.explanation_md === 'string' ? rawEx.explanation_md : '',
+      grammar: typeof rawEx.grammar === 'string' ? rawEx.grammar : null,
+      vocab: typeof rawEx.vocab === 'string' ? rawEx.vocab : null,
+    });
   });
+
+  return result;
 }
 
 export function formatLintReport(result: LintResult): string {

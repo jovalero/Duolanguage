@@ -1,358 +1,50 @@
 [
-  {
-    "slug": "u1-l1",
-    "unit_slug": "a1-u1-greetings-introductions",
-    "position": 1,
-    "title": "Saludos y Primeras Presentaciones",
-    "intro_md": "Comienza a saludar según el momento del día, decir tu nombre y presentarte usando **I am / I'm**.",
-    "is_level_exam": false,
-    "grammar": ["a1-subject-pronouns", "a1-verb-be-affirmative"],
-    "vocab": ["hello", "goodbye", "morning", "afternoon", "evening", "name"]
-  },
-  {
-    "slug": "u1-l2",
-    "unit_slug": "a1-u1-greetings-introductions",
-    "position": 2,
-    "title": "¿De Dónde Sos?",
-    "intro_md": "Pregunta y responde sobre países, ciudades y nacionalidades con **Are you from...?** e **isn't / aren't**.",
-    "is_level_exam": false,
-    "grammar": ["a1-verb-be-affirmative", "a1-verb-be-negative-questions"],
-    "vocab": ["from", "country", "city", "nationality", "excuse me"]
-  },
-  {
-    "slug": "u1-l3",
-    "unit_slug": "a1-u1-greetings-introductions",
-    "position": 3,
-    "title": "Profesiones y Ocupaciones",
-    "intro_md": "Habla de trabajos usando el artículo obligatorio **a / an** junto con afirmaciones y negaciones del verbo **to be**.",
-    "is_level_exam": false,
-    "grammar": ["a1-indefinite-articles-a-an", "a1-verb-be-negative-questions"],
-    "vocab": ["student", "teacher", "doctor", "engineer", "nurse", "waiter"]
-  },
-  {
-    "slug": "u1-l4",
-    "unit_slug": "a1-u1-greetings-introductions",
-    "position": 4,
-    "title": "Cortesía y Registro de Viaje",
-    "intro_md": "Integra saludos, preguntas personales y expresiones de cortesía en situaciones reales de recepción.",
-    "is_level_exam": false,
-    "grammar": ["a1-subject-pronouns", "a1-verb-be-negative-questions", "a1-indefinite-articles-a-an"],
-    "vocab": ["passport", "please", "thank you", "excuse me"]
-  },
+  {"slug":"u1-l1","unit":"u1","position":1,"title":"Saludos y despedidas","is_level_exam":false,"intro_md":"Aprende a saludar y despedirte según el momento del día. *Good morning* se usa hasta el mediodía, *good afternoon* hasta la tarde y *good night* solo al despedirte para ir a dormir.","grammar":[]},
+  {"slug":"u1-l2","unit":"u1","position":2,"title":"I am, you are: el verbo to be","is_level_exam":false,"intro_md":"En inglés el verbo *to be* reemplaza a *ser*, *estar* y a veces a *tener* (*I am hungry* = tengo hambre). Siempre hace falta el pronombre: nunca se dice solo *am*.","grammar":["subject-pronouns","to-be-affirmative"]},
+  {"slug":"u1-l3","unit":"u1","position":3,"title":"He, she, it y las negaciones","is_level_exam":false,"intro_md":"Completa el verbo *to be* con *he, she, it, we, they* y aprende a negar con *not*: *She is not happy*.","grammar":["to-be-affirmative","to-be-negative"]},
+  {"slug":"u1-l4","unit":"u1","position":4,"title":"Preguntas: ¿cómo te llamas? ¿de dónde eres?","is_level_exam":false,"intro_md":"Para preguntar se invierte el orden: *You are* pasa a *Are you...?* Practica las preguntas con *what, where* y *who*.","grammar":["to-be-questions","question-words"]},
+  {"slug":"u1-l5","unit":"u1","position":5,"title":"Repaso: Hola, mucho gusto","is_level_exam":false,"intro_md":"Repasa todo lo de la unidad 1 con ejercicios mezclados. Los puntos que falles volverán en tus tarjetas.","grammar":["subject-pronouns","to-be-affirmative","to-be-negative","to-be-questions"]},
 
-  {
-    "slug": "u2-l1",
-    "unit_slug": "a1-u2-family-friends",
-    "position": 1,
-    "title": "Mi Familia Cercana",
-    "intro_md": "Presenta a tus familiares distinguiendo con precisión **my, your, his, her, our** y **their**.",
-    "is_level_exam": false,
-    "grammar": ["a1-possessive-adjectives"],
-    "vocab": ["mother", "father", "parents", "sister", "brother", "married"]
-  },
-  {
-    "slug": "u2-l2",
-    "unit_slug": "a1-u2-family-friends",
-    "position": 2,
-    "title": "Vínculos con el Genitivo Sajón ('s)",
-    "intro_md": "Expresa relaciones familiares y pertenencia de forma natural usando **'s** (*Maria's brother*).",
-    "is_level_exam": false,
-    "grammar": ["a1-possessive-s", "a1-possessive-adjectives"],
-    "vocab": ["husband", "wife", "son", "daughter", "friend"]
-  },
-  {
-    "slug": "u2-l3",
-    "unit_slug": "a1-u2-family-friends",
-    "position": 3,
-    "title": "Edad, Descripción y Posesión",
-    "intro_md": "Combina **have / has** para familia y pertenencias con el verbo **to be** para expresar edades sin errores.",
-    "is_level_exam": false,
-    "grammar": ["a1-have-possession-age"],
-    "vocab": ["young", "old", "tall", "friendly", "children"]
-  },
-  {
-    "slug": "u2-l4",
-    "unit_slug": "a1-u2-family-friends",
-    "position": 4,
-    "title": "Objetos Cotidianos y Plurales Irregulares",
-    "intro_md": "Señala objetos cercanos o lejanos con **this, that, these, those** y usa plurales como **people** y **children**.",
-    "is_level_exam": false,
-    "grammar": ["a1-demonstratives-plurals", "a1-possessive-s"],
-    "vocab": ["people", "phone", "bag", "keys"]
-  },
+  {"slug":"u2-l1","unit":"u2","position":1,"title":"El alfabeto y los números 0-20","is_level_exam":false,"intro_md":"Aprende a deletrear en inglés y a contar hasta 20. Los nombres de las letras suenan distinto al español: la *E* suena como *i* y la *I* como *ai*.","grammar":[]},
+  {"slug":"u2-l2","unit":"u2","position":2,"title":"Números hasta 100 y la edad","is_level_exam":false,"intro_md":"Cuenta hasta 100 y di tu edad. En inglés no se *tiene* edad, se *es*: *I am 25*.","grammar":["age-with-be"]},
+  {"slug":"u2-l3","unit":"u2","position":3,"title":"Días, meses y fechas","is_level_exam":false,"intro_md":"Los días y los meses se escriben siempre con mayúscula en inglés. Usa *on* con los días y *in* con los meses.","grammar":["prepositions-of-time"]},
+  {"slug":"u2-l4","unit":"u2","position":4,"title":"¿Qué hora es?","is_level_exam":false,"intro_md":"Aprende a decir la hora con *o'clock, half past, quarter past* y *quarter to*. Usa *at* para decir a qué hora ocurre algo.","grammar":["telling-time"]},
+  {"slug":"u2-l5","unit":"u2","position":5,"title":"Repaso: números, fechas y hora","is_level_exam":false,"intro_md":"Repaso mezclado de edad, fechas y horas.","grammar":["age-with-be","prepositions-of-time","telling-time"]},
 
-  {
-    "slug": "u3-l1",
-    "unit_slug": "a1-u3-daily-routines",
-    "position": 1,
-    "title": "Mi Mañana en Present Simple",
-    "intro_md": "Describe acciones cotidianas y aplica las reglas de tercera persona singular (**-s / -es / -ies**).",
-    "is_level_exam": false,
-    "grammar": ["a1-present-simple-affirmative"],
-    "vocab": ["wake up", "get up", "shower", "breakfast", "early", "every day"]
-  },
-  {
-    "slug": "u3-l2",
-    "unit_slug": "a1-u3-daily-routines",
-    "position": 2,
-    "title": "Trabajo, Estudio y Negaciones",
-    "intro_md": "Expresa lo que haces y lo que no haces usando **don't** y **doesn't** con el verbo en forma base.",
-    "is_level_exam": false,
-    "grammar": ["a1-present-simple-affirmative", "a1-present-simple-neg-questions"],
-    "vocab": ["work", "study", "start", "finish", "lunch", "dinner"]
-  },
-  {
-    "slug": "u3-l3",
-    "unit_slug": "a1-u3-daily-routines",
-    "position": 3,
-    "title": "¿Con Qué Frecuencia?",
-    "intro_md": "Ubica correctamente **always, usually, often, sometimes** y **never** en oraciones con verbos comunes y *to be*.",
-    "is_level_exam": false,
-    "grammar": ["a1-adverbs-of-frequency", "a1-present-simple-neg-questions"],
-    "vocab": ["always", "usually", "often", "sometimes", "never", "sleep"]
-  },
-  {
-    "slug": "u3-l4",
-    "unit_slug": "a1-u3-daily-routines",
-    "position": 4,
-    "title": "Días, Horas y Fines de Semana",
-    "intro_md": "Domina **at, on, in** para horarios y días, y haz preguntas completas sobre la rutina semanal.",
-    "is_level_exam": false,
-    "grammar": ["a1-prepositions-of-time", "a1-present-simple-neg-questions"],
-    "vocab": ["late", "weekend", "start", "finish", "every day"]
-  },
+  {"slug":"u3-l1","unit":"u3","position":1,"title":"La familia","is_level_exam":false,"intro_md":"Vocabulario familiar y adjetivos posesivos: *my, your, his, her, our, their*. Ojo: *his* y *her* dependen de quién es el dueño, no de lo poseído.","grammar":["possessives"]},
+  {"slug":"u3-l2","unit":"u3","position":2,"title":"'s, a, an y the","is_level_exam":false,"intro_md":"Usa *'s* para decir de quién es algo (*Ana's dog*) y aprende cuándo usar *a, an* y *the*.","grammar":["possessives","articles"]},
+  {"slug":"u3-l3","unit":"u3","position":3,"title":"Plurales y this / that / these / those","is_level_exam":false,"intro_md":"Forma plurales regulares e irregulares y señala cosas cercanas o lejanas.","grammar":["plural-nouns","demonstratives"]},
+  {"slug":"u3-l4","unit":"u3","position":4,"title":"Describir personas","is_level_exam":false,"intro_md":"Describe cómo es alguien con *to be* y *have got*. Los adjetivos van antes del sustantivo y nunca llevan -s.","grammar":["adjectives-basic","have-got"]},
+  {"slug":"u3-l5","unit":"u3","position":5,"title":"Repaso: personas y familia","is_level_exam":false,"intro_md":"Repaso mezclado de la unidad 3.","grammar":["possessives","articles","plural-nouns","demonstratives","adjectives-basic","have-got"]},
 
-  {
-    "slug": "u4-l1",
-    "unit_slug": "a1-u4-food-drinks",
-    "position": 1,
-    "title": "Alimentos Contables e Incontables",
-    "intro_md": "Diferencia cuándo usar **a / an** y cuándo usar **some** con alimentos y bebidas cotidianos.",
-    "is_level_exam": false,
-    "grammar": ["a1-countable-uncountable-some-any"],
-    "vocab": ["water", "coffee", "tea", "milk", "bread", "apple"]
-  },
-  {
-    "slug": "u4-l2",
-    "unit_slug": "a1-u4-food-drinks",
-    "position": 2,
-    "title": "¿Qué Hay en la Cocina? (Some & Any)",
-    "intro_md": "Pregunta y niega sobre ingredientes disponibles usando **any** en preguntas y oraciones negativas.",
-    "is_level_exam": false,
-    "grammar": ["a1-countable-uncountable-some-any"],
-    "vocab": ["cheese", "rice", "chicken", "fish", "vegetables", "juice"]
-  },
-  {
-    "slug": "u4-l3",
-    "unit_slug": "a1-u4-food-drinks",
-    "position": 3,
-    "title": "Cantidades con How Much y How Many",
-    "intro_md": "Pregunta por cantidades exactas eligiendo entre **How much** (incontables) y **How many** (contables).",
-    "is_level_exam": false,
-    "grammar": ["a1-how-much-how-many-requests", "a1-countable-uncountable-some-any"],
-    "vocab": ["sugar", "salt", "hungry", "thirsty", "water", "apple"]
-  },
-  {
-    "slug": "u4-l4",
-    "unit_slug": "a1-u4-food-drinks",
-    "position": 4,
-    "title": "Pidiendo en un Café o Restaurante",
-    "intro_md": "Ordena comida, pide el menú y solicita la cuenta con cortesía usando **I'd like...** y **Can I have...?**",
-    "is_level_exam": false,
-    "grammar": ["a1-how-much-how-many-requests"],
-    "vocab": ["menu", "bill", "delicious", "order", "coffee"]
-  },
+  {"slug":"u4-l1","unit":"u4","position":1,"title":"Mi casa","is_level_exam":false,"intro_md":"Nombra las partes de tu casa y usa *there is / there are* para decir qué hay.","grammar":["there-is-are"]},
+  {"slug":"u4-l2","unit":"u4","position":2,"title":"Muebles, some y any","is_level_exam":false,"intro_md":"Habla de lo que hay y no hay en una habitación. *Some* va en afirmativas; *any*, en negativas y preguntas.","grammar":["there-is-are","some-any"]},
+  {"slug":"u4-l3","unit":"u4","position":3,"title":"¿Dónde está? Preposiciones de lugar","is_level_exam":false,"intro_md":"Di dónde están las cosas con *in, on, under, next to, behind...*","grammar":["prepositions-of-place"]},
+  {"slug":"u4-l4","unit":"u4","position":4,"title":"Colores y objetos","is_level_exam":false,"intro_md":"Aprende los colores y objetos de uso diario. Recuerda que el adjetivo va antes del sustantivo: *a red car*.","grammar":["adjectives-basic"]},
+  {"slug":"u4-l5","unit":"u4","position":5,"title":"Repaso: mi casa y mis cosas","is_level_exam":false,"intro_md":"Repaso mezclado de la unidad 4.","grammar":["there-is-are","some-any","prepositions-of-place","adjectives-basic"]},
 
-  {
-    "slug": "u5-l1",
-    "unit_slug": "a1-u5-home-places",
-    "position": 1,
-    "title": "Ambientes de la Casa (There is / There are)",
-    "intro_md": "Describe casas y departamentos en singular y plural usando **There is** y **There are**.",
-    "is_level_exam": false,
-    "grammar": ["a1-there-is-there-are"],
-    "vocab": ["house", "apartment", "kitchen", "bedroom", "bathroom", "living room"]
-  },
-  {
-    "slug": "u5-l2",
-    "unit_slug": "a1-u5-home-places",
-    "position": 2,
-    "title": "Muebles y Ubicación de Objetos",
-    "intro_md": "Indica dónde están las cosas combinando **in, on, under, next to** con muebles del hogar.",
-    "is_level_exam": false,
-    "grammar": ["a1-prepositions-of-place-imperatives", "a1-there-is-there-are"],
-    "vocab": ["table", "chair", "bed", "window"]
-  },
-  {
-    "slug": "u5-l3",
-    "unit_slug": "a1-u5-home-places",
-    "position": 3,
-    "title": "Lugares del Barrio",
-    "intro_md": "Pregunta qué servicios existen cerca de tu ubicación con **Is there...?** y **Are there...?**",
-    "is_level_exam": false,
-    "grammar": ["a1-there-is-there-are", "a1-prepositions-of-place-imperatives"],
-    "vocab": ["street", "bank", "supermarket", "pharmacy", "park", "hospital"]
-  },
-  {
-    "slug": "u5-l4",
-    "unit_slug": "a1-u5-home-places",
-    "position": 4,
-    "title": "Indicaciones en la Ciudad",
-    "intro_md": "Guía a alguien en la calle usando imperativos claros (**Turn left, Turn right, Go straight**) y referencias.",
-    "is_level_exam": false,
-    "grammar": ["a1-prepositions-of-place-imperatives"],
-    "vocab": ["station", "near", "left", "right", "street"]
-  },
+  {"slug":"u5-l1","unit":"u5","position":1,"title":"Mi rutina diaria","is_level_exam":false,"intro_md":"Cuenta tu día con el presente simple. Con *I, you, we* y *they* el verbo no cambia.","grammar":["present-simple-affirmative"]},
+  {"slug":"u5-l2","unit":"u5","position":2,"title":"He, she, it: la -s","is_level_exam":false,"intro_md":"Con *he, she, it* el verbo lleva -s o -es: *she works*, *he watches*.","grammar":["present-simple-third-person"]},
+  {"slug":"u5-l3","unit":"u5","position":3,"title":"Lo que no hago: don't y doesn't","is_level_exam":false,"intro_md":"Para negar usa *don't* o *doesn't* + verbo base. Con *doesn't* el verbo pierde la -s.","grammar":["present-simple-negative"]},
+  {"slug":"u5-l4","unit":"u5","position":4,"title":"Preguntas y frecuencia","is_level_exam":false,"intro_md":"Pregunta con *do / does* y di con qué frecuencia haces cosas con *always, usually, often, sometimes, never*.","grammar":["present-simple-questions","adverbs-of-frequency"]},
+  {"slug":"u5-l5","unit":"u5","position":5,"title":"Repaso: mi rutina diaria","is_level_exam":false,"intro_md":"Repaso mezclado del presente simple.","grammar":["present-simple-affirmative","present-simple-third-person","present-simple-negative","present-simple-questions","adverbs-of-frequency"]},
 
-  {
-    "slug": "u6-l1",
-    "unit_slug": "a1-u6-free-time-abilities",
-    "position": 1,
-    "title": "Lo Que Sé Hacer (Can & Can't)",
-    "intro_md": "Habla de talentos y habilidades cotidianas usando **can** y **can't** seguidos del verbo base.",
-    "is_level_exam": false,
-    "grammar": ["a1-can-ability"],
-    "vocab": ["swim", "drive", "cook", "dance", "sing", "paint"]
-  },
-  {
-    "slug": "u6-l2",
-    "unit_slug": "a1-u6-free-time-abilities",
-    "position": 2,
-    "title": "Preguntas sobre Deportes e Instrumentos",
-    "intro_md": "Pregunta sobre habilidades deportivas y musicales con **Can you...?** y respuestas cortas naturales.",
-    "is_level_exam": false,
-    "grammar": ["a1-can-ability"],
-    "vocab": ["play", "guitar", "sport", "run", "ride"]
-  },
-  {
-    "slug": "u6-l3",
-    "unit_slug": "a1-u6-free-time-abilities",
-    "position": 3,
-    "title": "Me Encanta Leer (Like & Love + -ing)",
-    "intro_md": "Expresa gustos y preferencias usando **like, love, enjoy** y **hate** seguidos de verbos con **-ing**.",
-    "is_level_exam": false,
-    "grammar": ["a1-like-love-hate-ing"],
-    "vocab": ["read", "watch", "listen", "music", "movie", "book"]
-  },
-  {
-    "slug": "u6-l4",
-    "unit_slug": "a1-u6-free-time-abilities",
-    "position": 4,
-    "title": "Planes de Tiempo Libre",
-    "intro_md": "Integra habilidades y pasatiempos para conversar sobre lo que disfrutas hacer con amigos.",
-    "is_level_exam": false,
-    "grammar": ["a1-like-love-hate-ing", "a1-can-ability"],
-    "vocab": ["hobby", "together", "free time", "music", "cook"]
-  },
+  {"slug":"u6-l1","unit":"u6","position":1,"title":"Comidas y bebidas","is_level_exam":false,"intro_md":"Aprende comida y bebida y la diferencia entre sustantivos contables (*an apple*) e incontables (*water*).","grammar":["countable-uncountable"]},
+  {"slug":"u6-l2","unit":"u6","position":2,"title":"Cantidades: How much / How many","is_level_exam":false,"intro_md":"Usa *how many* con contables y *how much* con incontables, y *some / any* para las cantidades.","grammar":["countable-uncountable","some-any"]},
+  {"slug":"u6-l3","unit":"u6","position":3,"title":"En el restaurante","is_level_exam":false,"intro_md":"Pide con amabilidad usando *I would like...* y *Can I have...?*","grammar":["would-like"]},
+  {"slug":"u6-l4","unit":"u6","position":4,"title":"De compras: ropa y precios","is_level_exam":false,"intro_md":"Pregunta precios y tallas, y usa *this / that / these / those* para señalar lo que quieres.","grammar":["would-like","demonstratives"]},
+  {"slug":"u6-l5","unit":"u6","position":5,"title":"Repaso: comida y compras","is_level_exam":false,"intro_md":"Repaso mezclado de la unidad 6.","grammar":["countable-uncountable","some-any","would-like","demonstratives"]},
 
-  {
-    "slug": "u7-l1",
-    "unit_slug": "a1-u7-weather-shopping",
-    "position": 1,
-    "title": "¿Cómo Está el Clima Ahora?",
-    "intro_md": "Describe el tiempo atmosférico y lo que ocurre en este instante con el **Present Continuous**.",
-    "is_level_exam": false,
-    "grammar": ["a1-present-continuous"],
-    "vocab": ["sunny", "rainy", "cloudy", "cold", "hot", "warm", "windy", "umbrella"]
-  },
-  {
-    "slug": "u7-l2",
-    "unit_slug": "a1-u7-weather-shopping",
-    "position": 2,
-    "title": "¿Qué Llevas Puesto?",
-    "intro_md": "Describe prendas de vestir usando **wearing** en afirmaciones, negaciones y preguntas.",
-    "is_level_exam": false,
-    "grammar": ["a1-present-continuous"],
-    "vocab": ["shirt", "jacket", "shoes", "dress", "jeans", "wear"]
-  },
-  {
-    "slug": "u7-l3",
-    "unit_slug": "a1-u7-weather-shopping",
-    "position": 3,
-    "title": "Hábitos vs. Ahora Mismo",
-    "intro_md": "Contrasta lo que haces habitualmente (**Present Simple**) con lo que estás haciendo hoy (**Present Continuous**).",
-    "is_level_exam": false,
-    "grammar": ["a1-present-simple-vs-continuous", "a1-present-continuous"],
-    "vocab": ["wear", "buy", "jeans", "dress", "umbrella"]
-  },
-  {
-    "slug": "u7-l4",
-    "unit_slug": "a1-u7-weather-shopping",
-    "position": 4,
-    "title": "De Compras: Talles y Precios",
-    "intro_md": "Pregunta precios, pide otro talle y paga en una tienda con vocabulario práctico de compras.",
-    "is_level_exam": false,
-    "grammar": ["a1-present-simple-vs-continuous"],
-    "vocab": ["buy", "pay", "price", "cheap", "expensive", "size"]
-  },
+  {"slug":"u7-l1","unit":"u7","position":1,"title":"Lugares de la ciudad","is_level_exam":false,"intro_md":"Nombra lugares de la ciudad y di dónde están con *there is / there are* y las preposiciones de lugar.","grammar":["prepositions-of-place","there-is-are"]},
+  {"slug":"u7-l2","unit":"u7","position":2,"title":"Cómo llegar: direcciones","is_level_exam":false,"intro_md":"El imperativo sirve para dar indicaciones: *Turn left*, *Go straight*.","grammar":["imperatives"]},
+  {"slug":"u7-l3","unit":"u7","position":3,"title":"Transporte y can / can't","is_level_exam":false,"intro_md":"Habla de medios de transporte y de lo que sabes o puedes hacer con *can / can't*.","grammar":["can-ability"]},
+  {"slug":"u7-l4","unit":"u7","position":4,"title":"Ahora mismo: presente continuo","is_level_exam":false,"intro_md":"Di lo que pasa en este momento con *am / is / are + verbo con -ing*.","grammar":["present-continuous"]},
+  {"slug":"u7-l5","unit":"u7","position":5,"title":"Repaso: la ciudad y el transporte","is_level_exam":false,"intro_md":"Repaso mezclado de la unidad 7.","grammar":["imperatives","can-ability","present-continuous","prepositions-of-place"]},
 
-  {
-    "slug": "u8-l1",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 1,
-    "title": "¿Dónde Estuviste Ayer? (Was & Were)",
-    "intro_md": "Da tus primeros pasos en el pasado hablando de lugares, estados y clima con **was** y **were**.",
-    "is_level_exam": false,
-    "grammar": ["a1-past-simple-was-were"],
-    "vocab": ["yesterday", "last night", "happy", "tired", "hotel"]
-  },
-  {
-    "slug": "u8-l2",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 2,
-    "title": "Viajes Recientes",
-    "intro_md": "Formula preguntas y negaciones en pasado (**wasn't / weren't / Were you...?**) sobre viajes y transporte.",
-    "is_level_exam": false,
-    "grammar": ["a1-past-simple-was-were"],
-    "vocab": ["vacation", "airport", "train", "bus", "ticket"]
-  },
-  {
-    "slug": "u8-l3",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 3,
-    "title": "Planes para Mañana (Be Going To)",
-    "intro_md": "Expresa intenciones y planes futuros cercanos con **am / is / are + going to + verbo**.",
-    "is_level_exam": false,
-    "grammar": ["a1-going-to-plans"],
-    "vocab": ["tomorrow", "tonight", "next week", "visit", "travel"]
-  },
-  {
-    "slug": "u8-l4",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 4,
-    "title": "Ayer, Hoy y Mañana",
-    "intro_md": "Integra pasado (**was/were**), presente (**Present Simple / Continuous**) y futuro (**going to**).",
-    "is_level_exam": false,
-    "grammar": ["a1-past-simple-was-were", "a1-going-to-plans"],
-    "vocab": ["today", "tomorrow", "yesterday", "learn", "language"]
-  },
-  {
-    "slug": "u8-l5",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 5,
-    "title": "Repaso General Pre-Examen",
-    "intro_md": "Última práctica integradora de estructuras clave antes de rendir la evaluación final del nivel A1.",
-    "is_level_exam": false,
-    "grammar": ["a1-present-simple-neg-questions", "a1-there-is-there-are", "a1-can-ability", "a1-going-to-plans"],
-    "vocab": ["ready", "exam", "language", "learn", "ticket"]
-  },
-  {
-    "slug": "u8-l6",
-    "unit_slug": "a1-u8-review-final-exam",
-    "position": 6,
-    "title": "Examen Final de Certificación A1",
-    "intro_md": "Evaluación integradora del nivel **A1**. Selecciona dinámicamente ejercicios de las 8 unidades mediante `get_level_exam`.",
-    "is_level_exam": true,
-    "grammar": [
-      "a1-verb-be-negative-questions",
-      "a1-present-simple-neg-questions",
-      "a1-countable-uncountable-some-any",
-      "a1-there-is-there-are",
-      "a1-can-ability",
-      "a1-present-continuous",
-      "a1-past-simple-was-were",
-      "a1-going-to-plans"
-    ],
-    "vocab": []
-  }
+  {"slug":"u8-l1","unit":"u8","position":1,"title":"Trabajos","is_level_exam":false,"intro_md":"Nombra profesiones y habla de lo que hace cada persona. Recuerda *a / an* con las profesiones: *She is a doctor*.","grammar":["present-simple-affirmative","articles"]},
+  {"slug":"u8-l2","unit":"u8","position":2,"title":"Gustos y pasatiempos","is_level_exam":false,"intro_md":"Usa *like, love, hate* + sustantivo o verbo con -ing. Aprende los pronombres objeto: *me, you, him, her*.","grammar":["like-love-hate-ing","object-pronouns"]},
+  {"slug":"u8-l3","unit":"u8","position":3,"title":"El clima y las estaciones","is_level_exam":false,"intro_md":"En inglés el clima necesita sujeto: *It is sunny*, nunca *Is sunny*.","grammar":["dummy-it"]},
+  {"slug":"u8-l4","unit":"u8","position":4,"title":"Preguntas completas y because","is_level_exam":false,"intro_md":"Repasa todas las palabras interrogativas y responde con *because*.","grammar":["question-words"]},
+  {"slug":"u8-l5","unit":"u8","position":5,"title":"Repaso final de A1","is_level_exam":false,"intro_md":"Repaso mezclado de todo el nivel antes del examen.","grammar":[]},
+  {"slug":"u8-l6","unit":"u8","position":6,"title":"Examen de nivel A1","is_level_exam":true,"intro_md":"Examen final del nivel A1. Se aprueba con 80% o más. Reúne ejercicios de todas las unidades.","grammar":[]}
 ]

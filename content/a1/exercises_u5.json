@@ -1,393 +1,952 @@
 [
-  {
-    "lesson_slug": "u5-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Elige la forma singular de existencia ('hay').",
-    "content": {
-      "sentence": "There ___ a modern kitchen in the apartment.",
-      "hint": "singular -> is",
-      "options": ["is", "are", "have"]
-    },
-    "answer": "is",
-    "accepted_answers": ["'s"],
-    "explanation_md": "Nunca uses *have* para decir *hay*. Con sustantivos singulares (*a modern kitchen*) usamos **There is**.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "kitchen"
+ {
+  "lesson": "u5-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "wake up",
+     "despertarse"
+    ],
+    [
+     "get up",
+     "levantarse"
+    ],
+    [
+     "go to bed",
+     "irse a la cama"
+    ],
+    [
+     "have breakfast",
+     "desayunar"
+    ],
+    [
+     "go to work",
+     "ir al trabajo"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u5-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Hay dos dormitorios en mi casa.",
-    "content": { "direction": "es-en", "source_text": "Hay dos dormitorios en mi casa." },
-    "answer": "There are two bedrooms in my house.",
-    "accepted_answers": ["There are 2 bedrooms in my house."],
-    "explanation_md": "Con sustantivos plurales (*two bedrooms*) usamos **There are**.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "bedroom"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "wake up"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I ___ up at seven.",
+   "hint": "levantarse"
   },
-  {
-    "lesson_slug": "u5-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar cuántos baños hay.",
-    "content": {
-      "words": ["bathrooms", "there", "two", "Are", "here"],
-      "translation": "¿Hay dos baños acá?"
-    },
-    "answer": "Are there two bathrooms here",
-    "accepted_answers": [],
-    "explanation_md": "En preguntas invertimos **There are** a **Are there...?**",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "bathroom"
+  "answer": "get",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "get up"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "We ___ breakfast at eight.",
+   "hint": "have / has"
   },
-  {
-    "lesson_slug": "u5-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "There is a bright living room in our new apartment.",
-      "options": [
-        "There is a bright living room in our new apartment.",
-        "There are two living rooms in our old house.",
-        "There isn't a kitchen in our new apartment."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "There is a bright living room in our new apartment.",
-    "accepted_answers": [],
-    "explanation_md": "**Living room** es singular, por eso concuerda con **There is**.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "living room"
+  "answer": "have",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "have breakfast"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Trabajo en un banco.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u5-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración negativa.",
-    "content": {
-      "audio_text": "There isn't a garden in my apartment.",
-      "audio_asset_id": null
-    },
-    "answer": "There isn't a garden in my apartment.",
-    "accepted_answers": ["There is not a garden in my apartment."],
-    "explanation_md": "**There isn't** niega la existencia de un elemento singular.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "apartment"
+  "answer": "I work in a bank",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "work"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estudiamos inglés.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u5-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Empareja cada ambiente del hogar con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "kitchen", "es": "cocina" },
-        { "en": "bedroom", "es": "dormitorio" },
-        { "en": "bathroom", "es": "baño" },
-        { "en": "house", "es": "casa" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Ambientes principales de una vivienda.",
-    "grammar": null,
-    "vocab": "house"
+  "answer": "We study English",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "study"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 6,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I go to school",
+   "options": [
+    "Voy a la escuela",
+    "Voy al trabajo",
+    "Vuelvo a casa"
+   ]
   },
-
-  {
-    "lesson_slug": "u5-l2",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Elige la preposición para indicar contacto sobre una superficie.",
-    "content": {
-      "sentence": "Your keys are ___ the kitchen table.",
-      "hint": "sobre / encima de",
-      "options": ["on", "in", "between"]
-    },
-    "answer": "on",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **on** cuando un objeto reposa sobre una superficie horizontal o vertical (*on the table*).",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "table"
+  "answer": "Voy a la escuela",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "go to school"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "lunch",
+    "They",
+    "have",
+    "at",
+    "noon"
+   ]
   },
-  {
-    "lesson_slug": "u5-l2",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Hay cuatro sillas alrededor de la mesa.",
-    "content": { "direction": "es-en", "source_text": "Hay cuatro sillas alrededor de la mesa." },
-    "answer": "There are four chairs around the table.",
-    "accepted_answers": ["There are 4 chairs around the table."],
-    "explanation_md": "**Four chairs** requiere **There are**.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "chair"
+  "answer": "They have lunch at noon",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "have lunch"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "You ___ dinner at nine.",
+   "hint": "cenar: have / has"
   },
-  {
-    "lesson_slug": "u5-l2",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para ubicar el bolso.",
-    "content": {
-      "words": ["bed", "under", "bag", "the", "My", "is"],
-      "translation": "Mi bolso está debajo de la cama."
-    },
-    "answer": "My bag is under the bed",
-    "accepted_answers": [],
-    "explanation_md": "**Under** significa *debajo de*.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "bed"
+  "answer": "have",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "have dinner"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I take a shower in the morning"
   },
-  {
-    "lesson_slug": "u5-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "There is a small chair next to the window.",
-      "options": [
-        "There is a small chair next to the window.",
-        "There is a big bed opposite the window.",
-        "There are two chairs under the window."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "There is a small chair next to the window.",
-    "accepted_answers": [],
-    "explanation_md": "**Next to** equivale a *al lado de*.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "window"
+  "answer": "I take a shower in the morning",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "take a shower"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me voy a la cama a las once.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u5-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe el pedido.",
-    "content": {
-      "audio_text": "Please open the bedroom window.",
-      "audio_asset_id": null
-    },
-    "answer": "Please open the bedroom window.",
-    "accepted_answers": ["Please, open the bedroom window."],
-    "explanation_md": "**Please + verbo base** forma un imperativo cortés.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "window"
+  "answer": "I go to bed at eleven",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "go to bed"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ in a bank.",
+   "hint": "work"
   },
-  {
-    "lesson_slug": "u5-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada mueble o elemento con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "table", "es": "mesa" },
-        { "en": "chair", "es": "silla" },
-        { "en": "bed", "es": "cama" },
-        { "en": "window", "es": "ventana" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Mobiliario esencial de cualquier habitación.",
-    "grammar": null,
-    "vocab": "table"
+  "answer": "works",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "work"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He ___ English.",
+   "hint": "study"
   },
-
-  {
-    "lesson_slug": "u5-l3",
-    "position": 1,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar si hay un supermercado cerca.",
-    "content": {
-      "words": ["near", "supermarket", "there", "Is", "here", "a"],
-      "translation": "¿Hay un supermercado cerca de acá?"
-    },
-    "answer": "Is there a supermarket near here",
-    "accepted_answers": [],
-    "explanation_md": "**Is there a... near here?** es la fórmula clave para orientarse en otro barrio o ciudad.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "supermarket"
+  "answer": "studies",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "study"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "My mother ___ a book.",
+   "hint": "read"
   },
-  {
-    "lesson_slug": "u5-l3",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa con la preposición que significa 'enfrente de'.",
-    "content": {
-      "sentence": "The bank is ___ the central park.",
-      "hint": "enfrente de (cruzando la calle)",
-      "options": ["opposite", "under", "in"]
-    },
-    "answer": "opposite",
-    "accepted_answers": [],
-    "explanation_md": "**Opposite** significa *enfrente de* (sin llevar *of* ni *to*).",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "bank"
+  "answer": "reads",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "read"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "My father ___ a car.",
+   "hint": "drive"
   },
-  {
-    "lesson_slug": "u5-l3",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: La farmacia está al lado del hospital.",
-    "content": { "direction": "es-en", "source_text": "La farmacia está al lado del hospital." },
-    "answer": "The pharmacy is next to the hospital.",
-    "accepted_answers": [],
-    "explanation_md": "**Next to** siempre lleva la preposición **to** antes del lugar de referencia.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "pharmacy"
+  "answer": "drives",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "drive"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella vive en Chile.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u5-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y elige la opción exacta.",
-    "content": {
-      "audio_text": "There aren't any banks on this street.",
-      "options": [
-        "There aren't any banks on this street.",
-        "There are two banks on this street.",
-        "There isn't a park on this street."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "There aren't any banks on this street.",
-    "accepted_answers": [],
-    "explanation_md": "Con calles usamos **on** (*on this street*), y **There aren't any** para plural negativo.",
-    "grammar": "a1-there-is-there-are",
-    "vocab": "street"
+  "answer": "She lives in Chile",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "live"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él cocina todos los días.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u5-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "There is a quiet park near the hospital.",
-      "audio_asset_id": null
-    },
-    "answer": "There is a quiet park near the hospital.",
-    "accepted_answers": ["There's a quiet park near the hospital."],
-    "explanation_md": "Recuerda que **near** no lleva *of* (*near the hospital*, nunca *near of*).",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "hospital"
+  "answer": "He cooks every day",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "cook"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "school",
+    "She",
+    "to",
+    "goes"
+   ]
   },
-  {
-    "lesson_slug": "u5-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Empareja cada lugar de la ciudad con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "bank", "es": "banco" },
-        { "en": "supermarket", "es": "supermercado" },
-        { "en": "pharmacy", "es": "farmacia" },
-        { "en": "park", "es": "parque" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Servicios urbanos de uso diario.",
-    "grammar": null,
-    "vocab": "park"
+  "answer": "She goes to school",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He plays football",
+   "options": [
+    "Él juega al fútbol",
+    "Él mira fútbol",
+    "Él ama el fútbol"
+   ]
   },
-
-  {
-    "lesson_slug": "u5-l4",
-    "position": 1,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Dobla a la izquierda en la estación.",
-    "content": { "direction": "es-en", "source_text": "Dobla a la izquierda en la estación." },
-    "answer": "Turn left at the station.",
-    "accepted_answers": [],
-    "explanation_md": "En imperativos usamos directamente el verbo base (**Turn left**) y **at** para puntos de referencia.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "left"
+  "answer": "Él juega al fútbol",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "play"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Ana ___ a dog.",
+   "hint": "have"
   },
-  {
-    "lesson_slug": "u5-l4",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa la indicación vial.",
-    "content": {
-      "sentence": "Go straight, and the station is on your ___.",
-      "hint": "a tu derecha",
-      "options": ["right", "near", "between"]
-    },
-    "answer": "right",
-    "accepted_answers": [],
-    "explanation_md": "**On your right / on your left** indica de qué lado de la calle encontrarás el lugar.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "right"
+  "answer": "has",
+  "accepted_answers": [],
+  "explanation_md": "*Have* es irregular: con he/she/it es *has*.",
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My sister teaches English"
   },
-  {
-    "lesson_slug": "u5-l4",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar si viven cerca de la estación.",
-    "content": {
-      "words": ["station", "near", "live", "you", "the", "Do"],
-      "translation": "¿Vives cerca de la estación?"
-    },
-    "answer": "Do you live near the station",
-    "accepted_answers": [],
-    "explanation_md": "**Near** funciona directamente como preposición delante de *the station*.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "near"
+  "answer": "My sister teaches English",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "teach"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 11,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo con su forma para he / she / it.",
+  "content": {
+   "pairs": [
+    [
+     "work",
+     "works"
+    ],
+    [
+     "study",
+     "studies"
+    ],
+    [
+     "go",
+     "goes"
+    ],
+    [
+     "have",
+     "has"
+    ],
+    [
+     "watch",
+     "watches"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u5-l4",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha las indicaciones y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "Walk two blocks and turn right on Main Street.",
-      "options": [
-        "Walk two blocks and turn right on Main Street.",
-        "Walk two blocks and turn left at the hospital.",
-        "Don't turn right; go straight to the park."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Walk two blocks and turn right on Main Street.",
-    "accepted_answers": [],
-    "explanation_md": "**Walk two blocks** significa *camina dos cuadras*.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "street"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I ___ work on Sundays.",
+   "hint": "negativa"
   },
-  {
-    "lesson_slug": "u5-l4",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la indicación.",
-    "content": {
-      "audio_text": "Excuse me, where is the train station?",
-      "audio_asset_id": null
-    },
-    "answer": "Excuse me, where is the train station?",
-    "accepted_answers": ["Excuse me where is the train station", "Excuse me, where's the train station?"],
-    "explanation_md": "Usar **Excuse me** antes de pedir direcciones es una norma esencial de cortesía.",
-    "grammar": "a1-prepositions-of-place-imperatives",
-    "vocab": "station"
+  "answer": "don't",
+  "accepted_answers": [
+   "do not"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "work"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ work on Sundays.",
+   "hint": "negativa"
   },
-  {
-    "lesson_slug": "u5-l4",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Relaciona las palabras de orientación con su significado.",
-    "content": {
-      "pairs": [
-        { "en": "station", "es": "estación" },
-        { "en": "near", "es": "cerca de" },
-        { "en": "left", "es": "izquierda" },
-        { "en": "right", "es": "derecha" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Cierre de vocabulario de orientación urbana.",
-    "grammar": null,
-    "vocab": "station"
-  }
+  "answer": "doesn't",
+  "accepted_answers": [
+   "does not"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He doesn't ___ English.",
+   "hint": "speak / speaks"
+  },
+  "answer": "speak",
+  "accepted_answers": [],
+  "explanation_md": "Con *doesn't* el verbo pierde la -s.",
+  "grammar": "present-simple-negative",
+  "vocab": "speak"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No bebo café.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I don't drink coffee",
+  "accepted_answers": [
+   "I do not drink coffee"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "drink"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella no vive aquí.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She doesn't live here",
+  "accepted_answers": [
+   "She does not live here"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "live"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "eat",
+    "don't",
+    "We",
+    "meat"
+   ]
+  },
+  "answer": "We don't eat meat",
+  "accepted_answers": [
+   "We do not eat meat"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "eat"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He doesn't know",
+   "options": [
+    "Él no sabe",
+    "Él no quiere",
+    "Él no entiende"
+   ]
+  },
+  "answer": "Él no sabe",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "know"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No entiendo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I don't understand",
+  "accepted_answers": [
+   "I do not understand"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "understand"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "They ___ want tea.",
+   "hint": "negativa"
+  },
+  "answer": "don't",
+  "accepted_answers": [
+   "do not"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "want"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She doesn't need a car"
+  },
+  "answer": "She doesn't need a car",
+  "accepted_answers": [
+   "She does not need a car"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": "need"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi hermano no trabaja.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My brother doesn't work",
+  "accepted_answers": [
+   "My brother does not work"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 1,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "you",
+    "Do",
+    "here",
+    "live"
+   ]
+  },
+  "answer": "Do you live here",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": "live"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ she work in a bank?",
+   "hint": "Do / Does"
+  },
+  "answer": "Does",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hablas inglés?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Do you speak English",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": "speak"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Dónde vive él?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Where does he live",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "What time ___ you get up?",
+   "hint": "do / does"
+  },
+  "answer": "do",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": "get up"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I ___ get up early.",
+   "hint": "siempre"
+  },
+  "answer": "always",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "always"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella nunca llega tarde.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She is never late",
+  "accepted_answers": [
+   "She's never late"
+  ],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "never"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "usually",
+    "I",
+    "coffee",
+    "drink"
+   ]
+  },
+  "answer": "I usually drink coffee",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "usually"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 9,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "sometimes",
+   "options": [
+    "a veces",
+    "siempre",
+    "nunca"
+   ]
+  },
+  "answer": "a veces",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "sometimes"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Vamos al cine una vez por semana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We go to the cinema once a week",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "once a week"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 11,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "always",
+     "siempre"
+    ],
+    [
+     "often",
+     "a menudo"
+    ],
+    [
+     "rarely",
+     "casi nunca"
+    ],
+    [
+     "never",
+     "nunca"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "often"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Responde en inglés: Do you work here? (sí)",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Yes, I do",
+  "accepted_answers": [
+   "Yes I do"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ up at seven.",
+   "hint": "get"
+  },
+  "answer": "gets",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He ___ like coffee.",
+   "hint": "negativa"
+  },
+  "answer": "doesn't",
+  "accepted_answers": [
+   "does not"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Trabajamos en una oficina.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We work in an office",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-affirmative",
+  "vocab": "office"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿A qué hora almuerzas?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "What time do you have lunch",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": "have lunch"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 5,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "never",
+    "is",
+    "She",
+    "late"
+   ]
+  },
+  "answer": "She is never late",
+  "accepted_answers": [
+   "She's never late"
+  ],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ he play football?",
+   "hint": "Do / Does"
+  },
+  "answer": "Does",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-questions",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I don't understand",
+   "options": [
+    "No entiendo",
+    "No sé",
+    "No quiero"
+   ]
+  },
+  "answer": "No entiendo",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él siempre desayuna a las ocho.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He always has breakfast at eight",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "always"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "We usually have dinner at nine"
+  },
+  "answer": "We usually have dinner at nine",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": "usually"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "read",
+     "leer"
+    ],
+    [
+     "write",
+     "escribir"
+    ],
+    [
+     "listen",
+     "escuchar"
+    ],
+    [
+     "teach",
+     "enseñar"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "read"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella no estudia los domingos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She doesn't study on Sundays",
+  "accepted_answers": [
+   "She does not study on Sundays",
+   "She doesn't study on Sunday",
+   "She does not study on Sunday"
+  ],
+  "explanation_md": null,
+  "grammar": "present-simple-negative",
+  "vocab": null
+ }
 ]

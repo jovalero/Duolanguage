@@ -1,390 +1,905 @@
 [
-  {
-    "lesson_slug": "u3-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Conjuga correctamente el verbo para 'she' en Present Simple.",
-    "content": {
-      "sentence": "She ___ up early every day.",
-      "hint": "get + -s",
-      "options": ["gets", "get", "getting"]
-    },
-    "answer": "gets",
-    "accepted_answers": [],
-    "explanation_md": "En Present Simple afirmativo con **he / she / it** agregamos **-s** al verbo: *gets up*.",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "get up"
+ {
+  "lesson": "u3-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "mother",
+     "madre"
+    ],
+    [
+     "father",
+     "padre"
+    ],
+    [
+     "sister",
+     "hermana"
+    ],
+    [
+     "brother",
+     "hermano"
+    ],
+    [
+     "parents",
+     "padres"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u3-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Me despierto temprano todos los días.",
-    "content": { "direction": "es-en", "source_text": "Me despierto temprano todos los días." },
-    "answer": "I wake up early every day.",
-    "accepted_answers": ["Every day I wake up early."],
-    "explanation_md": "Los verbos reflexivos del español (*me despierto*) se expresan sin pronombre reflexivo en inglés: **I wake up**.",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "wake up"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "mother"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "This is ___ sister.",
+   "hint": "mi"
   },
-  {
-    "lesson_slug": "u3-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para describir la rutina matutina.",
-    "content": {
-      "words": ["shower", "takes", "a", "He", "early"],
-      "translation": "Él toma una ducha temprano."
-    },
-    "answer": "He takes a shower early",
-    "accepted_answers": [],
-    "explanation_md": "En inglés decimos **take a shower** (*takes* en tercera persona singular).",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "shower"
+  "answer": "my",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "sister"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Ana is my friend. ___ brother is a doctor.",
+   "hint": "su (de ella)"
   },
-  {
-    "lesson_slug": "u3-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración correcta.",
-    "content": {
-      "audio_text": "We have breakfast together every morning.",
-      "options": [
-        "We have breakfast together every morning.",
-        "She has breakfast alone every morning.",
-        "We make dinner together every evening."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "We have breakfast together every morning.",
-    "accepted_answers": [],
-    "explanation_md": "Para las comidas del día usamos **have breakfast / lunch / dinner** (sin artículo *the*).",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "breakfast"
+  "answer": "Her",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "brother"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Su madre es profesora. (de él)",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "My mother wakes up early.",
-      "audio_asset_id": null
-    },
-    "answer": "My mother wakes up early.",
-    "accepted_answers": [],
-    "explanation_md": "**My mother** equivale a *she*, por eso el verbo lleva **-s**: *wakes up*.",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "early"
+  "answer": "His mother is a teacher",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "mother"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nuestra familia es grande.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Une cada expresión de rutina matutina con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "wake up", "es": "despertarse" },
-        { "en": "get up", "es": "levantarse" },
-        { "en": "breakfast", "es": "desayuno" },
-        { "en": "every day", "es": "todos los días" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Acciones clave del inicio del día.",
-    "grammar": null,
-    "vocab": "every day"
+  "answer": "Our family is big",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "family"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 6,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "my grandfather",
+   "options": [
+    "mi abuelo",
+    "mi abuela",
+    "mi tío"
+   ]
   },
-
-  {
-    "lesson_slug": "u3-l2",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa la negación para 'he' en Present Simple.",
-    "content": {
-      "sentence": "He ___ work in a bank; he works at a hospital.",
-      "hint": "auxiliar negativo para he/she/it",
-      "options": ["doesn't", "don't", "isn't"]
-    },
-    "answer": "doesn't",
-    "accepted_answers": ["does not"],
-    "explanation_md": "Con **he / she / it** negamos usando **doesn't** + el verbo en forma base (**work**, sin *-s*).",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "work"
+  "answer": "mi abuelo",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "grandfather"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "They love ___ children.",
+   "hint": "sus (de ellos)"
   },
-  {
-    "lesson_slug": "u3-l2",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Marco estudia inglés después del almuerzo.",
-    "content": { "direction": "es-en", "source_text": "Marco estudia inglés después del almuerzo." },
-    "answer": "Marco studies English after lunch.",
-    "accepted_answers": [],
-    "explanation_md": "Los verbos terminados en consonante + *-y* cambian a **-ies** con *he/she/it* (*study -> studies*), y los idiomas van siempre con mayúscula (**English**).",
-    "grammar": "a1-present-simple-affirmative",
-    "vocab": "study"
+  "answer": "their",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tus padres son amables.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l2",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar a qué hora termina el trabajo.",
-    "content": {
-      "words": ["finish", "do", "you", "work", "When"],
-      "translation": "¿Cuándo terminas de trabajar?"
-    },
-    "answer": "When do you finish work",
-    "accepted_answers": [],
-    "explanation_md": "Estructura interrogativa en Present Simple: **Wh- + do/does + sujeto + verbo base**.",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "finish"
+  "answer": "Your parents are kind",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "parents"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She is my cousin"
   },
-  {
-    "lesson_slug": "u3-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "Does your sister start work at nine?",
-      "options": [
-        "Does your sister start work at nine?",
-        "Do your sisters start work at nine?",
-        "Does your sister starts work at nine?"
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Does your sister start work at nine?",
-    "accepted_answers": [],
-    "explanation_md": "Como la pregunta ya tiene el auxiliar **Does**, el verbo principal va sin *-s*: **start**.",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "start"
+  "answer": "She is my cousin",
+  "accepted_answers": [
+   "She's my cousin"
+  ],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "cousin"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I have ___ apple.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u3-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración negativa.",
-    "content": {
-      "audio_text": "We don't have dinner late.",
-      "audio_asset_id": null
-    },
-    "answer": "We don't have dinner late.",
-    "accepted_answers": ["We do not have dinner late."],
-    "explanation_md": "Con **I / you / we / they** usamos **don't** (*do not*).",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "dinner"
+  "answer": "an",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "apple"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She has ___ dog.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u3-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada verbo o comida con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "work", "es": "trabajar" },
-        { "en": "study", "es": "estudiar" },
-        { "en": "lunch", "es": "almuerzo" },
-        { "en": "dinner", "es": "cena" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Vocabulario central de la jornada diaria.",
-    "grammar": null,
-    "vocab": "lunch"
+  "answer": "a",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "dog"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He is ___ engineer.",
+   "hint": "a / an"
   },
-
-  {
-    "lesson_slug": "u3-l3",
-    "position": 1,
-    "type": "word_order",
-    "prompt": "Ordena las palabras ubicando el adverbio en la posición correcta.",
-    "content": {
-      "words": ["coffee", "always", "drinks", "She", "morning"],
-      "translation": "Ella siempre toma café matutino."
-    },
-    "answer": "She always drinks morning coffee",
-    "accepted_answers": [],
-    "explanation_md": "Los adverbios de frecuencia (**always**) se ubican **antes** del verbo principal (**drinks**).",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "always"
+  "answer": "an",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "This is ___ university.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u3-l3",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Elige el adverbio que expresa 0% de frecuencia.",
-    "content": {
-      "sentence": "He ___ sleeps late on workdays.",
-      "hint": "nunca (el verbo va en afirmativo)",
-      "options": ["never", "always", "often"]
-    },
-    "answer": "never",
-    "accepted_answers": [],
-    "explanation_md": "**Never** ya contiene sentido negativo, por lo que acompaña a un verbo afirmativo (**sleeps**).",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "never"
+  "answer": "a",
+  "accepted_answers": [],
+  "explanation_md": "Se usa *a* porque *university* empieza con sonido *yu* (consonante), no con sonido de vocal.",
+  "grammar": "articles",
+  "vocab": "university"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Es el perro de Ana.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l3",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Usualmente duermo ocho horas.",
-    "content": { "direction": "es-en", "source_text": "Usualmente duermo ocho horas." },
-    "answer": "I usually sleep eight hours.",
-    "accepted_answers": ["I usually sleep 8 hours."],
-    "explanation_md": "Colocamos **usually** entre el sujeto **I** y el verbo **sleep**.",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "sleep"
+  "answer": "It is Ana's dog",
+  "accepted_answers": [
+   "It's Ana's dog",
+   "This is Ana's dog",
+   "That is Ana's dog"
+  ],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "dog"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Soy profesora.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "My brother is sometimes tired in the afternoon.",
-      "options": [
-        "My brother is sometimes tired in the afternoon.",
-        "My brother sometimes is tired in the afternoon.",
-        "My brother is never tired in the afternoon."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "My brother is sometimes tired in the afternoon.",
-    "accepted_answers": [],
-    "explanation_md": "Con el verbo **to be** (*is*), el adverbio de frecuencia va **después** del verbo: *is sometimes*.",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "sometimes"
+  "answer": "I am a teacher",
+  "accepted_answers": [
+   "I'm a teacher"
+  ],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "teacher"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "like",
+    "I",
+    "dogs"
+   ]
   },
-  {
-    "lesson_slug": "u3-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la pregunta.",
-    "content": {
-      "audio_text": "Do you often study at night?",
-      "audio_asset_id": null
-    },
-    "answer": "Do you often study at night?",
-    "accepted_answers": ["Do you often study at night"],
-    "explanation_md": "En preguntas, **often** se mantiene justo antes del verbo principal (**study**).",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "often"
+  "answer": "I like dogs",
+  "accepted_answers": [],
+  "explanation_md": "Para hablar en general no se usa *the*: *I like dogs*, no *I like the dogs*.",
+  "grammar": "articles",
+  "vocab": "dog"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El libro de Tom.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Relaciona cada adverbio de frecuencia con su significado.",
-    "content": {
-      "pairs": [
-        { "en": "always", "es": "siempre" },
-        { "en": "usually", "es": "usualmente" },
-        { "en": "sometimes", "es": "a veces" },
-        { "en": "never", "es": "nunca" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Escala completa de frecuencia en Present Simple.",
-    "grammar": "a1-adverbs-of-frequency",
-    "vocab": "usually"
+  "answer": "Tom's book",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "book"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 9,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "an umbrella",
+   "options": [
+    "un paraguas",
+    "una universidad",
+    "una manzana"
+   ]
   },
-
-  {
-    "lesson_slug": "u3-l4",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con la preposición correcta para días de la semana.",
-    "content": {
-      "sentence": "I don't work ___ Sundays.",
-      "hint": "días de la semana -> on",
-      "options": ["on", "in", "at"]
-    },
-    "answer": "on",
-    "accepted_answers": [],
-    "explanation_md": "En inglés nunca usamos *the* para los días (*los domingos*), sino la preposición **on**: *on Sundays*.",
-    "grammar": "a1-prepositions-of-time",
-    "vocab": "weekend"
+  "answer": "un paraguas",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "umbrella"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I have a pen and an egg"
   },
-  {
-    "lesson_slug": "u3-l4",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa con la preposición correcta para horas exactas.",
-    "content": {
-      "sentence": "Our English class starts ___ seven thirty.",
-      "hint": "horas del reloj -> at",
-      "options": ["at", "on", "in"]
-    },
-    "answer": "at",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **at** delante de cualquier hora puntual (*at seven thirty, at noon*).",
-    "grammar": "a1-prepositions-of-time",
-    "vocab": "start"
+  "answer": "I have a pen and an egg",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "egg"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I have a cat. ___ cat is black.",
+   "hint": "a / the"
   },
-  {
-    "lesson_slug": "u3-l4",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: ¿Qué haces el fin de semana?",
-    "content": { "direction": "es-en", "source_text": "¿Qué haces el fin de semana?" },
-    "answer": "What do you do on the weekend?",
-    "accepted_answers": ["What do you do at the weekend?"],
-    "explanation_md": "El primer **do** es el auxiliar interrogativo y el segundo **do** es el verbo principal (*hacer*).",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "weekend"
+  "answer": "The",
+  "accepted_answers": [],
+  "explanation_md": "Se usa *the* cuando ya se habló de esa cosa.",
+  "grammar": "articles",
+  "vocab": "cat"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada singular con su plural.",
+  "content": {
+   "pairs": [
+    [
+     "man",
+     "men"
+    ],
+    [
+     "woman",
+     "women"
+    ],
+    [
+     "child",
+     "children"
+    ],
+    [
+     "foot",
+     "feet"
+    ],
+    [
+     "tooth",
+     "teeth"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u3-l4",
-    "position": 4,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para formar una oración sobre horarios.",
-    "content": {
-      "words": ["at", "finish", "six", "usually", "We"],
-      "translation": "Usualmente terminamos a las seis."
-    },
-    "answer": "We usually finish at six",
-    "accepted_answers": [],
-    "explanation_md": "Combina adverbio antes del verbo (**usually finish**) y **at** + hora.",
-    "grammar": "a1-prepositions-of-time",
-    "vocab": "finish"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Escribe el plural: box",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l4",
-    "position": 5,
-    "type": "listen_choose",
-    "prompt": "Escucha y elige la opción exacta.",
-    "content": {
-      "audio_text": "He gets up late on Saturday mornings.",
-      "options": [
-        "He gets up late on Saturday mornings.",
-        "He gets up early on Sunday mornings.",
-        "He wakes up late in the evening."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "He gets up late on Saturday mornings.",
-    "accepted_answers": [],
-    "explanation_md": "Cuando mencionamos el día de la semana (*Saturday mornings*), predomina **on**.",
-    "grammar": "a1-prepositions-of-time",
-    "vocab": "late"
+  "answer": "boxes",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "box"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Escribe el plural: baby",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u3-l4",
-    "position": 6,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
-    "content": {
-      "audio_text": "She studies in the morning and works at night.",
-      "audio_asset_id": null
-    },
-    "answer": "She studies in the morning and works at night.",
-    "accepted_answers": [],
-    "explanation_md": "Contraste clave: **in the morning / afternoon / evening**, pero **at night**.",
-    "grammar": "a1-prepositions-of-time",
-    "vocab": "study"
-  }
+  "answer": "babies",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "baby"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Escribe el plural: bus",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "buses",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "bus"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "These are my ___.",
+   "hint": "plural de child"
+  },
+  "answer": "children",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "children"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ is my house.",
+   "hint": "esta (cerca, singular)"
+  },
+  "answer": "This",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "house"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ are my shoes over there.",
+   "hint": "esos (lejos, plural)"
+  },
+  "answer": "Those",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Esa es mi llave.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "That is my key",
+  "accepted_answers": [
+   "That's my key"
+  ],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "key"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 9,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "These are my keys",
+   "options": [
+    "Estas son mis llaves",
+    "Esa es mi llave",
+    "Esas son mis llaves"
+   ]
+  },
+  "answer": "Estas son mis llaves",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "key"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 10,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "books",
+    "those",
+    "are",
+    "my"
+   ]
+  },
+  "answer": "Those are my books",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Escribe el plural: person",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "people",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "people"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She has got long ___.",
+   "hint": "pelo"
+  },
+  "answer": "hair",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": "hair"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo dos hermanos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I have got two brothers",
+  "accepted_answers": [
+   "I've got two brothers",
+   "I have two brothers"
+  ],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": "brother"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 3,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "man",
+    "a",
+    "tall",
+    "He",
+    "is"
+   ]
+  },
+  "answer": "He is a tall man",
+  "accepted_answers": [
+   "He's a tall man"
+  ],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "tall"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella es alta y delgada.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She is tall and slim",
+  "accepted_answers": [
+   "She's tall and slim"
+  ],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "slim"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "My sister ___ got blue eyes.",
+   "hint": "has / have"
+  },
+  "answer": "has",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": "eyes"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: dos hombres altos",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "two tall men",
+  "accepted_answers": [],
+  "explanation_md": "El adjetivo no cambia en plural: *tall men*, no *talls men*.",
+  "grammar": "adjectives-basic",
+  "vocab": "tall"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He has a beard",
+   "options": [
+    "Él tiene barba",
+    "Él tiene pelo largo",
+    "Él usa anteojos"
+   ]
+  },
+  "answer": "Él tiene barba",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "beard"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 8,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "kind",
+     "amable"
+    ],
+    [
+     "funny",
+     "gracioso"
+    ],
+    [
+     "shy",
+     "tímido"
+    ],
+    [
+     "lazy",
+     "perezoso"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "kind"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Have you ___ a pen?",
+   "hint": "have ___ (tener)"
+  },
+  "answer": "got",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi hermano es simpático.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My brother is friendly",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "friendly"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 11,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She has got blond hair"
+  },
+  "answer": "She has got blond hair",
+  "accepted_answers": [
+   "She's got blond hair"
+  ],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": "blond"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "This is ___ umbrella.",
+   "hint": "a / an"
+  },
+  "answer": "an",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "That is ___ sister.",
+   "hint": "su (de ella)"
+  },
+  "answer": "her",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estos son mis amigos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "These are my friends",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": "friend"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Escribe el plural: woman",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "women",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "plural-nouns",
+  "vocab": "women"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ got two sisters.",
+   "hint": "has / have"
+  },
+  "answer": "has",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "dog",
+    "big",
+    "Ana's",
+    "is"
+   ]
+  },
+  "answer": "Ana's dog is big",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "dog"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mis padres son amables.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My parents are kind",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "possessives",
+  "vocab": "parents"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Those are my shoes",
+   "options": [
+    "Esos son mis zapatos",
+    "Estos son mis zapatos",
+    "Ese es mi zapato"
+   ]
+  },
+  "answer": "Esos son mis zapatos",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él es un hombre alto.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He is a tall man",
+  "accepted_answers": [
+   "He's a tall man"
+  ],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": null
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My cousin has got long hair"
+  },
+  "answer": "My cousin has got long hair",
+  "accepted_answers": [
+   "My cousin's got long hair"
+  ],
+  "explanation_md": null,
+  "grammar": "have-got",
+  "vocab": "cousin"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 11,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "son",
+     "hijo"
+    ],
+    [
+     "daughter",
+     "hija"
+    ],
+    [
+     "husband",
+     "esposo"
+    ],
+    [
+     "wife",
+     "esposa"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "son"
+ }
 ]

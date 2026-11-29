@@ -1,393 +1,962 @@
 [
-  {
-    "lesson_slug": "u2-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con el adjetivo posesivo correspondiente a 'he'.",
-    "content": {
-      "sentence": "This is Martin, and ___ sister is twenty.",
-      "hint": "su (de él)",
-      "options": ["his", "her", "their"]
-    },
-    "answer": "his",
-    "accepted_answers": [],
-    "explanation_md": "Aunque *sister* es femenino, el poseedor es *Martin* (él), por lo tanto usamos **his**.",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "sister"
+ {
+  "lesson": "u2-l1",
+  "position": 1,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "fifteen",
+   "options": [
+    "15",
+    "13",
+    "50"
+   ]
   },
-  {
-    "lesson_slug": "u2-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Mis padres están casados.",
-    "content": { "direction": "es-en", "source_text": "Mis padres están casados." },
-    "answer": "My parents are married.",
-    "accepted_answers": [],
-    "explanation_md": "**My** no lleva *-s* en plural (*my parents*), y *estar casado* es **be married**.",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "married"
+  "answer": "15",
+  "accepted_answers": [],
+  "explanation_md": "Fifteen es 15 (acento en -TEEN) y fifty es 50 (acento en FIF-).",
+  "grammar": null,
+  "vocab": "fifteen"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 2,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "thirteen",
+   "options": [
+    "13",
+    "30",
+    "3"
+   ]
   },
-  {
-    "lesson_slug": "u2-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para presentar a la madre de ella.",
-    "content": {
-      "words": ["teacher", "mother", "Her", "is", "a"],
-      "translation": "La madre de ella es profesora."
-    },
-    "answer": "Her mother is a teacher",
-    "accepted_answers": ["Her mother's a teacher"],
-    "explanation_md": "**Her** indica que la poseedora es *ella* (*she*).",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "mother"
+  "answer": "13",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "thirteen"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Escribe en inglés: 7",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "Our father and our brother are in Cordoba.",
-      "options": [
-        "Our father and our brother are in Cordoba.",
-        "Your father and your brother are in Cordoba.",
-        "Their father and their brother are in Cordoba."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Our father and our brother are in Cordoba.",
-    "accepted_answers": [],
-    "explanation_md": "**Our** significa *nuestro / nuestra / nuestros / nuestras*.",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "father"
+  "answer": "seven",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "seven"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Escribe en inglés: 12",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "Their parents are from Italy.",
-      "audio_asset_id": null
-    },
-    "answer": "Their parents are from Italy.",
-    "accepted_answers": [],
-    "explanation_md": "No confundas la pronunciación de **their** (su de ellos) con *they're* (*they are*).",
-    "grammar": "a1-possessive-adjectives",
-    "vocab": "parents"
+  "answer": "twelve",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "twelve"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 5,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "zero",
+     "0"
+    ],
+    [
+     "four",
+     "4"
+    ],
+    [
+     "nine",
+     "9"
+    ],
+    [
+     "eleven",
+     "11"
+    ],
+    [
+     "eighteen",
+     "18"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u2-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada miembro de la familia con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "mother", "es": "madre" },
-        { "en": "father", "es": "padre" },
-        { "en": "sister", "es": "hermana" },
-        { "en": "brother", "es": "hermano" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Vocabulario nuclear de la familia.",
-    "grammar": null,
-    "vocab": "brother"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "zero"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 6,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "twenty"
   },
-
-  {
-    "lesson_slug": "u2-l2",
-    "position": 1,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés usando 's: Leo es el esposo de Clara.",
-    "content": { "direction": "es-en", "source_text": "Leo es el esposo de Clara." },
-    "answer": "Leo is Clara's husband.",
-    "accepted_answers": ["Leo's Clara's husband."],
-    "explanation_md": "Con el genitivo sajón va primero el poseedor (**Clara's**) y luego el sustantivo sin *the* (**husband**).",
-    "grammar": "a1-possessive-s",
-    "vocab": "husband"
+  "answer": "twenty",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "twenty"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha la letra. ¿Cómo suena?",
+  "content": {
+   "audio_text": "E",
+   "options": [
+    "i",
+    "e",
+    "ai"
+   ]
   },
-  {
-    "lesson_slug": "u2-l2",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa la oración con el posesivo sajón correcto.",
-    "content": {
-      "sentence": "Ana is my ___ best friend.",
-      "hint": "la mejor amiga de mi esposa",
-      "options": ["wife's", "wife", "wives"]
-    },
-    "answer": "wife's",
-    "accepted_answers": [],
-    "explanation_md": "Agregamos **'s** a *wife* para indicar pertenencia o relación: *my wife's best friend*.",
-    "grammar": "a1-possessive-s",
-    "vocab": "wife"
+  "answer": "i",
+  "accepted_answers": [],
+  "explanation_md": "La letra E se pronuncia como *i* en inglés, y la I como *ai*.",
+  "grammar": null,
+  "vocab": "letter"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Two plus two is ___.",
+   "hint": "cuatro"
   },
-  {
-    "lesson_slug": "u2-l2",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar por el hijo de alguien.",
-    "content": {
-      "words": ["name", "your", "What", "son's", "is"],
-      "translation": "¿Cuál es el nombre de tu hijo?"
-    },
-    "answer": "What is your son's name",
-    "accepted_answers": ["What's your son's name"],
-    "explanation_md": "**Your son's name** equivale literalmente a *el nombre de tu hijo*.",
-    "grammar": "a1-possessive-s",
-    "vocab": "son"
+  "answer": "four",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "four"
+ },
+ {
+  "lesson": "u2-l1",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: número",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase correcta.",
-    "content": {
-      "audio_text": "Sofia is my brother's daughter.",
-      "options": [
-        "Sofia is my brother's daughter.",
-        "Sofia is my sister's daughter.",
-        "Sofia is my brother's wife."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Sofia is my brother's daughter.",
-    "accepted_answers": [],
-    "explanation_md": "*My brother's daughter* significa *la hija de mi hermano* (mi sobrina).",
-    "grammar": "a1-possessive-s",
-    "vocab": "daughter"
+  "answer": "number",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "number"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 1,
+  "type": "translate_write",
+  "prompt": "Escribe en inglés: 30",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "He is Maria's friend.",
-      "audio_asset_id": null
-    },
-    "answer": "He is Maria's friend.",
-    "accepted_answers": ["He's Maria's friend."],
-    "explanation_md": "Recuerda escribir apóstrofo recto en **Maria's**.",
-    "grammar": "a1-possessive-s",
-    "vocab": "friend"
+  "answer": "thirty",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "thirty"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 2,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "sixteen",
+   "options": [
+    "16",
+    "60",
+    "61"
+   ]
   },
-  {
-    "lesson_slug": "u2-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Empareja cada vínculo familiar con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "husband", "es": "esposo" },
-        { "en": "wife", "es": "esposa" },
-        { "en": "son", "es": "hijo" },
-        { "en": "daughter", "es": "hija" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Relaciones conyugales y filiales básicas.",
-    "grammar": null,
-    "vocab": "daughter"
+  "answer": "16",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "sixteen"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 3,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "seventy",
+   "options": [
+    "70",
+    "17",
+    "7"
+   ]
   },
-
-  {
-    "lesson_slug": "u2-l3",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Elige el verbo correcto para decir la edad en inglés.",
-    "content": {
-      "sentence": "My sister ___ twenty-four years old.",
-      "hint": "¡Cuidado! En inglés no se usa 'have' para la edad.",
-      "options": ["is", "has", "have"]
-    },
-    "answer": "is",
-    "accepted_answers": ["'s"],
-    "explanation_md": "En inglés la edad se expresa siempre con **to be** (*She is 24 years old*), nunca con *has*.",
-    "grammar": "a1-have-possession-age",
-    "vocab": "old"
+  "answer": "70",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "seventy"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo 25 años.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l3",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Ella tiene dos hijos pequeños.",
-    "content": { "direction": "es-en", "source_text": "Ella tiene dos hijos pequeños." },
-    "answer": "She has two young children.",
-    "accepted_answers": ["She's got two young children."],
-    "explanation_md": "Con **she** el verbo *have* cambia a **has**, y el plural irregular de *child* es **children**.",
-    "grammar": "a1-have-possession-age",
-    "vocab": "children"
+  "answer": "I am 25",
+  "accepted_answers": [
+   "I'm 25",
+   "I am 25 years old",
+   "I'm 25 years old"
+  ],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": "age"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "How ___ are you?",
+   "hint": "edad"
   },
-  {
-    "lesson_slug": "u2-l3",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para describir a un amigo.",
-    "content": {
-      "words": ["tall", "very", "and", "friendly", "He's"],
-      "translation": "Él es muy alto y simpático."
-    },
-    "answer": "He's very tall and friendly",
-    "accepted_answers": ["He's very friendly and tall", "He is very tall and friendly"],
-    "explanation_md": "**Very** intensifica adjetivos como **tall** (alto) y **friendly** (amable/simpático).",
-    "grammar": "a1-have-possession-age",
-    "vocab": "tall"
+  "answer": "old",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuántos años tienes?",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona lo que oyes.",
-    "content": {
-      "audio_text": "We have a young and friendly teacher.",
-      "options": [
-        "We have a young and friendly teacher.",
-        "They have an old and friendly teacher.",
-        "We are young and friendly teachers."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "We have a young and friendly teacher.",
-    "accepted_answers": [],
-    "explanation_md": "Con **we** usamos **have** para expresar posesión o relación.",
-    "grammar": "a1-have-possession-age",
-    "vocab": "young"
+  "answer": "How old are you",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "is",
+    "old",
+    "How",
+    "she"
+   ]
   },
-  {
-    "lesson_slug": "u2-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la pregunta sobre la edad.",
-    "content": {
-      "audio_text": "How old are your children?",
-      "audio_asset_id": null
-    },
-    "answer": "How old are your children?",
-    "accepted_answers": ["How old are your children"],
-    "explanation_md": "**How old are...?** es la estructura fija para preguntar edades.",
-    "grammar": "a1-have-possession-age",
-    "vocab": "old"
+  "answer": "How old is she",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He ___ 40 years old.",
+   "hint": "to be"
   },
-  {
-    "lesson_slug": "u2-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada adjetivo o sustantivo con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "young", "es": "joven" },
-        { "en": "old", "es": "viejo" },
-        { "en": "tall", "es": "alto" },
-        { "en": "friendly", "es": "simpático" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Adjetivos esenciales para describir personas.",
-    "grammar": null,
-    "vocab": "friendly"
+  "answer": "is",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 9,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "birthday",
+     "cumpleaños"
+    ],
+    [
+     "surname",
+     "apellido"
+    ],
+    [
+     "address",
+     "dirección"
+    ],
+    [
+     "email",
+     "correo electrónico"
+    ]
+   ]
   },
-
-  {
-    "lesson_slug": "u2-l4",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con el demostrativo plural para objetos cercanos.",
-    "content": {
-      "sentence": "___ keys here are for my office.",
-      "hint": "plural y cerca ('estas')",
-      "options": ["These", "This", "That"]
-    },
-    "answer": "These",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **these** para sustantivos plurales cercanos (*keys*).",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "keys"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "birthday"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My phone number is five five five one two three"
   },
-  {
-    "lesson_slug": "u2-l4",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Esas personas son mis amigos.",
-    "content": { "direction": "es-en", "source_text": "Esas personas son mis amigos." },
-    "answer": "Those people are my friends.",
-    "accepted_answers": [],
-    "explanation_md": "**People** ya es plural (*personas*), por lo que combina con **those** y **are** (nunca *peoples*).",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "people"
+  "answer": "My phone number is five five five one two three",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "phone number"
+ },
+ {
+  "lesson": "u2-l2",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Escribe en inglés: 100",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u2-l4",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar por un bolso lejano.",
-    "content": {
-      "words": ["bag", "that", "your", "Is"],
-      "translation": "¿Ese es tu bolso?"
-    },
-    "answer": "Is that your bag",
-    "accepted_answers": [],
-    "explanation_md": "**That** señala un objeto singular que está lejos del hablante.",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "bag"
+  "answer": "one hundred",
+  "accepted_answers": [
+   "a hundred",
+   "hundred"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "hundred"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "Monday",
+     "lunes"
+    ],
+    [
+     "Wednesday",
+     "miércoles"
+    ],
+    [
+     "Friday",
+     "viernes"
+    ],
+    [
+     "Saturday",
+     "sábado"
+    ],
+    [
+     "Sunday",
+     "domingo"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u2-l4",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y elige la opción exacta.",
-    "content": {
-      "audio_text": "This phone isn't mine; it's Leo's phone.",
-      "options": [
-        "This phone isn't mine; it's Leo's phone.",
-        "These phones aren't mine; they're Leo's.",
-        "That phone is mine; it isn't Leo's phone."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "This phone isn't mine; it's Leo's phone.",
-    "accepted_answers": [],
-    "explanation_md": "Combina demostrativo singular cercano (**this phone**) con genitivo sajón (**Leo's phone**).",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "phone"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "Monday"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I work ___ Monday.",
+   "hint": "on / in / at"
   },
-  {
-    "lesson_slug": "u2-l4",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "Where are my keys and my bag?",
-      "audio_asset_id": null
-    },
-    "answer": "Where are my keys and my bag?",
-    "accepted_answers": ["Where are my keys and my bag"],
-    "explanation_md": "Como el sujeto compuesto es plural (*my keys and my bag*), usamos **are**.",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "keys"
+  "answer": "on",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "Monday"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "My birthday is ___ July.",
+   "hint": "on / in / at"
   },
-  {
-    "lesson_slug": "u2-l4",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada sustantivo cotidiano con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "phone", "es": "teléfono" },
-        { "en": "bag", "es": "bolso" },
-        { "en": "keys", "es": "llaves" },
-        { "en": "people", "es": "personas" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Objetos personales y plural irregular *people*.",
-    "grammar": "a1-demonstratives-plurals",
-    "vocab": "phone"
-  }
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "July"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The class is ___ nine o'clock.",
+   "hint": "on / in / at"
+  },
+  "answer": "at",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hoy es viernes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Today is Friday",
+  "accepted_answers": [
+   "It is Friday",
+   "It's Friday",
+   "Today's Friday"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "today"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 6,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Thursday",
+   "options": [
+    "jueves",
+    "martes",
+    "sábado"
+   ]
+  },
+  "answer": "jueves",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "Thursday"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "free",
+    "on",
+    "I",
+    "am",
+    "Saturday"
+   ]
+  },
+  "answer": "I am free on Saturday",
+  "accepted_answers": [
+   "I'm free on Saturday"
+  ],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "Saturday"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi cumpleaños es en marzo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My birthday is in March",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "March"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "See you on Tuesday"
+  },
+  "answer": "See you on Tuesday",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "Tuesday"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "January",
+     "enero"
+    ],
+    [
+     "May",
+     "mayo"
+    ],
+    [
+     "June",
+     "junio"
+    ],
+    [
+     "September",
+     "septiembre"
+    ],
+    [
+     "December",
+     "diciembre"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "January"
+ },
+ {
+  "lesson": "u2-l3",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "tomorrow",
+   "options": [
+    "mañana (día siguiente)",
+    "hoy",
+    "ayer"
+   ]
+  },
+  "answer": "mañana (día siguiente)",
+  "accepted_answers": [],
+  "explanation_md": "Ojo: *tomorrow* es el día siguiente; la mañana como parte del día es *morning*.",
+  "grammar": null,
+  "vocab": "tomorrow"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 1,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Qué hora es?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "What time is it",
+  "accepted_answers": [
+   "What is the time",
+   "What's the time"
+  ],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": "time"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 2,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It's half past seven",
+   "options": [
+    "Son las siete y media",
+    "Son las siete y cuarto",
+    "Son las ocho menos cuarto"
+   ]
+  },
+  "answer": "Son las siete y media",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": "half past"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 3,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It's quarter to nine",
+   "options": [
+    "Son las nueve menos cuarto",
+    "Son las nueve y cuarto",
+    "Son las nueve en punto"
+   ]
+  },
+  "answer": "Son las nueve menos cuarto",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": "quarter to"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "It's three ___.",
+   "hint": "en punto"
+  },
+  "answer": "o'clock",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": "o'clock"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Son las cinco y media.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is half past five",
+  "accepted_answers": [
+   "It's half past five"
+  ],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "it",
+    "What",
+    "time",
+    "is"
+   ]
+  },
+  "answer": "What time is it",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The class starts ___ eight.",
+   "hint": "on / in / at"
+  },
+  "answer": "at",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Son las tres y cuarto.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is quarter past three",
+  "accepted_answers": [
+   "It's quarter past three",
+   "It is a quarter past three",
+   "It's a quarter past three"
+  ],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": "quarter past"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 9,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "noon",
+     "mediodía"
+    ],
+    [
+     "midnight",
+     "medianoche"
+    ],
+    [
+     "early",
+     "temprano"
+    ],
+    [
+     "minute",
+     "minuto"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "noon"
+ },
+ {
+  "lesson": "u2-l4",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "It's seven o'clock"
+  },
+  "answer": "It's seven o'clock",
+  "accepted_answers": [
+   "It is seven o'clock"
+  ],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 1,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo 18 años.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am 18",
+  "accepted_answers": [
+   "I'm 18",
+   "I am 18 years old",
+   "I'm 18 years old"
+  ],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Her birthday is ___ April.",
+   "hint": "on / in / at"
+  },
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "April"
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The class is ___ Wednesday.",
+   "hint": "on / in / at"
+  },
+  "answer": "on",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "Wednesday"
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Qué hora es?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "What time is it",
+  "accepted_answers": [
+   "What is the time",
+   "What's the time"
+  ],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It's quarter past ten",
+   "options": [
+    "Son las diez y cuarto",
+    "Son las diez menos cuarto",
+    "Son las diez y media"
+   ]
+  },
+  "answer": "Son las diez y cuarto",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "telling-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 6,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I am thirty years old"
+  },
+  "answer": "I am thirty years old",
+  "accepted_answers": [
+   "I'm thirty years old"
+  ],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": "thirty"
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "old",
+    "is",
+    "How",
+    "your",
+    "brother"
+   ]
+  },
+  "answer": "How old is your brother",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nos vemos el lunes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "See you on Monday",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": "Monday"
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 9,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "today",
+     "hoy"
+    ],
+    [
+     "tomorrow",
+     "mañana"
+    ],
+    [
+     "week",
+     "semana"
+    ],
+    [
+     "weekend",
+     "fin de semana"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "week"
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 10,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The party is ___ seven o'clock.",
+   "hint": "on / in / at"
+  },
+  "answer": "at",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-time",
+  "vocab": null
+ },
+ {
+  "lesson": "u2-l5",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Escribe en inglés: 45",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "forty-five",
+  "accepted_answers": [
+   "forty five"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "forty"
+ }
 ]

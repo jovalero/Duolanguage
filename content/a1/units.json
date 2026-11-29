@@ -1,50 +1,10 @@
 [
-  {
-    "slug": "a1-u1-greetings-introductions",
-    "position": 1,
-    "title": "Saludos, Origen y Profesiones",
-    "description": "Aprende a saludar con naturalidad, presentarte, preguntar el origen de otras personas y hablar de ocupaciones con 'to be' y 'a/an'."
-  },
-  {
-    "slug": "a1-u2-family-friends",
-    "position": 2,
-    "title": "Familia, Amigos y Pertenencias",
-    "description": "Presenta a tu familia, expresa edad y posesión sin errores típicos del español y describe objetos cercanos o lejanos."
-  },
-  {
-    "slug": "a1-u3-daily-routines",
-    "position": 3,
-    "title": "Rutinas Diarias y Horarios",
-    "description": "Domina el Present Simple afirmativo, negativo e interrogativo junto con adverbios de frecuencia y preposiciones de tiempo."
-  },
-  {
-    "slug": "a1-u4-food-drinks",
-    "position": 4,
-    "title": "Comidas, Bebidas y en el Café",
-    "description": "Distingue sustantivos contables e incontables, pregunta cantidades con 'How much / How many' y realiza pedidos corteses."
-  },
-  {
-    "slug": "a1-u5-home-places",
-    "position": 5,
-    "title": "El Hogar y la Ciudad",
-    "description": "Describe ambientes y muebles con 'There is / There are', ubica lugares con preposiciones y da indicaciones en la calle."
-  },
-  {
-    "slug": "a1-u6-free-time-abilities",
-    "position": 6,
-    "title": "Tiempo Libre, Gustos y Habilidades",
-    "description": "Expresa lo que sabes o puedes hacer con 'can / can't' y habla de tus pasatiempos con 'like / love / hate + -ing'."
-  },
-  {
-    "slug": "a1-u7-weather-shopping",
-    "position": 7,
-    "title": "Clima, Ropa y de Compras",
-    "description": "Describe qué está ocurriendo ahora mismo con el Present Continuous, compáralo con hábitos y conversa sobre talles y precios."
-  },
-  {
-    "slug": "a1-u8-review-final-exam",
-    "position": 8,
-    "title": "Ayer, Mañana y Examen Final A1",
-    "description": "Introduce 'was / were' y planes con 'going to', integra todo el nivel y rinde el examen certificador A1."
-  }
+  {"slug": "u1", "position": 1, "title": "Hola, mucho gusto", "description": "Saludos, presentaciones y el verbo to be."},
+  {"slug": "u2", "position": 2, "title": "Números, fechas y hora", "description": "Alfabeto, números, edad, días, meses y la hora."},
+  {"slug": "u3", "position": 3, "title": "Personas y familia", "description": "Familia, posesivos, plurales y descripción de personas."},
+  {"slug": "u4", "position": 4, "title": "Mi casa y mis cosas", "description": "Partes de la casa, muebles, colores y dónde están las cosas."},
+  {"slug": "u5", "position": 5, "title": "Mi rutina diaria", "description": "Presente simple, acciones habituales y frecuencia."},
+  {"slug": "u6", "position": 6, "title": "Comida y compras", "description": "Comida, restaurante, cantidades, ropa y precios."},
+  {"slug": "u7", "position": 7, "title": "La ciudad y el transporte", "description": "Lugares, direcciones, transporte, can y presente continuo."},
+  {"slug": "u8", "position": 8, "title": "Gustos, trabajo y clima", "description": "Profesiones, pasatiempos, clima y preguntas completas."}
 ]

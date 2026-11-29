@@ -1,389 +1,904 @@
 [
-  {
-    "lesson_slug": "u4-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Elige la palabra adecuada para un sustantivo incontable en afirmativo.",
-    "content": {
-      "sentence": "I usually eat ___ bread with butter for breakfast.",
-      "hint": "'bread' es incontable en inglés",
-      "options": ["some", "a", "an"]
-    },
-    "answer": "some",
-    "accepted_answers": [],
-    "explanation_md": "En inglés **bread** es incontable: nunca decimos *a bread*, sino **some bread** (o *a piece of bread*).",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "bread"
+ {
+  "lesson": "u4-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "kitchen",
+     "cocina"
+    ],
+    [
+     "bedroom",
+     "dormitorio"
+    ],
+    [
+     "bathroom",
+     "baño"
+    ],
+    [
+     "garden",
+     "jardín"
+    ],
+    [
+     "garage",
+     "garaje"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u4-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Ella come una manzana por la tarde.",
-    "content": { "direction": "es-en", "source_text": "Ella come una manzana por la tarde." },
-    "answer": "She eats an apple in the afternoon.",
-    "accepted_answers": [],
-    "explanation_md": "**Apple** es contable y empieza con sonido vocal, por lo que lleva **an**.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "apple"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "kitchen"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ is a kitchen.",
+   "hint": "hay"
   },
-  {
-    "lesson_slug": "u4-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para ofrecer té con cortesía.",
-    "content": {
-      "words": ["like", "Would", "some", "tea", "you"],
-      "translation": "¿Te gustaría algo de té?"
-    },
-    "answer": "Would you like some tea",
-    "accepted_answers": [],
-    "explanation_md": "En ofrecimientos corteses (**Would you like...?**) usamos **some** en lugar de *any*.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "tea"
+  "answer": "There",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "kitchen"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There ___ three bedrooms.",
+   "hint": "is / are"
   },
-  {
-    "lesson_slug": "u4-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona lo que oyes.",
-    "content": {
-      "audio_text": "I drink water and black coffee every morning.",
-      "options": [
-        "I drink water and black coffee every morning.",
-        "I drink milk and hot tea every morning.",
-        "I buy bread and fresh milk every morning."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "I drink water and black coffee every morning.",
-    "accepted_answers": [],
-    "explanation_md": "Al hablar de sustancias en general (*water, black coffee*), no usamos artículo.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "water"
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "bedroom"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hay un jardín.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u4-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "Do you want milk in your coffee?",
-      "audio_asset_id": null
-    },
-    "answer": "Do you want milk in your coffee?",
-    "accepted_answers": ["Do you want milk in your coffee"],
-    "explanation_md": "Tanto **milk** como **coffee** son incontables cuando nos referimos al líquido.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "milk"
+  "answer": "There is a garden",
+  "accepted_answers": [
+   "There's a garden"
+  ],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "garden"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hay dos baños.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u4-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada alimento o bebida con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "water", "es": "agua" },
-        { "en": "coffee", "es": "café" },
-        { "en": "bread", "es": "pan" },
-        { "en": "apple", "es": "manzana" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Vocabulario básico de desayuno y merienda.",
-    "grammar": null,
-    "vocab": "coffee"
+  "answer": "There are two bathrooms",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "bathroom"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "a",
+    "is",
+    "There",
+    "balcony"
+   ]
   },
-
-  {
-    "lesson_slug": "u4-l2",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa la oración negativa con el cuantificador correcto.",
-    "content": {
-      "sentence": "We don't have ___ cheese for the sandwiches.",
-      "hint": "oración negativa -> any",
-      "options": ["any", "some", "a"]
-    },
-    "answer": "any",
-    "accepted_answers": [],
-    "explanation_md": "En oraciones negativas usamos **any** tanto con sustantivos incontables (*cheese*) como plurales.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "cheese"
+  "answer": "There is a balcony",
+  "accepted_answers": [
+   "There's a balcony"
+  ],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "balcony"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "There is a garage",
+   "options": [
+    "Hay un garaje",
+    "Hay un jardín",
+    "Hay una cocina"
+   ]
   },
-  {
-    "lesson_slug": "u4-l2",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: ¿Tenemos algo de arroz?",
-    "content": { "direction": "es-en", "source_text": "¿Tenemos algo de arroz?" },
-    "answer": "Do we have any rice?",
-    "accepted_answers": ["Do we have any rice"],
-    "explanation_md": "En preguntas abiertas para averiguar disponibilidad usamos **any**: *Do we have any rice?*",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "rice"
+  "answer": "Hay un garaje",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "garage"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There ___ a big window.",
+   "hint": "is / are"
   },
-  {
-    "lesson_slug": "u4-l2",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para describir un almuerzo saludable.",
-    "content": {
-      "words": ["vegetables", "eat", "with", "fish", "They", "fresh"],
-      "translation": "Ellos comen pescado con verduras frescas."
-    },
-    "answer": "They eat fish with fresh vegetables",
-    "accepted_answers": [],
-    "explanation_md": "**Fish** (como comida) es incontable y **vegetables** es contable plural.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "vegetables"
+  "answer": "is",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "window"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "There are two windows"
   },
-  {
-    "lesson_slug": "u4-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la opción exacta.",
-    "content": {
-      "audio_text": "She drinks some orange juice, and he eats chicken.",
-      "options": [
-        "She drinks some orange juice, and he eats chicken.",
-        "She doesn't drink any juice, and he eats fish.",
-        "He drinks some orange juice, and she eats cheese."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "She drinks some orange juice, and he eats chicken.",
-    "accepted_answers": [],
-    "explanation_md": "**Some orange juice** ilustra el uso afirmativo de *some* con líquidos.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "juice"
+  "answer": "There are two windows",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "window"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi casa es grande.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u4-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
-    "content": {
-      "audio_text": "I don't eat any chicken or fish.",
-      "audio_asset_id": null
-    },
-    "answer": "I don't eat any chicken or fish.",
-    "accepted_answers": ["I do not eat any chicken or fish."],
-    "explanation_md": "En negaciones conectamos dos opciones excluyentes con **or** (*chicken or fish*).",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "chicken"
+  "answer": "My house is big",
+  "accepted_answers": [
+   "My home is big"
+  ],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "house"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "table",
+     "mesa"
+    ],
+    [
+     "chair",
+     "silla"
+    ],
+    [
+     "bed",
+     "cama"
+    ],
+    [
+     "sofa",
+     "sillón / sofá"
+    ],
+    [
+     "lamp",
+     "lámpara"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u4-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Empareja cada ingrediente con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "cheese", "es": "queso" },
-        { "en": "rice", "es": "arroz" },
-        { "en": "chicken", "es": "pollo" },
-        { "en": "fish", "es": "pescado" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Ingredientes habituales de almuerzo y cena.",
-    "grammar": null,
-    "vocab": "fish"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "table"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There are ___ chairs.",
+   "hint": "algunas"
   },
-
-  {
-    "lesson_slug": "u4-l3",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa la pregunta según si 'sugar' es contable o incontable.",
-    "content": {
-      "sentence": "How ___ sugar do you put in your coffee?",
-      "hint": "'sugar' es incontable",
-      "options": ["much", "many", "some"]
-    },
-    "answer": "much",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **How much** con sustantivos incontables como *sugar, salt, water, milk*.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "sugar"
+  "answer": "some",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "chair"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There aren't ___ books.",
+   "hint": "ningún (negativa)"
   },
-  {
-    "lesson_slug": "u4-l3",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Completa la pregunta con sustantivo plural contable.",
-    "content": {
-      "sentence": "How ___ apples do we need for the pie?",
-      "hint": "'apples' es plural contable",
-      "options": ["many", "much", "any"]
-    },
-    "answer": "many",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **How many** seguido de sustantivos contables en plural (*apples*).",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "apple"
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Are there ___ lamps in the room?",
+   "hint": "some / any"
   },
-  {
-    "lesson_slug": "u4-l3",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Tengo hambre y mucha sed.",
-    "content": { "direction": "es-en", "source_text": "Tengo hambre y mucha sed." },
-    "answer": "I'm hungry and very thirsty.",
-    "accepted_answers": ["I am hungry and very thirsty."],
-    "explanation_md": "¡Falso amigo clásico! En inglés no se dice *I have hunger/thirst*, sino **I am hungry / thirsty** con *to be*.",
-    "grammar": "a1-verb-be-affirmative",
-    "vocab": "hungry"
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "lamp"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No hay ninguna mesa.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u4-l3",
-    "position": 4,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para hablar del consumo diario de agua.",
-    "content": {
-      "words": ["water", "much", "drink", "How", "you", "do"],
-      "translation": "¿Cuánta agua tomas?"
-    },
-    "answer": "How much water do you drink",
-    "accepted_answers": [],
-    "explanation_md": "Estructura: **How much + sustantivo incontable + do/does + sujeto + verbo**.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "water"
+  "answer": "There isn't a table",
+  "accepted_answers": [
+   "There is not a table",
+   "There isn't any table",
+   "There is not any table"
+  ],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "table"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hay una cama?",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u4-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
-    "content": {
-      "audio_text": "This rice doesn't need any salt.",
-      "audio_asset_id": null
-    },
-    "answer": "This rice doesn't need any salt.",
-    "accepted_answers": ["This rice does not need any salt."],
-    "explanation_md": "**Rice** toma verbo singular (**doesn't need**) y **salt** va con **any** en negativo.",
-    "grammar": "a1-countable-uncountable-some-any",
-    "vocab": "salt"
+  "answer": "Is there a bed",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": "bed"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "there",
+    "Are",
+    "any",
+    "chairs"
+   ]
   },
-  {
-    "lesson_slug": "u4-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Une cada palabra con su significado.",
-    "content": {
-      "pairs": [
-        { "en": "sugar", "es": "azúcar" },
-        { "en": "salt", "es": "sal" },
-        { "en": "hungry", "es": "con hambre" },
-        { "en": "thirsty", "es": "con sed" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Condimentos y sensaciones físicas ligadas a las comidas.",
-    "grammar": null,
-    "vocab": "thirsty"
+  "answer": "Are there any chairs",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "chair"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "There is a sofa in the living room",
+   "options": [
+    "Hay un sillón en la sala",
+    "Hay una cama en el dormitorio",
+    "Hay una mesa en la cocina"
+   ]
   },
-
-  {
-    "lesson_slug": "u4-l4",
-    "position": 1,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para pedir el menú con amabilidad.",
-    "content": {
-      "words": ["menu", "have", "Can", "the", "I", "please"],
-      "translation": "¿Me trae el menú, por favor?"
-    },
-    "answer": "Can I have the menu please",
-    "accepted_answers": [],
-    "explanation_md": "**Can I have..., please?** es la expresión más natural para pedir algo a un camarero.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "menu"
+  "answer": "Hay un sillón en la sala",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "sofa"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There is ___ milk in the fridge.",
+   "hint": "algo de"
   },
-  {
-    "lesson_slug": "u4-l4",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Quisiera un café, por favor.",
-    "content": { "direction": "es-en", "source_text": "Quisiera un café, por favor." },
-    "answer": "I'd like a coffee, please.",
-    "accepted_answers": ["I would like a coffee, please.", "I'd like a coffee please", "I would like a coffee please"],
-    "explanation_md": "**I'd like** (*I would like*) suena mucho más cortés que *I want* al ordenar. En un café, *a coffee* equivale a *a cup of coffee*.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "coffee"
+  "answer": "some",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "fridge"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "There are some pictures on the wall"
   },
-  {
-    "lesson_slug": "u4-l4",
-    "position": 3,
-    "type": "fill_blank",
-    "prompt": "Completa la pregunta del mozo en el restaurante.",
-    "content": {
-      "sentence": "Good evening! Are you ready to ___?",
-      "hint": "pedir / ordenar",
-      "options": ["order", "bill", "menu"]
-    },
-    "answer": "order",
-    "accepted_answers": [],
-    "explanation_md": "**Are you ready to order?** significa *¿Están listos para pedir?*",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "order"
+  "answer": "There are some pictures on the wall",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": "picture"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "in",
+     "en / dentro de"
+    ],
+    [
+     "on",
+     "sobre"
+    ],
+    [
+     "under",
+     "debajo de"
+    ],
+    [
+     "behind",
+     "detrás de"
+    ],
+    [
+     "next to",
+     "al lado de"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u4-l4",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "This fish is delicious! Can we have the bill, please?",
-      "options": [
-        "This fish is delicious! Can we have the bill, please?",
-        "This chicken is delicious! Can we see the menu, please?",
-        "This bread is delicious! How much is the coffee?"
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "This fish is delicious! Can we have the bill, please?",
-    "accepted_answers": [],
-    "explanation_md": "**The bill** (o *the check* en EE. UU.) es la cuenta al terminar de comer.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "bill"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "behind"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The book is ___ the table.",
+   "hint": "sobre"
   },
-  {
-    "lesson_slug": "u4-l4",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la pregunta sobre el total.",
-    "content": {
-      "audio_text": "Excuse me, how much is the bill?",
-      "audio_asset_id": null
-    },
-    "answer": "Excuse me, how much is the bill?",
-    "accepted_answers": ["Excuse me how much is the bill"],
-    "explanation_md": "**How much is...?** también se emplea para preguntar precios o importes.",
-    "grammar": "a1-how-much-how-many-requests",
-    "vocab": "bill"
+  "answer": "on",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "table"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The cat is ___ the bed.",
+   "hint": "debajo de"
   },
-  {
-    "lesson_slug": "u4-l4",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta el vocabulario gastronómico con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "menu", "es": "menú" },
-        { "en": "bill", "es": "cuenta" },
-        { "en": "order", "es": "pedir" },
-        { "en": "delicious", "es": "delicioso" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Términos indispensables para comer afuera.",
-    "grammar": null,
-    "vocab": "delicious"
-  }
+  "answer": "under",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "cat"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The key is ___ my bag.",
+   "hint": "dentro de"
+  },
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "key"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El banco está al lado del hotel.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The bank is next to the hotel",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "next to"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 6,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The dog is behind the sofa",
+   "options": [
+    "El perro está detrás del sillón",
+    "El perro está debajo del sillón",
+    "El perro está sobre el sillón"
+   ]
+  },
+  "answer": "El perro está detrás del sillón",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "behind"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "is",
+    "on",
+    "The",
+    "lamp",
+    "desk",
+    "the"
+   ]
+  },
+  "answer": "The lamp is on the desk",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "lamp"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Dónde está mi llave?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Where is my key",
+  "accepted_answers": [
+   "Where's my key"
+  ],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "key"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The garden is in ___ of the house.",
+   "hint": "delante"
+  },
+  "answer": "front",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "in front of"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The cat is under the table"
+  },
+  "answer": "The cat is under the table",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "under"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Está cerca del parque.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is near the park",
+  "accepted_answers": [
+   "It's near the park"
+  ],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": "near"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "red",
+     "rojo"
+    ],
+    [
+     "blue",
+     "azul"
+    ],
+    [
+     "green",
+     "verde"
+    ],
+    [
+     "yellow",
+     "amarillo"
+    ],
+    [
+     "black",
+     "negro"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "red"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: un auto rojo",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "a red car",
+  "accepted_answers": [],
+  "explanation_md": "El adjetivo va antes del sustantivo.",
+  "grammar": "adjectives-basic",
+  "vocab": "red"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: una casa blanca",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "a white house",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "white"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I have a ___ bag.",
+   "hint": "verde"
+  },
+  "answer": "green",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "green"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 5,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "blue",
+    "is",
+    "The",
+    "door"
+   ]
+  },
+  "answer": "The door is blue",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": "blue"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 6,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "yellow",
+   "options": [
+    "amarillo",
+    "azul",
+    "naranja"
+   ]
+  },
+  "answer": "amarillo",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "yellow"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: dos camisas negras",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "two black shirts",
+  "accepted_answers": [],
+  "explanation_md": "El adjetivo no lleva -s en plural.",
+  "grammar": "adjectives-basic",
+  "vocab": "black"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I have a pink ___.",
+   "hint": "billetera"
+  },
+  "answer": "wallet",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "wallet"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The camera is grey"
+  },
+  "answer": "The camera is grey",
+  "accepted_answers": [
+   "The camera is gray"
+  ],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "grey"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo dinero.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I have money",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "money"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There ___ two chairs.",
+   "hint": "is / are"
+  },
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There aren't ___ lamps.",
+   "hint": "some / any"
+  },
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El libro está sobre la mesa.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The book is on the table",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hay un baño?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Is there a bathroom",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 5,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The cat is under the bed",
+   "options": [
+    "El gato está debajo de la cama",
+    "El gato está sobre la cama",
+    "El gato está al lado de la cama"
+   ]
+  },
+  "answer": "El gato está debajo de la cama",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: una puerta azul",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "a blue door",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adjectives-basic",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "are",
+    "in",
+    "There",
+    "kitchen",
+    "the",
+    "two",
+    "chairs"
+   ]
+  },
+  "answer": "There are two chairs in the kitchen",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Are there ___ windows in your room?",
+   "hint": "some / any"
+  },
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "some-any",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The wallet is in the bag"
+  },
+  "answer": "The wallet is in the bag",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "prepositions-of-place",
+  "vocab": null
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "wardrobe",
+     "placard / armario"
+    ],
+    [
+     "mirror",
+     "espejo"
+    ],
+    [
+     "fridge",
+     "heladera / refrigerador"
+    ],
+    [
+     "carpet",
+     "alfombra"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "wardrobe"
+ }
 ]

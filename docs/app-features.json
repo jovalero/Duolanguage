@@ -1,0 +1,170 @@
+{
+  "app": "Duolanguage",
+  "description": "PWA para aprender ingles (hispanohablantes) por niveles MCER A1-C1",
+  "generated_at": "2026-11-28",
+  "stack": {
+    "frontend": "Next.js 16.4.6 (App Router, Turbopack) + React 19 + Tailwind CSS 4 + lucide-react",
+    "backend": "Supabase (Postgres + RLS + Auth + Storage)",
+    "language": "TypeScript estricto",
+    "monorepo": ["apps/web", "packages/shared", "content/", "scripts/", "supabase/migrations"],
+    "deploy": "Pendiente (corre local en http://localhost:3000)",
+    "repo": "https://github.com/jovalero/Duolanguage.git"
+  },
+  "pwa": {
+    "manifest": {
+      "display": "standalone",
+      "theme_color": "#059669",
+      "icons": ["apple-touch-icon 180x180", "icon-192", "icon-512 maskable"]
+    },
+    "service_worker": {
+      "cache": "duolanguage-pwa-v1",
+      "app_shell": ["/", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png"],
+      "strategy": "Network-first para navegacion (con fallback a cache o '/'), stale-while-revalidate para estaticos del mismo origen",
+      "ignora": ["peticiones cross-origin (Supabase)", "/api/*", "/auth/*"],
+      "push": "Handlers 'push' y 'notificationclick' listos, pero sin suscripcion ni envio implementados"
+    },
+    "install_banner": {
+      "android_chrome": "Usa beforeinstallprompt con boton de instalar",
+      "ios_safari": "Instrucciones paso a paso para 'Agregar a pantalla de inicio'"
+    },
+    "offline_real": "Solo se cachea el shell y paginas ya visitadas; los datos de lecciones vienen de Supabase y NO se guardan offline"
+  },
+  "auth": {
+    "metodos": ["Email + contrasena (minimo 6 caracteres)"],
+    "pantallas": ["/login con pestanas 'Iniciar sesion' y 'Crear cuenta'"],
+    "confirmacion_email": "Al registrarse se envia correo; ruta /auth/callback procesa el enlace",
+    "no_implementado": ["Magic link", "OAuth (Google, etc.)", "Recuperar contrasena"],
+    "sesiones": "@supabase/ssr con cookies + proxy.ts (middleware)",
+    "trigger_db": "handle_new_user crea user_profiles y desbloquea A1 u1 l1"
+  },
+  "modo_invitado": {
+    "acceso": "Nivel A1 completo sin cuenta",
+    "almacenamiento": "localStorage clave 'duolanguage:guest:v1'",
+    "guarda": ["lecciones completadas con mejor puntaje", "racha de dias"],
+    "migracion": "Al iniciar sesion o registrarse sube progreso y racha a Supabase y borra el localStorage",
+    "restriccion": "A2-C1 muestran candado y piden login"
+  },
+  "contenido": {
+    "fuente": "JSON en content/<nivel>/ con enlaces por slug",
+    "niveles": [
+      { "codigo": "A1", "origen": "Paquete oficial a1-completo.zip", "unidades": 8, "lecciones": 41, "gramatica": 30, "vocabulario": 528, "ejercicios": 428, "examen_nivel": "u8-l6" },
+      { "codigo": "A2", "origen": "Generado en esta sesion (requiere revision humana)", "unidades": 8, "lecciones": 25, "gramatica": 16, "vocabulario": 120, "ejercicios": 144 },
+      { "codigo": "B1", "origen": "Generado en esta sesion (requiere revision humana)", "unidades": 10, "lecciones": 31, "gramatica": 20, "vocabulario": 130, "ejercicios": 150 },
+      { "codigo": "B2", "origen": "Generado en esta sesion (requiere revision humana)", "unidades": 10, "lecciones": 31, "gramatica": 20, "vocabulario": 130, "ejercicios": 150 },
+      { "codigo": "C1", "origen": "Generado en esta sesion (requiere revision humana)", "unidades": 12, "lecciones": 37, "gramatica": 24, "vocabulario": 150, "ejercicios": 180 }
+    ],
+    "totales": { "unidades": 48, "lecciones": 165, "gramatica": 110, "vocabulario": 1058, "ejercicios": 1052 },
+    "a1_unidades": [
+      "u1 Hola, mucho gusto",
+      "u2 Numeros, fechas y hora",
+      "u3 Personas y familia",
+      "u4 Mi casa y mis cosas",
+      "u5 Mi rutina diaria",
+      "u6 Comida y compras",
+      "u7 La ciudad y el transporte",
+      "u8 Gustos, trabajo y clima"
+    ],
+    "advertencia_agents_md": "AGENTS.md dice que A2-C1 no deben inventarse; el contenido actual de esos niveles se conservo por decision tuya y debe revisarse",
+    "pendiente_db": "Quedan en Supabase filas antiguas sobrantes de A1 (8 unidades, 22 gramatica, 19 vocab, enlaces). La UI oculta unidades vacias; se purgan con 'npm run seed -- --level a1' al configurar SUPABASE_SERVICE_ROLE_KEY"
+  },
+  "motor_de_ejercicios": {
+    "tipos": [
+      { "tipo": "translate_write", "niveles": "A1-C1", "mecanica": "Escribir traduccion; Enter envia; acepta accepted_answers" },
+      { "tipo": "fill_blank", "niveles": "A1-C1", "mecanica": "Hueco ___ con opciones tactiles o texto libre; pista opcional" },
+      { "tipo": "word_order", "niveles": "A1-C1", "mecanica": "Fichas desordenadas (shuffle determinista); tocar para agregar o quitar" },
+      { "tipo": "listen_choose", "niveles": "A1-C1", "mecanica": "Audio TTS + opciones multiples" },
+      { "tipo": "dictation", "niveles": "A1-C1", "mecanica": "Escribir lo que se escucha; audio normal y lento" },
+      { "tipo": "match_pairs", "niveles": "A1-C1", "mecanica": "Dos columnas EN/ES; tocar EN reproduce audio; error en rojo, acierto en verde; cuenta como correcto con 1 error o menos" },
+      { "tipo": "reading_comprehension", "niveles": "B1-C1", "mecanica": "Texto Markdown + subpreguntas de opcion multiple; debe acertar todas" },
+      { "tipo": "error_correction", "niveles": "B1-C1", "mecanica": "Reescribir oracion con error" },
+      { "tipo": "rephrase", "niveles": "B2-C1", "mecanica": "Reformular con palabra clave obligatoria" },
+      { "tipo": "writing_prompt", "niveles": "B1-C1", "mecanica": "Redaccion con rubrica y contador de palabras; SIN correccion automatica: se marca correcta al alcanzar el minimo de palabras y muestra respuesta modelo" }
+    ],
+    "feedback": "Panel inferior verde/rojo con 'Respuesta esperada', boton Escuchar y explicacion en Markdown (se oculta si viene vacia)",
+    "intro_leccion": "Al iniciar cada leccion se muestra intro_md",
+    "barra_progreso": "Indicador X/N y barra superior; boton salir",
+    "reglas": {
+      "leccion_aprobada": ">= 70% de aciertos (cualquier nivel)",
+      "examen_de_nivel": "Usa passing_score del nivel (A1 = 80)",
+      "examen_dinamico": "RPC get_level_exam con 24 ejercicios, muestreo equilibrado por unidad",
+      "reintento": "Boton 'Intentar de nuevo' si no se aprueba",
+      "desbloqueo": "Al aprobar se desbloquea la siguiente leccion del nivel"
+    }
+  },
+  "respuestas": {
+    "normalizeAnswer": ["apostrofo tipografico a recto", "trim", "minusculas", "colapsa espacios", "quita puntuacion final . , ! ?"],
+    "checkAnswer": "Compara contra answer y accepted_answers",
+    "tests_unitarios": 3
+  },
+  "audio": {
+    "primario": "MP3 en Supabase Storage bucket 'audio-lessons' si audio_asset_id existe (hoy ninguno cargado)",
+    "fallback": "Web Speech API del navegador",
+    "velocidades_tts": { "normal": 0.94, "lenta": 0.68 },
+    "velocidad_mp3_lenta": 0.75,
+    "voces_preferidas": ["Google US English", "Samantha", "Microsoft Aria Online", "Microsoft Jenny Online", "Google UK English Female", "Daniel"],
+    "donde_suena": ["listen_choose", "dictation", "match_pairs (al tocar EN)", "boton Escuchar del feedback", "ejemplos de la guia gramatical"]
+  },
+  "ui": {
+    "ruta_de_aprendizaje": {
+      "selector_nivel": "A1-C1 con candado para invitados en A2-C1",
+      "cabecera": "Logo, nivel, lecciones completadas/total, % y racha con llama",
+      "barra_progreso_global": true,
+      "objetivos_can_do": "Desplegable con los objetivos comunicativos del nivel",
+      "tarjetas_de_unidad": "Titulo, descripcion, avance X/Y",
+      "estados_leccion": ["completada (Repasar + nota %)", "actual (Practicar)", "bloqueada (candado)"],
+      "examen_final": "Estilo dorado con medalla"
+    },
+    "guia_gramatical": "Modal por unidad con explicacion Markdown (tablas) y ejemplos EN/ES con boton de audio",
+    "pantalla_final": "Puntaje, aciertos, racha, boton siguiente leccion, volver a la ruta",
+    "diseno": "Mobile-first desde 360px, safe-areas iOS, botones tactiles >= 44px",
+    "textos": "Espanol, hoy dentro de los componentes (AGENTS.md pide moverlos a archivos aparte)"
+  },
+  "racha": {
+    "calculo": "computeNextStreak por zona horaria del usuario (por defecto America/Argentina/Buenos_Aires)",
+    "se_actualiza": "Al aprobar una leccion",
+    "invitado": "localStorage; usuario: user_profiles.streak_count"
+  },
+  "base_de_datos": {
+    "proyecto": "zwtgagmwqvbkkxncuumm (sa-east-1)",
+    "tablas_contenido": ["levels", "units", "lessons", "grammar_points", "lesson_grammar", "vocab_items", "lesson_vocab", "exercises"],
+    "tablas_usuario": ["user_profiles", "user_lesson_progress", "user_vocab_srs", "user_writing_submissions"],
+    "rls": {
+      "anon": "Solo lectura de contenido A1",
+      "authenticated": "Lectura A1-C1",
+      "tablas_usuario": "(select auth.uid()) = user_id",
+      "escritura_contenido": "Solo service_role"
+    },
+    "rpc": "get_level_exam(p_level_code, p_limit) security definer, search_path vacio",
+    "triggers": ["set_updated_at en todas las tablas", "handle_new_user"],
+    "storage": "Bucket publico audio-lessons"
+  },
+  "herramientas_de_desarrollo": {
+    "scripts_npm": {
+      "dev": "Servidor de desarrollo",
+      "build": "Build de produccion",
+      "start": "Servidor de produccion",
+      "lint": "lint:content + typecheck",
+      "lint:content": "Valida los 5 niveles (referencias, lemas unicos, posiciones unicas, apostrofos rectos, respuestas dentro de opciones, tokens de word_order)",
+      "seed": "Carga idempotente por clave natural (requiere SUPABASE_SERVICE_ROLE_KEY)",
+      "seed:dry-run": "Valida sin escribir",
+      "test": "Pruebas unitarias con node:test",
+      "typecheck": "tsc --noEmit"
+    },
+    "formatos_aceptados_por_el_linter": ["vocab.json agrupado por leccion o array plano", "pares match_pairs como [en, es] u objeto", "ejemplos con en/es o target/native", "level con passing_score o pass_score", "lecciones con unit o unit_slug", "ejercicios con lesson o lesson_slug"]
+  },
+  "no_implementado_aun": [
+    "Seccion 'Mi gramatica' (dominado / aprendiendo / nuevo)",
+    "Tarjetas tipo Anki con repeticion espaciada FSRS (ts-fsrs); user_vocab_srs existe pero no se usa",
+    "Tabla de intentos por ejercicio y calculo de dominio de gramatica",
+    "Criterio de 'nivel completado' (80% gramatica dominada + 80% vocabulario con buena retencion + examen aprobado)",
+    "Tarjetas nuevas por dia configurables",
+    "Correccion de redacciones con IA (user_writing_submissions existe pero no se usa)",
+    "Notificaciones push y recordatorios",
+    "Test de nivelacion inicial",
+    "Audio pregrabado",
+    "Pruebas end-to-end con Playwright y pruebas con Vitest (hoy node:test)",
+    "Despliegue en Vercel y prueba en celular real",
+    "Magic link, OAuth y recuperar contrasena",
+    "SUPABASE_SERVICE_ROLE_KEY real en .env (necesaria para npm run seed)"
+  ]
+}

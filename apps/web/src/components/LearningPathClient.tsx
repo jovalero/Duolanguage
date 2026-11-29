@@ -300,7 +300,7 @@ export function LearningPathClient({
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-emerald-700">
-                Ruta Oficial · Aprobación {passingScore}%
+                Ruta Oficial · Examen {passingScore}% · Lecciones 70%
               </p>
               <h1 className="mt-0.5 text-xl font-extrabold text-slate-900">
                 {levelTitle}

@@ -1,491 +1,1028 @@
 [
-  {
-    "lesson_slug": "u8-l1",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa con el pasado correcto de 'to be' para 'we'.",
-    "content": {
-      "sentence": "We ___ very tired after work last night.",
-      "hint": "you / we / they -> were",
-      "options": ["were", "was", "are"]
-    },
-    "answer": "were",
-    "accepted_answers": [],
-    "explanation_md": "En pasado (*last night*), **you / we / they** toman siempre **were**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "last night"
+ {
+  "lesson": "u8-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "doctor",
+     "médico/a"
+    ],
+    [
+     "nurse",
+     "enfermero/a"
+    ],
+    [
+     "lawyer",
+     "abogado/a"
+    ],
+    [
+     "driver",
+     "conductor/a"
+    ],
+    [
+     "farmer",
+     "agricultor/a"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u8-l1",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: El hotel estaba muy limpio y cómodo.",
-    "content": { "direction": "es-en", "source_text": "El hotel estaba muy limpio y cómodo." },
-    "answer": "The hotel was very clean and comfortable.",
-    "accepted_answers": [],
-    "explanation_md": "Para singular (**The hotel** = *it*), el pasado de *is* es **was**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "hotel"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "doctor"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She is ___ engineer.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u8-l1",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar dónde estuvo alguien ayer.",
-    "content": {
-      "words": ["yesterday", "you", "Where", "were"],
-      "translation": "¿Dónde estuviste ayer?"
-    },
-    "answer": "Where were you yesterday",
-    "accepted_answers": [],
-    "explanation_md": "Con **you** siempre usamos **were**, incluso cuando nos referimos a una sola persona.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "yesterday"
+  "answer": "an",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "engineer"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He is ___ doctor.",
+   "hint": "a / an"
   },
-  {
-    "lesson_slug": "u8-l1",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "She was very happy at her birthday dinner yesterday.",
-      "options": [
-        "She was very happy at her birthday dinner yesterday.",
-        "She wasn't happy at work yesterday morning.",
-        "They were very happy at the hotel last night."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "She was very happy at her birthday dinner yesterday.",
-    "accepted_answers": [],
-    "explanation_md": "**She was** equivale tanto a *ella fue* como a *ella estuvo / estaba*.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "happy"
+  "answer": "a",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "doctor"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Soy dentista.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l1",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "I wasn't tired last night.",
-      "audio_asset_id": null
-    },
-    "answer": "I wasn't tired last night.",
-    "accepted_answers": ["I was not tired last night."],
-    "explanation_md": "**Wasn't** es la contracción negativa de *was not* para *I / he / she / it*.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "tired"
+  "answer": "I am a dentist",
+  "accepted_answers": [
+   "I'm a dentist"
+  ],
+  "explanation_md": "Con profesiones hay que usar *a / an*.",
+  "grammar": "articles",
+  "vocab": "dentist"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi padre es mecánico.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l1",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta cada expresión de tiempo o estado con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "yesterday", "es": "ayer" },
-        { "en": "last night", "es": "anoche" },
-        { "en": "hotel", "es": "hotel" },
-        { "en": "tired", "es": "cansado" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Palabras frecuentes al relatar experiencias recientes.",
-    "grammar": null,
-    "vocab": "yesterday"
+  "answer": "My father is a mechanic",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "mechanic"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella trabaja en una fábrica.",
+  "content": {
+   "direction": "es-en"
   },
-
-  {
-    "lesson_slug": "u8-l2",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa la oración negativa en pasado.",
-    "content": {
-      "sentence": "Fortunately, our train ___ late yesterday.",
-      "hint": "singular negativo -> wasn't",
-      "options": ["wasn't", "weren't", "didn't"]
-    },
-    "answer": "wasn't",
-    "accepted_answers": ["was not"],
-    "explanation_md": "*Be late* usa el verbo *to be*, por lo que en pasado negamos con **wasn't** (nunca *didn't late*).",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "train"
+  "answer": "She works in a factory",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": "factory"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He is a police officer",
+   "options": [
+    "Él es policía",
+    "Él es abogado",
+    "Él es conductor"
+   ]
   },
-  {
-    "lesson_slug": "u8-l2",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Estuvimos en el aeropuerto temprano.",
-    "content": { "direction": "es-en", "source_text": "Estuvimos en el aeropuerto temprano." },
-    "answer": "We were at the airport early.",
-    "accepted_answers": [],
-    "explanation_md": "Con lugares específicos de tránsito como **the airport** o *the station* usamos **at**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "airport"
+  "answer": "Él es policía",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "police officer"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "a",
+    "is",
+    "She",
+    "singer"
+   ]
   },
-  {
-    "lesson_slug": "u8-l2",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar cómo estuvieron las vacaciones.",
-    "content": {
-      "words": ["vacation", "How", "your", "was"],
-      "translation": "¿Cómo estuvieron tus vacaciones?"
-    },
-    "answer": "How was your vacation",
-    "accepted_answers": [],
-    "explanation_md": "En inglés **vacation** se usa en singular, por lo que concuerda con **was**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "vacation"
+  "answer": "She is a singer",
+  "accepted_answers": [
+   "She's a singer"
+  ],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "singer"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My sister is a nurse"
   },
-  {
-    "lesson_slug": "u8-l2",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "The bus tickets weren't expensive at all.",
-      "options": [
-        "The bus tickets weren't expensive at all.",
-        "The train ticket was very expensive.",
-        "The buses weren't near the airport."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "The bus tickets weren't expensive at all.",
-    "accepted_answers": [],
-    "explanation_md": "Como **tickets** es plural, el pasado negativo es **weren't**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "ticket"
+  "answer": "My sister is a nurse",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "articles",
+  "vocab": "nurse"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿A qué te dedicas?",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l2",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la pregunta.",
-    "content": {
-      "audio_text": "Were they on the bus at eight?",
-      "audio_asset_id": null
-    },
-    "answer": "Were they on the bus at eight?",
-    "accepted_answers": ["Were they on the bus at 8?", "Were they on the bus at eight"],
-    "explanation_md": "Con medios de transporte público grandes usamos **on** (*on the bus, on the train, on the plane*).",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "bus"
+  "answer": "What do you do",
+  "accepted_answers": [
+   "What do you do for a living"
+  ],
+  "explanation_md": "*What do you do?* significa ¿a qué te dedicas?, no ¿qué haces ahora?",
+  "grammar": "present-simple-questions",
+  "vocab": "job"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 11,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "office",
+     "oficina"
+    ],
+    [
+     "manager",
+     "gerente"
+    ],
+    [
+     "secretary",
+     "secretario/a"
+    ],
+    [
+     "artist",
+     "artista"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u8-l2",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Relaciona el vocabulario de viajes con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "vacation", "es": "vacaciones" },
-        { "en": "airport", "es": "aeropuerto" },
-        { "en": "train", "es": "tren" },
-        { "en": "ticket", "es": "pasaje" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Términos clave de transporte y turismo.",
-    "grammar": null,
-    "vocab": "vacation"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "office"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I ___ swimming.",
+   "hint": "me encanta"
   },
-
-  {
-    "lesson_slug": "u8-l3",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Completa el plan futuro con 'be going to'.",
-    "content": {
-      "sentence": "I am ___ to visit my parents tomorrow.",
-      "hint": "am + going + to + verbo",
-      "options": ["going", "go", "goes"]
-    },
-    "answer": "going",
-    "accepted_answers": [],
-    "explanation_md": "La estructura de futuro cercano es **am / is / are + going to + verbo base**.",
-    "grammar": "a1-going-to-plans",
-    "vocab": "visit"
+  "answer": "love",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": "love"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ getting up early.",
+   "hint": "odia"
   },
-  {
-    "lesson_slug": "u8-l3",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Vamos a viajar en tren la semana que viene.",
-    "content": { "direction": "es-en", "source_text": "Vamos a viajar en tren la semana que viene." },
-    "answer": "We're going to travel by train next week.",
-    "accepted_answers": ["We are going to travel by train next week."],
-    "explanation_md": "**Next week** no lleva artículo *the* en inglés (*next week*, nunca *the next week*).",
-    "grammar": "a1-going-to-plans",
-    "vocab": "travel"
+  "answer": "hates",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": "hate"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 3,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me gusta la música.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l3",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar los planes de esta noche.",
-    "content": {
-      "words": ["tonight", "cook", "to", "going", "you", "Are"],
-      "translation": "¿Vas a cocinar esta noche?"
-    },
-    "answer": "Are you going to cook tonight",
-    "accepted_answers": [],
-    "explanation_md": "En preguntas invertimos el verbo *to be* al comienzo: **Are you going to...?**",
-    "grammar": "a1-going-to-plans",
-    "vocab": "tonight"
+  "answer": "I like music",
+  "accepted_answers": [],
+  "explanation_md": "En inglés el sujeto es la persona: *I like music*, no *Music likes me*.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "music"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Le gusta jugar al fútbol. (a él)",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la oración exacta.",
-    "content": {
-      "audio_text": "She isn't going to work tomorrow; she's on vacation.",
-      "options": [
-        "She isn't going to work tomorrow; she's on vacation.",
-        "She is going to start her new job tomorrow.",
-        "He wasn't at work yesterday because he was sick."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "She isn't going to work tomorrow; she's on vacation.",
-    "accepted_answers": [],
-    "explanation_md": "**Isn't going to work** niega un plan futuro.",
-    "grammar": "a1-going-to-plans",
-    "vocab": "tomorrow"
+  "answer": "He likes playing football",
+  "accepted_answers": [
+   "He likes to play football"
+  ],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": "football"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "I love ___.",
+   "hint": "ella (pronombre objeto)"
   },
-  {
-    "lesson_slug": "u8-l3",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
-    "content": {
-      "audio_text": "They're going to visit Rome next week.",
-      "audio_asset_id": null
-    },
-    "answer": "They're going to visit Rome next week.",
-    "accepted_answers": ["They are going to visit Rome next week."],
-    "explanation_md": "En inglés *visit* es transitivo directo: **visit Rome** / **visit my friends** (sin *a*).",
-    "grammar": "a1-going-to-plans",
-    "vocab": "next week"
+  "answer": "her",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "object-pronouns",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She likes ___.",
+   "hint": "nosotros (pronombre objeto)"
   },
-  {
-    "lesson_slug": "u8-l3",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Empareja las expresiones futuras con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "tomorrow", "es": "mañana" },
-        { "en": "tonight", "es": "esta noche" },
-        { "en": "next week", "es": "la semana que viene" },
-        { "en": "travel", "es": "viajar" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Marcadores temporales esenciales para hablar de planes.",
-    "grammar": null,
-    "vocab": "tomorrow"
+  "answer": "us",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "object-pronouns",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ayúdame, por favor.",
+  "content": {
+   "direction": "es-en"
   },
-
-  {
-    "lesson_slug": "u8-l4",
-    "position": 1,
-    "type": "fill_blank",
-    "prompt": "Selecciona el verbo adecuado según el marcador 'yesterday'.",
-    "content": {
-      "sentence": "Yesterday ___ cold, but today is warm and sunny.",
-      "hint": "pasado singular",
-      "options": ["was", "is", "going"]
-    },
-    "answer": "was",
-    "accepted_answers": [],
-    "explanation_md": "Contrastamos el pasado (**Yesterday was**) con el presente (**today is**).",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "today"
+  "answer": "Help me, please",
+  "accepted_answers": [
+   "Please help me",
+   "Help me please"
+  ],
+  "explanation_md": null,
+  "grammar": "object-pronouns",
+  "vocab": "help"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "him",
+    "I",
+    "like"
+   ]
   },
-  {
-    "lesson_slug": "u8-l4",
-    "position": 2,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Voy a aprender un nuevo idioma.",
-    "content": { "direction": "es-en", "source_text": "Voy a aprender un nuevo idioma." },
-    "answer": "I'm going to learn a new language.",
-    "accepted_answers": ["I am going to learn a new language."],
-    "explanation_md": "**I'm going to learn** expresa una meta o intención personal decidida.",
-    "grammar": "a1-going-to-plans",
-    "vocab": "learn"
+  "answer": "I like him",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "object-pronouns",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 9,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "They don't like cooking",
+   "options": [
+    "No les gusta cocinar",
+    "Les gusta cocinar",
+    "No saben cocinar"
+   ]
   },
-  {
-    "lesson_slug": "u8-l4",
-    "position": 3,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para describir el inglés.",
-    "content": {
-      "words": ["useful", "is", "language", "English", "a"],
-      "translation": "El inglés es un idioma útil."
-    },
-    "answer": "English is a useful language",
-    "accepted_answers": [],
-    "explanation_md": "¡Nota fonética clave! *Useful* comienza con sonido consonántico `/juː/`, por eso lleva **a** (*a useful language*), no *an*.",
-    "grammar": "a1-indefinite-articles-a-an",
-    "vocab": "language"
+  "answer": "No les gusta cocinar",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": "cook"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I love listening to music"
   },
-  {
-    "lesson_slug": "u8-l4",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha la secuencia temporal y elige la opción exacta.",
-    "content": {
-      "audio_text": "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
-      "options": [
-        "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
-        "Yesterday I was in London, today I'm in Rome, and tomorrow I'm going to Madrid.",
-        "Today I'm in Madrid, and next week I'm going to travel to Paris."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "Yesterday I was in Madrid, today I'm in Paris, and tomorrow I'm going to visit London.",
-    "accepted_answers": [],
-    "explanation_md": "Síntesis perfecta de pasado (**was**), presente (**I'm**) y futuro con plan (**I'm going to visit**).",
-    "grammar": "a1-going-to-plans",
-    "vocab": "visit"
+  "answer": "I love listening to music",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": "listen"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 11,
+  "type": "match_pairs",
+  "prompt": "Une cada pronombre sujeto con su pronombre objeto.",
+  "content": {
+   "pairs": [
+    [
+     "I",
+     "me"
+    ],
+    [
+     "he",
+     "him"
+    ],
+    [
+     "we",
+     "us"
+    ],
+    [
+     "they",
+     "them"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u8-l4",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración.",
-    "content": {
-      "audio_text": "Today we're studying for tomorrow's class.",
-      "audio_asset_id": null
-    },
-    "answer": "Today we're studying for tomorrow's class.",
-    "accepted_answers": ["Today we are studying for tomorrow's class."],
-    "explanation_md": "**Tomorrow's class** usa `'s` temporal (*la clase de mañana*).",
-    "grammar": "a1-present-continuous",
-    "vocab": "today"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "object-pronouns",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "sun",
+     "sol"
+    ],
+    [
+     "rain",
+     "lluvia"
+    ],
+    [
+     "snow",
+     "nieve"
+    ],
+    [
+     "wind",
+     "viento"
+    ],
+    [
+     "cloud",
+     "nube"
+    ]
+   ]
   },
-  {
-    "lesson_slug": "u8-l4",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta la línea de tiempo y aprendizaje con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "yesterday", "es": "ayer" },
-        { "en": "today", "es": "hoy" },
-        { "en": "learn", "es": "aprender" },
-        { "en": "language", "es": "idioma" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "Repaso léxico temporal.",
-    "grammar": null,
-    "vocab": "language"
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "sun"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ is sunny today.",
+   "hint": "hace sol"
   },
-
-  {
-    "lesson_slug": "u8-l5",
-    "position": 1,
-    "type": "word_order",
-    "prompt": "Ordena las palabras para preguntar si estás listo para el examen.",
-    "content": {
-      "words": ["exam", "ready", "for", "you", "the", "Are"],
-      "translation": "¿Estás listo para el examen?"
-    },
-    "answer": "Are you ready for the exam",
-    "accepted_answers": [],
-    "explanation_md": "El adjetivo **ready** va acompañado de la preposición **for** delante de sustantivos (*ready for the exam*).",
-    "grammar": "a1-verb-be-negative-questions",
-    "vocab": "ready"
+  "answer": "It",
+  "accepted_answers": [],
+  "explanation_md": "En inglés el clima necesita sujeto: *It is sunny*, no *Is sunny*.",
+  "grammar": "dummy-it",
+  "vocab": "sunny"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "It ___ raining.",
+   "hint": "is / are"
   },
-  {
-    "lesson_slug": "u8-l5",
-    "position": 2,
-    "type": "fill_blank",
-    "prompt": "Repaso integrador: elige el auxiliar correcto en Present Simple.",
-    "content": {
-      "sentence": "Where ___ your brother live and work?",
-      "hint": "your brother = he",
-      "options": ["does", "do", "is"]
-    },
-    "answer": "does",
-    "accepted_answers": [],
-    "explanation_md": "Con verbos de acción (*live, work*) y tercera persona singular (*your brother*), el auxiliar interrogativo es **does**.",
-    "grammar": "a1-present-simple-neg-questions",
-    "vocab": "work"
+  "answer": "is",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 4,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hace frío hoy.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l5",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: El examen de inglés no fue difícil.",
-    "content": { "direction": "es-en", "source_text": "El examen de inglés no fue difícil." },
-    "answer": "The English exam wasn't difficult.",
-    "accepted_answers": ["The English exam was not difficult.", "The English exam wasn't hard."],
-    "explanation_md": "**The English exam** (modificador delante del sustantivo) + **wasn't difficult**.",
-    "grammar": "a1-past-simple-was-were",
-    "vocab": "exam"
+  "answer": "It is cold today",
+  "accepted_answers": [
+   "It's cold today"
+  ],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "cold"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Está nublado.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l5",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y selecciona la frase exacta.",
-    "content": {
-      "audio_text": "I can introduce myself, order food, and talk about my plans!",
-      "options": [
-        "I can introduce myself, order food, and talk about my plans!",
-        "I can't introduce myself or order coffee yet.",
-        "We're going to start Unit One next week."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "I can introduce myself, order food, and talk about my plans!",
-    "accepted_answers": [],
-    "explanation_md": "Resume los principales objetivos comunicativos alcanzados en todo el nivel A1.",
-    "grammar": "a1-can-ability",
-    "vocab": "order"
+  "answer": "It is cloudy",
+  "accepted_answers": [
+   "It's cloudy"
+  ],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "cloudy"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hoy hay mucho viento.",
+  "content": {
+   "direction": "es-en"
   },
-  {
-    "lesson_slug": "u8-l5",
-    "position": 5,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración final de preparación.",
-    "content": {
-      "audio_text": "We're ready, and we're going to pass the exam!",
-      "audio_asset_id": null
-    },
-    "answer": "We're ready, and we're going to pass the exam!",
-    "accepted_answers": ["We are ready, and we are going to pass the exam!", "We're ready and we're going to pass the exam"],
-    "explanation_md": "**Pass an exam** significa *aprobar un examen* (mientras que *take an exam* es *rendirlo*).",
-    "grammar": "a1-going-to-plans",
-    "vocab": "exam"
+  "answer": "It is very windy today",
+  "accepted_answers": [
+   "It's very windy today"
+  ],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "windy"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 7,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It's snowing",
+   "options": [
+    "Está nevando",
+    "Está lloviendo",
+    "Hace sol"
+   ]
   },
-  {
-    "lesson_slug": "u8-l5",
-    "position": 6,
-    "type": "match_pairs",
-    "prompt": "Conecta los conceptos clave finales del nivel A1.",
-    "content": {
-      "pairs": [
-        { "en": "ready", "es": "listo" },
-        { "en": "exam", "es": "examen" },
-        { "en": "ticket", "es": "pasaje" },
-        { "en": "visit", "es": "visitar" }
-      ]
-    },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "¡Último repaso completado! Ya puedes avanzar a `u8-l6` para rendir la certificación A1.",
-    "grammar": null,
-    "vocab": "ready"
-  }
+  "answer": "Está nevando",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "snow"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 8,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "spring",
+     "primavera"
+    ],
+    [
+     "summer",
+     "verano"
+    ],
+    [
+     "autumn",
+     "otoño"
+    ],
+    [
+     "winter",
+     "invierno"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": null,
+  "vocab": "spring"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 9,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "is",
+    "It",
+    "warm",
+    "today"
+   ]
+  },
+  "answer": "It is warm today",
+  "accepted_answers": [
+   "It's warm today"
+  ],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "warm"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 10,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "It is hot in summer"
+  },
+  "answer": "It is hot in summer",
+  "accepted_answers": [
+   "It's hot in summer"
+  ],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "summer"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Llueve en invierno.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It rains in winter",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": "winter"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ is your birthday?",
+   "hint": "cuándo"
+  },
+  "answer": "When",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "when"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ are you tired? Because I work a lot.",
+   "hint": "por qué"
+  },
+  "answer": "Why",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "why"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ are you? I'm fine.",
+   "hint": "cómo"
+  },
+  "answer": "How",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "how"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ book is yours?",
+   "hint": "cuál"
+  },
+  "answer": "Which",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "which"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Por qué estás feliz?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Why are you happy",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "why"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Porque es viernes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Because it is Friday",
+  "accepted_answers": [
+   "Because it's Friday"
+  ],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "because"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "is",
+    "When",
+    "class",
+    "the"
+   ]
+  },
+  "answer": "When is the class",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "when"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Which one is yours?",
+   "options": [
+    "¿Cuál es el tuyo?",
+    "¿Quién es el tuyo?",
+    "¿Dónde está el tuyo?"
+   ]
+  },
+  "answer": "¿Cuál es el tuyo?",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "which"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 9,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I am happy because it is Friday"
+  },
+  "answer": "I am happy because it is Friday",
+  "accepted_answers": [
+   "I'm happy because it's Friday",
+   "I'm happy because it is Friday",
+   "I am happy because it's Friday"
+  ],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "because"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "when",
+     "cuándo"
+    ],
+    [
+     "why",
+     "por qué"
+    ],
+    [
+     "how",
+     "cómo"
+    ],
+    [
+     "which",
+     "cuál"
+    ],
+    [
+     "who",
+     "quién"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "when"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cómo estás?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How are you",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "question-words",
+  "vocab": "how"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 1,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hola, soy Tom y soy de España.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Hello, I am Tom and I am from Spain",
+  "accepted_answers": [
+   "Hello, I'm Tom and I'm from Spain",
+   "Hi, I am Tom and I am from Spain",
+   "Hi, I'm Tom and I'm from Spain"
+  ],
+  "explanation_md": null,
+  "grammar": "to-be-affirmative",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 2,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo 30 años.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am 30",
+  "accepted_answers": [
+   "I'm 30",
+   "I am 30 years old",
+   "I'm 30 years old"
+  ],
+  "explanation_md": null,
+  "grammar": "age-with-be",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There ___ two beds in the room.",
+   "hint": "is / are"
+  },
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "there-is-are",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "She ___ up at seven.",
+   "hint": "get"
+  },
+  "answer": "gets",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No me gusta cocinar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I don't like cooking",
+  "accepted_answers": [
+   "I do not like cooking",
+   "I don't like to cook",
+   "I do not like to cook"
+  ],
+  "explanation_md": null,
+  "grammar": "like-love-hate-ing",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera un café, por favor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like a coffee, please",
+  "accepted_answers": [
+   "I'd like a coffee, please",
+   "I would like a coffee please",
+   "I'd like a coffee please"
+  ],
+  "explanation_md": null,
+  "grammar": "would-like",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Gira a la izquierda.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Turn left",
+  "accepted_answers": [
+   "Turn left."
+  ],
+  "explanation_md": null,
+  "grammar": "imperatives",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estoy estudiando ahora.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am studying now",
+  "accepted_answers": [
+   "I'm studying now"
+  ],
+  "explanation_md": null,
+  "grammar": "present-continuous",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 9,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "It is raining today",
+   "options": [
+    "Hoy está lloviendo",
+    "Hoy hace sol",
+    "Hoy hace frío"
+   ]
+  },
+  "answer": "Hoy está lloviendo",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "dummy-it",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 10,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "much",
+    "How",
+    "is",
+    "this",
+    "jacket"
+   ]
+  },
+  "answer": "How much is this jacket",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "demonstratives",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 11,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My brother is a doctor and he works in a hospital"
+  },
+  "answer": "My brother is a doctor and he works in a hospital",
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "present-simple-third-person",
+  "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 12,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "always",
+     "siempre"
+    ],
+    [
+     "usually",
+     "generalmente"
+    ],
+    [
+     "sometimes",
+     "a veces"
+    ],
+    [
+     "never",
+     "nunca"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": null,
+  "grammar": "adverbs-of-frequency",
+  "vocab": null
+ }
 ]
