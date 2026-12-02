@@ -10,6 +10,7 @@ import {
   type PathGrammarItem,
   type PathUnitItem,
 } from '@/components/LearningPathClient';
+import { computeDailyGoalProgress } from '@/lib/navigation';
 
 export default async function HomePage({
   searchParams,
@@ -26,18 +27,21 @@ export default async function HomePage({
 
   let initialStreak = 0;
   let profileLevelCode = 'A1';
+  let timeZone = 'America/Argentina/Buenos_Aires';
+  let lastActivityDate: string | null = null;
+  const completedTimestamps: Array<string | null> = [];
   const initialProgress: InitialProgressMap = {};
 
   if (userId) {
     const [profileRes, progressRes] = await Promise.all([
       supabase
         .from('user_profiles')
-        .select('streak_count, current_level_code')
+        .select('streak_count, current_level_code, last_activity_date, timezone')
         .eq('user_id', userId)
         .maybeSingle(),
       supabase
         .from('user_lesson_progress')
-        .select('lesson_id, status, score')
+        .select('lesson_id, status, score, completed_at')
         .eq('user_id', userId),
     ]);
 
@@ -45,6 +49,11 @@ export default async function HomePage({
     if (profileRes.data?.current_level_code) {
       profileLevelCode = profileRes.data.current_level_code;
     }
+    if (profileRes.data?.timezone) {
+      timeZone = profileRes.data.timezone;
+    }
+    lastActivityDate = profileRes.data?.last_activity_date ?? null;
+
     for (const row of progressRes.data ?? []) {
       if (row.status === 'unlocked' || row.status === 'completed') {
         initialProgress[row.lesson_id] = {
@@ -52,8 +61,18 @@ export default async function HomePage({
           score: row.score,
         };
       }
+      if (row.status === 'completed') {
+        completedTimestamps.push(row.completed_at);
+      }
     }
   }
+
+  const dailyGoal = computeDailyGoalProgress({
+    completedTimestamps,
+    lastActivityDate,
+    timeZone,
+    dailyTarget: 1,
+  });
 
   const validCodes = ['A1', 'A2', 'B1', 'B2', 'C1'];
   const normalizedParam = requestedLevelParam?.toUpperCase();
@@ -197,6 +216,8 @@ export default async function HomePage({
       units={units}
       userEmail={userEmail}
       initialStreak={initialStreak}
+      initialCompletedToday={dailyGoal.completedToday}
+      timeZone={timeZone}
       initialProgress={initialProgress}
     />
   );

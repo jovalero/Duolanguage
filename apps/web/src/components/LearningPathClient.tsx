@@ -2,25 +2,21 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import {
   Award,
   BookOpen,
   Check,
   ChevronRight,
-  Flame,
   Lock,
-  LogOut,
   Play,
-  UserCheck,
-  UserPlus,
   Volume2,
   X,
 } from 'lucide-react';
 import type { GrammarExampleJson } from '@duolanguage/shared';
-import { createClient } from '@/lib/supabase/client';
 import { readGuestState } from '@/lib/guest-progress';
 import { playEnglishAudio } from '@/lib/audio';
+import { computeDailyGoalProgress } from '@/lib/navigation';
+import { AppNavigation } from './AppNavigation';
 import { RichText } from './RichText';
 import { PwaInstallBanner } from './PwaInstallBanner';
 
@@ -69,6 +65,8 @@ interface Props {
   units: PathUnitItem[];
   userEmail: string | null;
   initialStreak: number;
+  initialCompletedToday?: number;
+  timeZone?: string;
   initialProgress: InitialProgressMap;
 }
 
@@ -84,11 +82,13 @@ export function LearningPathClient({
   units,
   userEmail,
   initialStreak,
+  initialCompletedToday = 0,
+  timeZone = 'America/Argentina/Buenos_Aires',
   initialProgress,
 }: Props) {
-  const router = useRouter();
   const [guestLoaded, setGuestLoaded] = useState(Boolean(userEmail));
   const [guestStreak, setGuestStreak] = useState(0);
+  const [guestCompletedToday, setGuestCompletedToday] = useState(0);
   const [guestProgress, setGuestProgress] = useState<InitialProgressMap>({});
   const [activeGrammarUnit, setActiveGrammarUnit] =
     useState<PathUnitItem | null>(null);
@@ -103,13 +103,31 @@ export function LearningPathClient({
         score: rec.score,
       };
     }
+    const goal = computeDailyGoalProgress({
+      completedTimestamps: Object.values(guest.completedLessons).map(
+        (r) => r.completedAt
+      ),
+      lastActivityDate: guest.lastActivityDate,
+      timeZone,
+      dailyTarget: 1,
+    });
     setGuestStreak(guest.streakCount);
+    setGuestCompletedToday(goal.completedToday);
     setGuestProgress(mapped);
     setGuestLoaded(true);
-  }, [userEmail]);
+  }, [userEmail, timeZone]);
 
   const effectiveProgress = userEmail ? initialProgress : guestProgress;
-  const effectiveStreak = userEmail ? initialStreak : guestStreak;
+  const effectiveStreak = userEmail
+    ? initialStreak
+    : guestLoaded
+      ? guestStreak
+      : initialStreak;
+  const effectiveCompletedToday = userEmail
+    ? initialCompletedToday
+    : guestLoaded
+      ? guestCompletedToday
+      : initialCompletedToday;
 
   // Ordered flat list of all lessons to compute sequential unlocking cleanly
   const orderedLessons = useMemo(
@@ -157,96 +175,20 @@ export function LearningPathClient({
     [orderedLessons, effectiveProgress]
   );
 
-  const completionPct =
-    totalLessons > 0 ? Math.round((completedCount / totalLessons) * 100) : 0;
-
-  const handleSignOut = async () => {
-    const supabase = createClient();
-    await supabase.auth.signOut();
-    router.refresh();
-  };
-
   return (
-    <div className="min-h-dvh bg-slate-50 pb-safe">
-      {/* Sticky Mobile-First Top App Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/90 pt-safe backdrop-blur-md">
-        <div className="mx-auto flex max-w-2xl items-center justify-between gap-3 px-4 py-3">
-          <div className="flex items-center gap-2.5">
-            <img
-              src="/icons/icon-192.png"
-              alt="Duolanguage"
-              className="h-9 w-9 rounded-xl shadow-xs"
-            />
-            <div>
-              <div className="flex items-center gap-1.5">
-                <span className="rounded-md bg-emerald-100 px-1.5 py-0.5 text-[11px] font-bold text-emerald-800">
-                  {levelCode}
-                </span>
-                <span className="text-sm font-bold text-slate-900">
-                  Duolanguage
-                </span>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                {completedCount}/{totalLessons} lecciones · {completionPct}%
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-2">
-            {/* Daily Streak Pill */}
-            <div
-              title="Racha de días seguidos practicando"
-              className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800"
-            >
-              <Flame
-                className={`h-4 w-4 ${
-                  effectiveStreak > 0
-                    ? 'fill-amber-500 text-amber-500'
-                    : 'text-amber-400'
-                }`}
-              />
-              <span>{guestLoaded ? effectiveStreak : initialStreak}</span>
-            </div>
-
-            {userEmail ? (
-              <div className="flex items-center gap-1.5">
-                <span className="hidden max-w-[130px] truncate rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700 sm:inline-flex items-center gap-1">
-                  <UserCheck className="h-3.5 w-3.5 text-emerald-600" />
-                  {userEmail}
-                </span>
-                <button
-                  type="button"
-                  onClick={handleSignOut}
-                  title="Cerrar sesión"
-                  className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100"
-                >
-                  <LogOut className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">Salir</span>
-                </button>
-              </div>
-            ) : (
-              <Link
-                href="/login"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-800 active:scale-95"
-              >
-                <UserPlus className="h-3.5 w-3.5" />
-                Guardar progreso
-              </Link>
-            )}
-          </div>
-        </div>
-
-        {/* Course Progress Bar */}
-        <div className="h-1 w-full bg-slate-100">
-          <div
-            className="h-full bg-emerald-500 transition-all duration-500"
-            style={{ width: `${completionPct}%` }}
-          />
-        </div>
-      </header>
+    <div className="min-h-dvh bg-slate-50">
+      <AppNavigation
+        levelCode={levelCode}
+        completedCount={completedCount}
+        totalLessons={totalLessons}
+        streakCount={effectiveStreak}
+        completedToday={effectiveCompletedToday}
+        userEmail={userEmail}
+        timeZone={timeZone}
+      />
 
       {/* Main Content */}
-      <main className="mx-auto max-w-2xl px-4 pt-5 pb-12">
+      <main className="mx-auto max-w-2xl px-4 pt-5 pb-28 md:pb-12">
         <PwaInstallBanner />
 
         {/* CEFR Level Switcher (A1 -> C1) */}
