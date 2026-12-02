@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Alimentos básicos incontables en inglés: *bread* (pan), *milk* (leche), *rice* (arroz), *cheese* (queso) y *chicken* (pollo como comida).",
   "grammar": null,
   "vocab": "bread"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "apples",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Apple* es un sustantivo contable: con números mayores a uno lleva plural regular **apples**.",
   "grammar": "countable-uncountable",
   "vocab": "apple"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "some",
   "accepted_answers": [],
-  "explanation_md": "*Water* es incontable: no lleva *a* ni plural.",
+  "explanation_md": "*Water* es incontable: nunca lleva *a* ni *-s*; para una cantidad indefinida usamos **some**.",
   "grammar": "countable-uncountable",
   "vocab": "water"
  },
@@ -76,7 +76,7 @@
   "accepted_answers": [
    "I need bread"
   ],
-  "explanation_md": "*Bread* es incontable: no se dice *a bread* ni *breads*.",
+  "explanation_md": "*Bread* es incontable en inglés: nunca digas *a bread* ni *two breads*; usa **some bread** (o *a piece/loaf of bread*).",
   "grammar": "countable-uncountable",
   "vocab": "bread"
  },
@@ -95,7 +95,7 @@
   },
   "answer": "Me gusta el café",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para hablar en general de una comida o bebida no usamos *the*: *I like coffee* = *Me gusta el café*.",
   "grammar": null,
   "vocab": "coffee"
  },
@@ -114,7 +114,7 @@
   },
   "answer": "We have some milk",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden afirmativo con incontables: *We + have + some + milk* (*Tenemos algo de leche*).",
   "grammar": "countable-uncountable",
   "vocab": "milk"
  },
@@ -129,7 +129,7 @@
   },
   "answer": "an",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Egg* es contable singular y empieza con sonido de vocal, por eso lleva el artículo **an** (*an egg*).",
   "grammar": "articles",
   "vocab": "egg"
  },
@@ -142,8 +142,10 @@
    "direction": "es-en"
   },
   "answer": "I want two eggs",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I want 2 eggs"
+  ],
+  "explanation_md": "Como *egg* es contable, en plural agrega **-s**: *two eggs*.",
   "grammar": "countable-uncountable",
   "vocab": "egg"
  },
@@ -178,7 +180,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Bebidas y condimentos incontables frecuentes: *juice* (jugo), *tea* (té), *salt* (sal), *sugar* (azúcar) y *soup* (sopa).",
   "grammar": null,
   "vocab": "juice"
  },
@@ -192,9 +194,157 @@
   },
   "answer": "I drink tea and coffee",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Al hablar de gustos o hábitos generales no ponemos artículo antes de *tea* ni *coffee*: *I drink tea and coffee*.",
   "grammar": null,
   "vocab": "tea"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 11,
+  "type": "error_correction",
+  "prompt": "Corrige el error con sustantivos incontables.",
+  "content": {
+   "incorrect_sentence": "I need a butter and two cheeses.",
+   "hint": "Butter y cheese son incontables en inglés"
+  },
+  "answer": "I need some butter and cheese",
+  "accepted_answers": [
+   "I need butter and cheese",
+   "I need some butter and some cheese"
+  ],
+  "explanation_md": "**Butter** (manteca) y **cheese** (queso) son incontables: no llevan *a* ni plural *-s*; usamos *some* o sin artículo.",
+  "grammar": "countable-uncountable",
+  "vocab": "butter"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "We usually eat ___ and salad on Fridays.",
+   "hint": "pescado",
+   "options": [
+    "fish",
+    "a fishs",
+    "fishes"
+   ]
+  },
+  "answer": "fish",
+  "accepted_answers": [],
+  "explanation_md": "Como comida, **fish** (pescado) es incontable y no lleva *-s*: *We eat fish and salad*.",
+  "grammar": "countable-uncountable",
+  "vocab": "fish"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: La sopa está caliente y necesito sal.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The soup is hot and I need salt",
+  "accepted_answers": [
+   "The soup is hot and I need some salt",
+   "The soup's hot and I need salt"
+  ],
+  "explanation_md": "Aquí hablamos de una sopa específica (*The soup*), mientras que **salt** es incontable (*salt* o *some salt*).",
+  "grammar": "countable-uncountable",
+  "vocab": "salt"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "salad",
+    "for",
+    "green",
+    "eat",
+    "I",
+    "a",
+    "lunch"
+   ],
+   "translation": "Como una ensalada verde en el almuerzo."
+  },
+  "answer": "I eat a green salad for lunch",
+  "accepted_answers": [],
+  "explanation_md": "Una porción de ensalada puede usarse con *a* (*a green salad*), y para las comidas del día usamos **for** (*for lunch*).",
+  "grammar": "countable-uncountable",
+  "vocab": "salad"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He doesn't eat meat, so he eats rice and cheese.",
+   "options": [
+    "Él no come carne, así que come arroz y queso.",
+    "Él come carne con arroz y queso todos los días.",
+    "A él no le gusta ni el arroz ni el queso."
+   ]
+  },
+  "answer": "Él no come carne, así que come arroz y queso.",
+  "accepted_answers": [],
+  "explanation_md": "*Meat* (carne), *rice* (arroz) y *cheese* (queso) son los tres incontables y van sin artículo al hablar en general.",
+  "grammar": "countable-uncountable",
+  "vocab": "meat"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 16,
+  "type": "fill_blank",
+  "prompt": "Elige la opción correcta.",
+  "content": {
+   "sentence": "Do we have ___ rice in the cupboard?",
+   "hint": "pregunta con incontable",
+   "options": [
+    "any",
+    "a",
+    "two"
+   ]
+  },
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": "Como *rice* es incontable, no puede llevar *a* ni números; en preguntas usamos **any**.",
+  "grammar": "some-any",
+  "vocab": "rice"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She drinks orange juice for breakfast"
+  },
+  "answer": "She drinks orange juice for breakfast",
+  "accepted_answers": [],
+  "explanation_md": "*Orange juice* (jugo de naranja) es incontable y el modificador *orange* va delante de *juice*.",
+  "grammar": "countable-uncountable",
+  "vocab": "juice"
+ },
+ {
+  "lesson": "u6-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No comemos pollo los lunes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We don't eat chicken on Mondays",
+  "accepted_answers": [
+   "We do not eat chicken on Mondays",
+   "We don't eat chicken on Monday"
+  ],
+  "explanation_md": "Cuando nos referimos a la carne de pollo como alimento, **chicken** es incontable y va sin artículo.",
+  "grammar": "countable-uncountable",
+  "vocab": "chicken"
  },
  {
   "lesson": "u6-l2",
@@ -207,7 +357,7 @@
   },
   "answer": "much",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *milk* es incontable, preguntamos la cantidad con **How much** (*¿Cuánta leche... ?*).",
   "grammar": "countable-uncountable",
   "vocab": "milk"
  },
@@ -222,7 +372,7 @@
   },
   "answer": "many",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *eggs* es contable plural, preguntamos la cantidad con **How many** (*¿Cuántos huevos... ?*).",
   "grammar": "countable-uncountable",
   "vocab": "egg"
  },
@@ -236,7 +386,7 @@
   },
   "answer": "How much water do you drink",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Estructura: **How much + sustantivo incontable (water)** + auxiliar *do* + sujeto + verbo (*drink*).",
   "grammar": "countable-uncountable",
   "vocab": "water"
  },
@@ -250,7 +400,7 @@
   },
   "answer": "How many apples are there",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con contables en plural usamos **How many apples** + **are there** (*¿hay?*).",
   "grammar": "countable-uncountable",
   "vocab": "apple"
  },
@@ -265,7 +415,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones negativas (*aren't*) usamos **any** con plurales (*any tomatoes*).",
   "grammar": "some-any",
   "vocab": "tomato"
  },
@@ -280,7 +430,7 @@
   },
   "answer": "some",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones afirmativas (*I want...*) usamos **some** (*unas / algunas cebollas*).",
   "grammar": "some-any",
   "vocab": "onion"
  },
@@ -299,7 +449,7 @@
   },
   "answer": "¿Cuántas bananas?",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*How many bananas?* pregunta por un plural contable: *¿Cuántas bananas?*.",
   "grammar": null,
   "vocab": "banana"
  },
@@ -318,7 +468,7 @@
   },
   "answer": "How much is it",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**How much is it?** es la frase estándar para preguntar *¿Cuánto cuesta?*.",
   "grammar": "countable-uncountable",
   "vocab": null
  },
@@ -349,7 +499,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Envases y medidas contables (*bottle, cup, kilo*) que permiten contar líquidos o alimentos incontables (*a bottle of water*).",
   "grammar": null,
   "vocab": "bottle"
  },
@@ -363,7 +513,7 @@
   },
   "answer": "I need a kilo of potatoes",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Potato* forma el plural agregando **-es** (*potatoes*), y medimos con **a kilo of** (*un kilo de*).",
   "grammar": null,
   "vocab": "kilo"
  },
@@ -376,10 +526,150 @@
    "direction": "es-en"
   },
   "answer": "I don't have any sugar",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I do not have any sugar",
+   "I haven't got any sugar",
+   "I have no sugar"
+  ],
+  "explanation_md": "En negativa con incontables (*sugar*) usamos **don't have any sugar** (en inglés británico también *haven't got any sugar*).",
   "grammar": "some-any",
   "vocab": "sugar"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa con el cuantificador afirmativo natural.",
+  "content": {
+   "sentence": "We eat ___ pasta and vegetables at home.",
+   "hint": "mucha (afirmativa)",
+   "options": [
+    "a lot of",
+    "many",
+    "a"
+   ]
+  },
+  "answer": "a lot of",
+  "accepted_answers": [
+   "lots of"
+  ],
+  "explanation_md": "En oraciones afirmativas usamos **a lot of** tanto para incontables (*pasta*) como para plurales (*vegetables*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "pasta"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la oración negativa.",
+  "content": {
+   "sentence": "There aren't ___ strawberries in the fridge.",
+   "hint": "muchas (contable plural)",
+   "options": [
+    "many",
+    "much",
+    "a"
+   ]
+  },
+  "answer": "many",
+  "accepted_answers": [],
+  "explanation_md": "Con sustantivos contables en plural (*strawberries*) en negativas usamos **many** (*There aren't many...*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "strawberry"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa la oración negativa.",
+  "content": {
+   "sentence": "I don't eat ___ chocolate.",
+   "hint": "mucho (incontable)",
+   "options": [
+    "much",
+    "many",
+    "a"
+   ]
+  },
+  "answer": "much",
+  "accepted_answers": [],
+  "explanation_md": "*Chocolate* es incontable; en oraciones negativas usamos **much** (*I don't eat much chocolate*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "chocolate"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige el cuantificador antinatural en afirmativa.",
+  "content": {
+   "incorrect_sentence": "She drinks much water every day.",
+   "hint": "En afirmativas usa a lot of en lugar de much"
+  },
+  "answer": "She drinks a lot of water every day",
+  "accepted_answers": [
+   "She drinks lots of water every day"
+  ],
+  "explanation_md": "En inglés cotidiano *much* casi no se usa en oraciones afirmativas simples; lo natural es **a lot of water**.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "water"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "carrots",
+    "lot",
+    "There",
+    "of",
+    "are",
+    "a"
+   ],
+   "translation": "Hay muchas zanahorias."
+  },
+  "answer": "There are a lot of carrots",
+  "accepted_answers": [],
+  "explanation_md": "**A lot of** también acompaña plurales contables (*carrots*) con **There are**.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "carrot"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito un limón y algo de lechuga.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I need a lemon and some lettuce",
+  "accepted_answers": [
+   "I need a lemon and lettuce",
+   "I need one lemon and some lettuce"
+  ],
+  "explanation_md": "*Lemon* es contable (**a lemon**), mientras que *lettuce* (lechuga) suele tratarse como incontable (**some lettuce**).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "lemon"
+ },
+ {
+  "lesson": "u6-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No hay muchas papas, pero hay mucha torta.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There aren't many potatoes, but there is a lot of cake",
+  "accepted_answers": [
+   "There aren't many potatoes but there is a lot of cake",
+   "There are not many potatoes, but there is a lot of cake",
+   "There aren't many potatoes, but there's a lot of cake"
+  ],
+  "explanation_md": "Negativa plural con **many** (*aren't many potatoes*) y afirmativa incontable con **a lot of** (*there is a lot of cake*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "cake"
  },
  {
   "lesson": "u6-l3",
@@ -392,7 +682,7 @@
   },
   "answer": "would",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**I would like** (*I'd like*) significa *quisiera / me gustaría* y es mucho más cortés que *I want* en un restaurante.",
   "grammar": "would-like",
   "vocab": "coffee"
  },
@@ -410,7 +700,7 @@
    "I would like a pizza please",
    "I'd like a pizza please"
   ],
-  "explanation_md": null,
+  "explanation_md": "Para pedir un plato usamos **I would like** (o **I'd like**) + *a pizza, please*.",
   "grammar": "would-like",
   "vocab": "pizza"
  },
@@ -426,7 +716,7 @@
   "accepted_answers": [
    "Would you like water"
   ],
-  "explanation_md": null,
+  "explanation_md": "Excepción importante: al **ofrecer** algo con *Would you like...?* usamos **some** (no *any*), porque esperamos una respuesta amable.",
   "grammar": "would-like",
   "vocab": "water"
  },
@@ -445,8 +735,10 @@
    ]
   },
   "answer": "Can I have the bill",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Can I have the check"
+  ],
+  "explanation_md": "**Can I have...?** (*¿Me trae / me da...?*) es una forma muy natural y educada de pedir en un restaurante.",
   "grammar": "would-like",
   "vocab": "bill"
  },
@@ -465,7 +757,7 @@
   },
   "answer": "¿Puedo ver el menú, por favor?",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Can I see the menu, please?* se usa al sentarse para pedir la carta.",
   "grammar": null,
   "vocab": "menu"
  },
@@ -480,7 +772,7 @@
   },
   "answer": "like",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para ofrecer algo educadamente decimos **Would you like...?** (nunca *Would you want*).",
   "grammar": "would-like",
   "vocab": "tea"
  },
@@ -515,7 +807,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Vocabulario clave de restaurante: *waiter* (mozo), *bill* (cuenta), *starter* (entrada), *dessert* (postre) y *tip* (propina).",
   "grammar": null,
   "vocab": "waiter"
  },
@@ -533,7 +825,7 @@
    "I would like ice cream",
    "I'd like ice cream"
   ],
-  "explanation_md": null,
+  "explanation_md": "Al pedir una porción en un local se usa mucho *an ice cream* (empieza con sonido vocálico, por eso **an**) o incontable *ice cream*.",
   "grammar": "would-like",
   "vocab": "ice cream"
  },
@@ -549,7 +841,7 @@
   "accepted_answers": [
    "I would like a table for two"
   ],
-  "explanation_md": null,
+  "explanation_md": "**A table for two** = *una mesa para dos personas* (con la preposición **for**).",
   "grammar": "would-like",
   "vocab": "table"
  },
@@ -565,9 +857,11 @@
   "accepted_answers": [
    "Can I have the bill, please",
    "Can I have the bill please",
-   "The bill please"
+   "The bill please",
+   "The check, please",
+   "Can I have the check, please"
   ],
-  "explanation_md": null,
+  "explanation_md": "Puedes pedir la cuenta diciendo *The bill, please* (en EE. UU. también *The check, please*).",
   "grammar": null,
   "vocab": "bill"
  },
@@ -582,9 +876,138 @@
   },
   "answer": "vegetarian",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés el adjetivo (**vegetarian**) va siempre **antes** del sustantivo (*a vegetarian pizza*).",
   "grammar": "adjectives-basic",
   "vocab": "vegetarian"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera pedir ahora, por favor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like to order now, please",
+  "accepted_answers": [
+   "I'd like to order now, please",
+   "I would like to order now please",
+   "I'd like to order now please"
+  ],
+  "explanation_md": "Cuando sigue un verbo después de *would like*, usamos **to + verbo base**: *I'd like to order*.",
+  "grammar": "would-like",
+  "vocab": "order"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la petición al mozo.",
+  "content": {
+   "sentence": "Excuse me, can I have a clean ___, please?",
+   "hint": "tenedor",
+   "options": [
+    "fork",
+    "tip",
+    "bill"
+   ]
+  },
+  "answer": "fork",
+  "accepted_answers": [],
+  "explanation_md": "**Fork** significa *tenedor*, y pedimos utensilios con **Can I have a..., please?**.",
+  "grammar": "would-like",
+  "vocab": "fork"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta de la moza.",
+  "content": {
+   "words": [
+    "course",
+    "like",
+    "for",
+    "What",
+    "would",
+    "main",
+    "you",
+    "the"
+   ],
+   "translation": "¿Qué le gustaría de plato principal?"
+  },
+  "answer": "What would you like for the main course",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta cortés en el restaurante: **What + would + you + like** + *for the main course?*.",
+  "grammar": "would-like",
+  "vocab": "main course"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The waitress is very kind, and the chocolate cake is delicious.",
+   "options": [
+    "La moza es muy amable y la torta de chocolate está deliciosa.",
+    "El mozo es nuevo y el helado de frutilla es caro.",
+    "La moza trae la cuenta y dejamos una propina."
+   ]
+  },
+  "answer": "La moza es muy amable y la torta de chocolate está deliciosa.",
+  "accepted_answers": [],
+  "explanation_md": "*Waitress* = moza / camarera; *delicious* = delicioso/a.",
+  "grammar": "adjectives-basic",
+  "vocab": "waitress"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 16,
+  "type": "error_correction",
+  "prompt": "Corrige el error al usar would like con otro verbo.",
+  "content": {
+   "incorrect_sentence": "She would likes to have a cup of tea.",
+   "hint": "Would es un verbo modal: nunca lleva -s"
+  },
+  "answer": "She would like to have a cup of tea",
+  "accepted_answers": [
+   "She'd like to have a cup of tea"
+  ],
+  "explanation_md": "**Would** es invariable para todas las personas: nunca agregues *-s* a *would* ni a *like* (*She would like...*).",
+  "grammar": "would-like",
+  "vocab": "cup"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Would you like soup as a starter"
+  },
+  "answer": "Would you like soup as a starter",
+  "accepted_answers": [],
+  "explanation_md": "*As a starter* = de entrada / como primer plato.",
+  "grammar": "would-like",
+  "vocab": "starter"
+ },
+ {
+  "lesson": "u6-l3",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El desayuno y el almuerzo aquí son deliciosos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Breakfast and lunch here are delicious",
+  "accepted_answers": [
+   "The breakfast and lunch here are delicious",
+   "Breakfast and lunch are delicious here"
+  ],
+  "explanation_md": "Las comidas (*breakfast, lunch, dinner*) suelen ir sin artículo, y el adjetivo **delicious** no cambia en plural.",
+  "grammar": "adjectives-basic",
+  "vocab": "delicious"
  },
  {
   "lesson": "u6-l4",
@@ -596,7 +1019,7 @@
   },
   "answer": "How much is this",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para preguntar el precio de algo singular que tienes cerca usamos **How much is this?**.",
   "grammar": "demonstratives",
   "vocab": "price"
  },
@@ -610,7 +1033,7 @@
   },
   "answer": "How much are these shoes",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *shoes* es plural y está cerca (*estos*), usamos **are** + **these**: *How much are these shoes?*.",
   "grammar": "demonstratives",
   "vocab": "shoes"
  },
@@ -625,7 +1048,7 @@
   },
   "answer": "is",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*That jacket* es singular (*esa campera*), por eso lleva **is**: *How much is that jacket?*.",
   "grammar": "demonstratives",
   "vocab": "jacket"
  },
@@ -640,7 +1063,7 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Trousers* (pantalones) es siempre plural en inglés, así que lleva **are**: *How much are those trousers?*.",
   "grammar": "demonstratives",
   "vocab": "trousers"
  },
@@ -659,7 +1082,7 @@
   },
   "answer": "Es muy caro",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Expensive* significa *caro* (su opuesto es *cheap*, barato).",
   "grammar": null,
   "vocab": "expensive"
  },
@@ -675,7 +1098,7 @@
   "accepted_answers": [
    "I'd like this shirt"
   ],
-  "explanation_md": null,
+  "explanation_md": "Combinamos cortesía (**I would like / I'd like**) con demostrativo singular cercano (**this shirt**).",
   "grammar": "would-like",
   "vocab": "shirt"
  },
@@ -694,9 +1117,10 @@
   },
   "answer": "What is your size",
   "accepted_answers": [
-   "What's your size"
+   "What's your size",
+   "What size are you"
   ],
-  "explanation_md": null,
+  "explanation_md": "*What is your size?* (o *What size are you?*) sirve para preguntar el talle de ropa o calzado.",
   "grammar": null,
   "vocab": "size"
  },
@@ -727,7 +1151,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Palabras clave para comprar: *cheap* (barato), *expensive* (caro), *cash* (efectivo) y *pay* (pagar).",
   "grammar": null,
   "vocab": "cheap"
  },
@@ -741,7 +1165,7 @@
   },
   "answer": "Can I pay in cash",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Pagar en efectivo* se dice **pay in cash** (o *pay with cash*).",
   "grammar": null,
   "vocab": "cash"
  },
@@ -756,7 +1180,7 @@
   },
   "answer": "pay",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Cuando después de *would like* viene una acción, usamos **to + verbo base**: *I'd like to pay*.",
   "grammar": "would-like",
   "vocab": "pay"
  },
@@ -770,9 +1194,145 @@
   },
   "answer": "These shoes are cheap",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*These shoes* (plural cercano) + *are* + adjetivo sin *-s* (**cheap**, nunca *cheaps*).",
   "grammar": "demonstratives",
   "vocab": "cheap"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Esta pollera cuesta trescientos pesos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "This skirt is three hundred pesos",
+  "accepted_answers": [
+   "This skirt costs three hundred pesos",
+   "This skirt is 300 pesos",
+   "This skirt costs 300 pesos"
+  ],
+  "explanation_md": "En inglés los precios se expresan muy a menudo con **to be** (*This skirt is...*), y *hundred* no lleva *-s* detrás de un número (*three hundred*).",
+  "grammar": "demonstratives",
+  "vocab": "skirt"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con el demostrativo correcto.",
+  "content": {
+   "sentence": "Look over there! ___ dresses in the window are fifty dollars.",
+   "hint": "aquellos / esos (plural lejano)",
+   "options": [
+    "Those",
+    "That",
+    "These"
+   ]
+  },
+  "answer": "Those",
+  "accepted_answers": [],
+  "explanation_md": "Para objetos plurales que están lejos (*over there*) usamos **those** (*those dresses*).",
+  "grammar": "demonstratives",
+  "vocab": "dollar"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "lot",
+    "shoes",
+    "a",
+    "of",
+    "has",
+    "She"
+   ],
+   "translation": "Ella tiene muchos zapatos."
+  },
+  "answer": "She has a lot of shoes",
+  "accepted_answers": [
+   "She's got a lot of shoes"
+  ],
+  "explanation_md": "En afirmativa plural usamos **a lot of** (*a lot of shoes*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "shoes"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige la concordancia entre demostrativo y sustantivo.",
+  "content": {
+   "incorrect_sentence": "I would like to buy these black jacket.",
+   "hint": "Jacket está en singular"
+  },
+  "answer": "I would like to buy this black jacket",
+  "accepted_answers": [
+   "I'd like to buy this black jacket"
+  ],
+  "explanation_md": "*These* es plural; como *jacket* es singular, debemos usar **this** (*this black jacket*).",
+  "grammar": "demonstratives",
+  "vocab": "jacket"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The supermarket is closed, so we buy fruit at the market.",
+   "options": [
+    "El supermercado está cerrado, así que compramos fruta en el mercado.",
+    "El mercado es caro, así que vamos al supermercado.",
+    "No hay mucha fruta hoy en el supermercado."
+   ]
+  },
+  "answer": "El supermercado está cerrado, así que compramos fruta en el mercado.",
+  "accepted_answers": [],
+  "explanation_md": "*Supermarket* = supermercado; *market* = mercado o feria.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "market"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "Do you have ___ cash in your wallet?",
+   "hint": "mucho (pregunta con incontable)",
+   "options": [
+    "much",
+    "many",
+    "a"
+   ]
+  },
+  "answer": "much",
+  "accepted_answers": [],
+  "explanation_md": "*Cash* (efectivo) es incontable; en preguntas usamos **much** (*Do you have much cash?*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "cash"
+ },
+ {
+  "lesson": "u6-l4",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "It is five hundred pesos"
+  },
+  "answer": "It is five hundred pesos",
+  "accepted_answers": [
+   "It's five hundred pesos",
+   "It is 500 pesos",
+   "It's 500 pesos"
+  ],
+  "explanation_md": "Para decir un precio usamos sujeto **It** + *is* + cantidad (*five hundred pesos*).",
+  "grammar": "demonstratives",
+  "vocab": "peso"
  },
  {
   "lesson": "u6-l5",
@@ -785,7 +1345,7 @@
   },
   "answer": "much",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Sugar* es incontable, por eso usamos **How much**.",
   "grammar": "countable-uncountable",
   "vocab": null
  },
@@ -800,7 +1360,7 @@
   },
   "answer": "many",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Tomatoes* es contable plural, por eso usamos **How many**.",
   "grammar": "countable-uncountable",
   "vocab": null
  },
@@ -820,7 +1380,7 @@
    "I would like a tea please",
    "I'd like a tea please"
   ],
-  "explanation_md": null,
+  "explanation_md": "En cafeterías y restaurantes *a tea* o *a coffee* equivale a *una taza de té/café*.",
   "grammar": "would-like",
   "vocab": null
  },
@@ -834,7 +1394,7 @@
   },
   "answer": "How much is that shirt",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Singular lejano (*esa camisa*): **How much is that shirt?**.",
   "grammar": "demonstratives",
   "vocab": null
  },
@@ -853,7 +1413,7 @@
   },
   "answer": "No tengo nada de dinero",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con verbo negativo (*don't have*), **any** equivale a *nada de* con incontables (*money*).",
   "grammar": "some-any",
   "vocab": null
  },
@@ -868,7 +1428,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Oración negativa con incontable (*milk*): **There isn't any milk**.",
   "grammar": "some-any",
   "vocab": null
  },
@@ -888,7 +1448,7 @@
   },
   "answer": "Would you like some water",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En ofrecimientos (*Would you like...?*) mantenemos **some**: *Would you like some water?*.",
   "grammar": "would-like",
   "vocab": null
  },
@@ -901,8 +1461,10 @@
    "direction": "es-en"
   },
   "answer": "I need two bottles of water",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I need 2 bottles of water"
+  ],
+  "explanation_md": "Medimos el sustantivo incontable *water* con el envase contable en plural: **two bottles of water**.",
   "grammar": "countable-uncountable",
   "vocab": "bottle"
  },
@@ -915,8 +1477,10 @@
    "audio_text": "Can I have the menu, please"
   },
   "answer": "Can I have the menu, please",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Can I have the menu please"
+  ],
+  "explanation_md": "Petición amable en restaurante: **Can I have the menu, please?**.",
   "grammar": "would-like",
   "vocab": null
  },
@@ -947,7 +1511,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Lugares de comida y compras: *restaurant*, *supermarket*, *market* y *shop* (tienda).",
   "grammar": null,
   "vocab": "restaurant"
  },
@@ -962,8 +1526,161 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con el demostrativo plural *these shoes* corresponde **are**.",
   "grammar": "demonstratives",
   "vocab": null
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa con much, many o a.",
+  "content": {
+   "sentence": "Are there ___ shops on this street?",
+   "hint": "muchas (pregunta plural)",
+   "options": [
+    "many",
+    "much",
+    "a"
+   ]
+  },
+  "answer": "many",
+  "accepted_answers": [],
+  "explanation_md": "Como *shops* es contable plural, en preguntas usamos **many**.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "shop"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Bebemos mucha agua y no tomamos mucho café.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We drink a lot of water and we don't drink much coffee",
+  "accepted_answers": [
+   "We drink a lot of water and don't drink much coffee",
+   "We drink a lot of water and we do not drink much coffee"
+  ],
+  "explanation_md": "Contraste perfecto de cuantificadores: **a lot of** en afirmativa (*a lot of water*) y **much** en negativa incontable (*don't drink much coffee*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "coffee"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "for",
+    "like",
+    "I'd",
+    "dessert",
+    "ice cream"
+   ],
+   "translation": "Quisiera helado de postre."
+  },
+  "answer": "I'd like ice cream for dessert",
+  "accepted_answers": [
+   "I would like ice cream for dessert"
+  ],
+  "explanation_md": "*For dessert* significa *de postre*, precedido por **I'd like**.",
+  "grammar": "would-like",
+  "vocab": "dessert"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige la pregunta sobre cantidad.",
+  "content": {
+   "incorrect_sentence": "How much onions do we need for dinner?",
+   "hint": "Onions es contable plural"
+  },
+  "answer": "How many onions do we need for dinner",
+  "accepted_answers": [],
+  "explanation_md": "Como *onions* (cebollas) es contable plural, se pregunta con **How many**, no *How much*.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "onion"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "There isn't much milk, so we need two bottles from the supermarket.",
+   "options": [
+    "No hay mucha leche, así que necesitamos dos botellas del supermercado.",
+    "Hay mucha leche y dos botellas de jugo en el supermercado.",
+    "No necesitamos leche hoy porque tenemos dos botellas."
+   ]
+  },
+  "answer": "No hay mucha leche, así que necesitamos dos botellas del supermercado.",
+  "accepted_answers": [],
+  "explanation_md": "*There isn't much milk* usa **much** porque *milk* es incontable y la frase es negativa.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "supermarket"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cuántos tomates hay? — Hay muchos tomates.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How many tomatoes are there? There are a lot of tomatoes",
+  "accepted_answers": [
+   "How many tomatoes are there? There are lots of tomatoes"
+  ],
+  "explanation_md": "Preguntamos con **How many... are there?** y respondemos en afirmativa con **There are a lot of...**.",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "tomato"
+ },
+ {
+  "lesson": "u6-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el diálogo en el restaurante y responde las preguntas.",
+  "content": {
+   "passage_md": "**Lunch at Green Garden Restaurant**\n\n**Waitress:** Good afternoon! Welcome to Green Garden. Here is the menu.\n**Martín:** Thank you! Excuse me, do you have any vegetarian dishes?\n**Waitress:** Yes, we have a lot of vegetarian options. Today we have tomato soup, pasta with cheese, and a big green salad.\n**Martín:** Great! I'd like the tomato soup as a starter and the pasta for the main course, please.\n**Waitress:** Would you like something to drink?\n**Martín:** Yes, a bottle of cold water, please. No dessert for me today. How much is everything?\n**Waitress:** That is eighteen dollars. You can pay in cash or by card at the table.",
+   "questions": [
+    {
+     "prompt": "¿Qué pide Martín de entrada y de plato principal?",
+     "options": [
+      "Sopa de tomate de entrada y pastas de plato principal",
+      "Ensalada verde de entrada y pollo con arroz de plato principal",
+      "Sopa de papa y una pizza vegetariana"
+     ],
+     "answer": "Sopa de tomate de entrada y pastas de plato principal"
+    },
+    {
+     "prompt": "¿Qué pide para beber y qué dice sobre el postre?",
+     "options": [
+      "Una botella de agua fría y que hoy no quiere postre",
+      "Un jugo de naranja y helado de chocolate de postre",
+      "Una taza de té sin azúcar y torta"
+     ],
+     "answer": "Una botella de agua fría y que hoy no quiere postre"
+    },
+    {
+     "prompt": "¿Cuánto cuesta el almuerzo en total?",
+     "options": [
+      "Dieciocho dólares",
+      "Ochenta dólares",
+      "Ocho dólares solo en efectivo"
+     ],
+     "answer": "Dieciocho dólares"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Martín pide *the tomato soup as a starter and the pasta for the main course*, para beber pide *a bottle of cold water* con *No dessert for me today*, y la moza indica *That is eighteen dollars* (18 dólares).",
+  "grammar": "would-like",
+  "vocab": "main course"
  }
 ]

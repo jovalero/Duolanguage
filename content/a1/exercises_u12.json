@@ -1,0 +1,1942 @@
+[
+ {
+  "lesson": "u12-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra del aeropuerto con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "passport",
+     "pasaporte"
+    ],
+    [
+     "flight",
+     "vuelo"
+    ],
+    [
+     "boarding pass",
+     "tarjeta de embarque"
+    ],
+    [
+     "gate",
+     "puerta de embarque"
+    ],
+    [
+     "suitcase",
+     "valija / maleta"
+    ],
+    [
+     "luggage",
+     "equipaje"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Nota gramatical: *suitcase* (valija) es contable (*two suitcases*), mientras que **luggage** (equipaje) es **incontable** (*some luggage*, nunca *luggages*).",
+  "grammar": "countable-uncountable",
+  "vocab": "passport"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra del hotel con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "reservation",
+     "reserva"
+    ],
+    [
+     "reception",
+     "recepción"
+    ],
+    [
+     "single room",
+     "habitación individual"
+    ],
+    [
+     "double room",
+     "habitación doble"
+    ],
+    [
+     "key card",
+     "tarjeta llave"
+    ],
+    [
+     "elevator",
+     "ascensor"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "En inglés británico *ascensor* también se dice *lift*, y en Estados Unidos **elevator**.",
+  "grammar": null,
+  "vocab": "reservation"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "trip",
+     "viaje"
+    ],
+    [
+     "check in",
+     "registrarse (llegada)"
+    ],
+    [
+     "check out",
+     "dejar la habitación (salida)"
+    ],
+    [
+     "view",
+     "vista"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "**Check in** se usa al llegar al aeropuerto o al hotel, y **check out** al entregar la habitación y pagar.",
+  "grammar": null,
+  "vocab": "check in"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la petición del personal del aeropuerto.",
+  "content": {
+   "sentence": "Good morning. ___ I see your passport and boarding pass, please?",
+   "hint": "¿Puedo...?",
+   "options": [
+    "Can",
+    "Do",
+    "Am"
+   ]
+  },
+  "answer": "Can",
+  "accepted_answers": [
+   "May"
+  ],
+  "explanation_md": "En controles y mostradores escuchamos constantemente **Can I see your passport, please?**.",
+  "grammar": "can-ability",
+  "vocab": "boarding pass"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa en la recepción del hotel.",
+  "content": {
+   "sentence": "Hello, I have a reservation, and I'd ___ to check in.",
+   "hint": "quisiera (would ___)",
+   "options": [
+    "like",
+    "want",
+    "likes"
+   ]
+  },
+  "answer": "like",
+  "accepted_answers": [],
+  "explanation_md": "**I'd like to check in** (*Quisiera registrarme*) es la fórmula estándar al llegar a recepción.",
+  "grammar": "would-like",
+  "vocab": "check in"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta en el aeropuerto.",
+  "content": {
+   "words": [
+    "gate",
+    "Where",
+    "fourteen",
+    "is",
+    "please"
+   ],
+   "translation": "¿Dónde está la puerta catorce, por favor?"
+  },
+  "answer": "Where is gate fourteen please",
+  "accepted_answers": [
+   "Where is gate fourteen, please",
+   "Where is gate 14 please"
+  ],
+  "explanation_md": "Cuando un número identifica una puerta o habitación (*gate 14, room 304*), va después del sustantivo sin *the*.",
+  "grammar": "to-be-questions",
+  "vocab": "gate"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo una reserva por tres noches.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I have a reservation for three nights",
+  "accepted_answers": [
+   "I have a reservation for 3 nights",
+   "I've got a reservation for three nights"
+  ],
+  "explanation_md": "Para indicar la duración de una estadía usamos **for** (*for three nights*).",
+  "grammar": "present-simple-affirmative",
+  "vocab": "reservation"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quisiera una habitación doble con vista al mar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I would like a double room with a view of the sea",
+  "accepted_answers": [
+   "I'd like a double room with a view of the sea",
+   "I would like a double room with a sea view",
+   "I'd like a double room with a sea view"
+  ],
+  "explanation_md": "*With a view of the sea* (o *with a sea view*) = *con vista al mar*.",
+  "grammar": "would-like",
+  "vocab": "double room"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 9,
+  "type": "error_correction",
+  "prompt": "Corrige el error con el sustantivo incontable luggage.",
+  "content": {
+   "incorrect_sentence": "Do you have many luggages for this flight?",
+   "hint": "Luggage es incontable: no lleva -s y usa much / any"
+  },
+  "answer": "Do you have any luggage for this flight",
+  "accepted_answers": [
+   "Do you have much luggage for this flight"
+  ],
+  "explanation_md": "**Luggage** es siempre incontable singular; si quieres contar bultos usa **suitcases** o **bags**.",
+  "grammar": "countable-uncountable",
+  "vocab": "luggage"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Here is your key card. Your room is on the fourth floor, and the elevator is on the right.",
+   "options": [
+    "Aquí tiene su tarjeta llave. Su habitación está en el cuarto piso y el ascensor está a la derecha.",
+    "Su vuelo sale por la puerta cuatro y el equipaje está a la izquierda.",
+    "Dejamos la tarjeta llave en la recepción antes del desayuno."
+   ]
+  },
+  "answer": "Aquí tiene su tarjeta llave. Su habitación está en el cuarto piso y el ascensor está a la derecha.",
+  "accepted_answers": [],
+  "explanation_md": "Combina *key card*, números ordinales para pisos (*on the fourth floor*) y *elevator*.",
+  "grammar": "ordinal-numbers",
+  "vocab": "key card"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 11,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta en el hotel.",
+  "content": {
+   "words": [
+    "out",
+    "time",
+    "do",
+    "What",
+    "check",
+    "we"
+   ],
+   "translation": "¿A qué hora dejamos la habitación?"
+  },
+  "answer": "What time do we check out",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta de horario en recepción: **What time + do + we + check out?**.",
+  "grammar": "present-simple-questions",
+  "vocab": "check out"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "How much is a ___ room for one night?",
+   "hint": "habitación individual",
+   "options": [
+    "single",
+    "alone",
+    "only"
+   ]
+  },
+  "answer": "single",
+  "accepted_answers": [],
+  "explanation_md": "En hotelería una habitación para una persona se llama **a single room** (no *alone room*).",
+  "grammar": "present-simple-questions",
+  "vocab": "single room"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi valija es negra y muy pesada.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My suitcase is black and very heavy",
+  "accepted_answers": [
+   "My suitcase's black and very heavy"
+  ],
+  "explanation_md": "**Suitcase** = valija / maleta.",
+  "grammar": "adjectives-basic",
+  "vocab": "suitcase"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 14,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "What time does your flight leave"
+  },
+  "answer": "What time does your flight leave",
+  "accepted_answers": [],
+  "explanation_md": "Para horarios fijos de aviones y trenes usamos presente simple: **What time does your flight leave?**.",
+  "grammar": "present-simple-questions",
+  "vocab": "flight"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Please ask at reception if you need an extra towel.",
+   "options": [
+    "Por favor, pregunta en la recepción si necesitas una toalla extra.",
+    "Por favor, espera frente al ascensor con tu valija.",
+    "La recepción del hotel cierra a medianoche."
+   ]
+  },
+  "answer": "Por favor, pregunta en la recepción si necesitas una toalla extra.",
+  "accepted_answers": [],
+  "explanation_md": "*At reception* = en la recepción.",
+  "grammar": "imperatives",
+  "vocab": "reception"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 16,
+  "type": "fill_blank",
+  "prompt": "Completa la despedida amable.",
+  "content": {
+   "sentence": "Goodbye, Sofia! Have a good ___!",
+   "hint": "viaje (sustantivo común en esta expresión)",
+   "options": [
+    "trip",
+    "travel",
+    "fly"
+   ]
+  },
+  "answer": "trip",
+  "accepted_answers": [
+   "journey",
+   "flight"
+  ],
+  "explanation_md": "*Travel* suele ser verbo; como sustantivo en *¡Buen viaje!* decimos **Have a good trip!**.",
+  "grammar": "imperatives",
+  "vocab": "trip"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Podemos dejar nuestras valijas en la recepción?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Can we leave our suitcases at reception",
+  "accepted_answers": [
+   "Can we leave our suitcases at the reception",
+   "Can we leave our bags at reception"
+  ],
+  "explanation_md": "Petición muy útil antes del *check-in* o después del *check-out*: **Can we leave...?**.",
+  "grammar": "can-ability",
+  "vocab": "elevator"
+ },
+ {
+  "lesson": "u12-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: La habitación tiene una hermosa vista de las montañas.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The room has a beautiful view of the mountains",
+  "accepted_answers": [
+   "The room's got a beautiful view of the mountains"
+  ],
+  "explanation_md": "*A beautiful view of...* = una hermosa vista de...",
+  "grammar": "adjectives-basic",
+  "vocab": "view"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra tecnológica con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "cell phone",
+     "teléfono celular"
+    ],
+    [
+     "screen",
+     "pantalla"
+    ],
+    [
+     "charger",
+     "cargador"
+    ],
+    [
+     "battery",
+     "batería"
+    ],
+    [
+     "wifi",
+     "wifi"
+    ],
+    [
+     "password",
+     "contraseña"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "En EE. UU. es común *cell phone*, en Reino Unido *mobile phone*, o simplemente *phone*.",
+  "grammar": null,
+  "vocab": "password"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra digital con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "internet",
+     "internet"
+    ],
+    [
+     "website",
+     "sitio web"
+    ],
+    [
+     "app",
+     "aplicación"
+    ],
+    [
+     "message",
+     "mensaje"
+    ],
+    [
+     "text message",
+     "mensaje de texto"
+    ],
+    [
+     "video",
+     "video"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Nota: en inglés decimos **on** *the internet*, **on** *a website* y **on** *my phone*.",
+  "grammar": null,
+  "vocab": "website"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada acción digital con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "send",
+     "enviar"
+    ],
+    [
+     "download",
+     "descargar"
+    ],
+    [
+     "share",
+     "compartir"
+    ],
+    [
+     "online",
+     "en línea / por internet"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Verbos y adverbios esenciales de comunicación digital.",
+  "grammar": null,
+  "vocab": "download"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre objeto adecuado.",
+  "content": {
+   "sentence": "Please send ___ a text message when you arrive.",
+   "hint": "a mí (envíame)",
+   "options": [
+    "me",
+    "I",
+    "my"
+   ]
+  },
+  "answer": "me",
+  "accepted_answers": [],
+  "explanation_md": "Después del verbo *send* usamos el pronombre objeto **me** (*send me a message* = envíame un mensaje).",
+  "grammar": "object-pronouns",
+  "vocab": "text message"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre objeto adecuado.",
+  "content": {
+   "sentence": "That video is really funny! Can you share ___ with us?",
+   "hint": "lo (el video, singular)",
+   "options": [
+    "it",
+    "them",
+    "him"
+   ]
+  },
+  "answer": "it",
+  "accepted_answers": [],
+  "explanation_md": "Para reemplazar a *that video* (una cosa singular) usamos el pronombre objeto **it** (*share it with us*).",
+  "grammar": "object-pronouns",
+  "vocab": "video"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta de supervivencia digital.",
+  "content": {
+   "words": [
+    "password",
+    "is",
+    "What",
+    "wifi",
+    "the"
+   ],
+   "translation": "¿Cuál es la contraseña del wifi?"
+  },
+  "answer": "What is the wifi password",
+  "accepted_answers": [
+   "What's the wifi password"
+  ],
+  "explanation_md": "En inglés *wifi* funciona como modificador delante de *password*: **the wifi password**.",
+  "grammar": "question-words",
+  "vocab": "wifi"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito descargar esta aplicación en mi teléfono.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I need to download this app on my phone",
+  "accepted_answers": [
+   "I need to download this app on my cell phone",
+   "I need to download this app to my phone"
+  ],
+  "explanation_md": "**Need to + verbo base** (*download*) + *this app on my phone*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "app"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 8,
+  "type": "error_correction",
+  "prompt": "Corrige el pronombre después de with.",
+  "content": {
+   "incorrect_sentence": "Please share the photos with they.",
+   "hint": "Después de la preposición with va el pronombre objeto"
+  },
+  "answer": "Please share the photos with them",
+  "accepted_answers": [],
+  "explanation_md": "Detrás de la preposición *with* no puede ir *they*; el pronombre objeto es **them** (*with them*).",
+  "grammar": "object-pronouns",
+  "vocab": "share"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi batería está baja; ¿puedo usar tu cargador?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My battery is low; can I use your charger",
+  "accepted_answers": [
+   "My battery is low, can I use your charger",
+   "My battery is low. Can I use your charger"
+  ],
+  "explanation_md": "*Tener poca batería* se dice de forma muy natural **My battery is low**.",
+  "grammar": "can-ability",
+  "vocab": "charger"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "We bought the train tickets online on their website.",
+   "options": [
+    "Compramos los pasajes de tren por internet en su página web.",
+    "Necesitamos comprar los pasajes en la estación de tren.",
+    "No pude abrir la página web en mi computadora."
+   ]
+  },
+  "answer": "Compramos los pasajes de tren por internet en su página web.",
+  "accepted_answers": [],
+  "explanation_md": "*Bought ... online* = compramos por internet; *on their website* = en su sitio web.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "online"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa el imperativo negativo de seguridad digital.",
+  "content": {
+   "sentence": "___ give your password to anyone!",
+   "hint": "No des (imperativo negativo)",
+   "options": [
+    "Don't",
+    "No",
+    "Doesn't"
+   ]
+  },
+  "answer": "Don't",
+  "accepted_answers": [
+   "Do not"
+  ],
+  "explanation_md": "Imperativo negativo con **Don't + verbo base**: *Don't give your password to anyone!*.",
+  "grammar": "imperatives",
+  "vocab": "password"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 12,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "him",
+    "message",
+    "sent",
+    "I",
+    "a",
+    "yesterday"
+   ],
+   "translation": "Le envié un mensaje a él ayer."
+  },
+  "answer": "I sent him a message yesterday",
+  "accepted_answers": [
+   "Yesterday I sent him a message"
+  ],
+  "explanation_md": "Pronombre objeto masculino **him** después del verbo (*sent*, pasado de *send*).",
+  "grammar": "object-pronouns",
+  "vocab": "message"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hay wifi gratis en este hotel?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Is there free wifi in this hotel",
+  "accepted_answers": [
+   "Is there free wifi at this hotel"
+  ],
+  "explanation_md": "*Wifi* es incontable singular, por eso preguntamos con **Is there free wifi...?**.",
+  "grammar": "there-is-are",
+  "vocab": "wifi"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He wants ___ buy a cell phone with a big screen.",
+   "hint": "want + ___ + buy",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ]
+  },
+  "answer": "to",
+  "accepted_answers": [],
+  "explanation_md": "**Wants to buy** (*quiere comprar*) + *with a big screen* (*con pantalla grande*).",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "screen"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I study English on the internet every day"
+  },
+  "answer": "I study English on the internet every day",
+  "accepted_answers": [],
+  "explanation_md": "En inglés decimos **on the internet** (no *in internet*).",
+  "grammar": "present-simple-affirmative",
+  "vocab": "internet"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Where is my cell phone? Call me so I can hear it!",
+   "options": [
+    "¿Dónde está mi celular? ¡Llámame así puedo escucharlo!",
+    "Mi celular no tiene batería y no puedo llamarte.",
+    "Envíame un correo desde tu computadora."
+   ]
+  },
+  "answer": "¿Dónde está mi celular? ¡Llámame así puedo escucharlo!",
+  "accepted_answers": [],
+  "explanation_md": "**Call me** (imperativo + objeto *me*) y **hear it** (objeto *it* por el celular).",
+  "grammar": "object-pronouns",
+  "vocab": "cell phone"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige la frase con need.",
+  "content": {
+   "incorrect_sentence": "She needs charge her battery before the trip.",
+   "hint": "Need + to + verbo base"
+  },
+  "answer": "She needs to charge her battery before the trip",
+  "accepted_answers": [],
+  "explanation_md": "Entre *needs* y el verbo *charge* es obligatorio poner **to**: *She needs **to** charge her battery*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "battery"
+ },
+ {
+  "lesson": "u12-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Por favor, envíame la dirección por mensaje.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Please send me the address by message",
+  "accepted_answers": [
+   "Please, send me the address by message",
+   "Please send me the address in a message",
+   "Send me the address by message, please"
+  ],
+  "explanation_md": "Imperativo cortés **Please send me** + objeto directo (*the address*).",
+  "grammar": "imperatives",
+  "vocab": "send"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión de futuro con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "tonight",
+     "esta noche"
+    ],
+    [
+     "next week",
+     "la semana que viene"
+    ],
+    [
+     "next month",
+     "el mes que viene"
+    ],
+    [
+     "next year",
+     "el año que viene"
+    ],
+    [
+     "soon",
+     "pronto"
+    ],
+    [
+     "later",
+     "más tarde"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "¡Atención! Igual que con *last*, delante de **next** (*next week, next month, next year*) **no** se usa *the*, y *esta noche* es **tonight** (no *this night*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "tonight"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "future",
+     "futuro"
+    ],
+    [
+     "goal",
+     "meta / objetivo"
+    ],
+    [
+     "dream",
+     "sueño"
+    ],
+    [
+     "exam",
+     "examen"
+    ],
+    [
+     "course",
+     "curso"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Sustantivos frecuentes para hablar de proyectos y metas personales.",
+  "grammar": null,
+  "vocab": "goal"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada acción con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "going to",
+     "ir a (plan futuro)"
+    ],
+    [
+     "pack",
+     "hacer la valija / empacar"
+    ],
+    [
+     "book a room",
+     "reservar una habitación"
+    ],
+    [
+     "move",
+     "mudarse"
+    ],
+    [
+     "celebrate",
+     "celebrar / festejar"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Ojo con **book**: como sustantivo es *libro*, pero como verbo significa **reservar** (*book a room / book a flight*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "book a room"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa el plan futuro con el verbo to be adecuado.",
+  "content": {
+   "sentence": "I ___ going to pack my suitcase tonight.",
+   "hint": "am / is / are",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ]
+  },
+  "answer": "am",
+  "accepted_answers": [],
+  "explanation_md": "La estructura de planes requiere tres partes: **sujeto + am/is/are + going to + verbo base** (*I am going to pack*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "pack"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa el plan en tercera persona.",
+  "content": {
+   "sentence": "She ___ going to start a French course next month.",
+   "hint": "am / is / are",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ]
+  },
+  "answer": "is",
+  "accepted_answers": [],
+  "explanation_md": "Con **she** usamos **is going to** + verbo base (*start*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "course"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico (falta una pieza antes de going to).",
+  "content": {
+   "incorrect_sentence": "We going to celebrate her birthday on Saturday.",
+   "hint": "Nunca olvides el verbo to be antes de going to"
+  },
+  "answer": "We are going to celebrate her birthday on Saturday",
+  "accepted_answers": [
+   "We're going to celebrate her birthday on Saturday"
+  ],
+  "explanation_md": "*Going to* no puede ir sin *am / is / are*: con **we** es **We are going to celebrate**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "celebrate"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la negación con going to.",
+  "content": {
+   "sentence": "He ___ going to work tomorrow because it's Sunday.",
+   "hint": "no va a (he)",
+   "options": [
+    "isn't",
+    "doesn't",
+    "don't"
+   ]
+  },
+  "answer": "isn't",
+  "accepted_answers": [
+   "is not"
+  ],
+  "explanation_md": "Como la estructura lleva *to be*, negamos con **am not / isn't / aren't + going to**: *He isn't going to work*.",
+  "grammar": "future-going-to-basic",
+  "vocab": "going to"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta sobre planes cercanos.",
+  "content": {
+   "words": [
+    "going",
+    "What",
+    "do",
+    "you",
+    "to",
+    "are",
+    "tonight"
+   ],
+   "translation": "¿Qué vas a hacer esta noche?"
+  },
+  "answer": "What are you going to do tonight",
+  "accepted_answers": [],
+  "explanation_md": "En preguntas invertimos **are + you**: **What + are + you + going to + verbo base (do)?**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "tonight"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Voy a llamarte más tarde.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am going to call you later",
+  "accepted_answers": [
+   "I'm going to call you later"
+  ],
+  "explanation_md": "**I am going to call you** + *later* (*más tarde*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "later"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ellos se van a mudar a España el año que viene.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "They are going to move to Spain next year",
+  "accepted_answers": [
+   "They're going to move to Spain next year"
+  ],
+  "explanation_md": "*Mudarse a* es **move to** (sin pronombre reflexivo), y *el año que viene* es **next year** (sin *the*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "move"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Are you going to take the A1 exam soon? Yes, I am!",
+   "options": [
+    "¿Vas a rendir el examen A1 pronto? ¡Sí!",
+    "¿Aprobaste el examen A1 la semana pasada? ¡Sí!",
+    "No voy a estudiar para el examen esta noche."
+   ]
+  },
+  "answer": "¿Vas a rendir el examen A1 pronto? ¡Sí!",
+  "accepted_answers": [],
+  "explanation_md": "*Are you going to take the exam soon?* — respuesta corta con *to be*: **Yes, I am!**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "exam"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 12,
+  "type": "word_order",
+  "prompt": "Ordena la frase negativa.",
+  "content": {
+   "words": [
+    "to",
+    "aren't",
+    "room",
+    "We",
+    "a",
+    "going",
+    "book"
+   ],
+   "translation": "No vamos a reservar una habitación."
+  },
+  "answer": "We aren't going to book a room",
+  "accepted_answers": [
+   "We are not going to book a room",
+   "We're not going to book a room"
+  ],
+  "explanation_md": "**We aren't going to** + *book a room*.",
+  "grammar": "future-going-to-basic",
+  "vocab": "book a room"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige el verbo después de going to.",
+  "content": {
+   "incorrect_sentence": "My sister is going to visits Colombia next week.",
+   "hint": "Después de going to va el verbo en forma base sin -s"
+  },
+  "answer": "My sister is going to visit Colombia next week",
+  "accepted_answers": [],
+  "explanation_md": "Después de **going to** el verbo va siempre en forma base sin *-s*: **is going to visit**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "next week"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Ella va a estudiar esta noche? — No.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Is she going to study tonight? No, she isn't",
+  "accepted_answers": [
+   "Is she going to study tonight? No, she is not",
+   "Is she going to study tonight? No, she's not"
+  ],
+  "explanation_md": "Pregunta invertida **Is she going to study...?** y respuesta corta **No, she isn't**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "soon"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The train is going to arrive soon"
+  },
+  "answer": "The train is going to arrive soon",
+  "accepted_answers": [
+   "The train's going to arrive soon"
+  ],
+  "explanation_md": "**Is going to arrive soon** = *va a llegar pronto*.",
+  "grammar": "future-going-to-basic",
+  "vocab": "future"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My big dream for the future is to travel to Japan.",
+   "options": [
+    "Mi gran sueño para el futuro es viajar a Japón.",
+    "Viajé a Japón el año pasado por trabajo.",
+    "No tengo planes de viajar el mes que viene."
+   ]
+  },
+  "answer": "Mi gran sueño para el futuro es viajar a Japón.",
+  "accepted_answers": [],
+  "explanation_md": "*Dream for the future* = sueño para el futuro.",
+  "grammar": "future-going-to-basic",
+  "vocab": "dream"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "___ they going to stay with us next month?",
+   "hint": "Am / Is / Are",
+   "options": [
+    "Are",
+    "Do",
+    "Will"
+   ]
+  },
+  "answer": "Are",
+  "accepted_answers": [],
+  "explanation_md": "Como aparece **going to** con el sujeto **they**, la pregunta empieza con **Are**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "next month"
+ },
+ {
+  "lesson": "u12-l3",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No voy a mirar televisión esta noche; voy a dormir temprano.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am not going to watch TV tonight; I am going to sleep early",
+  "accepted_answers": [
+   "I'm not going to watch TV tonight; I'm going to sleep early",
+   "I'm not going to watch TV tonight, I'm going to sleep early",
+   "I am not going to watch TV tonight, I am going to sleep early"
+  ],
+  "explanation_md": "Con **I**, la negativa de *going to* es **I am not going to** (*I'm not going to*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "next year"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada frase para proponer o responder planes.",
+  "content": {
+   "pairs": [
+    [
+     "let's",
+     "vamos a / hagamos"
+    ],
+    [
+     "good idea",
+     "buena idea"
+    ],
+    [
+     "sure",
+     "claro / seguro"
+    ],
+    [
+     "of course",
+     "por supuesto"
+    ],
+    [
+     "maybe",
+     "quizás / tal vez"
+    ],
+    [
+     "sorry, I can't",
+     "perdón, no puedo"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Frases clave para sonar cordial al aceptar o rechazar invitaciones.",
+  "grammar": "invitations-suggestions",
+  "vocab": "let's"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "invite",
+     "invitar"
+    ],
+    [
+     "invitation",
+     "invitación"
+    ],
+    [
+     "join",
+     "sumarse / acompañar"
+    ],
+    [
+     "bring",
+     "traer"
+    ],
+    [
+     "meet up",
+     "juntarse / quedar"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Verbos y sustantivos muy usados al organizar salidas con amigos.",
+  "grammar": "invitations-suggestions",
+  "vocab": "invite"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión social con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "idea",
+     "idea"
+    ],
+    [
+     "free time",
+     "tiempo libre"
+    ],
+    [
+     "have fun",
+     "divertirse / pasarla bien"
+    ],
+    [
+     "see you soon",
+     "nos vemos pronto"
+    ],
+    [
+     "congratulations",
+     "felicitaciones"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Expresiones sociales esenciales de conversación y cierre.",
+  "grammar": null,
+  "vocab": "congratulations"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la sugerencia con Let's.",
+  "content": {
+   "sentence": "It's sunny! Let's ___ to the park.",
+   "hint": "verbo base después de Let's",
+   "options": [
+    "go",
+    "to go",
+    "going"
+   ]
+  },
+  "answer": "go",
+  "accepted_answers": [],
+  "explanation_md": "Después de **Let's** (*Let us*) el verbo va siempre en **forma base sin `to`**: **Let's go!**.",
+  "grammar": "invitations-suggestions",
+  "vocab": "let's"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la invitación cortés.",
+  "content": {
+   "sentence": "Would you like ___ have dinner with us on Friday?",
+   "hint": "Would you like + ___ + verbo",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ]
+  },
+  "answer": "to",
+  "accepted_answers": [],
+  "explanation_md": "Para invitar a hacer algo usamos **Would you like + to + verbo base?**: *Would you like **to** have dinner...?*.",
+  "grammar": "invitations-suggestions",
+  "vocab": "invitation"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error después de Let's.",
+  "content": {
+   "incorrect_sentence": "Let's to meet up at half past six.",
+   "hint": "En español decimos «vamos a», pero Let's NO lleva to"
+  },
+  "answer": "Let's meet up at half past six",
+  "accepted_answers": [
+   "Let's meet at half past six"
+  ],
+  "explanation_md": "Aunque se traduzca *vamos a juntarnos*, **Let's** jamás lleva *to* antes del verbo (**Let's meet up**).",
+  "grammar": "invitations-suggestions",
+  "vocab": "meet up"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la invitación.",
+  "content": {
+   "words": [
+    "join",
+    "like",
+    "to",
+    "Would",
+    "us",
+    "you",
+    "tonight"
+   ],
+   "translation": "¿Te gustaría acompañarnos esta noche?"
+  },
+  "answer": "Would you like to join us tonight",
+  "accepted_answers": [],
+  "explanation_md": "**Would you like to join us...?** es una forma muy natural y amable de decir *¿Quieres sumarte / venir con nosotros?*.",
+  "grammar": "invitations-suggestions",
+  "vocab": "join"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¡Vamos a tomar un café! — ¡Claro, buena idea!",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Let's have a coffee! Sure, good idea",
+  "accepted_answers": [
+   "Let's have coffee! Sure, good idea",
+   "Let's get a coffee! Sure, good idea",
+   "Let's drink a coffee! Sure, good idea",
+   "Let's have a coffee! Sure, that's a good idea"
+  ],
+  "explanation_md": "Sugerimos con **Let's have a coffee!** y aceptamos con entusiasmo diciendo **Sure, good idea!**.",
+  "grammar": "invitations-suggestions",
+  "vocab": "good idea"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Perdón, no puedo esta noche; tengo que trabajar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Sorry, I can't tonight; I have to work",
+  "accepted_answers": [
+   "Sorry, I can't tonight, I have to work",
+   "Sorry, I can't tonight. I have to work",
+   "I'm sorry, I can't tonight; I have to work"
+  ],
+  "explanation_md": "Para rechazar una invitación con cortesía decimos **Sorry, I can't** y damos un breve motivo (*I have to work*).",
+  "grammar": "invitations-suggestions",
+  "vocab": "sorry, I can't"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Would you like to come to my birthday party? — Yes, of course! Can I bring a cake?",
+   "options": [
+    "¿Te gustaría venir a mi fiesta de cumpleaños? — ¡Sí, por supuesto! ¿Puedo llevar una torta?",
+    "¿Fuiste a la fiesta ayer? — No pude llevar bebida.",
+    "No me gustan las fiestas grandes, prefiero quedarme en casa."
+   ]
+  },
+  "answer": "¿Te gustaría venir a mi fiesta de cumpleaños? — ¡Sí, por supuesto! ¿Puedo llevar una torta?",
+  "accepted_answers": [],
+  "explanation_md": "*Of course!* = ¡Por supuesto!; *bring* = traer / llevar al lugar donde está quien invita.",
+  "grammar": "invitations-suggestions",
+  "vocab": "bring"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la sugerencia negativa con Let's.",
+  "content": {
+   "sentence": "It's raining hard. Let's ___ walk; let's take a bus.",
+   "hint": "no caminemos (Let's ___)",
+   "options": [
+    "not",
+    "don't",
+    "no"
+   ]
+  },
+  "answer": "not",
+  "accepted_answers": [],
+  "explanation_md": "La negativa de *Let's* se forma simplemente agregando **not**: **Let's not walk** (*No caminemos*).",
+  "grammar": "invitations-suggestions",
+  "vocab": "sure"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 12,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "invite",
+    "want",
+    "dinner",
+    "I",
+    "to",
+    "them",
+    "to"
+   ],
+   "translation": "Quiero invitarlos a cenar."
+  },
+  "answer": "I want to invite them to dinner",
+  "accepted_answers": [
+   "I want to invite them for dinner"
+  ],
+  "explanation_md": "**Want to invite** + pronombre objeto (**them**) + *to dinner*.",
+  "grammar": "invitations-suggestions",
+  "vocab": "invite"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige la distinción entre Do you like y Would you like.",
+  "content": {
+   "incorrect_sentence": "Would you like go to the cinema tomorrow?",
+   "hint": "Falta to entre Would you like y el verbo go"
+  },
+  "answer": "Would you like to go to the cinema tomorrow",
+  "accepted_answers": [
+   "Would you like to go to the movie theater tomorrow"
+  ],
+  "explanation_md": "*Do you like going...?* pregunta por gustos generales; para una invitación concreta usamos **Would you like to go...?** (con **to**).",
+  "grammar": "invitations-suggestions",
+  "vocab": "idea"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quizás podamos vernos el domingo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Maybe we can meet on Sunday",
+  "accepted_answers": [
+   "Maybe we can meet up on Sunday",
+   "Maybe we can see each other on Sunday"
+  ],
+  "explanation_md": "**Maybe** (*quizás / tal vez*) va al inicio seguido de orden normal: *Maybe we can meet on Sunday*.",
+  "grammar": "invitations-suggestions",
+  "vocab": "maybe"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Have fun at the party and see you soon"
+  },
+  "answer": "Have fun at the party and see you soon",
+  "accepted_answers": [],
+  "explanation_md": "**Have fun!** (*¡Diviértete / pásala bien!*) y **See you soon** (*Nos vemos pronto*).",
+  "grammar": "invitations-suggestions",
+  "vocab": "have fun"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Thank you very much for the invitation! What time should we arrive?",
+   "options": [
+    "¡Muchas gracias por la invitación! ¿A qué hora llegamos?",
+    "Perdón por no responder antes tu mensaje.",
+    "¿Dónde compraste las entradas para el concierto?"
+   ]
+  },
+  "answer": "¡Muchas gracias por la invitación! ¿A qué hora llegamos?",
+  "accepted_answers": [],
+  "explanation_md": "*Thank you for the invitation!* = ¡Gracias por la invitación!.",
+  "grammar": "invitations-suggestions",
+  "vocab": "of course"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta sobre pasatiempos.",
+  "content": {
+   "sentence": "What do you like doing in your ___ time?",
+   "hint": "tiempo libre",
+   "options": [
+    "free",
+    "open",
+    "empty"
+   ]
+  },
+  "answer": "free",
+  "accepted_answers": [],
+  "explanation_md": "*Tiempo libre* se dice siempre **free time**.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "free time"
+ },
+ {
+  "lesson": "u12-l4",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¡Tomemos un taxi porque es tarde!",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Let's take a taxi because it is late",
+  "accepted_answers": [
+   "Let's take a taxi because it's late"
+  ],
+  "explanation_md": "**Let's take a taxi** + causa con **because it is late**.",
+  "grammar": "invitations-suggestions",
+  "vocab": "see you soon"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Elige el tiempo correcto según la palabra clave.",
+  "content": {
+   "sentence": "Next week we ___ going to travel to Colombia.",
+   "hint": "plan futuro (we)",
+   "options": [
+    "are",
+    "were",
+    "did"
+   ]
+  },
+  "answer": "are",
+  "accepted_answers": [],
+  "explanation_md": "*Next week* + *going to* indica plan futuro con **are**: *we are going to travel*.",
+  "grammar": "future-going-to-basic",
+  "vocab": "next week"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Elige el auxiliar correcto según la palabra clave.",
+  "content": {
+   "sentence": "Where ___ you stay on your trip last month?",
+   "hint": "pasado con verbo base stay",
+   "options": [
+    "did",
+    "were",
+    "are"
+   ]
+  },
+  "answer": "did",
+  "accepted_answers": [],
+  "explanation_md": "*Last month* + verbo base *stay* requiere el auxiliar de pasado **did**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "trip"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Elige el verbo correcto en pasado.",
+  "content": {
+   "sentence": "___ the flight on time yesterday morning?",
+   "hint": "pasado de to be (sin otro verbo)",
+   "options": [
+    "Was",
+    "Did",
+    "Were"
+   ]
+  },
+  "answer": "Was",
+  "accepted_answers": [],
+  "explanation_md": "Aquí no hay otro verbo de acción (*on time* es una locución), así que usamos **Was** con el singular *the flight*.",
+  "grammar": "past-be-questions",
+  "vocab": "flight"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 4,
+  "type": "error_correction",
+  "prompt": "Corrige la oración que mezcla pasado negativo.",
+  "content": {
+   "incorrect_sentence": "He didn't checked in online.",
+   "hint": "Después de didn't el verbo va sin -ed"
+  },
+  "answer": "He didn't check in online",
+  "accepted_answers": [
+   "He did not check in online"
+  ],
+  "explanation_md": "Con **didn't**, el verbo pierde la terminación *-ed*: **didn't check in**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "online"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 5,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta sobre planes.",
+  "content": {
+   "words": [
+    "she",
+    "going",
+    "Is",
+    "take",
+    "to",
+    "exam",
+    "the"
+   ],
+   "translation": "¿Va ella a rendir el examen?"
+  },
+  "answer": "Is she going to take the exam",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta de *going to*: **Is + she + going to + verbo base (take)?**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "exam"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nací en Chile, pero ahora vivo en México.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I was born in Chile, but now I live in Mexico",
+  "accepted_answers": [
+   "I was born in Chile but now I live in Mexico",
+   "I was born in Chile, but I live in Mexico now"
+  ],
+  "explanation_md": "Contraste temporal completo: pasado de nacimiento (**I was born**) + conector **but** + presente simple (**I live**).",
+  "grammar": "past-be-questions",
+  "vocab": "born"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Te gustaría ir al concierto el sábado? — ¡Por supuesto!",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Would you like to go to the concert on Saturday? Of course",
+  "accepted_answers": [
+   "Would you like to go to the concert on Saturday? Yes, of course",
+   "Would you like to come to the concert on Saturday? Of course"
+  ],
+  "explanation_md": "Invitación con **Would you like to go...?** + día con **on** (*on Saturday*) + aceptación **Of course!**.",
+  "grammar": "invitations-suggestions",
+  "vocab": "of course"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My battery was very low, so I couldn't send you a message.",
+   "options": [
+    "Tenía muy poca batería, así que no pude enviarte un mensaje.",
+    "Voy a cargar mi batería ahora para llamarte más tarde.",
+    "¿Puedes enviarme la contraseña del wifi por mensaje?"
+   ]
+  },
+  "answer": "Tenía muy poca batería, así que no pude enviarte un mensaje.",
+  "accepted_answers": [],
+  "explanation_md": "Une causa en pasado (*My battery was very low*) con consecuencia introducida por **so**.",
+  "grammar": "basic-connectors",
+  "vocab": "battery"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la sugerencia.",
+  "content": {
+   "sentence": "We have two hours before our flight. ___ have lunch at the airport!",
+   "hint": "¡Almorcemos! (sugerencia)",
+   "options": [
+    "Let's",
+    "Would",
+    "Going"
+   ]
+  },
+  "answer": "Let's",
+  "accepted_answers": [],
+  "explanation_md": "**Let's + verbo base** (*Let's have lunch!*) propone un plan compartido.",
+  "grammar": "invitations-suggestions",
+  "vocab": "flight"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 10,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "packed",
+    "suitcase",
+    "night",
+    "I",
+    "my",
+    "last"
+   ],
+   "translation": "Hice mi valija anoche."
+  },
+  "answer": "I packed my suitcase last night",
+  "accepted_answers": [
+   "Last night I packed my suitcase"
+  ],
+  "explanation_md": "Pasado regular de *pack*: **packed** + *last night*.",
+  "grammar": "past-simple-regular",
+  "vocab": "pack"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 11,
+  "type": "error_correction",
+  "prompt": "Corrige el error en el plan futuro.",
+  "content": {
+   "incorrect_sentence": "They are going book a double room online.",
+   "hint": "Falta to después de going"
+  },
+  "answer": "They are going to book a double room online",
+  "accepted_answers": [
+   "They're going to book a double room online"
+  ],
+  "explanation_md": "La estructura completa siempre incluye **to**: **are going to book**.",
+  "grammar": "future-going-to-basic",
+  "vocab": "double room"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ayer no me sentí bien, pero hoy estoy mucho mejor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Yesterday I didn't feel well, but today I am much better",
+  "accepted_answers": [
+   "I didn't feel well yesterday, but today I am much better",
+   "Yesterday I didn't feel well, but today I feel much better",
+   "I didn't feel well yesterday, but today I'm much better"
+  ],
+  "explanation_md": "Pasado negativo (**didn't feel well**) contrastado mediante **but** con presente (**today I am / feel much better**).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "better"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el modificador adecuado.",
+  "content": {
+   "sentence": "I am ___ excited because tomorrow we fly to Italy!",
+   "hint": "realmente / muy",
+   "options": [
+    "really",
+    "a lot",
+    "many"
+   ]
+  },
+  "answer": "really",
+  "accepted_answers": [
+   "very"
+  ],
+  "explanation_md": "Delante de un adjetivo (*excited*) usamos **really** o **very** (nunca *a lot*, que no va antes de adjetivos).",
+  "grammar": "degree-modifiers",
+  "vocab": "excited"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 14,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "We are going to celebrate after the exam"
+  },
+  "answer": "We are going to celebrate after the exam",
+  "accepted_answers": [
+   "We're going to celebrate after the exam"
+  ],
+  "explanation_md": "**We are going to celebrate** + *after the exam*.",
+  "grammar": "future-going-to-basic",
+  "vocab": "celebrate"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Do you want coffee or tea? — Tea, please, because I don't drink coffee at night.",
+   "options": [
+    "¿Quieres café o té? — Té, por favor, porque no tomo café de noche.",
+    "¿Tomaste café o té ayer? — Café con leche.",
+    "Prefiero café muy caliente todas las noches."
+   ]
+  },
+  "answer": "¿Quieres café o té? — Té, por favor, porque no tomo café de noche.",
+  "accepted_answers": [],
+  "explanation_md": "Integra opción con **or** y causa con **because**.",
+  "grammar": "basic-connectors",
+  "vocab": "or"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la sugerencia.",
+  "content": {
+   "words": [
+    "at",
+    "meet",
+    "Let's",
+    "reception",
+    "seven",
+    "at"
+   ],
+   "translation": "Juntémonos en la recepción a las siete."
+  },
+  "answer": "Let's meet at reception at seven",
+  "accepted_answers": [
+   "Let's meet at seven at reception"
+  ],
+  "explanation_md": "**Let's meet** + lugar (*at reception*) + hora (*at seven*).",
+  "grammar": "invitations-suggestions",
+  "vocab": "reception"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¡Felicitaciones! Hablas inglés muy bien.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Congratulations! You speak English very well",
+  "accepted_answers": [
+   "Congratulations, you speak English very well",
+   "Congratulations! You can speak English very well"
+  ],
+  "explanation_md": "**Congratulations!** + *You speak English very well*.",
+  "grammar": "basic-connectors",
+  "vocab": "congratulations"
+ },
+ {
+  "lesson": "u12-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el mensaje final de Paula antes de su viaje y responde las preguntas.",
+  "content": {
+   "passage_md": "**My English Journey and Next Trip!**\n\nHello everyone! My name is Paula, I am twenty-six years old, and I was born in Mendoza, Argentina. Six months ago, I didn't speak much English, and I was quite shy. I started an online course, practiced every day on my phone, and listened to songs in my free time.\n\nLast month, two American tourists were lost near my office. I helped them find the subway station, and we talked for ten minutes—I understood everything! Next week, I am going to fly to New York for a ten-day vacation with my brother. We already booked a small hotel near Central Park, and tonight I am going to pack my suitcase. Wish me luck!",
+   "questions": [
+    {
+     "prompt": "¿Cómo era el nivel de inglés de Paula hace seis meses y cómo estudió?",
+     "options": [
+      "No hablaba mucho inglés; hizo un curso en línea y practicó todos los días en su teléfono",
+      "Ya hablaba inglés perfecto porque vivió cinco años en Estados Unidos",
+      "Solo estudió una vez al mes con un libro viejo sin audio"
+     ],
+     "answer": "No hablaba mucho inglés; hizo un curso en línea y practicó todos los días en su teléfono"
+    },
+    {
+     "prompt": "¿Qué pasó el mes pasado cerca de su oficina?",
+     "options": [
+      "Ayudó a dos turistas estadounidenses perdidos a encontrar el subte y conversó con ellos",
+      "Perdió su pasaporte y su celular camino al trabajo",
+      "Conoció a su nuevo gerente en una cafetería"
+     ],
+     "answer": "Ayudó a dos turistas estadounidenses perdidos a encontrar el subte y conversó con ellos"
+    },
+    {
+     "prompt": "¿Cuáles son sus planes para esta noche y la semana que viene?",
+     "options": [
+      "Esta noche va a hacer la valija y la semana que viene va a volar a Nueva York con su hermano",
+      "Esta noche tiene una fiesta y el año que viene se muda a Londres sola",
+      "Mañana empieza a trabajar en un aeropuerto internacional"
+     ],
+     "answer": "Esta noche va a hacer la valija y la semana que viene va a volar a Nueva York con su hermano"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "El texto integra todo el nivel A1: pasado (*Six months ago, I didn't speak much English... practiced every day*), anécdota del mes pasado (*helped them find the subway station*) y planes cercanos con *going to* (*tonight I am going to pack my suitcase* y *Next week, I am going to fly to New York*).",
+  "grammar": "future-going-to-basic",
+  "vocab": "goal"
+ }
+]

@@ -1,0 +1,1901 @@
+[
+ {
+  "lesson": "u10-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión de tiempo pasado con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "yesterday",
+     "ayer"
+    ],
+    [
+     "last night",
+     "anoche"
+    ],
+    [
+     "last week",
+     "la semana pasada"
+    ],
+    [
+     "last month",
+     "el mes pasado"
+    ],
+    [
+     "last year",
+     "el año pasado"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "¡Ojo, hispanohablantes! En inglés decimos **last night** (*anoche*, nunca *yesterday night*) y no ponemos artículo *the* antes de *last* (*last week*, no *the last week*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "yesterday"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "asleep",
+     "dormido"
+    ],
+    [
+     "awake",
+     "despierto"
+    ],
+    [
+     "alone",
+     "solo (sin compañía)"
+    ],
+    [
+     "together",
+     "juntos"
+    ],
+    [
+     "on time",
+     "a tiempo / puntual"
+    ],
+    [
+     "great",
+     "genial"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Estados frecuentes que se usan en pasado con **was / were**.",
+  "grammar": null,
+  "vocab": "on time"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa con was o were.",
+  "content": {
+   "sentence": "I ___ at home all day yesterday.",
+   "hint": "pasado de to be para I",
+   "options": [
+    "was",
+    "were",
+    "am"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "Con **I, he, she, it** el pasado de *to be* es siempre **was**: *I was at home yesterday*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "was"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con was o were.",
+  "content": {
+   "sentence": "We ___ very tired last night.",
+   "hint": "pasado de to be para we",
+   "options": [
+    "were",
+    "was",
+    "are"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "Con **you, we, they** usamos **were**: *We were very tired last night*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "were"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa con was o were.",
+  "content": {
+   "sentence": "She ___ at work yesterday afternoon.",
+   "hint": "pasado de to be para she",
+   "options": [
+    "was",
+    "were",
+    "is"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "*She* lleva **was**, y *en el trabajo* se dice **at work** (sin *the*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "at work"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase en pasado.",
+  "content": {
+   "words": [
+    "school",
+    "children",
+    "were",
+    "The",
+    "at",
+    "yesterday"
+   ],
+   "translation": "Los niños estuvieron en la escuela ayer."
+  },
+  "answer": "The children were at school yesterday",
+  "accepted_answers": [
+   "Yesterday the children were at school"
+  ],
+  "explanation_md": "*The children* es plural (*they*), por eso lleva **were** + *at school*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "at school"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El bebé estaba dormido a las nueve.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The baby was asleep at nine",
+  "accepted_answers": [
+   "The baby was asleep at 9",
+   "The baby was asleep at nine o'clock"
+  ],
+  "explanation_md": "Singular (*The baby*) + **was** + **asleep** (*dormido*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "asleep"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estaba despierto a medianoche anoche.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I was awake at midnight last night",
+  "accepted_answers": [
+   "Last night I was awake at midnight"
+  ],
+  "explanation_md": "No olvides el sujeto **I** (*I was awake*) y recuerda que *anoche* es **last night**.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "awake"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 9,
+  "type": "error_correction",
+  "prompt": "Corrige la expresión de tiempo y el verbo.",
+  "content": {
+   "incorrect_sentence": "You was in bed early yesterday night.",
+   "hint": "Con you va were, y «anoche» es last night"
+  },
+  "answer": "You were in bed early last night",
+  "accepted_answers": [],
+  "explanation_md": "Dos puntos clave: **you** siempre lleva **were** (incluso en singular), y *anoche* se dice **last night**, nunca *yesterday night*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "in bed"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "They were in Brazil last year, and the weather was great.",
+   "options": [
+    "Ellos estuvieron en Brasil el año pasado y el clima estuvo genial.",
+    "Ellos están en Brasil este año porque hace calor.",
+    "Fuimos a Brasil el mes pasado, pero llovió mucho."
+   ]
+  },
+  "answer": "Ellos estuvieron en Brasil el año pasado y el clima estuvo genial.",
+  "accepted_answers": [],
+  "explanation_md": "**They were** (plural) vs. **the weather was** (singular) + *last year* (*el año pasado*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "last year"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The train ___ on time this morning.",
+   "hint": "estuvo / llegó (singular)",
+   "options": [
+    "was",
+    "were",
+    "are"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "*The train* (*it*) lleva **was**: *The train was on time* (*puntual / a horario*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "on time"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estuvimos juntos la semana pasada.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We were together last week",
+  "accepted_answers": [
+   "Last week we were together"
+  ],
+  "explanation_md": "*La semana pasada* va sin *the*: **last week** (*We were together last week*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "together"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "alone",
+    "office",
+    "was",
+    "He",
+    "the",
+    "in"
+   ],
+   "translation": "Él estaba solo en la oficina."
+  },
+  "answer": "He was alone in the office",
+  "accepted_answers": [],
+  "explanation_md": "**Alone** significa *solo (sin otras personas)*: *He was alone in the office*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "alone"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 14,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The dinner last night was great"
+  },
+  "answer": "The dinner last night was great",
+  "accepted_answers": [
+   "Dinner last night was great"
+  ],
+  "explanation_md": "**Was** traduce tanto *era / estaba* como *fue / estuvo* (*estuvo genial*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "great"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 15,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "My parents ___ in Chile last month.",
+   "hint": "estuvieron (plural)",
+   "options": [
+    "were",
+    "was",
+    "is"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "*My parents* (*they*) requiere **were** + *last month* (*el mes pasado*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "last month"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 16,
+  "type": "error_correction",
+  "prompt": "Corrige el artículo sobrante en la expresión de tiempo.",
+  "content": {
+   "incorrect_sentence": "She was sick the last week.",
+   "hint": "En inglés no se pone the delante de last week"
+  },
+  "answer": "She was sick last week",
+  "accepted_answers": [
+   "She was ill last week"
+  ],
+  "explanation_md": "En español decimos *la semana pasada*, pero en inglés es simplemente **last week** (sin *the*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "last week"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I was in bed at ten last night because I had a headache.",
+   "options": [
+    "Estuve en la cama a las diez anoche porque tenía dolor de cabeza.",
+    "Me levanto a las diez todas las mañanas.",
+    "Anoche estuve en el trabajo hasta las diez."
+   ]
+  },
+  "answer": "Estuve en la cama a las diez anoche porque tenía dolor de cabeza.",
+  "accepted_answers": [],
+  "explanation_md": "*I was in bed* = estaba en la cama; *last night* = anoche.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "last night"
+ },
+ {
+  "lesson": "u10-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ayer fue lunes y estuve muy ocupado.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Yesterday was Monday and I was very busy",
+  "accepted_answers": [
+   "Yesterday was Monday, and I was very busy"
+  ],
+  "explanation_md": "Tanto *fue* (*Yesterday was Monday*) como *estuve* (*I was very busy*) usan **was**.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "yesterday"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada adjetivo con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "quiet",
+     "tranquilo / silencioso"
+    ],
+    [
+     "noisy",
+     "ruidoso"
+    ],
+    [
+     "modern",
+     "moderno"
+    ],
+    [
+     "dirty",
+     "sucio"
+    ],
+    [
+     "full",
+     "lleno"
+    ],
+    [
+     "empty",
+     "vacío"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Pares de adjetivos opuestos muy útiles para describir hoteles, calles y restaurantes en pasado.",
+  "grammar": null,
+  "vocab": "quiet"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada adjetivo con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "closed",
+     "cerrado"
+    ],
+    [
+     "crowded",
+     "lleno de gente"
+    ],
+    [
+     "comfortable",
+     "cómodo"
+    ],
+    [
+     "terrible",
+     "terrible"
+    ],
+    [
+     "wonderful",
+     "maravilloso"
+    ],
+    [
+     "journey",
+     "trayecto / viaje"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Vocabulario para valorar experiencias de viaje (*wonderful, comfortable* vs. *crowded, terrible*).",
+  "grammar": null,
+  "vocab": "comfortable"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada adjetivo con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "interesting",
+     "interesante"
+    ],
+    [
+     "boring",
+     "aburrido (que aburre)"
+    ],
+    [
+     "safe",
+     "seguro"
+    ],
+    [
+     "dangerous",
+     "peligroso"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Ojo con la diferencia: **boring** = *que aburre* (*The movie was boring*); **bored** = *que se siente aburrido* (*I was bored*).",
+  "grammar": null,
+  "vocab": "interesting"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la negación en singular.",
+  "content": {
+   "sentence": "The hotel ___ expensive, and the room was modern.",
+   "hint": "no era (singular)",
+   "options": [
+    "wasn't",
+    "weren't",
+    "didn't"
+   ]
+  },
+  "answer": "wasn't",
+  "accepted_answers": [
+   "was not"
+  ],
+  "explanation_md": "Con *the hotel* (*it*) negamos agregando *not* a *was*: **wasn't** (*was not*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "modern"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la negación en plural.",
+  "content": {
+   "sentence": "The shops ___ closed on Saturday afternoon.",
+   "hint": "no estaban (plural)",
+   "options": [
+    "weren't",
+    "wasn't",
+    "don't"
+   ]
+  },
+  "answer": "weren't",
+  "accepted_answers": [
+   "were not"
+  ],
+  "explanation_md": "Con *the shops* (*they*) usamos **weren't** (*were not*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "closed"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico al negar to be en pasado.",
+  "content": {
+   "incorrect_sentence": "I didn't was late for the class.",
+   "hint": "Was nunca usa el auxiliar didn't"
+  },
+  "answer": "I wasn't late for the class",
+  "accepted_answers": [
+   "I was not late for the class",
+   "I wasn't late for class"
+  ],
+  "explanation_md": "¡Regla esencial! El verbo *to be* jamás usa *didn't*: se dice **I wasn't late** (*I was not late*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "boring"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: La cama era muy cómoda y la calle no era ruidosa.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The bed was very comfortable and the street wasn't noisy",
+  "accepted_answers": [
+   "The bed was very comfortable, and the street wasn't noisy",
+   "The bed was very comfortable and the street was not noisy"
+  ],
+  "explanation_md": "Afirmativa singular (**was**) y negativa singular (**wasn't**).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "noisy"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase negativa.",
+  "content": {
+   "words": [
+    "movie",
+    "boring",
+    "wasn't",
+    "The",
+    "at",
+    "all"
+   ],
+   "translation": "La película no fue nada aburrida."
+  },
+  "answer": "The movie wasn't boring at all",
+  "accepted_answers": [
+   "The movie was not boring at all"
+  ],
+  "explanation_md": "Para describir una cosa (*the movie*) usamos **boring** (con *-ing*, no *bored*), negado con **wasn't**.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "boring"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The subway was ___, so there weren't any seats.",
+   "hint": "lleno de gente",
+   "options": [
+    "crowded",
+    "empty",
+    "quiet"
+   ]
+  },
+  "answer": "crowded",
+  "accepted_answers": [
+   "full"
+  ],
+  "explanation_md": "**Crowded** significa *lleno de gente / abarrotado*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "crowded"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Our journey was long, but the town was safe and wonderful.",
+   "options": [
+    "Nuestro trayecto fue largo, pero el pueblo era seguro y maravilloso.",
+    "El viaje fue corto, pero el hotel estaba sucio y peligroso.",
+    "Las calles eran peligrosas de noche el año pasado."
+   ]
+  },
+  "answer": "Nuestro trayecto fue largo, pero el pueblo era seguro y maravilloso.",
+  "accepted_answers": [],
+  "explanation_md": "*Journey* = trayecto / viaje; unido con **but** a *safe and wonderful*.",
+  "grammar": "basic-connectors",
+  "vocab": "journey"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mis zapatos no estaban sucios.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My shoes weren't dirty",
+  "accepted_answers": [
+   "My shoes were not dirty"
+  ],
+  "explanation_md": "Como *my shoes* es plural, negamos con **weren't** (*were not*) + *dirty*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "dirty"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The restaurant was ___ at three in the afternoon.",
+   "hint": "vacío",
+   "options": [
+    "empty",
+    "crowded",
+    "noisy"
+   ]
+  },
+  "answer": "empty",
+  "accepted_answers": [],
+  "explanation_md": "**Empty** significa *vacío* (opuesto de *full* y *crowded*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "empty"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "terrible",
+    "weather",
+    "was",
+    "yesterday",
+    "The"
+   ],
+   "translation": "El clima estuvo terrible ayer."
+  },
+  "answer": "The weather was terrible yesterday",
+  "accepted_answers": [
+   "Yesterday the weather was terrible"
+  ],
+  "explanation_md": "*The weather* es singular incontable, por eso siempre lleva **was**.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "terrible"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige la concordancia en plural.",
+  "content": {
+   "incorrect_sentence": "We wasn't hungry after that big lunch.",
+   "hint": "Con we el pasado negativo es weren't"
+  },
+  "answer": "We weren't hungry after that big lunch",
+  "accepted_answers": [
+   "We were not hungry after that big lunch"
+  ],
+  "explanation_md": "Con **we** siempre corresponde **weren't**, nunca *wasn't*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "full"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El museo fue muy interesante.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The museum was very interesting",
+  "accepted_answers": [
+   "The museum was really interesting"
+  ],
+  "explanation_md": "Usamos **was** + *very interesting*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "interesting"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 16,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The streets weren't dangerous at night"
+  },
+  "answer": "The streets weren't dangerous at night",
+  "accepted_answers": [
+   "The streets were not dangerous at night"
+  ],
+  "explanation_md": "Plural negativo (**weren't**) + *dangerous* (*peligrosas*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "dangerous"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The park was quiet and clean on Sunday morning.",
+   "options": [
+    "El parque estaba tranquilo y limpio el domingo por la mañana.",
+    "El parque estaba lleno y ruidoso el sábado a la noche.",
+    "El museo estuvo cerrado todo el domingo."
+   ]
+  },
+  "answer": "El parque estaba tranquilo y limpio el domingo por la mañana.",
+  "accepted_answers": [],
+  "explanation_md": "*Quiet and clean* = tranquilo y limpio.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "safe"
+ },
+ {
+  "lesson": "u10-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nuestras vacaciones fueron maravillosas.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Our holiday was wonderful",
+  "accepted_answers": [
+   "Our vacation was wonderful",
+   "Our holidays were wonderful",
+   "Our vacations were wonderful"
+  ],
+  "explanation_md": "En inglés *holiday* o *vacation* suele usarse en singular con **was** (*Our vacation was wonderful*), aunque *holidays were* también es válido.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "wonderful"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada lugar natural con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "village",
+     "pueblo pequeño / aldea"
+    ],
+    [
+     "beach",
+     "playa"
+    ],
+    [
+     "mountain",
+     "montaña"
+    ],
+    [
+     "river",
+     "río"
+    ],
+    [
+     "sea",
+     "mar"
+    ],
+    [
+     "island",
+     "isla"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Lugares geográficos frecuentes al contar viajes y recuerdos.",
+  "grammar": null,
+  "vocab": "beach"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "be born",
+     "nacer"
+    ],
+    [
+     "childhood",
+     "infancia"
+    ],
+    [
+     "memory",
+     "recuerdo"
+    ],
+    [
+     "past",
+     "pasado"
+    ],
+    [
+     "place",
+     "lugar"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Vocabulario para hablar de tu historia personal y recuerdos.",
+  "grammar": "past-be-questions",
+  "vocab": "childhood"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada adjetivo con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "famous",
+     "famoso"
+    ],
+    [
+     "rich",
+     "rico"
+    ],
+    [
+     "poor",
+     "pobre"
+    ],
+    [
+     "lucky",
+     "afortunado / con suerte"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Nota cultural: *tener suerte* en inglés usa *to be* + **lucky** (*We were lucky* = tuvimos suerte).",
+  "grammar": null,
+  "vocab": "lucky"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta en pasado.",
+  "content": {
+   "sentence": "___ you at the beach yesterday?",
+   "hint": "Was / Were",
+   "options": [
+    "Were",
+    "Was",
+    "Did"
+   ]
+  },
+  "answer": "Were",
+  "accepted_answers": [],
+  "explanation_md": "Para preguntar con *to be* en pasado invertimos verbo y sujeto: con **you** va **Were** (*Were you...?*).",
+  "grammar": "past-be-questions",
+  "vocab": "beach"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta sobre el nacimiento.",
+  "content": {
+   "sentence": "Where ___ you born?",
+   "hint": "nacer con you",
+   "options": [
+    "were",
+    "was",
+    "did"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "En inglés *nacer* se dice siempre **be born** en pasado: **Where were you born?** (nunca *Where did you born?*).",
+  "grammar": "past-be-questions",
+  "vocab": "be born"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nací en Argentina en 2000.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I was born in Argentina in 2000",
+  "accepted_answers": [
+   "I was born in Argentina in two thousand"
+  ],
+  "explanation_md": "Con **I** usamos **I was born** + **in** para el país y **in** para el año (*in 2000*).",
+  "grammar": "past-be-questions",
+  "vocab": "born"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "she",
+    "Was",
+    "yesterday",
+    "at",
+    "work"
+   ],
+   "translation": "¿Estuvo ella en el trabajo ayer?"
+  },
+  "answer": "Was she at work yesterday",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta singular invertida: **Was + she** + *at work yesterday?*.",
+  "grammar": "past-be-questions",
+  "vocab": "past"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 8,
+  "type": "fill_blank",
+  "prompt": "Completa la respuesta corta.",
+  "content": {
+   "sentence": "Were you tired after the journey? — Yes, I ___.",
+   "hint": "respuesta corta para I en pasado",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "La pregunta dice *Were you...?*, pero al responder con **I** cambiamos a **Yes, I was**.",
+  "grammar": "short-answers",
+  "vocab": "memory"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la respuesta corta negativa.",
+  "content": {
+   "sentence": "Were your brothers at home last night? — No, they ___.",
+   "hint": "respuesta corta negativa plural",
+   "options": [
+    "weren't",
+    "wasn't",
+    "didn't"
+   ]
+  },
+  "answer": "weren't",
+  "accepted_answers": [
+   "were not"
+  ],
+  "explanation_md": "A *Were they...?* respondemos negativamente **No, they weren't**.",
+  "grammar": "short-answers",
+  "vocab": "place"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 10,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico al traducir «¿Cuándo naciste?».",
+  "content": {
+   "incorrect_sentence": "When did your mother born?",
+   "hint": "Born siempre va con was / were, nunca con did"
+  },
+  "answer": "When was your mother born",
+  "accepted_answers": [],
+  "explanation_md": "Nunca uses *did* con *born*: como *your mother* es singular (*she*), se pregunta **When was your mother born?**.",
+  "grammar": "past-be-questions",
+  "vocab": "born"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Dónde estabas anoche?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Where were you last night",
+  "accepted_answers": [],
+  "explanation_md": "Palabra interrogativa (**Where**) + **were** + **you** + *last night*.",
+  "grammar": "past-be-questions",
+  "vocab": "last night"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 12,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My grandfather was born in a small village near the river.",
+   "options": [
+    "Mi abuelo nació en un pueblo pequeño cerca del río.",
+    "Mi abuelo vive ahora en una isla lejos del mar.",
+    "Mi abuela nació en una ciudad grande en la montaña."
+   ]
+  },
+  "answer": "Mi abuelo nació en un pueblo pequeño cerca del río.",
+  "accepted_answers": [],
+  "explanation_md": "*Was born in a small village near the river* = nació en un pueblo pequeño cerca del río.",
+  "grammar": "past-be-questions",
+  "vocab": "village"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "cold",
+    "Was",
+    "sea",
+    "the",
+    "very"
+   ],
+   "translation": "¿Estaba muy frío el mar?"
+  },
+  "answer": "Was the sea very cold",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta con **Was** antes del sujeto singular *the sea*.",
+  "grammar": "past-be-questions",
+  "vocab": "sea"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cómo estuvo el viaje a la isla?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How was the trip to the island",
+  "accepted_answers": [
+   "How was the journey to the island"
+  ],
+  "explanation_md": "Preguntamos qué tal estuvo algo en singular con **How was...?**.",
+  "grammar": "past-be-questions",
+  "vocab": "island"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Were the mountains white in winter"
+  },
+  "answer": "Were the mountains white in winter",
+  "accepted_answers": [],
+  "explanation_md": "*The mountains* es plural, por eso abrimos la pregunta con **Were**.",
+  "grammar": "past-be-questions",
+  "vocab": "mountain"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Was your family rich? No, we were poor, but my childhood was happy.",
+   "options": [
+    "¿Tu familia era rica? No, éramos pobres, pero mi infancia fue feliz.",
+    "¿Eran famosos tus padres? Sí, eran muy ricos y famosos.",
+    "Mi infancia fue triste porque vivíamos solos en el campo."
+   ]
+  },
+  "answer": "¿Tu familia era rica? No, éramos pobres, pero mi infancia fue feliz.",
+  "accepted_answers": [],
+  "explanation_md": "*Rich* (rica) vs. *poor* (pobres), con *Was your family...?*.",
+  "grammar": "past-be-questions",
+  "vocab": "rich"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "Why ___ he angry yesterday morning?",
+   "hint": "was / were",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "Con **he** después de *Why* usamos **was**: *Why was he angry?* (sin *did*, porque *angry* es adjetivo).",
+  "grammar": "past-be-questions",
+  "vocab": "famous"
+ },
+ {
+  "lesson": "u10-l3",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Estuvieron ellos cerca del río? — Sí.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Were they near the river? Yes, they were",
+  "accepted_answers": [
+   "Were they near the river? Yes they were"
+  ],
+  "explanation_md": "Pregunta plural con **Were they...?** y respuesta corta **Yes, they were**.",
+  "grammar": "past-be-questions",
+  "vocab": "river"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada evento con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "concert",
+     "concierto"
+    ],
+    [
+     "festival",
+     "festival"
+    ],
+    [
+     "match",
+     "partido"
+    ],
+    [
+     "meeting",
+     "reunión"
+    ],
+    [
+     "wedding",
+     "boda / casamiento"
+    ],
+    [
+     "guest",
+     "invitado"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Eventos sociales frecuentes donde usamos *There was / There were* (*Hubo / Había*).",
+  "grammar": "there-was-were",
+  "vocab": "concert"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "crowd",
+     "multitud"
+    ],
+    [
+     "noise",
+     "ruido"
+    ],
+    [
+     "traffic",
+     "tránsito"
+    ],
+    [
+     "accident",
+     "accidente"
+    ],
+    [
+     "fire",
+     "incendio / fuego"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Ojo: *traffic* (tránsito) es incontable en inglés, así que lleva siempre singular **There was / wasn't**.",
+  "grammar": "there-was-were",
+  "vocab": "traffic"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "light",
+     "luz"
+    ],
+    [
+     "seat",
+     "asiento"
+    ],
+    [
+     "queue",
+     "fila / cola"
+    ],
+    [
+     "gift",
+     "regalo"
+    ],
+    [
+     "surprise",
+     "sorpresa"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Objetos y situaciones cotidianas en eventos y lugares públicos.",
+  "grammar": null,
+  "vocab": "queue"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con was o were.",
+  "content": {
+   "sentence": "There ___ a free concert in the park last night.",
+   "hint": "hubo (singular: a concert)",
+   "options": [
+    "was",
+    "were",
+    "had"
+   ]
+  },
+  "answer": "was",
+  "accepted_answers": [],
+  "explanation_md": "En español decimos *hubo / había* igual para singular y plural, pero en inglés con singular (*a concert*) es **There was**.",
+  "grammar": "there-was-were",
+  "vocab": "concert"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa con was o were.",
+  "content": {
+   "sentence": "There ___ eighty guests at my sister's wedding.",
+   "hint": "había (plural: eighty guests)",
+   "options": [
+    "were",
+    "was",
+    "are"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "Con un sustantivo en plural (*eighty guests*), *había* se traduce como **There were**.",
+  "grammar": "there-was-were",
+  "vocab": "wedding"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico del español («habían muchas personas»).",
+  "content": {
+   "incorrect_sentence": "There was many people in the queue.",
+   "hint": "People es plural"
+  },
+  "answer": "There were many people in the queue",
+  "accepted_answers": [
+   "There were a lot of people in the queue"
+  ],
+  "explanation_md": "Como **people** es plural (*personas*), en inglés es obligatorio usar **There were**.",
+  "grammar": "there-was-were",
+  "vocab": "queue"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la oración negativa incontable.",
+  "content": {
+   "sentence": "We were lucky: there wasn't ___ traffic this morning.",
+   "hint": "mucho (incontable negativo)",
+   "options": [
+    "much",
+    "many",
+    "a"
+   ]
+  },
+  "answer": "much",
+  "accepted_answers": [],
+  "explanation_md": "*Traffic* es incontable singular (**there wasn't**), y en negativa lleva **much** (*much traffic*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "traffic"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "seats",
+    "there",
+    "Were",
+    "free",
+    "any",
+    "on",
+    "train",
+    "the"
+   ],
+   "translation": "¿Había asientos libres en el tren?"
+  },
+  "answer": "Were there any free seats on the train",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta plural de existencia en pasado: **Were there + any + sustantivo plural?**.",
+  "grammar": "there-was-were",
+  "vocab": "seat"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hubo una reunión importante ayer.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There was an important meeting yesterday",
+  "accepted_answers": [
+   "Yesterday there was an important meeting"
+  ],
+  "explanation_md": "*Hubo* singular = **There was** + **an** (*important* empieza con sonido vocálico).",
+  "grammar": "there-was-were",
+  "vocab": "meeting"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No había luces en la calle anoche.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There weren't any lights on the street last night",
+  "accepted_answers": [
+   "There weren't any lights in the street last night",
+   "There were not any lights on the street last night",
+   "There were no lights on the street last night"
+  ],
+  "explanation_md": "Negativa plural en pasado: **There weren't any lights**.",
+  "grammar": "there-was-were",
+  "vocab": "light"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Was there an accident on the bridge? No, there wasn't.",
+   "options": [
+    "¿Hubo un accidente en el puente? No, no hubo.",
+    "¿Hay mucho tránsito en el puente ahora? Sí.",
+    "Hubo un incendio cerca de la estación ayer."
+   ]
+  },
+  "answer": "¿Hubo un accidente en el puente? No, no hubo.",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta singular **Was there an accident...?** y respuesta corta **No, there wasn't**.",
+  "grammar": "there-was-were",
+  "vocab": "accident"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There ___ a lot of gifts on the table for her birthday.",
+   "hint": "había (plural: gifts)",
+   "options": [
+    "were",
+    "was",
+    "is"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "Aunque *a lot of* empiece con *a*, el núcleo es plural (*gifts*), por eso lleva **There were**.",
+  "grammar": "there-was-were",
+  "vocab": "gift"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "noise",
+    "loud",
+    "was",
+    "There",
+    "outside",
+    "a"
+   ],
+   "translation": "Hubo un ruido fuerte afuera."
+  },
+  "answer": "There was a loud noise outside",
+  "accepted_answers": [],
+  "explanation_md": "Singular: **There was + a loud noise** + *outside*.",
+  "grammar": "there-was-were",
+  "vocab": "noise"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el error al traducir «había un festival».",
+  "content": {
+   "incorrect_sentence": "Had a food festival in my town last weekend.",
+   "hint": "En inglés «había/hubo» nunca se traduce con had, sino con There was / were"
+  },
+  "answer": "There was a food festival in my town last weekend",
+  "accepted_answers": [],
+  "explanation_md": "Nunca uses *had* sin sujeto para traducir *había*: en inglés siempre es **There was / There were**.",
+  "grammar": "there-was-were",
+  "vocab": "festival"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Había mucha gente en el partido?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Were there many people at the match",
+  "accepted_answers": [
+   "Were there a lot of people at the match",
+   "Were there many people at the game"
+  ],
+  "explanation_md": "Como *people* es plural en inglés, preguntamos con **Were there...?** (a diferencia del singular *mucha gente* en español).",
+  "grammar": "there-was-were",
+  "vocab": "match"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 16,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "There was a big crowd in front of the hotel"
+  },
+  "answer": "There was a big crowd in front of the hotel",
+  "accepted_answers": [],
+  "explanation_md": "*A big crowd* es un sustantivo colectivo singular (*una gran multitud*), así que usa **There was**.",
+  "grammar": "there-was-were",
+  "vocab": "crowd"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Thankfully, there wasn't a fire in the kitchen; it was only smoke from the toast.",
+   "options": [
+    "Por suerte, no hubo un incendio en la cocina; era solo humo de las tostadas.",
+    "Hubo un incendio grande en el restaurante anoche.",
+    "Había mucha comida caliente en la cocina."
+   ]
+  },
+  "answer": "Por suerte, no hubo un incendio en la cocina; era solo humo de las tostadas.",
+  "accepted_answers": [],
+  "explanation_md": "*There wasn't a fire* = no hubo un incendio.",
+  "grammar": "there-was-were",
+  "vocab": "fire"
+ },
+ {
+  "lesson": "u10-l4",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Había diez invitados y fue una gran sorpresa.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There were ten guests and it was a big surprise",
+  "accepted_answers": [
+   "There were 10 guests and it was a big surprise",
+   "There were ten guests, and it was a big surprise",
+   "There were ten guests and it was a great surprise"
+  ],
+  "explanation_md": "Combina **There were** (plural *ten guests*) con **it was** (*fue una gran sorpresa*).",
+  "grammar": "there-was-were",
+  "vocab": "surprise"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "Where ___ your parents born?",
+   "hint": "was / were",
+   "options": [
+    "were",
+    "was",
+    "did"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "Como *your parents* es plural (*they*), preguntamos con **were**: *Where were your parents born?*.",
+  "grammar": "past-be-questions",
+  "vocab": "be born"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa con there was o there were.",
+  "content": {
+   "sentence": "___ a lot of buses, so the journey wasn't difficult.",
+   "hint": "había (plural: buses)",
+   "options": [
+    "There were",
+    "There was",
+    "They were"
+   ]
+  },
+  "answer": "There were",
+  "accepted_answers": [],
+  "explanation_md": "Para decir *había* con un plural (*buses*) usamos **There were** (no *They were*, que significa *ellos eran/estaban*).",
+  "grammar": "there-was-were",
+  "vocab": "journey"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 3,
+  "type": "error_correction",
+  "prompt": "Corrige la respuesta corta en pasado.",
+  "content": {
+   "incorrect_sentence": "Was the hotel clean? — Yes, it were.",
+   "hint": "Con it corresponde was"
+  },
+  "answer": "Yes, it was",
+  "accepted_answers": [
+   "Was the hotel clean? Yes, it was",
+   "Yes it was"
+  ],
+  "explanation_md": "Con **it** (*the hotel*) la respuesta corta afirmativa es **Yes, it was**.",
+  "grammar": "past-be-questions",
+  "vocab": "modern"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 4,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "there",
+    "Was",
+    "party",
+    "a",
+    "night",
+    "last"
+   ],
+   "translation": "¿Hubo una fiesta anoche?"
+  },
+  "answer": "Was there a party last night",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta singular de *there was*: **Was there + a party + last night?**.",
+  "grammar": "there-was-were",
+  "vocab": "last night"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El agua estaba bastante fría, pero la playa era hermosa.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The water was quite cold, but the beach was beautiful",
+  "accepted_answers": [
+   "The water was quite cold but the beach was beautiful"
+  ],
+  "explanation_md": "Integra **was** con el modificador **quite** (*bastante fría*) y el conector **but**.",
+  "grammar": "degree-modifiers",
+  "vocab": "beach"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No estuvimos en casa ayer; estuvimos en las montañas.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We weren't at home yesterday; we were in the mountains",
+  "accepted_answers": [
+   "We weren't at home yesterday, we were in the mountains",
+   "We were not at home yesterday; we were in the mountains",
+   "We weren't home yesterday; we were in the mountains"
+  ],
+  "explanation_md": "Negativa plural **We weren't** y afirmativa plural **we were**.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "mountain"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Elige entre presente y pasado según la pista temporal.",
+  "content": {
+   "sentence": "Today the shops are open, but yesterday they ___ closed.",
+   "hint": "estuvieron (ayer)",
+   "options": [
+    "were",
+    "are",
+    "was"
+   ]
+  },
+  "answer": "were",
+  "accepted_answers": [],
+  "explanation_md": "*Today* usa presente (*are*), mientras que *yesterday* cambia a pasado (**were**).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "closed"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Were there any taxis at the airport at midnight? No, there weren't any.",
+   "options": [
+    "¿Había taxis en el aeropuerto a medianoche? No, no había ninguno.",
+    "¿Estaban caros los taxis del aeropuerto ayer? Sí, mucho.",
+    "Había una fila larga de taxis frente al hotel."
+   ]
+  },
+  "answer": "¿Había taxis en el aeropuerto a medianoche? No, no había ninguno.",
+  "accepted_answers": [],
+  "explanation_md": "*Were there any taxis...?* — *No, there weren't any*.",
+  "grammar": "there-was-were",
+  "vocab": "empty"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 9,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "born",
+    "sister",
+    "Where",
+    "your",
+    "was"
+   ],
+   "translation": "¿Dónde nació tu hermana?"
+  },
+  "answer": "Where was your sister born",
+  "accepted_answers": [],
+  "explanation_md": "Como *your sister* es singular, usamos **Where + was + your sister + born?**.",
+  "grammar": "past-be-questions",
+  "vocab": "born"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 10,
+  "type": "error_correction",
+  "prompt": "Corrige la pregunta sobre el pasado.",
+  "content": {
+   "incorrect_sentence": "Why you were awake at two in the morning?",
+   "hint": "En preguntas invertimos were y you"
+  },
+  "answer": "Why were you awake at two in the morning",
+  "accepted_answers": [
+   "Why were you awake at 2 in the morning"
+  ],
+  "explanation_md": "Después de *Why* el verbo **were** va **antes** de *you*: *Why were you awake?*.",
+  "grammar": "past-be-questions",
+  "vocab": "awake"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No había asientos libres porque el tren estaba lleno.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There weren't any free seats because the train was full",
+  "accepted_answers": [
+   "There were not any free seats because the train was full",
+   "There were no free seats because the train was full"
+  ],
+  "explanation_md": "Une **There weren't any free seats** con su causa mediante **because** + *the train was full*.",
+  "grammar": "there-was-were",
+  "vocab": "seat"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The concert was ___ wonderful! Everyone was happy.",
+   "hint": "realmente / muy",
+   "options": [
+    "really",
+    "a bit",
+    "many"
+   ]
+  },
+  "answer": "really",
+  "accepted_answers": [],
+  "explanation_md": "Con adjetivos fuertes y positivos como *wonderful* queda muy natural usar **really** (*realmente maravilloso*).",
+  "grammar": "degree-modifiers",
+  "vocab": "wonderful"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 13,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I was born in a quiet town near the sea"
+  },
+  "answer": "I was born in a quiet town near the sea",
+  "accepted_answers": [],
+  "explanation_md": "**I was born in...** + descripción de lugar (*a quiet town near the sea*).",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "sea"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Estuviste solo en la oficina ayer? — No, no estuve.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Were you alone in the office yesterday? No, I wasn't",
+  "accepted_answers": [
+   "Were you alone in the office yesterday? No, I was not",
+   "Were you alone at the office yesterday? No, I wasn't"
+  ],
+  "explanation_md": "Preguntamos con **Were you...?** y respondemos en primera persona con **No, I wasn't**.",
+  "grammar": "past-be-questions",
+  "vocab": "alone"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "There was a music festival last month, and we were very lucky with the weather.",
+   "options": [
+    "Hubo un festival de música el mes pasado y tuvimos mucha suerte con el clima.",
+    "Hay un festival este mes, pero el clima está terrible.",
+    "No hubo concierto el mes pasado porque llovía."
+   ]
+  },
+  "answer": "Hubo un festival de música el mes pasado y tuvimos mucha suerte con el clima.",
+  "accepted_answers": [],
+  "explanation_md": "*There was a music festival* (hubo) + *we were very lucky* (tuvimos mucha suerte).",
+  "grammar": "there-was-were",
+  "vocab": "lucky"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "weren't",
+    "comfortable",
+    "chairs",
+    "Those",
+    "very"
+   ],
+   "translation": "Esas sillas no eran muy cómodas."
+  },
+  "answer": "Those chairs weren't very comfortable",
+  "accepted_answers": [
+   "Those chairs were not very comfortable"
+  ],
+  "explanation_md": "Demostrativo plural (*Those chairs*) + **weren't** + *very comfortable*.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "comfortable"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Elige el conector adecuado.",
+  "content": {
+   "sentence": "The museum was closed, ___ we were at the park all afternoon.",
+   "hint": "así que (consecuencia)",
+   "options": [
+    "so",
+    "because",
+    "or"
+   ]
+  },
+  "answer": "so",
+  "accepted_answers": [],
+  "explanation_md": "El museo estaba cerrado → **so** (*así que*) estuvimos en el parque.",
+  "grammar": "basic-connectors",
+  "vocab": "memory"
+ },
+ {
+  "lesson": "u10-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee los recuerdos de la abuela Carmen y responde las preguntas.",
+  "content": {
+   "passage_md": "**Grandmother Carmen's Memories**\n\nI was born in 1955 in a small fishing village in the south of Spain. In the past, my village was very quiet and clean. There weren't many cars on the streets, and there wasn't a supermarket or a cinema, only a small market and a bakery in the square.\n\nMy family wasn't rich, so our house was quite small, but my childhood was really happy. My three brothers and I were always together at the beach after school. Even in autumn, the sea was beautiful, and we were never bored!",
+   "questions": [
+    {
+     "prompt": "¿Dónde y cuándo nació Carmen?",
+     "options": [
+      "En 1955, en un pequeño pueblo pesquero del sur de España",
+      "En 1985, en una ciudad grande y ruidosa de España",
+      "En un pueblo de montaña lejos del mar"
+     ],
+     "answer": "En 1955, en un pequeño pueblo pesquero del sur de España"
+    },
+    {
+     "prompt": "Según el texto, ¿qué NO había en su pueblo en el pasado?",
+     "options": [
+      "No había muchos autos, ni supermercado ni cine",
+      "No había playa, ni panadería ni mercado",
+      "No había escuelas ni casas pequeñas"
+     ],
+     "answer": "No había muchos autos, ni supermercado ni cine"
+    },
+    {
+     "prompt": "¿Cómo recuerda su infancia junto a sus hermanos?",
+     "options": [
+      "Su familia no era rica, pero su infancia fue muy feliz en la playa",
+      "Estaban siempre aburridos porque no tenían televisión",
+      "Solo iban a la playa una vez al año en verano"
+     ],
+     "answer": "Su familia no era rica, pero su infancia fue muy feliz en la playa"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Carmen cuenta *I was born in 1955 in a small fishing village in the south of Spain*, explica que *There weren't many cars... and there wasn't a supermarket or a cinema*, y concluye que *my family wasn't rich... but my childhood was really happy* jugando en la playa.",
+  "grammar": "past-be-affirmative-negative",
+  "vocab": "childhood"
+ }
+]

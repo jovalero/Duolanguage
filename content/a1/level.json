@@ -3,7 +3,7 @@
   "code": "A1",
   "position": 1,
   "title": "A1 · Principiante",
-  "description": "Primer nivel del MCER. Aprendes a comunicarte en situaciones muy básicas: presentarte, hablar de tu familia, tu casa y tu rutina, pedir comida y moverte por la ciudad.",
+  "description": "Primer nivel completo del MCER (A1.1 + A1.2). Aprendes a comunicarte en situaciones cotidianas: presentarte, hablar de tu familia, tu casa, tu rutina y tu salud, pedir comida, moverte por la ciudad, contar qué hiciste ayer o el fin de semana y hablar de planes cercanos.",
   "pass_score": 80,
   "can_do": [
     "Puedo saludar, despedirme y presentarme (nombre, edad, país).",
@@ -15,6 +15,9 @@
     "Puedo pedir comida y comprar cosas sencillas preguntando precios.",
     "Puedo preguntar y entender indicaciones básicas en la ciudad.",
     "Puedo hablar de mis gustos, mi trabajo y el clima.",
-    "Puedo entender frases cortas y claras si me hablan despacio."
+    "Puedo explicar cómo me siento y describir síntomas básicos en el médico o la farmacia.",
+    "Puedo hablar de dónde estuve ayer y qué hice el fin de semana pasado.",
+    "Puedo desenvolverme en un aeropuerto u hotel y hablar de planes cercanos con going to.",
+    "Puedo entender frases y textos breves y claros sobre temas cotidianos."
   ]
 }

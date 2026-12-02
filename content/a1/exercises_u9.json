@@ -1,0 +1,1903 @@
+[
+ {
+  "lesson": "u9-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada parte de la cabeza con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "head",
+     "cabeza"
+    ],
+    [
+     "face",
+     "cara"
+    ],
+    [
+     "eye",
+     "ojo"
+    ],
+    [
+     "ear",
+     "oreja / oído"
+    ],
+    [
+     "nose",
+     "nariz"
+    ],
+    [
+     "mouth",
+     "boca"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Partes del rostro: *head* (cabeza), *face* (cara), *eye* (ojo), *ear* (oreja/oído), *nose* (nariz) y *mouth* (boca).",
+  "grammar": null,
+  "vocab": "head"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada parte del cuerpo con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "neck",
+     "cuello"
+    ],
+    [
+     "shoulder",
+     "hombro"
+    ],
+    [
+     "back",
+     "espalda"
+    ],
+    [
+     "arm",
+     "brazo"
+    ],
+    [
+     "hand",
+     "mano"
+    ],
+    [
+     "finger",
+     "dedo"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Tronco y brazos: *neck* (cuello), *shoulder* (hombro), *back* (espalda), *arm* (brazo), *hand* (mano) y *finger* (dedo de la mano).",
+  "grammar": null,
+  "vocab": "shoulder"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado (ojo con los plurales irregulares).",
+  "content": {
+   "pairs": [
+    [
+     "body",
+     "cuerpo"
+    ],
+    [
+     "leg",
+     "pierna"
+    ],
+    [
+     "foot",
+     "pie"
+    ],
+    [
+     "feet",
+     "pies"
+    ],
+    [
+     "tooth",
+     "diente / muela"
+    ],
+    [
+     "teeth",
+     "dientes"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "¡Atención a los dos plurales irregulares del cuerpo! *Foot → **feet*** (pies) y *tooth → **teeth*** (dientes).",
+  "grammar": "plural-nouns",
+  "vocab": "foot"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con hurt o hurts.",
+  "content": {
+   "sentence": "My back ___ after eight hours at the desk.",
+   "hint": "singular (my back = it)",
+   "options": [
+    "hurts",
+    "hurt",
+    "hurting"
+   ]
+  },
+  "answer": "hurts",
+  "accepted_answers": [],
+  "explanation_md": "Como *my back* es singular (*it*), el verbo *hurt* lleva **-s** en presente simple: **My back hurts** (*Me duele la espalda*).",
+  "grammar": "feelings-and-health",
+  "vocab": "back"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con hurt o hurts.",
+  "content": {
+   "sentence": "My feet ___ because these shoes are small.",
+   "hint": "plural (my feet = they)",
+   "options": [
+    "hurt",
+    "hurts",
+    "is hurting"
+   ]
+  },
+  "answer": "hurt",
+  "accepted_answers": [],
+  "explanation_md": "*My feet* (*mis pies*) es plural, así que el verbo va **sin -s**: **My feet hurt** (*Me duelen los pies*).",
+  "grammar": "feelings-and-health",
+  "vocab": "feet"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico del español al hablar del cuerpo.",
+  "content": {
+   "incorrect_sentence": "I wash the hands before lunch.",
+   "hint": "En inglés las partes del cuerpo llevan posesivo (my), no the"
+  },
+  "answer": "I wash my hands before lunch",
+  "accepted_answers": [],
+  "explanation_md": "En español decimos *me lavo las manos*, pero en inglés se usa el adjetivo posesivo: **I wash my hands** (no *the hands*).",
+  "grammar": "feelings-and-health",
+  "vocab": "hand"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me duele la cabeza hoy.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My head hurts today",
+  "accepted_answers": [
+   "I have a headache today",
+   "I've got a headache today"
+  ],
+  "explanation_md": "Con una parte del cuerpo en singular usamos posesivo + **hurts**: **My head hurts today**.",
+  "grammar": "feelings-and-health",
+  "vocab": "head"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "always",
+    "teeth",
+    "my",
+    "I",
+    "brush",
+    "morning",
+    "in",
+    "the"
+   ],
+   "translation": "Siempre me cepillo los dientes por la mañana."
+  },
+  "answer": "I always brush my teeth in the morning",
+  "accepted_answers": [],
+  "explanation_md": "**Always** va antes del verbo *brush*, y *dientes* usa el plural irregular **teeth** con posesivo *my*.",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "tooth"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la instrucción del dentista.",
+  "content": {
+   "sentence": "Please open your ___ wide.",
+   "hint": "boca",
+   "options": [
+    "mouth",
+    "nose",
+    "ear"
+   ]
+  },
+  "answer": "mouth",
+  "accepted_answers": [],
+  "explanation_md": "*Open your mouth* = *Abre la boca* (recuerda usar **your**, no *the*).",
+  "grammar": "feelings-and-health",
+  "vocab": "mouth"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "His right leg hurts after the football game.",
+   "options": [
+    "Le duele la pierna derecha después del partido de fútbol.",
+    "Le duele el brazo izquierdo antes del partido.",
+    "Sus dos piernas están fuertes para jugar."
+   ]
+  },
+  "answer": "Le duele la pierna derecha después del partido de fútbol.",
+  "accepted_answers": [],
+  "explanation_md": "*His right leg* = su pierna derecha (de él) + **hurts** (singular).",
+  "grammar": "feelings-and-health",
+  "vocab": "leg"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me duelen los ojos porque leo mucho.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My eyes hurt because I read a lot",
+  "accepted_answers": [],
+  "explanation_md": "*My eyes* es plural, por eso lleva **hurt** sin *-s*, seguido del conector de causa *because*.",
+  "grammar": "feelings-and-health",
+  "vocab": "eye"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Elige el plural correcto.",
+  "content": {
+   "sentence": "A person has two hands and ten ___.",
+   "hint": "dedos de la mano",
+   "options": [
+    "fingers",
+    "feet",
+    "teeth"
+   ]
+  },
+  "answer": "fingers",
+  "accepted_answers": [],
+  "explanation_md": "**Finger** (dedo de la mano) tiene plural regular **fingers**.",
+  "grammar": "plural-nouns",
+  "vocab": "finger"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "neck",
+    "your",
+    "Does",
+    "hurt"
+   ],
+   "translation": "¿Te duele el cuello?"
+  },
+  "answer": "Does your neck hurt",
+  "accepted_answers": [],
+  "explanation_md": "Como *your neck* es singular, preguntamos con **Does** y el verbo vuelve a la base **hurt** (sin *-s*).",
+  "grammar": "feelings-and-health",
+  "vocab": "neck"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el plural irregular.",
+  "content": {
+   "incorrect_sentence": "My two foots are very cold.",
+   "hint": "El plural de foot es irregular"
+  },
+  "answer": "My two feet are very cold",
+  "accepted_answers": [
+   "My feet are very cold"
+  ],
+  "explanation_md": "El plural de *foot* nunca es *foots*, sino **feet** (*My two feet*).",
+  "grammar": "plural-nouns",
+  "vocab": "body"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me duele el oído izquierdo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My left ear hurts",
+  "accepted_answers": [],
+  "explanation_md": "Orden: posesivo (*My*) + adjetivo (*left*) + parte del cuerpo (*ear*) + **hurts**.",
+  "grammar": "feelings-and-health",
+  "vocab": "ear"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 16,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She washes her face every morning"
+  },
+  "answer": "She washes her face every morning",
+  "accepted_answers": [],
+  "explanation_md": "Con *she* usamos **washes** y el posesivo femenino **her face** (*la cara*).",
+  "grammar": "feelings-and-health",
+  "vocab": "face"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He carries his heavy bag on his left shoulder.",
+   "options": [
+    "Él lleva su bolso pesado en el hombro izquierdo.",
+    "Le duele el brazo derecho por la mochila.",
+    "Ella tiene una cartera pequeña en la mano."
+   ]
+  },
+  "answer": "Él lleva su bolso pesado en el hombro izquierdo.",
+  "accepted_answers": [],
+  "explanation_md": "*On his left shoulder* = en su hombro izquierdo.",
+  "grammar": "feelings-and-health",
+  "vocab": "arm"
+ },
+ {
+  "lesson": "u9-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo la nariz fría.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My nose is cold",
+  "accepted_answers": [],
+  "explanation_md": "En español decimos *tengo la nariz fría*, pero en inglés describimos la parte con **to be**: **My nose is cold**.",
+  "grammar": "feelings-and-health",
+  "vocab": "nose"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada síntoma con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "headache",
+     "dolor de cabeza"
+    ],
+    [
+     "stomachache",
+     "dolor de estómago"
+    ],
+    [
+     "toothache",
+     "dolor de muelas"
+    ],
+    [
+     "fever",
+     "fiebre"
+    ],
+    [
+     "cough",
+     "tos"
+    ],
+    [
+     "sore throat",
+     "dolor de garganta"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "La terminación **-ache** indica dolor continuo (*headache, stomachache, toothache*), y todos estos síntomas llevan **a** con *have*.",
+  "grammar": "feelings-and-health",
+  "vocab": "headache"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "feel",
+     "sentirse"
+    ],
+    [
+     "sick",
+     "enfermo / descompuesto"
+    ],
+    [
+     "well",
+     "bien (de salud)"
+    ],
+    [
+     "better",
+     "mejor"
+    ],
+    [
+     "worse",
+     "peor"
+    ],
+    [
+     "pain",
+     "dolor"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Vocabulario para responder *How do you feel?*: *sick / ill* (enfermo), *well / fine* (bien), *better* (mejor) y *worse* (peor).",
+  "grammar": null,
+  "vocab": "feel"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa la frase (atención al artículo obligatorio).",
+  "content": {
+   "sentence": "I have ___ terrible headache today.",
+   "hint": "artículo indefinido",
+   "options": [
+    "a",
+    "the",
+    "some"
+   ]
+  },
+  "answer": "a",
+  "accepted_answers": [],
+  "explanation_md": "¡Regla de oro para hispanohablantes! En inglés *tener dolor de cabeza / fiebre / tos* lleva siempre **a**: *I have **a** headache*.",
+  "grammar": "feelings-and-health",
+  "vocab": "headache"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 4,
+  "type": "error_correction",
+  "prompt": "Corrige la diferencia entre «tengo frío» y «estoy resfriado».",
+  "content": {
+   "incorrect_sentence": "She has cold and a cough.",
+   "hint": "Estar resfriado es have a cold (con a)"
+  },
+  "answer": "She has a cold and a cough",
+  "accepted_answers": [
+   "She's got a cold and a cough"
+  ],
+  "explanation_md": "*She is cold* = tiene frío; **She has a cold** (con artículo **a**) = está resfriada.",
+  "grammar": "feelings-and-health",
+  "vocab": "cough"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 5,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta sobre la salud.",
+  "content": {
+   "words": [
+    "feel",
+    "do",
+    "today",
+    "How",
+    "you"
+   ],
+   "translation": "¿Cómo te sientes hoy?"
+  },
+  "answer": "How do you feel today",
+  "accepted_answers": [],
+  "explanation_md": "Para preguntar cómo se siente alguien usamos presente simple con auxiliar **do**: **How do you feel today?**.",
+  "grammar": "feelings-and-health",
+  "vocab": "feel"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No me siento bien; tengo fiebre.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I don't feel well; I have a fever",
+  "accepted_answers": [
+   "I don't feel well, I have a fever",
+   "I do not feel well; I have a fever",
+   "I don't feel well. I have a fever",
+   "I don't feel good; I have a fever"
+  ],
+  "explanation_md": "*No me siento bien* = **I don't feel well**; *tengo fiebre* = **I have a fever** (con **a**).",
+  "grammar": "feelings-and-health",
+  "vocab": "fever"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "He can't eat ice cream because he has a ___.",
+   "hint": "dolor de muelas",
+   "options": [
+    "toothache",
+    "headache",
+    "cough"
+   ]
+  },
+  "answer": "toothache",
+  "accepted_answers": [],
+  "explanation_md": "**A toothache** significa *dolor de muelas / dientes*.",
+  "grammar": "feelings-and-health",
+  "vocab": "toothache"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I have a sore throat, so I drink warm tea with lemon.",
+   "options": [
+    "Tengo dolor de garganta, así que tomo té tibio con limón.",
+    "Tengo dolor de estómago, porque comí mucho limón.",
+    "Me siento mucho mejor y quiero café frío."
+   ]
+  },
+  "answer": "Tengo dolor de garganta, así que tomo té tibio con limón.",
+  "accepted_answers": [],
+  "explanation_md": "**A sore throat** = dolor de garganta; **so** introduce el resultado (*así que*).",
+  "grammar": "basic-connectors",
+  "vocab": "sore throat"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El niño tiene dolor de estómago.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The child has a stomachache",
+  "accepted_answers": [
+   "The boy has a stomachache",
+   "The kid has a stomachache",
+   "The child's got a stomachache"
+  ],
+  "explanation_md": "Con tercera persona singular (*The child*) usamos **has** + **a stomachache**.",
+  "grammar": "feelings-and-health",
+  "vocab": "stomachache"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 10,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "Do you feel ___ after your rest? — Yes, thank you!",
+   "hint": "mejor",
+   "options": [
+    "better",
+    "worse",
+    "sick"
+   ]
+  },
+  "answer": "better",
+  "accepted_answers": [],
+  "explanation_md": "**Feel better** significa *sentirse mejor* (comparativo irregular de *good / well*).",
+  "grammar": "feelings-and-health",
+  "vocab": "better"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "His cough is ___ at night than in the morning.",
+   "hint": "peor",
+   "options": [
+    "worse",
+    "better",
+    "fine"
+   ]
+  },
+  "answer": "worse",
+  "accepted_answers": [],
+  "explanation_md": "**Worse** (*peor*) es el comparativo irregular de *bad / ill*.",
+  "grammar": "feelings-and-health",
+  "vocab": "worse"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 12,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "pain",
+    "have",
+    "a",
+    "I",
+    "back",
+    "in",
+    "my"
+   ],
+   "translation": "Tengo un dolor en la espalda."
+  },
+  "answer": "I have a pain in my back",
+  "accepted_answers": [],
+  "explanation_md": "Estructura: **I have a pain + in + posesivo + parte del cuerpo** (*in my back*).",
+  "grammar": "feelings-and-health",
+  "vocab": "pain"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige el error en tercera persona.",
+  "content": {
+   "incorrect_sentence": "My sister have a fever today.",
+   "hint": "My sister = she"
+  },
+  "answer": "My sister has a fever today",
+  "accepted_answers": [
+   "My sister's got a fever today"
+  ],
+  "explanation_md": "Con *my sister* (*she*) el verbo *have* cambia a **has**: *My sister has a fever*.",
+  "grammar": "feelings-and-health",
+  "vocab": "ill"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hoy me siento enfermo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I feel sick today",
+  "accepted_answers": [
+   "Today I feel sick",
+   "I feel ill today",
+   "Today I feel ill"
+  ],
+  "explanation_md": "**Feel + adjetivo** (*feel sick* o *feel ill*) expresa cómo te encuentras físicamente.",
+  "grammar": "feelings-and-health",
+  "vocab": "sick"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Are you fine? Yes, I feel well now"
+  },
+  "answer": "Are you fine? Yes, I feel well now",
+  "accepted_answers": [
+   "Are you fine Yes I feel well now"
+  ],
+  "explanation_md": "*Fine* y *well* indican buen estado de salud (*Yes, I feel well now*).",
+  "grammar": "feelings-and-health",
+  "vocab": "well"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My stomach hurts after that big pizza.",
+   "options": [
+    "Me duele el estómago después de esa pizza grande.",
+    "Tengo mucha hambre y quiero una pizza grande.",
+    "Me duele la garganta cuando tomo agua fría."
+   ]
+  },
+  "answer": "Me duele el estómago después de esa pizza grande.",
+  "accepted_answers": [],
+  "explanation_md": "*My stomach hurts* equivale a *I have a stomachache* (*Me duele el estómago*).",
+  "grammar": "feelings-and-health",
+  "vocab": "stomach"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "___ she have a cold?",
+   "hint": "Do / Does",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ]
+  },
+  "answer": "Does",
+  "accepted_answers": [],
+  "explanation_md": "Para preguntar con el verbo principal *have* en tercera persona usamos **Does she have...?**.",
+  "grammar": "feelings-and-health",
+  "vocab": "fine"
+ },
+ {
+  "lesson": "u9-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella está enferma en cama y tiene mucha tos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She is ill in bed and has a bad cough",
+  "accepted_answers": [
+   "She is sick in bed and has a bad cough",
+   "She is ill in bed and she has a bad cough",
+   "She is sick in bed and she has a bad cough"
+  ],
+  "explanation_md": "En inglés *mucha tos / fuerte dolor* se expresa con el adjetivo **a bad cough** (*una tos fuerte*).",
+  "grammar": "feelings-and-health",
+  "vocab": "hurt"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra médica con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "medicine",
+     "medicamento"
+    ],
+    [
+     "pill",
+     "pastilla"
+    ],
+    [
+     "appointment",
+     "turno / cita médica"
+    ],
+    [
+     "clinic",
+     "clínica"
+    ],
+    [
+     "patient",
+     "paciente"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Vocabulario de consulta médica: *medicine*, *pill*, *appointment* (turno), *clinic* y *patient*.",
+  "grammar": null,
+  "vocab": "medicine"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "rest",
+     "descansar"
+    ],
+    [
+     "stay in bed",
+     "quedarse en cama"
+    ],
+    [
+     "feel better",
+     "sentirse mejor"
+    ],
+    [
+     "emergency",
+     "emergencia"
+    ],
+    [
+     "ambulance",
+     "ambulancia"
+    ],
+    [
+     "bandage",
+     "venda / curita"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Expresiones frecuentes de cuidado y urgencias médicas.",
+  "grammar": null,
+  "vocab": "appointment"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa con la estructura correcta.",
+  "content": {
+   "sentence": "I need ___ see a doctor today.",
+   "hint": "need + to + verbo",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ]
+  },
+  "answer": "to",
+  "accepted_answers": [],
+  "explanation_md": "Después de **want**, **need** y **have** (obligación) siempre va **to + verbo base**: *I need **to** see a doctor*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "clinic"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la obligación médica.",
+  "content": {
+   "sentence": "She ___ to take this pill twice a day.",
+   "hint": "tiene que (she)",
+   "options": [
+    "has",
+    "have",
+    "having"
+   ]
+  },
+  "answer": "has",
+  "accepted_answers": [],
+  "explanation_md": "Con *he / she / it*, *have to* cambia a **has to** + verbo base: *She **has to** take this pill*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "pill"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 5,
+  "type": "error_correction",
+  "prompt": "Corrige el error después de wants to.",
+  "content": {
+   "incorrect_sentence": "He wants to rests at home this afternoon.",
+   "hint": "El segundo verbo después de to va siempre en forma base"
+  },
+  "answer": "He wants to rest at home this afternoon",
+  "accepted_answers": [],
+  "explanation_md": "Solo el primer verbo lleva *-s* (*wants*); después de **to** el verbo jamás lleva *-s*: **wants to rest**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "rest"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 6,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "stay",
+    "to",
+    "in",
+    "need",
+    "You",
+    "bed"
+   ],
+   "translation": "Necesitas quedarte en cama."
+  },
+  "answer": "You need to stay in bed",
+  "accepted_answers": [],
+  "explanation_md": "Estructura: sujeto (*You*) + **need to** + expresión verbal (**stay in bed**).",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "stay in bed"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito comprar un medicamento en la farmacia.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I need to buy medicine at the pharmacy",
+  "accepted_answers": [
+   "I need to buy some medicine at the pharmacy",
+   "I need to buy a medicine at the pharmacy",
+   "I need to buy medicine in the pharmacy"
+  ],
+  "explanation_md": "**Need to + verbo base** (*buy*) + *medicine at the pharmacy*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "medicine"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 8,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Quiero sentirme mejor pronto.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I want to feel better soon",
+  "accepted_answers": [],
+  "explanation_md": "**Want to + verbo base**: *I want to feel better soon*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "feel better"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa la indicación del médico.",
+  "content": {
+   "sentence": "Stay in bed and drink ___ water.",
+   "hint": "mucha (afirmativa)",
+   "options": [
+    "a lot of",
+    "many",
+    "a"
+   ]
+  },
+  "answer": "a lot of",
+  "accepted_answers": [
+   "lots of"
+  ],
+  "explanation_md": "Con el incontable *water* en una oración afirmativa/imperativa usamos **a lot of** (*mucha agua*).",
+  "grammar": "quantifiers-a-lot-of",
+  "vocab": "health"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Good morning, I have a doctor's appointment at ten o'clock.",
+   "options": [
+    "Buenos días, tengo un turno con el médico a las diez en punto.",
+    "Buenas tardes, necesito llamar una ambulancia urgente.",
+    "Buenos días, el médico no atiende pacientes hoy."
+   ]
+  },
+  "answer": "Buenos días, tengo un turno con el médico a las diez en punto.",
+  "accepted_answers": [],
+  "explanation_md": "*A doctor's appointment* = un turno / cita con el médico.",
+  "grammar": "possessives",
+  "vocab": "patient"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 11,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "have",
+    "take",
+    "Do",
+    "I",
+    "to",
+    "medicine",
+    "this"
+   ],
+   "translation": "¿Tengo que tomar este medicamento?"
+  },
+  "answer": "Do I have to take this medicine",
+  "accepted_answers": [],
+  "explanation_md": "Para preguntar con *have to* usamos el auxiliar **Do / Does**: **Do I have to take...?**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "problem"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige la frase (falta el conector entre los dos verbos).",
+  "content": {
+   "incorrect_sentence": "We want relax at home tonight.",
+   "hint": "Want + ___ + relax"
+  },
+  "answer": "We want to relax at home tonight",
+  "accepted_answers": [],
+  "explanation_md": "A diferencia de *can*, el verbo **want** siempre necesita **to** antes del siguiente verbo: *want **to** relax*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "relax"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Necesito una venda para mi dedo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I need a bandage for my finger",
+  "accepted_answers": [],
+  "explanation_md": "Cuando *need* va seguido de un sustantivo (*a bandage*), va directo sin *to*; para destinatario/propósito del objeto usamos **for**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "bandage"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa la instrucción de emergencia.",
+  "content": {
+   "sentence": "It is an emergency! ___ an ambulance right now!",
+   "hint": "llama (imperativo)",
+   "options": [
+    "Call",
+    "Calls",
+    "To call"
+   ]
+  },
+  "answer": "Call",
+  "accepted_answers": [],
+  "explanation_md": "En una urgencia damos la orden directa con el imperativo en forma base: **Call an ambulance!**.",
+  "grammar": "imperatives",
+  "vocab": "emergency"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No queremos salir hoy porque estamos cansados.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We don't want to go out today because we are tired",
+  "accepted_answers": [
+   "We do not want to go out today because we are tired",
+   "We don't want to go out today because we're tired"
+  ],
+  "explanation_md": "Negamos *want to* con **don't want to** + verbo base.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "ambulance"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "You need to eat healthy food and exercise three times a week.",
+   "options": [
+    "Necesitas comer comida saludable y hacer ejercicio tres veces por semana.",
+    "Tienes que quedarte en cama tres días y no hacer ejercicio.",
+    "Quiero comprar fruta saludable en el mercado hoy."
+   ]
+  },
+  "answer": "Necesitas comer comida saludable y hacer ejercicio tres veces por semana.",
+  "accepted_answers": [],
+  "explanation_md": "*Healthy food* = comida saludable; *exercise* = hacer ejercicio.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "healthy"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Does she need to go to the clinic"
+  },
+  "answer": "Does she need to go to the clinic",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta con **Does + she + need to + verbo base** (*need* pierde la *-s* por llevar *Does*).",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "exercise"
+ },
+ {
+  "lesson": "u9-l3",
+  "position": 18,
+  "type": "fill_blank",
+  "prompt": "Completa la negación.",
+  "content": {
+   "sentence": "You feel fine now; you ___ have to stay in bed.",
+   "hint": "no tienes que",
+   "options": [
+    "don't",
+    "aren't",
+    "haven't"
+   ]
+  },
+  "answer": "don't",
+  "accepted_answers": [
+   "do not"
+  ],
+  "explanation_md": "**Don't have to** significa *no tienes que / no hace falta que*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "stay in bed"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada emoción con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "excited",
+     "entusiasmado"
+    ],
+    [
+     "worried",
+     "preocupado"
+    ],
+    [
+     "nervous",
+     "nervioso"
+    ],
+    [
+     "angry",
+     "enojado"
+    ],
+    [
+     "bored",
+     "aburrido"
+    ],
+    [
+     "surprised",
+     "sorprendido"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Emociones frecuentes con *to be* o *feel*: *excited, worried, nervous, angry, bored* y *surprised*.",
+  "grammar": null,
+  "vocab": "excited"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "scared",
+     "asustado"
+    ],
+    [
+     "calm",
+     "tranquilo"
+    ],
+    [
+     "stressed",
+     "estresado"
+    ],
+    [
+     "lonely",
+     "solo (triste)"
+    ],
+    [
+     "proud",
+     "orgulloso"
+    ],
+    [
+     "afraid",
+     "con miedo"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Más estados de ánimo: recuerda que *afraid* también equivale a *tener miedo* con *to be* (*I am afraid*, no *I have fear*).",
+  "grammar": null,
+  "vocab": "calm"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su función en la frase.",
+  "content": {
+   "pairs": [
+    [
+     "very",
+     "muy"
+    ],
+    [
+     "really",
+     "realmente / muy"
+    ],
+    [
+     "quite",
+     "bastante"
+    ],
+    [
+     "a bit",
+     "un poco"
+    ],
+    [
+     "so",
+     "así que / entonces"
+    ],
+    [
+     "too",
+     "también / demasiado"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Modificadores de grado (*very, really, quite, a bit*) y conectores frecuentes (*so, too*).",
+  "grammar": "degree-modifiers",
+  "vocab": "quite"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con el modificador que significa «un poco».",
+  "content": {
+   "sentence": "I am ___ nervous before the English exam.",
+   "hint": "un poco",
+   "options": [
+    "a bit",
+    "a lot",
+    "many"
+   ]
+  },
+  "answer": "a bit",
+  "accepted_answers": [
+   "a little"
+  ],
+  "explanation_md": "**A bit** (*un poco*) va antes de adjetivos (especialmente emociones incómodas como *nervous, tired, worried*).",
+  "grammar": "degree-modifiers",
+  "vocab": "nervous"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa con el modificador que significa «bastante».",
+  "content": {
+   "sentence": "The doctor is ___ young, and she is very kind.",
+   "hint": "bastante",
+   "options": [
+    "quite",
+    "bit",
+    "much"
+   ]
+  },
+  "answer": "quite",
+  "accepted_answers": [],
+  "explanation_md": "**Quite** significa *bastante* y se coloca justo antes del adjetivo (*quite young*).",
+  "grammar": "degree-modifiers",
+  "vocab": "worried"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Elige el conector correcto (causa vs. consecuencia).",
+  "content": {
+   "sentence": "He feels stressed, ___ he wants to walk in the park.",
+   "hint": "así que / por eso",
+   "options": [
+    "so",
+    "because",
+    "or"
+   ]
+  },
+  "answer": "so",
+  "accepted_answers": [],
+  "explanation_md": "**So** introduce la **consecuencia** (*está estresado, **así que** quiere caminar*), mientras que *because* introduce la causa.",
+  "grammar": "basic-connectors",
+  "vocab": "so"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 7,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "really",
+    "about",
+    "excited",
+    "are",
+    "We",
+    "trip",
+    "the"
+   ],
+   "translation": "Estamos muy entusiasmados por el viaje."
+  },
+  "answer": "We are really excited about the trip",
+  "accepted_answers": [],
+  "explanation_md": "**Really** (*muy / realmente*) va antes del adjetivo **excited** (*excited about* = entusiasmado por).",
+  "grammar": "degree-modifiers",
+  "vocab": "excited"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 8,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico del español al decir «tengo miedo».",
+  "content": {
+   "incorrect_sentence": "The little boy has afraid of the big dog.",
+   "hint": "Afraid es un adjetivo y se usa con el verbo to be"
+  },
+  "answer": "The little boy is afraid of the big dog",
+  "accepted_answers": [
+   "The little boy's afraid of the big dog"
+  ],
+  "explanation_md": "Igual que *hungry* y *thirsty*, *tener miedo* usa **to be**: **is afraid of** (nunca *has afraid*).",
+  "grammar": "degree-modifiers",
+  "vocab": "afraid"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mis padres están muy orgullosos de mí.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My parents are very proud of me",
+  "accepted_answers": [
+   "My parents are really proud of me"
+  ],
+  "explanation_md": "**Very proud of me** = *muy orgullosos de mí* (con preposición **of** + pronombre objeto **me**).",
+  "grammar": "degree-modifiers",
+  "vocab": "proud"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estoy un poco preocupado porque ella llega tarde.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am a bit worried because she is late",
+  "accepted_answers": [
+   "I'm a bit worried because she's late",
+   "I'm a bit worried because she is late",
+   "I am a little worried because she is late"
+  ],
+  "explanation_md": "Combina el modificador **a bit** + *worried* con el conector de causa **because**.",
+  "grammar": "degree-modifiers",
+  "vocab": "a bit"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The children are bored at home because it is raining.",
+   "options": [
+    "Los niños están aburridos en casa porque está lloviendo.",
+    "Los niños están asustados afuera bajo la lluvia.",
+    "Los niños están muy sorprendidos con el regalo."
+   ]
+  },
+  "answer": "Los niños están aburridos en casa porque está lloviendo.",
+  "accepted_answers": [],
+  "explanation_md": "**Bored** describe cómo se siente alguien (*estar aburrido*).",
+  "grammar": "basic-connectors",
+  "vocab": "bored"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con el orden correcto del artículo.",
+  "content": {
+   "sentence": "It is ___ difficult problem, so stay calm.",
+   "hint": "un problema muy difícil",
+   "options": [
+    "a very",
+    "very a",
+    "a bit"
+   ]
+  },
+  "answer": "a very",
+  "accepted_answers": [
+   "a really"
+  ],
+  "explanation_md": "Cuando acompaña a un sustantivo singular contable, el orden es **a + very + adjetivo + sustantivo** (*a very difficult problem*).",
+  "grammar": "degree-modifiers",
+  "vocab": "stressed"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "surprised",
+    "is",
+    "quite",
+    "She",
+    "today"
+   ],
+   "translation": "Ella está bastante sorprendida hoy."
+  },
+  "answer": "She is quite surprised today",
+  "accepted_answers": [
+   "She's quite surprised today"
+  ],
+  "explanation_md": "*To be* (*is*) + modificador (**quite**) + adjetivo (**surprised**).",
+  "grammar": "degree-modifiers",
+  "vocab": "surprised"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él no está enojado; solo está cansado.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He isn't angry; he is only tired",
+  "accepted_answers": [
+   "He isn't angry, he is only tired",
+   "He is not angry; he is just tired",
+   "He isn't angry; he's just tired",
+   "He isn't angry; he's only tired"
+  ],
+  "explanation_md": "**Angry** = enojado; recuerda mantener el sujeto **he** en la segunda parte.",
+  "grammar": "degree-modifiers",
+  "vocab": "angry"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My head hurts, and my back hurts too"
+  },
+  "answer": "My head hurts, and my back hurts too",
+  "accepted_answers": [
+   "My head hurts and my back hurts too"
+  ],
+  "explanation_md": "**Too** al final de la oración significa *también*.",
+  "grammar": "basic-connectors",
+  "vocab": "too"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Sometimes he feels a bit lonely in the new city.",
+   "options": [
+    "A veces él se siente un poco solo en la ciudad nueva.",
+    "Él siempre está muy tranquilo en su ciudad.",
+    "Ella nunca se siente asustada de noche."
+   ]
+  },
+  "answer": "A veces él se siente un poco solo en la ciudad nueva.",
+  "accepted_answers": [],
+  "explanation_md": "**Lonely** expresa el sentimiento de soledad (*sentirse solo*), suavizado con **a bit**.",
+  "grammar": "degree-modifiers",
+  "vocab": "lonely"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige la posición de really.",
+  "content": {
+   "incorrect_sentence": "The cat is scared really of the noise.",
+   "hint": "Really debe ir antes del adjetivo scared"
+  },
+  "answer": "The cat is really scared of the noise",
+  "accepted_answers": [],
+  "explanation_md": "Los modificadores (*very, really, quite, a bit*) van **antes** del adjetivo: **really scared**.",
+  "grammar": "degree-modifiers",
+  "vocab": "scared"
+ },
+ {
+  "lesson": "u9-l4",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo sed, así que necesito tomar agua.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am thirsty, so I need to drink water",
+  "accepted_answers": [
+   "I'm thirsty, so I need to drink water",
+   "I am thirsty so I need to drink water"
+  ],
+  "explanation_md": "Une *I am thirsty* con su consecuencia mediante **so** + *I need to drink water*.",
+  "grammar": "basic-connectors",
+  "vocab": "so"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con hurt o hurts.",
+  "content": {
+   "sentence": "Both my arms ___ after the gym.",
+   "hint": "plural (both my arms)",
+   "options": [
+    "hurt",
+    "hurts",
+    "is hurting"
+   ]
+  },
+  "answer": "hurt",
+  "accepted_answers": [],
+  "explanation_md": "Como *both my arms* (ambos brazos) es plural, usamos **hurt** sin *-s*.",
+  "grammar": "feelings-and-health",
+  "vocab": "arm"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 2,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "Carlos has a fever, so he ___ to see a doctor.",
+   "hint": "necesita (he)",
+   "options": [
+    "needs",
+    "need",
+    "needing"
+   ]
+  },
+  "answer": "needs",
+  "accepted_answers": [],
+  "explanation_md": "Con *Carlos* (*he*) conjugamos el primer verbo con **-s**: **needs to see**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "fever"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 3,
+  "type": "error_correction",
+  "prompt": "Corrige la frase de síntomas.",
+  "content": {
+   "incorrect_sentence": "I have sore throat and headache.",
+   "hint": "Agrega el artículo indefinido a antes de cada síntoma"
+  },
+  "answer": "I have a sore throat and a headache",
+  "accepted_answers": [
+   "I've got a sore throat and a headache"
+  ],
+  "explanation_md": "En inglés tanto *sore throat* como *headache* requieren **a**: **a sore throat and a headache**.",
+  "grammar": "feelings-and-health",
+  "vocab": "sore throat"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 4,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "quite",
+    "clinic",
+    "The",
+    "near",
+    "is",
+    "here"
+   ],
+   "translation": "La clínica está bastante cerca de aquí."
+  },
+  "answer": "The clinic is quite near here",
+  "accepted_answers": [],
+  "explanation_md": "**Quite** (*bastante*) modifica a *near here*.",
+  "grammar": "degree-modifiers",
+  "vocab": "clinic"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: A ella le encanta hacer ejercicio por la mañana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She loves exercising in the morning",
+  "accepted_answers": [
+   "She loves to exercise in the morning"
+  ],
+  "explanation_md": "Después de **loves** usamos el verbo en **-ing** (*exercising*; pierde la *-e* final de *exercise*).",
+  "grammar": "like-love-hate-ing",
+  "vocab": "exercise"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Odio estar enfermo en invierno.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I hate being sick in winter",
+  "accepted_answers": [
+   "I hate being ill in winter",
+   "I hate to be sick in winter"
+  ],
+  "explanation_md": "**Hate + being sick** (*estar enfermo*) + **in winter**.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "sick"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta.",
+  "content": {
+   "sentence": "What time ___ you have to take your medicine?",
+   "hint": "auxiliar para you",
+   "options": [
+    "do",
+    "are",
+    "have"
+   ]
+  },
+  "answer": "do",
+  "accepted_answers": [],
+  "explanation_md": "Las preguntas con *have to* llevan el auxiliar **do / does**: *What time **do** you have to take...?*.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "medicine"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Don't worry! It isn't a big problem, and you are going to feel fine.",
+   "options": [
+    "¡No te preocupes! No es un problema grave y te vas a sentir bien.",
+    "Estoy muy preocupado porque tengo un problema en la clínica.",
+    "No me siento bien hoy y necesito una ambulancia."
+   ]
+  },
+  "answer": "¡No te preocupes! No es un problema grave y te vas a sentir bien.",
+  "accepted_answers": [],
+  "explanation_md": "*Don't worry!* = ¡No te preocupes!; *It isn't a big problem* = no es un gran problema.",
+  "grammar": "degree-modifiers",
+  "vocab": "problem"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 9,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "never",
+    "stressed",
+    "is",
+    "weekends",
+    "He",
+    "on"
+   ],
+   "translation": "Él nunca está estresado los fines de semana."
+  },
+  "answer": "He is never stressed on weekends",
+  "accepted_answers": [
+   "He is never stressed at weekends"
+  ],
+  "explanation_md": "Con el verbo *to be* (*is*), **never** va **después** del verbo: *He is never stressed*.",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "stressed"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 10,
+  "type": "error_correction",
+  "prompt": "Corrige la pregunta médica.",
+  "content": {
+   "incorrect_sentence": "Does she needs to make an appointment?",
+   "hint": "Con Does, el verbo principal pierde la -s"
+  },
+  "answer": "Does she need to make an appointment",
+  "accepted_answers": [],
+  "explanation_md": "En preguntas con **Does**, *need* queda en forma base sin *-s*: **Does she need to...?**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "appointment"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estoy realmente cansado y me duele el cuello.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I am really tired and my neck hurts",
+  "accepted_answers": [
+   "I'm really tired and my neck hurts",
+   "I am really tired, and my neck hurts"
+  ],
+  "explanation_md": "Combina el modificador **really** (*really tired*) con **my neck hurts**.",
+  "grammar": "degree-modifiers",
+  "vocab": "neck"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Elige la opción correcta.",
+  "content": {
+   "sentence": "My tooth hurts a lot, ___ I want to see the dentist.",
+   "hint": "así que (resultado)",
+   "options": [
+    "so",
+    "because",
+    "or"
+   ]
+  },
+  "answer": "so",
+  "accepted_answers": [],
+  "explanation_md": "La muela duele (causa) → **so** (*así que*) quiero ver al dentista (consecuencia).",
+  "grammar": "degree-modifiers",
+  "vocab": "tooth"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 13,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "You have to rest and stay calm"
+  },
+  "answer": "You have to rest and stay calm",
+  "accepted_answers": [],
+  "explanation_md": "**Have to + verbo base** (*rest*) y *stay calm* (*mantener la calma*).",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "calm"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cómo se siente tu madre hoy? — Se siente bastante mejor.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How does your mother feel today? She feels quite better",
+  "accepted_answers": [
+   "How does your mother feel today? She feels much better",
+   "How is your mother feeling today? She feels much better",
+   "How does your mom feel today? She feels quite better"
+  ],
+  "explanation_md": "Pregunta en tercera persona con **How does your mother feel...?** y respuesta con **feels**.",
+  "grammar": "feelings-and-health",
+  "vocab": "better"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "bit",
+    "am",
+    "scared",
+    "I",
+    "hospitals",
+    "a",
+    "of"
+   ],
+   "translation": "Les tengo un poco de miedo a los hospitales."
+  },
+  "answer": "I am a bit scared of hospitals",
+  "accepted_answers": [
+   "I'm a bit scared of hospitals"
+  ],
+  "explanation_md": "**A bit scared of...** = un poco asustado / con un poco de miedo de...",
+  "grammar": "degree-modifiers",
+  "vocab": "scared"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Take one pill after breakfast and one after dinner.",
+   "options": [
+    "Toma una pastilla después del desayuno y una después de la cena.",
+    "Toma dos pastillas antes de dormir todas las noches.",
+    "No necesitas tomar pastillas hoy porque estás sano."
+   ]
+  },
+  "answer": "Toma una pastilla después del desayuno y una después de la cena.",
+  "accepted_answers": [],
+  "explanation_md": "*Take one pill* = toma una pastilla; *after breakfast / dinner* = después del desayuno / la cena.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "pill"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella no quiere quedarse en cama, pero necesita descansar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She doesn't want to stay in bed, but she needs to rest",
+  "accepted_answers": [
+   "She doesn't want to stay in bed but she needs to rest",
+   "She does not want to stay in bed, but she needs to rest"
+  ],
+  "explanation_md": "Integra negativa (**doesn't want to stay**) y afirmativa (**needs to rest**) unidas por **but**.",
+  "grammar": "verb-infinitive-want-need",
+  "vocab": "rest"
+ },
+ {
+  "lesson": "u9-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee la consulta en la clínica y responde las preguntas.",
+  "content": {
+   "passage_md": "**At the Neighborhood Clinic**\n\n**Dr. Evans:** Good morning, Elena. Please sit down. How do you feel today?\n**Elena:** Good morning, Doctor. I don't feel well at all. I have a bad sore throat, a cough, and a bit of a headache. My body feels very tired too.\n**Dr. Evans:** Let's see. Open your mouth, please. Hmm, your throat is quite red, and you have a small fever, so you have the flu. Don't worry, it isn't an emergency.\n**Elena:** Do I have to take medicine? I have an important meeting at work tomorrow.\n**Dr. Evans:** Yes, you need to take these pills twice a day after food, and you have to stay in bed for two days. Drink a lot of water and hot tea, and don't go to work tomorrow!",
+   "questions": [
+    {
+     "prompt": "¿Qué síntomas describe Elena?",
+     "options": [
+      "Fuerte dolor de garganta, tos, un poco de dolor de cabeza y mucho cansancio",
+      "Dolor de muelas, dolor de estómago y una herida en el dedo",
+      "Solo le duele el pie izquierdo después de correr"
+     ],
+     "answer": "Fuerte dolor de garganta, tos, un poco de dolor de cabeza y mucho cansancio"
+    },
+    {
+     "prompt": "¿Qué nota el médico al revisarla?",
+     "options": [
+      "Que tiene la garganta bastante roja y un poco de fiebre",
+      "Que necesita una ambulancia para ir al hospital de inmediato",
+      "Que está completamente sana y puede ir a su reunión"
+     ],
+     "answer": "Que tiene la garganta bastante roja y un poco de fiebre"
+    },
+    {
+     "prompt": "¿Qué indicaciones le da el Dr. Evans?",
+     "options": [
+      "Tomar pastillas dos veces al día, quedarse en cama dos días y no ir a trabajar mañana",
+      "Tomar café frío y volver a la oficina mañana temprano",
+      "Hacer ejercicio en el parque y tomar una pastilla por semana"
+     ],
+     "answer": "Tomar pastillas dos veces al día, quedarse en cama dos días y no ir a trabajar mañana"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Elena menciona *a bad sore throat, a cough, and a bit of a headache*, el médico observa *your throat is quite red, and you have a small fever*, y le ordena *take these pills twice a day*, *stay in bed for two days* y *don't go to work tomorrow*.",
+  "grammar": "feelings-and-health",
+  "vocab": "patient"
+ }
+]

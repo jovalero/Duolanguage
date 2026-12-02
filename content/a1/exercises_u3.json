@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Ojo con el falso amigo: *parents* significa *padres* (madre y padre), no *parientes* (que se dice *relatives*).",
   "grammar": null,
   "vocab": "mother"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "my",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*My* significa *mi* o *mis*: en inglés los adjetivos posesivos no cambian en plural (*my sister, my sisters*).",
   "grammar": "possessives",
   "vocab": "sister"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "Her",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés el posesivo concuerda con el poseedor (Ana = ella → *her*), aunque *hermano* sea masculino: *Her brother*.",
   "grammar": "possessives",
   "vocab": "brother"
  },
@@ -73,8 +73,11 @@
    "direction": "es-en"
   },
   "answer": "His mother is a teacher",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "His mom is a teacher",
+   "His mum is a teacher"
+  ],
+  "explanation_md": "Como es la madre de él, usamos *his* (*His mother*). Recuerda también el artículo *a* antes de la profesión: *is a teacher*.",
   "grammar": "possessives",
   "vocab": "mother"
  },
@@ -87,8 +90,10 @@
    "direction": "es-en"
   },
   "answer": "Our family is big",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Our family's big"
+  ],
+  "explanation_md": "*Our* equivale a *nuestro, nuestra, nuestros* y *nuestras*: tiene una única forma sin importar el género ni el número.",
   "grammar": "possessives",
   "vocab": "family"
  },
@@ -107,7 +112,7 @@
   },
   "answer": "mi abuelo",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Grandfather* es abuelo y *grandmother* es abuela (en tono familiar también oirás *grandpa* y *grandma*).",
   "grammar": null,
   "vocab": "grandfather"
  },
@@ -122,7 +127,7 @@
   },
   "answer": "their",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Cuando algo pertenece a *ellos* o *ellas* (*they*), el posesivo es *their* (*su / sus*).",
   "grammar": "possessives",
   "vocab": null
  },
@@ -135,8 +140,10 @@
    "direction": "es-en"
   },
   "answer": "Your parents are kind",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Your parents are nice"
+  ],
+  "explanation_md": "*Your* sirve tanto para *tu / tus* como para *su / sus* (de usted o ustedes), y nunca agrega *-s*.",
   "grammar": "possessives",
   "vocab": "parents"
  },
@@ -152,9 +159,197 @@
   "accepted_answers": [
    "She's my cousin"
   ],
-  "explanation_md": null,
+  "explanation_md": "*Cousin* sirve igual para *primo* y para *prima*; sabemos que es mujer por el pronombre *she*.",
   "grammar": "possessives",
   "vocab": "cousin"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 10,
+  "type": "match_pairs",
+  "prompt": "Une cada miembro de la familia con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "grandmother",
+     "abuela"
+    ],
+    [
+     "husband",
+     "esposo"
+    ],
+    [
+     "wife",
+     "esposa"
+    ],
+    [
+     "uncle",
+     "tío"
+    ],
+    [
+     "aunt",
+     "tía"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Memoriza estos pares frecuentes: *grandfather / grandmother* (abuelo/a), *husband / wife* (esposo/a) y *uncle / aunt* (tío/a).",
+  "grammar": null,
+  "vocab": "grandmother"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa con el posesivo correcto.",
+  "content": {
+   "sentence": "Laura is married. ___ husband is from Chile.",
+   "hint": "su (de ella)",
+   "options": [
+    "Her",
+    "His",
+    "Their"
+   ]
+  },
+  "answer": "Her",
+  "accepted_answers": [],
+  "explanation_md": "En español decimos *su esposo*, pero en inglés el posesivo depende del dueño (Laura = ella), no de *husband*: por eso va *Her husband*.",
+  "grammar": "possessives",
+  "vocab": "husband"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa con el posesivo correcto.",
+  "content": {
+   "sentence": "Carlos is a doctor, and ___ wife is a teacher.",
+   "hint": "su (de él)",
+   "options": [
+    "his",
+    "her",
+    "your"
+   ]
+  },
+  "answer": "his",
+  "accepted_answers": [],
+  "explanation_md": "Como hablamos de la esposa de Carlos (él), se usa *his*: *his wife*, sin importar que *esposa* sea femenino en español.",
+  "grammar": "possessives",
+  "vocab": "wife"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 13,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Their son is five and their daughter is eight",
+   "options": [
+    "Su hijo (de ellos) tiene cinco años y su hija tiene ocho",
+    "Su hijo (de él) tiene cinco años y su hermana tiene ocho",
+    "Nuestro hijo tiene cinco años y nuestra hija tiene ocho"
+   ]
+  },
+  "answer": "Su hijo (de ellos) tiene cinco años y su hija tiene ocho",
+  "accepted_answers": [],
+  "explanation_md": "*Their* significa *su / sus* cuando los dueños son varios (*ellos/ellas*). *Son* es hijo varón y *daughter* es hija mujer.",
+  "grammar": null,
+  "vocab": "son"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Su hija (de ella) es una niña feliz.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Her daughter is a happy girl",
+  "accepted_answers": [
+   "Her daughter's a happy girl",
+   "Her daughter is a happy child",
+   "Her daughter's a happy child"
+  ],
+  "explanation_md": "Dos puntos clave: *su* (de ella) es *her*, y el adjetivo *happy* va antes del sustantivo (*a happy girl*).",
+  "grammar": "adjectives-basic",
+  "vocab": "daughter"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase: Él es un niño pequeño.",
+  "content": {
+   "words": [
+    "child",
+    "small",
+    "He",
+    "a",
+    "is"
+   ],
+   "translation": "Él es un niño pequeño."
+  },
+  "answer": "He is a small child",
+  "accepted_answers": [
+   "He's a small child"
+  ],
+  "explanation_md": "*Child* significa niño/a o hijo/a. Recuerda colocar el adjetivo *small* delante del sustantivo: *a small child*.",
+  "grammar": "adjectives-basic",
+  "vocab": "child"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi tía es una mujer amable.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My aunt is a kind woman",
+  "accepted_answers": [
+   "My aunt's a kind woman",
+   "My aunt is a nice woman",
+   "My aunt's a nice woman"
+  ],
+  "explanation_md": "*Aunt* es tía. En inglés el orden es artículo + adjetivo + sustantivo: *a kind woman*.",
+  "grammar": "adjectives-basic",
+  "vocab": "aunt"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el orden de las palabras en la frase.",
+  "content": {
+   "incorrect_sentence": "His uncle is a man young.",
+   "hint": "Posición del adjetivo en inglés"
+  },
+  "answer": "His uncle is a young man",
+  "accepted_answers": [
+   "His uncle's a young man"
+  ],
+  "explanation_md": "A diferencia del español (*un hombre joven*), en inglés el adjetivo va siempre antes del sustantivo: *a young man*.",
+  "grammar": "adjectives-basic",
+  "vocab": "uncle"
+ },
+ {
+  "lesson": "u3-l1",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "My grandmother is eighty and my uncle is forty"
+  },
+  "answer": "My grandmother is eighty and my uncle is forty",
+  "accepted_answers": [
+   "My grandmother's eighty and my uncle's forty",
+   "My grandmother is 80 and my uncle is 40",
+   "My grandmother's 80 and my uncle's 40"
+  ],
+  "explanation_md": "Repasamos familia (*grandmother, uncle*), el posesivo *my* y la edad expresada con el verbo *to be* (*is eighty, is forty*).",
+  "grammar": null,
+  "vocab": "grandmother"
  },
  {
   "lesson": "u3-l2",
@@ -167,7 +362,7 @@
   },
   "answer": "an",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Se usa *an* en lugar de *a* delante de palabras que comienzan con sonido de vocal, como *apple*.",
   "grammar": "articles",
   "vocab": "apple"
  },
@@ -182,7 +377,7 @@
   },
   "answer": "a",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Se usa *a* delante de palabras singulares contables que empiezan con sonido de consonante: *a dog*.",
   "grammar": "articles",
   "vocab": "dog"
  },
@@ -197,7 +392,7 @@
   },
   "answer": "an",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés las profesiones siempre llevan artículo (*a / an*), y como *engineer* empieza con sonido vocal usamos *an*.",
   "grammar": "articles",
   "vocab": null
  },
@@ -228,9 +423,10 @@
   "accepted_answers": [
    "It's Ana's dog",
    "This is Ana's dog",
-   "That is Ana's dog"
+   "That is Ana's dog",
+   "That's Ana's dog"
   ],
-  "explanation_md": null,
+  "explanation_md": "Para indicar posesión con personas usamos *'s*: *Ana's dog* (literalmente *de Ana perro*), sin poner *the* delante.",
   "grammar": "possessives",
   "vocab": "dog"
  },
@@ -246,7 +442,7 @@
   "accepted_answers": [
    "I'm a teacher"
   ],
-  "explanation_md": null,
+  "explanation_md": "En español decimos *Soy profesora* sin artículo, pero en inglés es obligatorio poner *a / an* con profesiones: *I am a teacher*.",
   "grammar": "articles",
   "vocab": "teacher"
  },
@@ -278,7 +474,7 @@
   },
   "answer": "Tom's book",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con el genitivo sajón va primero el dueño + *'s* y después el objeto sin artículo: *Tom's book*.",
   "grammar": "possessives",
   "vocab": "book"
  },
@@ -297,7 +493,7 @@
   },
   "answer": "un paraguas",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Umbrella* empieza con el sonido vocálico /ʌ/, por eso lleva *an*: *an umbrella*.",
   "grammar": "articles",
   "vocab": "umbrella"
  },
@@ -311,7 +507,7 @@
   },
   "answer": "I have a pen and an egg",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Fíjate en el contraste: *a pen* (empieza con sonido de consonante) frente a *an egg* (empieza con sonido de vocal).",
   "grammar": "articles",
   "vocab": "egg"
  },
@@ -329,6 +525,155 @@
   "explanation_md": "Se usa *the* cuando ya se habló de esa cosa.",
   "grammar": "articles",
   "vocab": "cat"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 12,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "a pet",
+     "una mascota"
+    ],
+    [
+     "a bird",
+     "un pájaro"
+    ],
+    [
+     "an egg",
+     "un huevo"
+    ],
+    [
+     "an umbrella",
+     "un paraguas"
+    ],
+    [
+     "a university",
+     "una universidad"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Recuerda elegir *a* o *an* por el sonido inicial: *an egg* y *an umbrella* empiezan con sonido de vocal, pero *a university* empieza con sonido *yu*.",
+  "grammar": "articles",
+  "vocab": "pet"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Es el bolso de mi hermano.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is my brother's bag",
+  "accepted_answers": [
+   "It's my brother's bag",
+   "This is my brother's bag",
+   "That is my brother's bag",
+   "That's my brother's bag"
+  ],
+  "explanation_md": "Con el posesivo sajón primero va el dueño con *'s* y luego la cosa sin artículo: *my brother's bag* (nunca *the bag of my brother*).",
+  "grammar": "possessives",
+  "vocab": "bag"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la frase: ¿Dónde está la llave de Ana?",
+  "content": {
+   "words": [
+    "key",
+    "is",
+    "Where",
+    "Ana's"
+   ],
+   "translation": "¿Dónde está la llave de Ana?"
+  },
+  "answer": "Where is Ana's key",
+  "accepted_answers": [
+   "Where's Ana's key"
+  ],
+  "explanation_md": "En inglés decimos *Ana's key* (la llave de Ana): el nombre lleva *'s* y *key* va inmediatamente después, sin *the*.",
+  "grammar": "possessives",
+  "vocab": "key"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 15,
+  "type": "fill_blank",
+  "prompt": "Completa con a, an o the.",
+  "content": {
+   "sentence": "I have a notebook and a computer. ___ computer is new.",
+   "hint": "ya mencionado",
+   "options": [
+    "The",
+    "A",
+    "An"
+   ]
+  },
+  "answer": "The",
+  "accepted_answers": [],
+  "explanation_md": "La primera vez que nombramos algo usamos *a / an* (*a computer*); cuando volvemos a hablar de ese mismo objeto específico, usamos *the*.",
+  "grammar": "articles",
+  "vocab": "computer"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 16,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "___ is a pencil here, and that is a pen.",
+   "hint": "esto / este (cerca, singular)",
+   "options": [
+    "This",
+    "That",
+    "An"
+   ]
+  },
+  "answer": "This",
+  "accepted_answers": [],
+  "explanation_md": "Usamos *this* para señalar un objeto singular cercano (*este / esto*) y *that* cuando está lejos (*ese / eso*).",
+  "grammar": "demonstratives",
+  "vocab": "pencil"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Es un caballo rápido.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is a fast horse",
+  "accepted_answers": [
+   "It's a fast horse",
+   "He is a fast horse",
+   "He's a fast horse",
+   "She is a fast horse"
+  ],
+  "explanation_md": "Como *fast* empieza con sonido de consonante usamos *a*, y el adjetivo *fast* se coloca delante del sustantivo *horse*.",
+  "grammar": "adjectives-basic",
+  "vocab": "horse"
+ },
+ {
+  "lesson": "u3-l2",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I have a new notebook and a pen"
+  },
+  "answer": "I have a new notebook and a pen",
+  "accepted_answers": [],
+  "explanation_md": "Observa el artículo *a* y el orden *a new notebook* (un cuaderno nuevo): artículo + adjetivo + sustantivo.",
+  "grammar": "adjectives-basic",
+  "vocab": "notebook"
  },
  {
   "lesson": "u3-l3",
@@ -361,7 +706,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Estos cinco plurales son irregulares: cambian sus vocales internas o la terminación en lugar de agregar *-s*.",
   "grammar": "plural-nouns",
   "vocab": null
  },
@@ -375,7 +720,7 @@
   },
   "answer": "boxes",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Los sustantivos terminados en *-x, -s, -sh* o *-ch* forman el plural agregando *-es*: *box → boxes*.",
   "grammar": "plural-nouns",
   "vocab": "box"
  },
@@ -389,7 +734,7 @@
   },
   "answer": "babies",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Cuando una palabra termina en consonante + *y*, la *y* pasa a *i* y se suma *-es*: *baby → babies*.",
   "grammar": "plural-nouns",
   "vocab": "baby"
  },
@@ -403,7 +748,7 @@
   },
   "answer": "buses",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *bus* termina en *-s*, necesita *-es* para formar el plural: *buses*.",
   "grammar": "plural-nouns",
   "vocab": "bus"
  },
@@ -418,7 +763,7 @@
   },
   "answer": "children",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "El plural de *child* es irregular: *children* (nunca *childs*). Además se acompaña de *these are* por ser plural.",
   "grammar": "plural-nouns",
   "vocab": "children"
  },
@@ -433,7 +778,7 @@
   },
   "answer": "This",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*This* se usa para señalar una sola cosa o persona que está cerca (*este, esta, esto*).",
   "grammar": "demonstratives",
   "vocab": "house"
  },
@@ -448,7 +793,7 @@
   },
   "answer": "Those",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Over there* (allá) indica distancia y *shoes* es plural, así que corresponde *those* (*esos / aquellos*).",
   "grammar": "demonstratives",
   "vocab": null
  },
@@ -464,7 +809,7 @@
   "accepted_answers": [
    "That's my key"
   ],
-  "explanation_md": null,
+  "explanation_md": "*That* señala algo singular que está lejos (*ese, esa, aquel, aquella*): *That is my key*.",
   "grammar": "demonstratives",
   "vocab": "key"
  },
@@ -483,7 +828,7 @@
   },
   "answer": "Estas son mis llaves",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*These* (sonido largo /ðiːz/) es el plural de *this* y señala varias cosas cercanas: *estas son mis llaves*.",
   "grammar": "demonstratives",
   "vocab": "key"
  },
@@ -502,7 +847,7 @@
   },
   "answer": "Those are my books",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para presentar objetos lejanos en plural usamos *Those + are + posesivo + sustantivo plural*.",
   "grammar": "demonstratives",
   "vocab": null
  },
@@ -516,9 +861,142 @@
   },
   "answer": "people",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En el inglés cotidiano el plural de *person* es *people* y siempre lleva verbo en plural (*people are*).",
   "grammar": "plural-nouns",
   "vocab": "people"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 12,
+  "type": "match_pairs",
+  "prompt": "Une cada sustantivo singular con su plural correcto.",
+  "content": {
+   "pairs": [
+    [
+     "glass",
+     "glasses"
+    ],
+    [
+     "class",
+     "classes"
+    ],
+    [
+     "dress",
+     "dresses"
+    ],
+    [
+     "dish",
+     "dishes"
+    ],
+    [
+     "party",
+     "parties"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Los sustantivos terminados en *-ss* o *-sh* agregan *-es* (*glasses, classes, dresses, dishes*). En *party* (consonante + *y*), la *y* cambia a *-ies* (*parties*).",
+  "grammar": "plural-nouns",
+  "vocab": "glass"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el plural correcto.",
+  "content": {
+   "sentence": "We have two ___ on Saturday.",
+   "hint": "plural de party"
+  },
+  "answer": "parties",
+  "accepted_answers": [],
+  "explanation_md": "Como *party* termina en consonante + *y*, cambiamos la *y* por *i* y agregamos *-es*: *parties* (nunca *partys*).",
+  "grammar": "plural-nouns",
+  "vocab": "party"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa con el plural irregular.",
+  "content": {
+   "sentence": "My ___ are very cold today.",
+   "hint": "plural de foot (pie)",
+   "options": [
+    "feet",
+    "foots",
+    "feets"
+   ]
+  },
+  "answer": "feet",
+  "accepted_answers": [],
+  "explanation_md": "*Foot* tiene plural irregular: *feet* (igual que *tooth → teeth*). Nunca se agrega *-s* (*foots* o *feets* son incorrectos).",
+  "grammar": "plural-nouns",
+  "vocab": "feet"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige el error en el plural.",
+  "content": {
+   "incorrect_sentence": "Those three womans are doctors.",
+   "hint": "Plural irregular de woman"
+  },
+  "answer": "Those three women are doctors",
+  "accepted_answers": [],
+  "explanation_md": "El plural de *woman* es irregular: *women* (pronunciado /ˈwɪmɪn/), igual que *man → men*. Nunca digas *womans*.",
+  "grammar": "plural-nouns",
+  "vocab": "women"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estos platos están calientes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "These dishes are hot",
+  "accepted_answers": [],
+  "explanation_md": "Usamos *these* (plural cercano) y como *dish* termina en *-sh*, su plural suma *-es*: *dishes*.",
+  "grammar": "plural-nouns",
+  "vocab": "dish"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 17,
+  "type": "word_order",
+  "prompt": "Ordena la frase: Esos vestidos son bonitos.",
+  "content": {
+   "words": [
+    "nice",
+    "dresses",
+    "Those",
+    "are"
+   ],
+   "translation": "Esos vestidos son bonitos."
+  },
+  "answer": "Those dresses are nice",
+  "accepted_answers": [],
+  "explanation_md": "Con plurales lejanos (*esos / aquellos*) usamos *those*, y *dress* forma el plural con *-es*: *dresses*.",
+  "grammar": "demonstratives",
+  "vocab": "dress"
+ },
+ {
+  "lesson": "u3-l3",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "This thing is small and those kids are happy"
+  },
+  "answer": "This thing is small and those kids are happy",
+  "accepted_answers": [],
+  "explanation_md": "Observa el contraste: *this thing* (singular, cerca) lleva *is*, mientras que *those kids* (plural regular con *-s*, lejos) lleva *are*.",
+  "grammar": "demonstratives",
+  "vocab": "thing"
  },
  {
   "lesson": "u3-l4",
@@ -531,7 +1009,7 @@
   },
   "answer": "hair",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés *hair* (el cabello de una persona) es incontable y se usa en singular: *long hair*, no *long hairs*.",
   "grammar": "have-got",
   "vocab": "hair"
  },
@@ -548,7 +1026,7 @@
    "I've got two brothers",
    "I have two brothers"
   ],
-  "explanation_md": null,
+  "explanation_md": "Para hablar de familia puedes usar *I have got* (*I've got*) o *I have*: ambas formas son totalmente correctas.",
   "grammar": "have-got",
   "vocab": "brother"
  },
@@ -570,7 +1048,7 @@
   "accepted_answers": [
    "He's a tall man"
   ],
-  "explanation_md": null,
+  "explanation_md": "Cuando el adjetivo acompaña a un sustantivo, siempre va antes: *a tall man* (un hombre alto).",
   "grammar": "adjectives-basic",
   "vocab": "tall"
  },
@@ -584,9 +1062,11 @@
   },
   "answer": "She is tall and slim",
   "accepted_answers": [
-   "She's tall and slim"
+   "She's tall and slim",
+   "She is tall and thin",
+   "She's tall and thin"
   ],
-  "explanation_md": null,
+  "explanation_md": "Después del verbo *to be* van los adjetivos sin cambiar por género: *She is tall and slim*.",
   "grammar": "adjectives-basic",
   "vocab": "slim"
  },
@@ -601,7 +1081,7 @@
   },
   "answer": "has",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con tercera persona singular (*he, she, it*, como *my sister*) se usa *has got*, no *have got*.",
   "grammar": "have-got",
   "vocab": "eyes"
  },
@@ -634,7 +1114,7 @@
   },
   "answer": "Él tiene barba",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En español decimos *tiene barba* sin artículo, pero en inglés *beard* es contable y lleva *a*: *has a beard* / *has got a beard*.",
   "grammar": null,
   "vocab": "beard"
  },
@@ -665,7 +1145,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Estos adjetivos describen la personalidad y nunca varían de género ni de número en inglés.",
   "grammar": null,
   "vocab": "kind"
  },
@@ -680,7 +1160,7 @@
   },
   "answer": "got",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En las preguntas con *have got*, el orden es *Have / Has + sujeto + got + objeto*: *Have you got a pen?*",
   "grammar": "have-got",
   "vocab": null
  },
@@ -693,8 +1173,12 @@
    "direction": "es-en"
   },
   "answer": "My brother is friendly",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "My brother's friendly",
+   "My brother is nice",
+   "My brother's nice"
+  ],
+  "explanation_md": "Aunque *friendly* termina en *-ly*, es un adjetivo (no un adverbio) y significa *simpático* o *amigable*.",
   "grammar": "adjectives-basic",
   "vocab": "friendly"
  },
@@ -708,11 +1192,146 @@
   },
   "answer": "She has got blond hair",
   "accepted_answers": [
-   "She's got blond hair"
+   "She's got blond hair",
+   "She has got blonde hair",
+   "She's got blonde hair"
   ],
-  "explanation_md": null,
+  "explanation_md": "*She has got* (o *She's got*) expresa rasgos físicos, y el adjetivo *blond* antecede al sustantivo *hair*.",
   "grammar": "have-got",
   "vocab": "blond"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la oración negativa con have got.",
+  "content": {
+   "sentence": "My father ___ got glasses.",
+   "hint": "negativa para he (contracción)",
+   "options": [
+    "hasn't",
+    "haven't",
+    "isn't"
+   ]
+  },
+  "answer": "hasn't",
+  "accepted_answers": [
+   "has not"
+  ],
+  "explanation_md": "Con *he, she, it* (como *my father*) la forma negativa de *have got* es *has not got* o *hasn't got*. Nota que *glasses* siempre va en plural.",
+  "grammar": "have-got",
+  "vocab": "glasses"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No tengo barba.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I haven't got a beard",
+  "accepted_answers": [
+   "I have not got a beard",
+   "I don't have a beard",
+   "I do not have a beard"
+  ],
+  "explanation_md": "Con *I, you, we, they* negamos con *haven't got* (*I haven't got a beard*) o en inglés americano con *don't have* (*I don't have a beard*). Lleva *a* delante de *beard*.",
+  "grammar": "have-got",
+  "vocab": "beard"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta: ¿Tiene anteojos tu hermana?",
+  "content": {
+   "words": [
+    "glasses",
+    "got",
+    "sister",
+    "Has",
+    "your"
+   ],
+   "translation": "¿Tiene anteojos tu hermana?"
+  },
+  "answer": "Has your sister got glasses",
+  "accepted_answers": [],
+  "explanation_md": "Para preguntar con *have got* en tercera persona singular ponemos *Has* al inicio: *Has + sujeto + got + ...?*",
+  "grammar": "have-got",
+  "vocab": "glasses"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Tienes pelo largo?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Have you got long hair",
+  "accepted_answers": [
+   "Do you have long hair"
+  ],
+  "explanation_md": "En inglés británico se pregunta *Have you got long hair?* y en inglés americano *Do you have long hair?*. Además, *hair* no lleva artículo *a*.",
+  "grammar": "have-got",
+  "vocab": "long"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él no tiene pelo rubio.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He hasn't got blond hair",
+  "accepted_answers": [
+   "He has not got blond hair",
+   "He doesn't have blond hair",
+   "He does not have blond hair",
+   "He hasn't got blonde hair",
+   "He has not got blonde hair",
+   "He doesn't have blonde hair",
+   "He does not have blonde hair"
+  ],
+  "explanation_md": "Para negar en tercera persona usamos *hasn't got* (*He hasn't got blond hair*) o en inglés americano *doesn't have* (*He doesn't have blond hair*).",
+  "grammar": "have-got",
+  "vocab": "blond"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el error con los adjetivos.",
+  "content": {
+   "incorrect_sentence": "My sisters are clevers and strongs.",
+   "hint": "Los adjetivos nunca se pluralizan"
+  },
+  "answer": "My sisters are clever and strong",
+  "accepted_answers": [],
+  "explanation_md": "En inglés los adjetivos jamás llevan *-s* en plural: decimos *clever and strong*, nunca *clevers* ni *strongs*.",
+  "grammar": "adjectives-basic",
+  "vocab": "clever"
+ },
+ {
+  "lesson": "u3-l4",
+  "position": 18,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My uncle is strong, funny and hasn't got a beard",
+   "options": [
+    "Mi tío es fuerte, gracioso y no tiene barba",
+    "Mi tío es alto, tímido y tiene barba",
+    "Mi hermano es fuerte y usa anteojos"
+   ]
+  },
+  "answer": "Mi tío es fuerte, gracioso y no tiene barba",
+  "accepted_answers": [],
+  "explanation_md": "*Strong* significa fuerte, *funny* gracioso y *hasn't got a beard* indica que no tiene barba.",
+  "grammar": "have-got",
+  "vocab": "strong"
  },
  {
   "lesson": "u3-l5",
@@ -725,7 +1344,7 @@
   },
   "answer": "an",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Usamos *an* porque *umbrella* comienza con sonido de vocal (/ʌ/).",
   "grammar": "articles",
   "vocab": null
  },
@@ -740,7 +1359,7 @@
   },
   "answer": "her",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para decir *su* cuando la poseedora es *ella* usamos siempre *her*: *her sister*.",
   "grammar": "possessives",
   "vocab": null
  },
@@ -754,7 +1373,7 @@
   },
   "answer": "These are my friends",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*These* va con *are* para personas o cosas cercanas en plural, y *my* permanece invariable.",
   "grammar": "demonstratives",
   "vocab": "friend"
  },
@@ -768,7 +1387,7 @@
   },
   "answer": "women",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Woman* cambia a *women* en plural (igual que *man* cambia a *men*).",
   "grammar": "plural-nouns",
   "vocab": "women"
  },
@@ -783,7 +1402,7 @@
   },
   "answer": "has",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con *she* corresponde *has*: *She has got two sisters*.",
   "grammar": "have-got",
   "vocab": null
  },
@@ -802,7 +1421,7 @@
   },
   "answer": "Ana's dog is big",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Ana's dog* (el perro de Ana) funciona como sujeto singular y va seguido de *is big*.",
   "grammar": "possessives",
   "vocab": "dog"
  },
@@ -815,8 +1434,10 @@
    "direction": "es-en"
   },
   "answer": "My parents are kind",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "My parents are nice"
+  ],
+  "explanation_md": "Recuerda que *my* vale para *mi* y *mis*, y *parents* (padres) siempre lleva verbo en plural (*are*).",
   "grammar": "possessives",
   "vocab": "parents"
  },
@@ -835,7 +1456,7 @@
   },
   "answer": "Esos son mis zapatos",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Those* indica plural lejano (*esos / aquellos*) y se combina con *are*.",
   "grammar": "demonstratives",
   "vocab": null
  },
@@ -851,7 +1472,7 @@
   "accepted_answers": [
    "He's a tall man"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con sustantivos singulares contables recuerda poner *a* + adjetivo + sustantivo: *a tall man*.",
   "grammar": "adjectives-basic",
   "vocab": null
  },
@@ -867,7 +1488,7 @@
   "accepted_answers": [
    "My cousin's got long hair"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con *my cousin* (tercera persona singular) se usa *has got*, y *long* va delante de *hair*.",
   "grammar": "have-got",
   "vocab": "cousin"
  },
@@ -898,8 +1519,161 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Vocabulario clave del núcleo familiar: *son / daughter* (hijo / hija) y *husband / wife* (esposo / esposa).",
   "grammar": null,
   "vocab": "son"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con el plural correcto.",
+  "content": {
+   "sentence": "The baby has got two small ___.",
+   "hint": "plural de tooth (diente)"
+  },
+  "answer": "teeth",
+  "accepted_answers": [],
+  "explanation_md": "El plural de *tooth* (diente) es irregular: *teeth*. Además, el adjetivo *small* va antes del sustantivo y sin *-s*.",
+  "grammar": "plural-nouns",
+  "vocab": "teeth"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nuestras clases son fáciles.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Our classes are easy",
+  "accepted_answers": [],
+  "explanation_md": "*Our* no cambia en plural (*nuestras* = *our*), *class* agrega *-es* (*classes*) porque termina en *-ss*, y el adjetivo *easy* tampoco lleva *-s*.",
+  "grammar": "plural-nouns",
+  "vocab": "class"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el error en la frase.",
+  "content": {
+   "incorrect_sentence": "Their childs are friendly and clever.",
+   "hint": "Plural irregular de child"
+  },
+  "answer": "Their children are friendly and clever",
+  "accepted_answers": [],
+  "explanation_md": "El plural de *child* es irregular: *children* (nunca *childs*). Nota también *their* para *sus (de ellos)*.",
+  "grammar": "plural-nouns",
+  "vocab": "children"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 15,
+  "type": "fill_blank",
+  "prompt": "Completa con el demostrativo correcto.",
+  "content": {
+   "sentence": "___ boxes here are for my aunt.",
+   "hint": "estas (cerca, plural)",
+   "options": [
+    "These",
+    "This",
+    "Those"
+   ]
+  },
+  "answer": "These",
+  "accepted_answers": [],
+  "explanation_md": "Como *boxes* es plural y está cerca, usamos *these* (*estas*). *This* es solo para singular.",
+  "grammar": "demonstratives",
+  "vocab": "box"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la frase: Esos autobuses son lentos.",
+  "content": {
+   "words": [
+    "slow",
+    "Those",
+    "are",
+    "buses"
+   ],
+   "translation": "Esos autobuses son lentos."
+  },
+  "answer": "Those buses are slow",
+  "accepted_answers": [],
+  "explanation_md": "*Those* señala varios elementos lejanos (*esos*), *bus* hace el plural en *buses* y el adjetivo *slow* no se pluraliza.",
+  "grammar": "demonstratives",
+  "vocab": "bus"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi tío es bajo y no tiene anteojos.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My uncle is short and hasn't got glasses",
+  "accepted_answers": [
+   "My uncle is short and he hasn't got glasses",
+   "My uncle's short and hasn't got glasses",
+   "My uncle's short and he hasn't got glasses",
+   "My uncle is short and has not got glasses",
+   "My uncle is short and he has not got glasses",
+   "My uncle is short and doesn't have glasses",
+   "My uncle is short and he doesn't have glasses",
+   "My uncle's short and doesn't have glasses",
+   "My uncle's short and he doesn't have glasses",
+   "My uncle is short and does not have glasses",
+   "My uncle is short and he does not have glasses"
+  ],
+  "explanation_md": "*Short* significa bajo (para estatura) o corto. Para negar posesión con *my uncle (he)* usamos *hasn't got glasses* o *doesn't have glasses*.",
+  "grammar": "have-got",
+  "vocab": "short"
+ },
+ {
+  "lesson": "u3-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el mensaje de Laura sobre su familia y responde las preguntas.",
+  "content": {
+   "passage_md": "Hi! My name is Laura and I love my big family. My parents are Marco and Elena. My father is tall and he has got a beard and glasses. My mother has got long blond hair and she is an engineer. I have got one brother, Lucas, and two young cousins. Lucas is funny, and his pet is a lazy cat! We haven't got a dog.",
+   "questions": [
+    {
+     "prompt": "¿Cómo es el padre de Laura?",
+     "options": [
+      "Es alto y tiene barba y anteojos",
+      "Es bajo y no tiene barba",
+      "Tiene pelo largo y rubio"
+     ],
+     "answer": "Es alto y tiene barba y anteojos"
+    },
+    {
+     "prompt": "¿Cuál es la profesión de la madre de Laura?",
+     "options": [
+      "Es ingeniera",
+      "Es médica",
+      "Es profesora"
+     ],
+     "answer": "Es ingeniera"
+    },
+    {
+     "prompt": "¿Qué mascota tienen en la familia?",
+     "options": [
+      "El gato perezoso de Lucas",
+      "Dos perros grandes",
+      "Un pájaro pequeño"
+     ],
+     "answer": "El gato perezoso de Lucas"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "En el mensaje Laura integra toda la unidad: posesivos (*my, his*), artículos (*an engineer, a dog*), plurales (*parents, cousins, glasses*), adjetivos delante del sustantivo (*a lazy cat*) y *have got* (*has got, haven't got*).",
+  "grammar": "have-got",
+  "vocab": "family"
  }
 ]

@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Vocabulario básico de las partes principales de una casa (*house*).",
   "grammar": null,
   "vocab": "kitchen"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "There",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés *hay* en singular se expresa con **There is**.",
   "grammar": "there-is-are",
   "vocab": "kitchen"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En español *hay* no cambia, pero en inglés usamos **There are** para el plural (*three bedrooms*).",
   "grammar": "there-is-are",
   "vocab": "bedroom"
  },
@@ -76,7 +76,7 @@
   "accepted_answers": [
    "There's a garden"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con un sustantivo singular usamos **There is a...** (o su contracción **There's a...**).",
   "grammar": "there-is-are",
   "vocab": "garden"
  },
@@ -89,8 +89,10 @@
    "direction": "es-en"
   },
   "answer": "There are two bathrooms",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "There are 2 bathrooms"
+  ],
+  "explanation_md": "Con sustantivos en plural usamos **There are** (*two bathrooms*).",
   "grammar": "there-is-are",
   "vocab": "bathroom"
  },
@@ -111,7 +113,7 @@
   "accepted_answers": [
    "There's a balcony"
   ],
-  "explanation_md": null,
+  "explanation_md": "Estructura afirmativa singular: **There + is + a + sustantivo**.",
   "grammar": "there-is-are",
   "vocab": "balcony"
  },
@@ -130,7 +132,7 @@
   },
   "answer": "Hay un garaje",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*There is a garage* significa *Hay un garaje*.",
   "grammar": null,
   "vocab": "garage"
  },
@@ -145,7 +147,7 @@
   },
   "answer": "is",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *a big window* es singular, corresponde **is** (*There is*).",
   "grammar": "there-is-are",
   "vocab": "window"
  },
@@ -158,8 +160,10 @@
    "audio_text": "There are two windows"
   },
   "answer": "There are two windows",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "There are 2 windows"
+  ],
+  "explanation_md": "Con el plural *two windows* usamos **There are**.",
   "grammar": "there-is-are",
   "vocab": "window"
  },
@@ -173,11 +177,167 @@
   },
   "answer": "My house is big",
   "accepted_answers": [
-   "My home is big"
+   "My home is big",
+   "My house's big",
+   "My home's big"
   ],
-  "explanation_md": null,
+  "explanation_md": "Cuando describimos con *to be*, el adjetivo (*big*) va después del verbo: *My house is big*.",
   "grammar": "adjectives-basic",
   "vocab": "house"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 11,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "balcony",
+    "there",
+    "Is",
+    "a",
+    "in",
+    "apartment",
+    "your"
+   ],
+   "translation": "¿Hay un balcón en tu departamento?"
+  },
+  "answer": "Is there a balcony in your apartment",
+  "accepted_answers": [
+   "Is there a balcony in your flat"
+  ],
+  "explanation_md": "Para preguntar en singular invertimos *there is* a **Is there...?**: *Is there a balcony in your apartment?*.",
+  "grammar": "there-is-are",
+  "vocab": "apartment"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hay dos dormitorios y una sala de estar?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Are there two bedrooms and a living room",
+  "accepted_answers": [
+   "Are there 2 bedrooms and a living room"
+  ],
+  "explanation_md": "En preguntas plurales empezamos con **Are there...?**: *Are there two bedrooms and a living room?*.",
+  "grammar": "there-is-are",
+  "vocab": "living room"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la frase negativa.",
+  "content": {
+   "sentence": "There ___ stairs in my small house.",
+   "hint": "no hay (plural)",
+   "options": [
+    "aren't",
+    "isn't",
+    "am not"
+   ]
+  },
+  "answer": "aren't",
+  "accepted_answers": [
+   "are not"
+  ],
+  "explanation_md": "Como *stairs* (escaleras) es plural, para negar usamos **There aren't** (*There are not*).",
+  "grammar": "there-is-are",
+  "vocab": "stairs"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige la respuesta corta para «Is there a big room here?».",
+  "content": {
+   "incorrect_sentence": "Yes, there's.",
+   "hint": "En respuestas cortas afirmativas nunca se contrae el verbo"
+  },
+  "answer": "Yes, there is",
+  "accepted_answers": [
+   "Yes there is"
+  ],
+  "explanation_md": "Regla clave: en respuestas cortas afirmativas nunca se contrae al final. Se dice **Yes, there is**, jamás *Yes, there's*.",
+  "grammar": "short-answers",
+  "vocab": "room"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 15,
+  "type": "fill_blank",
+  "prompt": "Completa la respuesta corta negativa.",
+  "content": {
+   "sentence": "Is there a white door here? — No, there ___.",
+   "hint": "no hay (singular)"
+  },
+  "answer": "isn't",
+  "accepted_answers": [
+   "is not"
+  ],
+  "explanation_md": "Para responder que no a *Is there...?* usamos **No, there isn't** (o *No, there is not*).",
+  "grammar": "short-answers",
+  "vocab": "door"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Are there four white walls? Yes, there are.",
+   "options": [
+    "¿Hay cuatro paredes blancas? Sí, sí hay.",
+    "¿Hay cuatro ventanas blancas? No, no hay.",
+    "¿Hay una pared blanca? Sí, sí hay."
+   ]
+  },
+  "answer": "¿Hay cuatro paredes blancas? Sí, sí hay.",
+  "accepted_answers": [],
+  "explanation_md": "A la pregunta plural *Are there...?* se responde **Yes, there are** (sin contraer).",
+  "grammar": "short-answers",
+  "vocab": "wall"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Responde en inglés a «Are there two bathrooms on this floor?»: No, no hay.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "No, there aren't",
+  "accepted_answers": [
+   "No, there are not",
+   "No there aren't",
+   "No there are not"
+  ],
+  "explanation_md": "Para responder negativamente a *Are there...?* usamos **No, there aren't** (*No, there are not*). *Floor* significa piso o planta.",
+  "grammar": "short-answers",
+  "vocab": "floor"
+ },
+ {
+  "lesson": "u4-l1",
+  "position": 18,
+  "type": "fill_blank",
+  "prompt": "Elige la respuesta corta correcta.",
+  "content": {
+   "sentence": "Are there three bedrooms in your home? — Yes, ___.",
+   "hint": "respuesta corta plural",
+   "options": [
+    "there are",
+    "they are",
+    "there is"
+   ]
+  },
+  "answer": "there are",
+  "accepted_answers": [],
+  "explanation_md": "Si la pregunta empieza con *Are there...?*, la respuesta corta conserva *there*: **Yes, there are** (no *Yes, they are*).",
+  "grammar": "short-answers",
+  "vocab": "home"
  },
  {
   "lesson": "u4-l2",
@@ -210,7 +370,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Muebles básicos: *table* (mesa), *chair* (silla), *bed* (cama), *sofa* (sillón) y *lamp* (lámpara).",
   "grammar": null,
   "vocab": "table"
  },
@@ -225,7 +385,7 @@
   },
   "answer": "some",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones afirmativas plurales usamos **some** (algunas/unos).",
   "grammar": "some-any",
   "vocab": "chair"
  },
@@ -240,7 +400,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones negativas (*aren't*) usamos **any** en lugar de *some*.",
   "grammar": "some-any",
   "vocab": null
  },
@@ -255,7 +415,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En preguntas (*Are there...?*) usamos **any** con sustantivos en plural.",
   "grammar": "some-any",
   "vocab": "lamp"
  },
@@ -271,9 +431,10 @@
   "accepted_answers": [
    "There is not a table",
    "There isn't any table",
-   "There is not any table"
+   "There is not any table",
+   "There's not a table"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con un sustantivo contable en singular, la negativa más natural es **There isn't a table** (*There is not a table*).",
   "grammar": "there-is-are",
   "vocab": "table"
  },
@@ -287,7 +448,7 @@
   },
   "answer": "Is there a bed",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para preguntar *¿hay...?* en singular invertimos el orden: **Is there** + *a/an* + sustantivo.",
   "grammar": "there-is-are",
   "vocab": "bed"
  },
@@ -306,7 +467,7 @@
   },
   "answer": "Are there any chairs",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Pregunta en plural: **Are + there + any + sustantivo plural**.",
   "grammar": "some-any",
   "vocab": "chair"
  },
@@ -325,7 +486,7 @@
   },
   "answer": "Hay un sillón en la sala",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Sofa* = sillón / sofá; *in the living room* = en la sala de estar.",
   "grammar": null,
   "vocab": "sofa"
  },
@@ -340,7 +501,7 @@
   },
   "answer": "some",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Some** también se usa en oraciones afirmativas con sustantivos incontables como *milk* (algo de leche).",
   "grammar": "some-any",
   "vocab": "fridge"
  },
@@ -354,9 +515,157 @@
   },
   "answer": "There are some pictures on the wall",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Afirmativa plural con **some**: *There are some pictures on the wall* (usamos *on* para la superficie de la pared).",
   "grammar": "some-any",
   "vocab": "picture"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con some, any o a.",
+  "content": {
+   "sentence": "There are ___ green plants in the living room.",
+   "hint": "oración afirmativa plural",
+   "options": [
+    "some",
+    "any",
+    "a"
+   ]
+  },
+  "answer": "some",
+  "accepted_answers": [],
+  "explanation_md": "En oraciones afirmativas con sustantivos en plural (*plants*) usamos **some**.",
+  "grammar": "some-any",
+  "vocab": "plant"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la frase negativa.",
+  "content": {
+   "sentence": "There aren't ___ curtains on the window.",
+   "hint": "some / any"
+  },
+  "answer": "any",
+  "accepted_answers": [],
+  "explanation_md": "En oraciones negativas (*There aren't...*) usamos **any**, nunca *some*.",
+  "grammar": "some-any",
+  "vocab": "curtain"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "books",
+    "there",
+    "Are",
+    "any",
+    "on",
+    "shelf",
+    "the"
+   ],
+   "translation": "¿Hay algún libro en el estante?"
+  },
+  "answer": "Are there any books on the shelf",
+  "accepted_answers": [],
+  "explanation_md": "En preguntas con plurales (*Are there...?*) usamos **any**: *Are there any books on the shelf?*.",
+  "grammar": "some-any",
+  "vocab": "shelf"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hay algunas tazas en la alacena.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There are some cups in the cupboard",
+  "accepted_answers": [
+   "There are some mugs in the cupboard",
+   "There are some cups in the cabinet"
+  ],
+  "explanation_md": "Afirmativa plural con **some**: *There are some cups in the cupboard* (*cupboard* = alacena).",
+  "grammar": "some-any",
+  "vocab": "cupboard"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No hay una alfombra debajo del sillón.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There isn't a carpet under the sofa",
+  "accepted_answers": [
+   "There is not a carpet under the sofa",
+   "There's not a carpet under the sofa",
+   "There isn't a rug under the sofa",
+   "There is not a rug under the sofa",
+   "There isn't a carpet under the couch",
+   "There is not a carpet under the couch"
+  ],
+  "explanation_md": "Negativa singular: **There isn't a carpet** (*There is not a carpet*) + *under the sofa*.",
+  "grammar": "there-is-are",
+  "vocab": "carpet"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Is there a mirror next to the wardrobe?",
+   "options": [
+    "¿Hay un espejo al lado del armario?",
+    "¿Hay una lámpara sobre el escritorio?",
+    "¿Hay un cuadro detrás del sillón?"
+   ]
+  },
+  "answer": "¿Hay un espejo al lado del armario?",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta singular con **Is there a mirror...?** (*wardrobe* = placard / armario).",
+  "grammar": "there-is-are",
+  "vocab": "mirror"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el error con some / any.",
+  "content": {
+   "incorrect_sentence": "There aren't some pictures near the television.",
+   "hint": "Fíjate si el verbo está en afirmativa o en negativa"
+  },
+  "answer": "There aren't any pictures near the television",
+  "accepted_answers": [
+   "There are not any pictures near the television",
+   "There aren't any pictures near the TV",
+   "There are not any pictures near the TV"
+  ],
+  "explanation_md": "Con verbo en negativa (*aren't*) no se usa *some*, sino **any**: *There aren't any pictures*.",
+  "grammar": "some-any",
+  "vocab": "television"
+ },
+ {
+  "lesson": "u4-l2",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Are there any lamps on the desk"
+  },
+  "answer": "Are there any lamps on the desk",
+  "accepted_answers": [],
+  "explanation_md": "En preguntas plurales usamos **Are there any...?** (*lamp* = lámpara, *desk* = escritorio).",
+  "grammar": "some-any",
+  "vocab": "desk"
  },
  {
   "lesson": "u4-l3",
@@ -389,7 +698,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Preposiciones básicas de lugar. Recuerda que *next to* siempre lleva *to*, mientras que *under* y *behind* no llevan *of*.",
   "grammar": "prepositions-of-place",
   "vocab": "behind"
  },
@@ -404,7 +713,7 @@
   },
   "answer": "on",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para objetos apoyados sobre una superficie usamos **on** (*on the table*), no *in*.",
   "grammar": "prepositions-of-place",
   "vocab": "table"
  },
@@ -419,7 +728,7 @@
   },
   "answer": "under",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Under** significa *debajo de* (nunca agregues *of* después de *under*).",
   "grammar": "prepositions-of-place",
   "vocab": "cat"
  },
@@ -434,7 +743,7 @@
   },
   "answer": "in",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Cuando algo está dentro de un recipiente o bolso usamos **in** (*in my bag*).",
   "grammar": "prepositions-of-place",
   "vocab": "key"
  },
@@ -447,8 +756,12 @@
    "direction": "es-en"
   },
   "answer": "The bank is next to the hotel",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The bank's next to the hotel",
+   "The bank is beside the hotel",
+   "The bank's beside the hotel"
+  ],
+  "explanation_md": "*Al lado de* se traduce como **next to** (no olvides la palabra *to*).",
   "grammar": "prepositions-of-place",
   "vocab": "next to"
  },
@@ -467,7 +780,7 @@
   },
   "answer": "El perro está detrás del sillón",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Behind** significa *detrás de* (se usa directo sin *of*: *behind the sofa*).",
   "grammar": "prepositions-of-place",
   "vocab": "behind"
  },
@@ -487,8 +800,10 @@
    ]
   },
   "answer": "The lamp is on the desk",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The lamp's on the desk"
+  ],
+  "explanation_md": "Estructura: sujeto + *is* + **on** (sobre la superficie) + *the desk*.",
   "grammar": "prepositions-of-place",
   "vocab": "lamp"
  },
@@ -504,7 +819,7 @@
   "accepted_answers": [
    "Where's my key"
   ],
-  "explanation_md": null,
+  "explanation_md": "Pregunta de ubicación: **Where + is + sujeto** (también se contrae en *Where's*).",
   "grammar": "question-words",
   "vocab": "key"
  },
@@ -519,7 +834,7 @@
   },
   "answer": "front",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "La locución completa para *delante de* es **in front of**.",
   "grammar": "prepositions-of-place",
   "vocab": "in front of"
  },
@@ -532,8 +847,10 @@
    "audio_text": "The cat is under the table"
   },
   "answer": "The cat is under the table",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The cat's under the table"
+  ],
+  "explanation_md": "*Under the table* = debajo de la mesa.",
   "grammar": "prepositions-of-place",
   "vocab": "under"
  },
@@ -547,11 +864,161 @@
   },
   "answer": "It is near the park",
   "accepted_answers": [
-   "It's near the park"
+   "It's near the park",
+   "It is close to the park",
+   "It's close to the park"
   ],
-  "explanation_md": null,
+  "explanation_md": "En inglés hace falta el sujeto **It** (*It is near...*), y **near** no lleva *of* (*near the park*).",
   "grammar": "prepositions-of-place",
   "vocab": "near"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige la preposición de lugar (cuidado con el «en» del español).",
+  "content": {
+   "incorrect_sentence": "The picture is in the wall.",
+   "hint": "En español decimos «en la pared», pero la pared es una superficie"
+  },
+  "answer": "The picture is on the wall",
+  "accepted_answers": [
+   "The picture's on the wall"
+  ],
+  "explanation_md": "**Trampa del «en»:** en español decimos *en la mesa* y *en la pared*, pero como son superficies en inglés van con **on** (*on the table*, *on the wall*), no *in*.",
+  "grammar": "prepositions-of-place",
+  "vocab": "on"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Elige la preposición correcta.",
+  "content": {
+   "sentence": "The milk is ___ the fridge, and the bread is on the table.",
+   "hint": "dentro de un espacio cerrado",
+   "options": [
+    "in",
+    "on",
+    "under"
+   ]
+  },
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": "En español ambos son *en*, pero en inglés distinguimos el interior (**in the fridge**) de la superficie (**on the table**).",
+  "grammar": "prepositions-of-place",
+  "vocab": "in"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "The shop is ___ the bank and the hotel.",
+   "hint": "entre (dos lugares)"
+  },
+  "answer": "between",
+  "accepted_answers": [],
+  "explanation_md": "Usamos **between** para indicar que algo está en medio de dos referencias (*between A and B*).",
+  "grammar": "prepositions-of-place",
+  "vocab": "between"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El hotel está enfrente de la estación.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The hotel is opposite the station",
+  "accepted_answers": [
+   "The hotel's opposite the station",
+   "The hotel is across from the station",
+   "The hotel's across from the station"
+  ],
+  "explanation_md": "**Opposite** significa *enfrente de* (cruzando la calle o cara a cara) y se usa sin *of*: *opposite the station*.",
+  "grammar": "prepositions-of-place",
+  "vocab": "opposite"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 16,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra de ubicación con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "inside",
+     "adentro"
+    ],
+    [
+     "outside",
+     "afuera"
+    ],
+    [
+     "here",
+     "aquí"
+    ],
+    [
+     "there",
+     "allí"
+    ],
+    [
+     "far",
+     "lejos"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Estos adverbios indican lugar por sí solos: *The cat is inside* (adentro), *The airport is far* (lejos).",
+  "grammar": "prepositions-of-place",
+  "vocab": "inside"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 17,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "left",
+    "is",
+    "The",
+    "on",
+    "kitchen",
+    "the"
+   ],
+   "translation": "La cocina está a la izquierda."
+  },
+  "answer": "The kitchen is on the left",
+  "accepted_answers": [
+   "The kitchen's on the left"
+  ],
+  "explanation_md": "Para decir *a la izquierda* o *a la derecha* indicando ubicación se usa **on**: *on the left* / *on the right*.",
+  "grammar": "prepositions-of-place",
+  "vocab": "left"
+ },
+ {
+  "lesson": "u4-l3",
+  "position": 18,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The children are outside, and the bank is there on the right",
+   "options": [
+    "Los niños están afuera y el banco está allí a la derecha",
+    "Los niños están adentro y el banco está aquí a la izquierda",
+    "Los niños están lejos y el banco está detrás del hotel"
+   ]
+  },
+  "answer": "Los niños están afuera y el banco está allí a la derecha",
+  "accepted_answers": [],
+  "explanation_md": "*Outside* = afuera; *there* = allí; *on the right* = a la derecha.",
+  "grammar": "prepositions-of-place",
+  "vocab": "outside"
  },
  {
   "lesson": "u4-l4",
@@ -584,7 +1051,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Colores básicos en inglés. Recuerda que no cambian ni por género ni por número.",
   "grammar": null,
   "vocab": "red"
  },
@@ -598,7 +1065,7 @@
   },
   "answer": "a red car",
   "accepted_answers": [],
-  "explanation_md": "El adjetivo va antes del sustantivo.",
+  "explanation_md": "En inglés el adjetivo va siempre **antes** del sustantivo: *a red car*.",
   "grammar": "adjectives-basic",
   "vocab": "red"
  },
@@ -612,7 +1079,7 @@
   },
   "answer": "a white house",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "El adjetivo *white* va antes de *house* y no tiene forma femenina (*white car*, *white house*).",
   "grammar": "adjectives-basic",
   "vocab": "white"
  },
@@ -627,7 +1094,7 @@
   },
   "answer": "green",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Green* (verde) se coloca entre el artículo *a* y el sustantivo *bag*.",
   "grammar": "adjectives-basic",
   "vocab": "green"
  },
@@ -645,8 +1112,10 @@
    ]
   },
   "answer": "The door is blue",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The door's blue"
+  ],
+  "explanation_md": "Con el verbo *to be*, el adjetivo de color va después del verbo: *The door is blue*.",
   "grammar": "adjectives-basic",
   "vocab": "blue"
  },
@@ -665,7 +1134,7 @@
   },
   "answer": "amarillo",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Yellow* significa *amarillo*.",
   "grammar": null,
   "vocab": "yellow"
  },
@@ -678,8 +1147,10 @@
    "direction": "es-en"
   },
   "answer": "two black shirts",
-  "accepted_answers": [],
-  "explanation_md": "El adjetivo no lleva -s en plural.",
+  "accepted_answers": [
+   "2 black shirts"
+  ],
+  "explanation_md": "El adjetivo no lleva *-s* en plural: se dice *two black shirts*, nunca *blacks*.",
   "grammar": "adjectives-basic",
   "vocab": "black"
  },
@@ -694,7 +1165,7 @@
   },
   "answer": "wallet",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Wallet* significa *billetera*. Fíjate en que el color *pink* va delante.",
   "grammar": null,
   "vocab": "wallet"
  },
@@ -708,9 +1179,11 @@
   },
   "answer": "The camera is grey",
   "accepted_answers": [
-   "The camera is gray"
+   "The camera is gray",
+   "The camera's grey",
+   "The camera's gray"
   ],
-  "explanation_md": null,
+  "explanation_md": "*Gris* se escribe **grey** (Reino Unido) o **gray** (Estados Unidos); ambas formas son válidas.",
   "grammar": null,
   "vocab": "grey"
  },
@@ -723,10 +1196,152 @@
    "direction": "es-en"
   },
   "answer": "I have money",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I've got money",
+   "I have got money",
+   "I have some money"
+  ],
+  "explanation_md": "*Money* (dinero) es incontable en inglés: no lleva artículo *a* ni forma plural.",
   "grammar": null,
   "vocab": "money"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: una cortina violeta",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "a purple curtain",
+  "accepted_answers": [],
+  "explanation_md": "El adjetivo de color va antes del sustantivo: **a purple curtain**.",
+  "grammar": "adjectives-basic",
+  "vocab": "purple"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: una lámpara naranja",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "an orange lamp",
+  "accepted_answers": [],
+  "explanation_md": "El adjetivo va antes del sustantivo (*orange lamp*) y usamos **an** porque *orange* empieza con sonido de vocal.",
+  "grammar": "adjectives-basic",
+  "vocab": "orange"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige el error con el adjetivo en plural.",
+  "content": {
+   "incorrect_sentence": "I have two blacks wallets.",
+   "hint": "Los adjetivos en inglés nunca cambian en plural"
+  },
+  "answer": "I have two black wallets",
+  "accepted_answers": [
+   "I've got two black wallets",
+   "I have got two black wallets",
+   "I have 2 black wallets"
+  ],
+  "explanation_md": "En inglés los adjetivos son **invariables**: nunca agregan *-s* en plural (**two black wallets**).",
+  "grammar": "adjectives-basic",
+  "vocab": "wallet"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa la frase.",
+  "content": {
+   "sentence": "There is a ___ desk in my bedroom.",
+   "hint": "marrón"
+  },
+  "answer": "brown",
+  "accepted_answers": [],
+  "explanation_md": "*Brown* (marrón) va delante del sustantivo *desk*: *a brown desk*.",
+  "grammar": "adjectives-basic",
+  "vocab": "brown"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "camera",
+    "is",
+    "What",
+    "new",
+    "color",
+    "your"
+   ],
+   "translation": "¿De qué color es tu cámara nueva?"
+  },
+  "answer": "What color is your new camera",
+  "accepted_answers": [
+   "What colour is your new camera"
+  ],
+  "explanation_md": "Para preguntar el color usamos **What color is...?** (también *colour* en inglés británico), y el adjetivo *new* va antes de *camera*.",
+  "grammar": "adjectives-basic",
+  "vocab": "color"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I have two yellow tickets in my bag",
+   "options": [
+    "Tengo dos entradas amarillas en mi bolso",
+    "Tengo dos billeteras amarillas en mi bolso",
+    "Tengo una entrada amarilla sobre la mesa"
+   ]
+  },
+  "answer": "Tengo dos entradas amarillas en mi bolso",
+  "accepted_answers": [],
+  "explanation_md": "*Two yellow tickets*: *yellow* va antes de *tickets* y permanece invariable sin *-s*.",
+  "grammar": "adjectives-basic",
+  "vocab": "ticket"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "She has a pink dress and a grey bag"
+  },
+  "answer": "She has a pink dress and a grey bag",
+  "accepted_answers": [
+   "She has a pink dress and a gray bag"
+  ],
+  "explanation_md": "Los colores preceden al sustantivo (*a pink dress*, *a grey bag*). Se acepta tanto *grey* como *gray*.",
+  "grammar": "adjectives-basic",
+  "vocab": "pink"
+ },
+ {
+  "lesson": "u4-l4",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Tengo una cámara negra y algo de dinero.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I have a black camera and some money",
+  "accepted_answers": [
+   "I've got a black camera and some money",
+   "I have got a black camera and some money"
+  ],
+  "explanation_md": "*A black camera* (adjetivo antes del sustantivo) + *some money* (*money* es incontable).",
+  "grammar": "adjectives-basic",
+  "vocab": "camera"
  },
  {
   "lesson": "u4-l5",
@@ -739,7 +1354,7 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con el plural *two chairs* corresponde **There are**.",
   "grammar": "there-is-are",
   "vocab": null
  },
@@ -754,7 +1369,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones negativas con sustantivos plurales usamos **any**.",
   "grammar": "some-any",
   "vocab": null
  },
@@ -767,8 +1382,10 @@
    "direction": "es-en"
   },
   "answer": "The book is on the table",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The book's on the table"
+  ],
+  "explanation_md": "Para indicar que algo está apoyado sobre una superficie usamos **on**.",
   "grammar": "prepositions-of-place",
   "vocab": null
  },
@@ -782,7 +1399,7 @@
   },
   "answer": "Is there a bathroom",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Pregunta singular: invertimos *there is* a **Is there** (*Is there a bathroom?*).",
   "grammar": "there-is-are",
   "vocab": null
  },
@@ -801,7 +1418,7 @@
   },
   "answer": "El gato está debajo de la cama",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Under the bed* significa *debajo de la cama*.",
   "grammar": "prepositions-of-place",
   "vocab": null
  },
@@ -815,7 +1432,7 @@
   },
   "answer": "a blue door",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "El adjetivo *blue* se ubica delante del sustantivo *door*: *a blue door*.",
   "grammar": "adjectives-basic",
   "vocab": null
  },
@@ -837,7 +1454,7 @@
   },
   "answer": "There are two chairs in the kitchen",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden natural: **There are** + objeto en plural (*two chairs*) + lugar (*in the kitchen*).",
   "grammar": "there-is-are",
   "vocab": null
  },
@@ -852,7 +1469,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En preguntas con sustantivos plurales usamos **any** (*Are there any windows...?*).",
   "grammar": "some-any",
   "vocab": null
  },
@@ -865,8 +1482,10 @@
    "audio_text": "The wallet is in the bag"
   },
   "answer": "The wallet is in the bag",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The wallet's in the bag"
+  ],
+  "explanation_md": "Usamos **in** porque la billetera (*wallet*) está dentro del bolso (*bag*).",
   "grammar": "prepositions-of-place",
   "vocab": null
  },
@@ -897,8 +1516,182 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Repaso de muebles y equipamiento del hogar.",
   "grammar": null,
   "vocab": "wardrobe"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Elige la respuesta corta correcta.",
+  "content": {
+   "sentence": "Is there a balcony in the apartment? — Yes, ___.",
+   "hint": "respuesta corta afirmativa",
+   "options": [
+    "there is",
+    "there's",
+    "there are"
+   ]
+  },
+  "answer": "there is",
+  "accepted_answers": [],
+  "explanation_md": "Con *Is there...?* respondemos **Yes, there is** (nunca se contrae en *Yes, there's*).",
+  "grammar": "short-answers",
+  "vocab": "balcony"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige el error en la pregunta.",
+  "content": {
+   "incorrect_sentence": "Are there some apples in the fridge?",
+   "hint": "Es una pregunta para saber si hay algo, no un ofrecimiento"
+  },
+  "answer": "Are there any apples in the fridge",
+  "accepted_answers": [
+   "Are there any apples in the refrigerator"
+  ],
+  "explanation_md": "En preguntas informativas con plurales usamos **any** (*Are there any apples in the fridge?*), no *some*.",
+  "grammar": "some-any",
+  "vocab": "fridge"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "sofa",
+    "is",
+    "behind",
+    "The",
+    "table",
+    "grey",
+    "the"
+   ],
+   "translation": "El sillón gris está detrás de la mesa."
+  },
+  "answer": "The grey sofa is behind the table",
+  "accepted_answers": [
+   "The gray sofa is behind the table"
+  ],
+  "explanation_md": "El color *grey* va antes de *sofa*, seguido de *is* + la preposición **behind** (*detrás de*).",
+  "grammar": "adjectives-basic",
+  "vocab": "sofa"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Responde en inglés a «Is there a car in front of the garage?»: No, no hay.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "No, there isn't",
+  "accepted_answers": [
+   "No, there is not",
+   "No, there's not",
+   "No there isn't",
+   "No there is not",
+   "No there's not"
+  ],
+  "explanation_md": "Respuesta corta negativa en singular: **No, there isn't** (*No, there is not*).",
+  "grammar": "short-answers",
+  "vocab": "garage"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "There are some green books on the shelf"
+  },
+  "answer": "There are some green books on the shelf",
+  "accepted_answers": [],
+  "explanation_md": "Combina tres reglas de la unidad: **some** en afirmativa, **green** sin *-s* antes de *books*, y **on** para la superficie del estante.",
+  "grammar": "some-any",
+  "vocab": "shelf"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Are there any curtains in the bedroom? No, there aren't.",
+   "options": [
+    "¿Hay cortinas en el dormitorio? No, no hay.",
+    "¿Hay alfombras en el dormitorio? Sí, sí hay.",
+    "¿Hay una cortina en la cocina? No, no hay."
+   ]
+  },
+  "answer": "¿Hay cortinas en el dormitorio? No, no hay.",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta plural con **Are there any...?** y respuesta corta negativa **No, there aren't**.",
+  "grammar": "short-answers",
+  "vocab": "curtain"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Responde en inglés a «Are there any plants on the balcony?»: Sí, sí hay.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Yes, there are",
+  "accepted_answers": [
+   "Yes there are"
+  ],
+  "explanation_md": "La respuesta corta afirmativa para *Are there...?* es **Yes, there are** (sin contraer).",
+  "grammar": "short-answers",
+  "vocab": "plant"
+ },
+ {
+  "lesson": "u4-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el anuncio del departamento y responde las preguntas.",
+  "content": {
+   "passage_md": "**Nice Apartment Near the Park**\n\nHello! This apartment is on Green Street, opposite the park and next to a bank. There is a big living room with a grey sofa, a brown table, and some green plants. In the bedroom, there is a bed, a white desk, and a wardrobe. The kitchen is small, but there is a new fridge and some cupboards. There isn't a garage, and there aren't any curtains in the living room, but there is a small balcony with two yellow chairs.",
+   "questions": [
+    {
+     "prompt": "¿Dónde está ubicado el departamento?",
+     "options": [
+      "Enfrente del parque y al lado de un banco",
+      "Detrás de la estación y lejos del parque",
+      "Entre un hotel y una escuela"
+     ],
+     "answer": "Enfrente del parque y al lado de un banco"
+    },
+    {
+     "prompt": "¿Qué muebles hay en el dormitorio?",
+     "options": [
+      "Una cama, un escritorio blanco y un armario",
+      "Un sillón gris, una mesa marrón y dos sillas",
+      "Una heladera nueva y algunas alacenas"
+     ],
+     "answer": "Una cama, un escritorio blanco y un armario"
+    },
+    {
+     "prompt": "Según el anuncio, ¿qué NO hay en el departamento?",
+     "options": [
+      "Garaje ni cortinas en la sala de estar",
+      "Balcón ni plantas verdes",
+      "Heladera ni alacenas en la cocina"
+     ],
+     "answer": "Garaje ni cortinas en la sala de estar"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "El anuncio indica *opposite the park and next to a bank* (ubicación), *a bed, a white desk, and a wardrobe* en el dormitorio, y las negaciones *There isn't a garage* y *there aren't any curtains in the living room*.",
+  "grammar": "there-is-are",
+  "vocab": "apartment"
  }
 ]

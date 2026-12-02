@@ -1,962 +1,1841 @@
 [
- {
-  "lesson": "u2-l1",
-  "position": 1,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "fifteen",
-   "options": [
-    "15",
-    "13",
-    "50"
-   ]
+  {
+    "lesson": "u2-l1",
+    "position": 1,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "fifteen",
+      "options": [
+        "15",
+        "13",
+        "50"
+      ]
+    },
+    "answer": "15",
+    "accepted_answers": [],
+    "explanation_md": "Fifteen es 15 (acento en -TEEN) y fifty es 50 (acento en FIF-).",
+    "grammar": null,
+    "vocab": "fifteen"
   },
-  "answer": "15",
-  "accepted_answers": [],
-  "explanation_md": "Fifteen es 15 (acento en -TEEN) y fifty es 50 (acento en FIF-).",
-  "grammar": null,
-  "vocab": "fifteen"
- },
- {
-  "lesson": "u2-l1",
-  "position": 2,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "thirteen",
-   "options": [
-    "13",
-    "30",
-    "3"
-   ]
+  {
+    "lesson": "u2-l1",
+    "position": 2,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "thirteen",
+      "options": [
+        "13",
+        "30",
+        "3"
+      ]
+    },
+    "answer": "13",
+    "accepted_answers": [],
+    "explanation_md": "*Thirteen* es 13 (termina en *-teen*, como los números del 13 al 19); *thirty* es 30.",
+    "grammar": null,
+    "vocab": "thirteen"
   },
-  "answer": "13",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "thirteen"
- },
- {
-  "lesson": "u2-l1",
-  "position": 3,
-  "type": "translate_write",
-  "prompt": "Escribe en inglés: 7",
-  "content": {
-   "direction": "es-en"
+  {
+    "lesson": "u2-l1",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 7",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "seven",
+    "accepted_answers": [],
+    "explanation_md": "7 se escribe *seven* (con *v*, que en inglés suena apoyando los dientes superiores en el labio inferior).",
+    "grammar": null,
+    "vocab": "seven"
   },
-  "answer": "seven",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "seven"
- },
- {
-  "lesson": "u2-l1",
-  "position": 4,
-  "type": "translate_write",
-  "prompt": "Escribe en inglés: 12",
-  "content": {
-   "direction": "es-en"
+  {
+    "lesson": "u2-l1",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 12",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "twelve",
+    "accepted_answers": [],
+    "explanation_md": "12 es *twelve*: junto con *eleven* (11), tiene forma propia y aún no usa la terminación *-teen*.",
+    "grammar": null,
+    "vocab": "twelve"
   },
-  "answer": "twelve",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "twelve"
- },
- {
-  "lesson": "u2-l1",
-  "position": 5,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "zero",
-     "0"
+  {
+    "lesson": "u2-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "zero",
+          "0"
+        ],
+        [
+          "four",
+          "4"
+        ],
+        [
+          "nine",
+          "9"
+        ],
+        [
+          "eleven",
+          "11"
+        ],
+        [
+          "eighteen",
+          "18"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en *eighteen* (18): lleva una sola *t* (*eight* + *een*), no doble *t*.",
+    "grammar": null,
+    "vocab": "zero"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 6,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "twenty"
+    },
+    "answer": "twenty",
+    "accepted_answers": [
+      "20"
     ],
-    [
-     "four",
-     "4"
+    "explanation_md": "20 se escribe *twenty* y abre las decenas terminadas en *-ty*.",
+    "grammar": null,
+    "vocab": "twenty"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha la letra. ¿Cómo suena?",
+    "content": {
+      "audio_text": "E",
+      "options": [
+        "i",
+        "e",
+        "ai"
+      ]
+    },
+    "answer": "i",
+    "accepted_answers": [],
+    "explanation_md": "La letra E se pronuncia como *i* en inglés, y la I como *ai*.",
+    "grammar": null,
+    "vocab": "letter"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "Two plus two is ___.",
+      "hint": "cuatro"
+    },
+    "answer": "four",
+    "accepted_answers": [
+      "4"
     ],
-    [
-     "nine",
-     "9"
+    "explanation_md": "Cuatro se escribe *four* (con *ou*): *Two plus two is four* (dos más dos es cuatro).",
+    "grammar": null,
+    "vocab": "four"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: número",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "number",
+    "accepted_answers": [
+      "a number",
+      "the number"
     ],
-    [
-     "eleven",
-     "11"
+    "explanation_md": "*Número* se escribe *number* y su primera vocal suena corta, parecida a una *a* (*námber*).",
+    "grammar": null,
+    "vocab": "number"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la letra. ¿Cómo suena?",
+    "content": {
+      "audio_text": "I",
+      "options": [
+        "ai",
+        "i",
+        "ei"
+      ]
+    },
+    "answer": "ai",
+    "accepted_answers": [],
+    "explanation_md": "¡Trampa clásica para hispanohablantes! En inglés la *I* suena *ai*, la *E* suena *i* y la *A* suena *ei*.",
+    "grammar": null,
+    "vocab": "letter"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la letra. ¿Cómo suena?",
+    "content": {
+      "audio_text": "A",
+      "options": [
+        "ei",
+        "a",
+        "i"
+      ]
+    },
+    "answer": "ei",
+    "accepted_answers": [],
+    "explanation_md": "Al deletrear en inglés, la letra *A* siempre se dice *ei*.",
+    "grammar": null,
+    "vocab": "letter"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta: ¿Puedes deletrear tu nombre?",
+    "content": {
+      "words": [
+        "your",
+        "Can",
+        "name",
+        "spell",
+        "you"
+      ]
+    },
+    "answer": "Can you spell your name",
+    "accepted_answers": [],
+    "explanation_md": "*Can you spell your name?* es la pregunta estándar cuando necesitas que alguien deletree su nombre.",
+    "grammar": null,
+    "vocab": "spell"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el deletreo y elige el nombre correcto.",
+    "content": {
+      "audio_text": "A - N - A",
+      "options": [
+        "ANA",
+        "ENA",
+        "INA"
+      ]
+    },
+    "answer": "ANA",
+    "accepted_answers": [],
+    "explanation_md": "*A* suena *ei* y *N* suena *en*: *ei - en - ei* forma el nombre *A-N-A*.",
+    "grammar": null,
+    "vocab": "spell"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 14,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su cifra.",
+    "content": {
+      "pairs": [
+        [
+          "one",
+          "1"
+        ],
+        [
+          "three",
+          "3"
+        ],
+        [
+          "five",
+          "5"
+        ],
+        [
+          "eight",
+          "8"
+        ],
+        [
+          "ten",
+          "10"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Ojo con la ortografía: *one* empieza con sonido *uá*, *three* lleva *th* y en *eight* las letras *gh* no suenan.",
+    "grammar": null,
+    "vocab": "eight"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su cifra.",
+    "content": {
+      "pairs": [
+        [
+          "two",
+          "2"
+        ],
+        [
+          "six",
+          "6"
+        ],
+        [
+          "fourteen",
+          "14"
+        ],
+        [
+          "seventeen",
+          "17"
+        ],
+        [
+          "nineteen",
+          "19"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En *two* la *w* es muda (*tu*). En *fourteen* (14), *seventeen* (17) y *nineteen* (19) se suma *-teen* al número base.",
+    "grammar": null,
+    "vocab": "fourteen"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 16,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 19",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "nineteen",
+    "accepted_answers": [],
+    "explanation_md": "19 conserva la *e* de *nine* antes de *-teen*: *nineteen*.",
+    "grammar": null,
+    "vocab": "nineteen"
+  },
+  {
+    "lesson": "u2-l1",
+    "position": 17,
+    "type": "fill_blank",
+    "prompt": "Completa la frase con el número ordinal.",
+    "content": {
+      "sentence": "A is the ___ letter of the alphabet.",
+      "hint": "primera (1st)"
+    },
+    "answer": "first",
+    "accepted_answers": [
+      "1st"
     ],
-    [
-     "eighteen",
-     "18"
-    ]
-   ]
+    "explanation_md": "Para indicar orden en el alfabeto o en fechas usamos ordinales: *first* (1st) significa primero/a.",
+    "grammar": "ordinal-numbers",
+    "vocab": "first"
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "zero"
- },
- {
-  "lesson": "u2-l1",
-  "position": 6,
-  "type": "dictation",
-  "prompt": "Escucha y escribe lo que oyes.",
-  "content": {
-   "audio_text": "twenty"
-  },
-  "answer": "twenty",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "twenty"
- },
- {
-  "lesson": "u2-l1",
-  "position": 7,
-  "type": "listen_choose",
-  "prompt": "Escucha la letra. ¿Cómo suena?",
-  "content": {
-   "audio_text": "E",
-   "options": [
-    "i",
-    "e",
-    "ai"
-   ]
-  },
-  "answer": "i",
-  "accepted_answers": [],
-  "explanation_md": "La letra E se pronuncia como *i* en inglés, y la I como *ai*.",
-  "grammar": null,
-  "vocab": "letter"
- },
- {
-  "lesson": "u2-l1",
-  "position": 8,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "Two plus two is ___.",
-   "hint": "cuatro"
-  },
-  "answer": "four",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "four"
- },
- {
-  "lesson": "u2-l1",
-  "position": 9,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: número",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "number",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "number"
- },
- {
-  "lesson": "u2-l2",
-  "position": 1,
-  "type": "translate_write",
-  "prompt": "Escribe en inglés: 30",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "thirty",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "thirty"
- },
- {
-  "lesson": "u2-l2",
-  "position": 2,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "sixteen",
-   "options": [
-    "16",
-    "60",
-    "61"
-   ]
-  },
-  "answer": "16",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "sixteen"
- },
- {
-  "lesson": "u2-l2",
-  "position": 3,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "seventy",
-   "options": [
-    "70",
-    "17",
-    "7"
-   ]
-  },
-  "answer": "70",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "seventy"
- },
- {
-  "lesson": "u2-l2",
-  "position": 4,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Tengo 25 años.",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "I am 25",
-  "accepted_answers": [
-   "I'm 25",
-   "I am 25 years old",
-   "I'm 25 years old"
-  ],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": "age"
- },
- {
-  "lesson": "u2-l2",
-  "position": 5,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "How ___ are you?",
-   "hint": "edad"
-  },
-  "answer": "old",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l2",
-  "position": 6,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: ¿Cuántos años tienes?",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "How old are you",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l2",
-  "position": 7,
-  "type": "word_order",
-  "prompt": "Ordena la frase.",
-  "content": {
-   "words": [
-    "is",
-    "old",
-    "How",
-    "she"
-   ]
-  },
-  "answer": "How old is she",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l2",
-  "position": 8,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "He ___ 40 years old.",
-   "hint": "to be"
-  },
-  "answer": "is",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l2",
-  "position": 9,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "birthday",
-     "cumpleaños"
+  {
+    "lesson": "u2-l1",
+    "position": 18,
+    "type": "fill_blank",
+    "prompt": "Completa la frase con el número ordinal.",
+    "content": {
+      "sentence": "B is the ___ letter of the alphabet.",
+      "hint": "segunda (2nd)"
+    },
+    "answer": "second",
+    "accepted_answers": [
+      "2nd"
     ],
-    [
-     "surname",
-     "apellido"
+    "explanation_md": "*Second* (2nd) significa segundo/a: *B is the second letter of the alphabet*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "second"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 1,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 30",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "thirty",
+    "accepted_answers": [],
+    "explanation_md": "30 es *thirty*: cambia *three* → *thir-* y lleva *-ty* para marcar la decena.",
+    "grammar": null,
+    "vocab": "thirty"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 2,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "sixteen",
+      "options": [
+        "16",
+        "60",
+        "61"
+      ]
+    },
+    "answer": "16",
+    "accepted_answers": [],
+    "explanation_md": "*Sixteen* (16) lleva el acento al final (*-TEEN*), mientras que *sixty* (60) suena fuerte al inicio (*SIX-ty*).",
+    "grammar": null,
+    "vocab": "sixteen"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 3,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "seventy",
+      "options": [
+        "70",
+        "17",
+        "7"
+      ]
+    },
+    "answer": "70",
+    "accepted_answers": [],
+    "explanation_md": "Las decenas del 20 al 90 terminan en *-ty*: *seventy* es 70 (17 es *seventeen*).",
+    "grammar": null,
+    "vocab": "seventy"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo 25 años.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "I am 25",
+    "accepted_answers": [
+      "I'm 25",
+      "I am 25 years old",
+      "I'm 25 years old",
+      "I am twenty-five",
+      "I'm twenty-five",
+      "I am twenty-five years old",
+      "I'm twenty-five years old",
+      "I am twenty five",
+      "I'm twenty five",
+      "I am twenty five years old",
+      "I'm twenty five years old"
     ],
-    [
-     "address",
-     "dirección"
+    "explanation_md": "En inglés la edad se dice con **to be** (*I am 25* o *I am 25 years old*), nunca con *have* (*I have 25 years* es incorrecto).",
+    "grammar": "age-with-be",
+    "vocab": "age"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "How ___ are you?",
+      "hint": "edad"
+    },
+    "answer": "old",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar la edad se usa *How old* + *to be*: *How old are you?* (literalmente: ¿qué tan mayor eres?).",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cuántos años tienes?",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "How old are you",
+    "accepted_answers": [],
+    "explanation_md": "No traduzcas palabra por palabra desde el español: para preguntar la edad siempre se dice *How old are you?*.",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena la frase.",
+    "content": {
+      "words": [
+        "is",
+        "old",
+        "How",
+        "she"
+      ]
+    },
+    "answer": "How old is she",
+    "accepted_answers": [],
+    "explanation_md": "En las preguntas de edad el verbo *to be* (*is*) va antes del sujeto (*she*): *How old is she?*.",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "He ___ 40 years old.",
+      "hint": "to be"
+    },
+    "answer": "is",
+    "accepted_answers": [],
+    "explanation_md": "Con *he* usamos *is*: *He is 40 years old* (él tiene 40 años). Jamás uses *has* para la edad.",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 9,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "birthday",
+          "cumpleaños"
+        ],
+        [
+          "surname",
+          "apellido"
+        ],
+        [
+          "address",
+          "dirección"
+        ],
+        [
+          "email",
+          "correo electrónico"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Datos básicos de cualquier formulario: *surname* es apellido y *address* se escribe con doble *d* y doble *s*.",
+    "grammar": null,
+    "vocab": "birthday"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "My phone number is five five five one two three"
+    },
+    "answer": "My phone number is five five five one two three",
+    "accepted_answers": [
+      "My phone number is 555123",
+      "My phone number is 555 123",
+      "My phone number is 555-123"
     ],
-    [
-     "email",
-     "correo electrónico"
-    ]
-   ]
+    "explanation_md": "En inglés los números de teléfono suelen leerse dígito por dígito: *five five five one two three*.",
+    "grammar": null,
+    "vocab": "phone number"
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "birthday"
- },
- {
-  "lesson": "u2-l2",
-  "position": 10,
-  "type": "dictation",
-  "prompt": "Escucha y escribe lo que oyes.",
-  "content": {
-   "audio_text": "My phone number is five five five one two three"
-  },
-  "answer": "My phone number is five five five one two three",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "phone number"
- },
- {
-  "lesson": "u2-l2",
-  "position": 11,
-  "type": "translate_write",
-  "prompt": "Escribe en inglés: 100",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "one hundred",
-  "accepted_answers": [
-   "a hundred",
-   "hundred"
-  ],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "hundred"
- },
- {
-  "lesson": "u2-l3",
-  "position": 1,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "Monday",
-     "lunes"
+  {
+    "lesson": "u2-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 100",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "one hundred",
+    "accepted_answers": [
+      "a hundred",
+      "hundred"
     ],
-    [
-     "Wednesday",
-     "miércoles"
+    "explanation_md": "100 se dice *one hundred* o *a hundred*. En centenas mayores (*two hundred*, *five hundred*) *hundred* no lleva *-s*.",
+    "grammar": null,
+    "vocab": "hundred"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la frase: Tengo veinte años.",
+    "content": {
+      "incorrect_sentence": "I have twenty years.",
+      "hint": "En inglés la edad se expresa con to be"
+    },
+    "answer": "I am twenty years old",
+    "accepted_answers": [
+      "I am twenty",
+      "I'm twenty",
+      "I'm twenty years old",
+      "I am 20",
+      "I'm 20",
+      "I am 20 years old",
+      "I'm 20 years old"
     ],
-    [
-     "Friday",
-     "viernes"
+    "explanation_md": "Dos errores típicos: usar *have* en vez de *am*, y dejar *twenty years* sin *old*. Se dice *I am twenty* o *I am twenty years old*.",
+    "grammar": "age-with-be",
+    "vocab": "year"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre la edad.",
+    "content": {
+      "sentence": "___ are your parents?",
+      "hint": "cuántos años"
+    },
+    "answer": "How old",
+    "accepted_answers": [],
+    "explanation_md": "*How old* equivale a *¿cuántos años?*: *How old are your parents?* (con *are* porque el sujeto es plural).",
+    "grammar": "age-with-be",
+    "vocab": "how old"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi hermana tiene 32 años y está casada.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "My sister is 32 and she is married",
+    "accepted_answers": [
+      "My sister is 32 and is married",
+      "My sister is 32 and married",
+      "My sister is 32 years old and she is married",
+      "My sister is 32 years old and married",
+      "My sister is 32 years old and is married",
+      "My sister is thirty-two and she is married",
+      "My sister is thirty-two and married",
+      "My sister is thirty-two years old and she is married",
+      "My sister is thirty-two years old and married",
+      "My sister is thirty two and she is married",
+      "My sister is thirty two and married",
+      "My sister's 32 and she's married"
     ],
-    [
-     "Saturday",
-     "sábado"
+    "explanation_md": "Tanto la edad (*is 32*) como el estado civil (*is married* = está casada) usan el verbo *to be*.",
+    "grammar": "age-with-be",
+    "vocab": "married"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 15,
+    "type": "word_order",
+    "prompt": "Ordena la frase: Él tiene 29 años y es soltero.",
+    "content": {
+      "words": [
+        "single",
+        "is",
+        "and",
+        "He",
+        "29"
+      ]
+    },
+    "answer": "He is 29 and single",
+    "accepted_answers": [],
+    "explanation_md": "*He is 29* expresa *él tiene 29 años* y *single* significa soltero/a.",
+    "grammar": "age-with-be",
+    "vocab": "single"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 16,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "My grandfather is eighty years old",
+      "options": [
+        "Mi abuelo tiene ochenta años",
+        "Mi abuelo tiene dieciocho años",
+        "Mi abuelo tiene ochenta libros"
+      ]
+    },
+    "answer": "Mi abuelo tiene ochenta años",
+    "accepted_answers": [],
+    "explanation_md": "*Eighty* es 80 (18 es *eighteen*) e *is ... years old* indica cuántos años tiene.",
+    "grammar": "age-with-be",
+    "vocab": "eighty"
+  },
+  {
+    "lesson": "u2-l2",
+    "position": 17,
+    "type": "fill_blank",
+    "prompt": "Completa la frase con el número en inglés.",
+    "content": {
+      "sentence": "This church is one ___ years old.",
+      "hint": "mil (1000)"
+    },
+    "answer": "thousand",
+    "accepted_answers": [
+      "1000"
     ],
-    [
-     "Sunday",
-     "domingo"
-    ]
-   ]
+    "explanation_md": "1000 es *one thousand*. También con edificios o ciudades la antigüedad se dice con *is ... years old*.",
+    "grammar": "age-with-be",
+    "vocab": "thousand"
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "Monday"
- },
- {
-  "lesson": "u2-l3",
-  "position": 2,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "I work ___ Monday.",
-   "hint": "on / in / at"
+  {
+    "lesson": "u2-l2",
+    "position": 18,
+    "type": "match_pairs",
+    "prompt": "Une cada dato personal con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "first name",
+          "nombre de pila"
+        ],
+        [
+          "surname",
+          "apellido"
+        ],
+        [
+          "single",
+          "soltero/a"
+        ],
+        [
+          "married",
+          "casado/a"
+        ],
+        [
+          "email",
+          "correo electrónico"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En formularios de inscripción verás *first name* (nombre de pila), *surname* (apellido) y *single / married* (estado civil).",
+    "grammar": null,
+    "vocab": "first name"
   },
-  "answer": "on",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "Monday"
- },
- {
-  "lesson": "u2-l3",
-  "position": 3,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "My birthday is ___ July.",
-   "hint": "on / in / at"
+  {
+    "lesson": "u2-l3",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "Monday",
+          "lunes"
+        ],
+        [
+          "Wednesday",
+          "miércoles"
+        ],
+        [
+          "Friday",
+          "viernes"
+        ],
+        [
+          "Saturday",
+          "sábado"
+        ],
+        [
+          "Sunday",
+          "domingo"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En inglés todos los días de la semana van **siempre con mayúscula** inicial (*Monday*, no *monday*).",
+    "grammar": null,
+    "vocab": "Monday"
   },
-  "answer": "in",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "July"
- },
- {
-  "lesson": "u2-l3",
-  "position": 4,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "The class is ___ nine o'clock.",
-   "hint": "on / in / at"
+  {
+    "lesson": "u2-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "I work ___ Monday.",
+      "hint": "on / in / at"
+    },
+    "answer": "on",
+    "accepted_answers": [],
+    "explanation_md": "Con los días de la semana se usa **on** (en español decimos *el lunes*, sin preposición): *on Monday*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "Monday"
   },
-  "answer": "at",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l3",
-  "position": 5,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Hoy es viernes.",
-  "content": {
-   "direction": "es-en"
+  {
+    "lesson": "u2-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "My birthday is ___ July.",
+      "hint": "on / in / at"
+    },
+    "answer": "in",
+    "accepted_answers": [],
+    "explanation_md": "Cuando mencionas solo el mes (sin número de día), se usa **in**: *in July*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "July"
   },
-  "answer": "Today is Friday",
-  "accepted_answers": [
-   "It is Friday",
-   "It's Friday",
-   "Today's Friday"
-  ],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "today"
- },
- {
-  "lesson": "u2-l3",
-  "position": 6,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "Thursday",
-   "options": [
-    "jueves",
-    "martes",
-    "sábado"
-   ]
+  {
+    "lesson": "u2-l3",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "The class is ___ nine o'clock.",
+      "hint": "on / in / at"
+    },
+    "answer": "at",
+    "accepted_answers": [],
+    "explanation_md": "Con horas puntuales se usa **at**: *at nine o'clock* (a las nueve en punto).",
+    "grammar": "prepositions-of-time",
+    "vocab": null
   },
-  "answer": "jueves",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "Thursday"
- },
- {
-  "lesson": "u2-l3",
-  "position": 7,
-  "type": "word_order",
-  "prompt": "Ordena la frase.",
-  "content": {
-   "words": [
-    "free",
-    "on",
-    "I",
-    "am",
-    "Saturday"
-   ]
-  },
-  "answer": "I am free on Saturday",
-  "accepted_answers": [
-   "I'm free on Saturday"
-  ],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "Saturday"
- },
- {
-  "lesson": "u2-l3",
-  "position": 8,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Mi cumpleaños es en marzo.",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "My birthday is in March",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "March"
- },
- {
-  "lesson": "u2-l3",
-  "position": 9,
-  "type": "dictation",
-  "prompt": "Escucha y escribe lo que oyes.",
-  "content": {
-   "audio_text": "See you on Tuesday"
-  },
-  "answer": "See you on Tuesday",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "Tuesday"
- },
- {
-  "lesson": "u2-l3",
-  "position": 10,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "January",
-     "enero"
+  {
+    "lesson": "u2-l3",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hoy es viernes.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "Today is Friday",
+    "accepted_answers": [
+      "It is Friday",
+      "It's Friday",
+      "Today's Friday",
+      "It is Friday today",
+      "It's Friday today"
     ],
-    [
-     "May",
-     "mayo"
+    "explanation_md": "*Today is Friday* (recuerda escribir *Friday* con mayúscula).",
+    "grammar": null,
+    "vocab": "today"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "Thursday",
+      "options": [
+        "jueves",
+        "martes",
+        "sábado"
+      ]
+    },
+    "answer": "jueves",
+    "accepted_answers": [],
+    "explanation_md": "¡No confundas *Tuesday* (martes) con *Thursday* (jueves)! *Thursday* empieza con el sonido *th*.",
+    "grammar": null,
+    "vocab": "Thursday"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena la frase.",
+    "content": {
+      "words": [
+        "free",
+        "on",
+        "I",
+        "am",
+        "Saturday"
+      ]
+    },
+    "answer": "I am free on Saturday",
+    "accepted_answers": [
+      "I'm free on Saturday"
     ],
-    [
-     "June",
-     "junio"
+    "explanation_md": "Sujeto + verbo + adjetivo + *on* + día: *I am free on Saturday* (estoy libre el sábado).",
+    "grammar": "prepositions-of-time",
+    "vocab": "Saturday"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi cumpleaños es en marzo.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "My birthday is in March",
+    "accepted_answers": [
+      "My birthday's in March"
     ],
-    [
-     "September",
-     "septiembre"
+    "explanation_md": "Con meses usamos *in* y mayúscula inicial: *My birthday is in March*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "March"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "See you on Tuesday"
+    },
+    "answer": "See you on Tuesday",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *el martes*, pero en inglés va *on* sin artículo: *See you on Tuesday*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "Tuesday"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 10,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "January",
+          "enero"
+        ],
+        [
+          "May",
+          "mayo"
+        ],
+        [
+          "June",
+          "junio"
+        ],
+        [
+          "September",
+          "septiembre"
+        ],
+        [
+          "December",
+          "diciembre"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Igual que los días, todos los meses en inglés se escriben siempre con mayúscula inicial.",
+    "grammar": null,
+    "vocab": "January"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "tomorrow",
+      "options": [
+        "mañana (día siguiente)",
+        "hoy",
+        "ayer"
+      ]
+    },
+    "answer": "mañana (día siguiente)",
+    "accepted_answers": [],
+    "explanation_md": "Ojo: *tomorrow* es el día siguiente; la mañana como parte del día es *morning*.",
+    "grammar": null,
+    "vocab": "tomorrow"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 12,
+    "type": "match_pairs",
+    "prompt": "Une cada número ordinal con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "first",
+          "primero (1st)"
+        ],
+        [
+          "second",
+          "segundo (2nd)"
+        ],
+        [
+          "third",
+          "tercero (3rd)"
+        ],
+        [
+          "fourth",
+          "cuarto (4th)"
+        ],
+        [
+          "fifth",
+          "quinto (5th)"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En inglés **todas** las fechas usan ordinales. Memoriza los tres irregulares (*first, second, third*) y el cambio *five* → *fifth*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "third"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre la fecha.",
+    "content": {
+      "sentence": "What is the ___ today?",
+      "hint": "fecha"
+    },
+    "answer": "date",
+    "accepted_answers": [],
+    "explanation_md": "*What is the date today?* pregunta la fecha del calendario, que en inglés se responde con número ordinal.",
+    "grammar": "ordinal-numbers",
+    "vocab": "date"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi cumpleaños es el tres de mayo.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "My birthday is on May third",
+    "accepted_answers": [
+      "My birthday is on May 3rd",
+      "My birthday is on the third of May",
+      "My birthday is on the 3rd of May",
+      "My birthday's on May third",
+      "My birthday's on May 3rd",
+      "My birthday's on the third of May",
+      "My birthday's on the 3rd of May"
     ],
-    [
-     "December",
-     "diciembre"
-    ]
-   ]
+    "explanation_md": "¡Ojo! Un mes solo lleva *in* (*in May*), pero una fecha con día lleva **on** y un número ordinal: *on May third* (*May 3rd*) o *on the third of May*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "third"
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "January"
- },
- {
-  "lesson": "u2-l3",
-  "position": 11,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "tomorrow",
-   "options": [
-    "mañana (día siguiente)",
-    "hoy",
-    "ayer"
-   ]
+  {
+    "lesson": "u2-l3",
+    "position": 15,
+    "type": "word_order",
+    "prompt": "Ordena la frase: Hoy es el cinco de junio.",
+    "content": {
+      "words": [
+        "fifth",
+        "Today",
+        "June",
+        "is",
+        "of",
+        "the"
+      ]
+    },
+    "answer": "Today is the fifth of June",
+    "accepted_answers": [],
+    "explanation_md": "Para decir fechas completas puedes usar *the + ordinal + of + mes*: *Today is the fifth of June*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "fifth"
   },
-  "answer": "mañana (día siguiente)",
-  "accepted_answers": [],
-  "explanation_md": "Ojo: *tomorrow* es el día siguiente; la mañana como parte del día es *morning*.",
-  "grammar": null,
-  "vocab": "tomorrow"
- },
- {
-  "lesson": "u2-l4",
-  "position": 1,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: ¿Qué hora es?",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "What time is it",
-  "accepted_answers": [
-   "What is the time",
-   "What's the time"
-  ],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": "time"
- },
- {
-  "lesson": "u2-l4",
-  "position": 2,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "It's half past seven",
-   "options": [
-    "Son las siete y media",
-    "Son las siete y cuarto",
-    "Son las ocho menos cuarto"
-   ]
-  },
-  "answer": "Son las siete y media",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": "half past"
- },
- {
-  "lesson": "u2-l4",
-  "position": 3,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "It's quarter to nine",
-   "options": [
-    "Son las nueve menos cuarto",
-    "Son las nueve y cuarto",
-    "Son las nueve en punto"
-   ]
-  },
-  "answer": "Son las nueve menos cuarto",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": "quarter to"
- },
- {
-  "lesson": "u2-l4",
-  "position": 4,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "It's three ___.",
-   "hint": "en punto"
-  },
-  "answer": "o'clock",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": "o'clock"
- },
- {
-  "lesson": "u2-l4",
-  "position": 5,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Son las cinco y media.",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "It is half past five",
-  "accepted_answers": [
-   "It's half past five"
-  ],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l4",
-  "position": 6,
-  "type": "word_order",
-  "prompt": "Ordena la frase.",
-  "content": {
-   "words": [
-    "it",
-    "What",
-    "time",
-    "is"
-   ]
-  },
-  "answer": "What time is it",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l4",
-  "position": 7,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "The class starts ___ eight.",
-   "hint": "on / in / at"
-  },
-  "answer": "at",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l4",
-  "position": 8,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Son las tres y cuarto.",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "It is quarter past three",
-  "accepted_answers": [
-   "It's quarter past three",
-   "It is a quarter past three",
-   "It's a quarter past three"
-  ],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": "quarter past"
- },
- {
-  "lesson": "u2-l4",
-  "position": 9,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "noon",
-     "mediodía"
+  {
+    "lesson": "u2-l3",
+    "position": 16,
+    "type": "fill_blank",
+    "prompt": "Completa la fecha con el número ordinal.",
+    "content": {
+      "sentence": "The test is on October ___.",
+      "hint": "décimo (10th)"
+    },
+    "answer": "tenth",
+    "accepted_answers": [
+      "10th"
     ],
-    [
-     "midnight",
-     "medianoche"
+    "explanation_md": "La mayoría de los ordinales se forman sumando *-th*: *ten* → *tenth* (10th). Con fechas completas va *on*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "tenth"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 17,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "It is the twentieth of March",
+      "options": [
+        "Es el veinte de marzo",
+        "Es el doce de marzo",
+        "Es el dos de marzo"
+      ]
+    },
+    "answer": "Es el veinte de marzo",
+    "accepted_answers": [],
+    "explanation_md": "En las decenas terminadas en *-y*, la *y* pasa a *-ieth*: *twenty* → *twentieth* (20th).",
+    "grammar": "ordinal-numbers",
+    "vocab": "twentieth"
+  },
+  {
+    "lesson": "u2-l3",
+    "position": 18,
+    "type": "fill_blank",
+    "prompt": "Completa la fecha con el número ordinal.",
+    "content": {
+      "sentence": "The party is on July ___.",
+      "hint": "cuarto (4th)"
+    },
+    "answer": "fourth",
+    "accepted_answers": [
+      "4th"
     ],
-    [
-     "early",
-     "temprano"
+    "explanation_md": "El 4 de julio se dice *July fourth* (*4th*): conserva la *u* de *four* más *-th*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "fourth"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 1,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Qué hora es?",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "What time is it",
+    "accepted_answers": [
+      "What is the time",
+      "What's the time"
     ],
-    [
-     "minute",
-     "minuto"
-    ]
-   ]
+    "explanation_md": "La pregunta más habitual para la hora es *What time is it?* (con *is* antes de *it*).",
+    "grammar": "telling-time",
+    "vocab": "time"
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "noon"
- },
- {
-  "lesson": "u2-l4",
-  "position": 10,
-  "type": "dictation",
-  "prompt": "Escucha y escribe lo que oyes.",
-  "content": {
-   "audio_text": "It's seven o'clock"
+  {
+    "lesson": "u2-l4",
+    "position": 2,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "It's half past seven",
+      "options": [
+        "Son las siete y media",
+        "Son las siete y cuarto",
+        "Son las ocho menos cuarto"
+      ]
+    },
+    "answer": "Son las siete y media",
+    "accepted_answers": [],
+    "explanation_md": "*Half past* significa *y media* (media hora pasadas las...): *It's half past seven* = 7:30.",
+    "grammar": "telling-time",
+    "vocab": "half past"
   },
-  "answer": "It's seven o'clock",
-  "accepted_answers": [
-   "It is seven o'clock"
-  ],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 1,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Tengo 18 años.",
-  "content": {
-   "direction": "es-en"
+  {
+    "lesson": "u2-l4",
+    "position": 3,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "It's quarter to nine",
+      "options": [
+        "Son las nueve menos cuarto",
+        "Son las nueve y cuarto",
+        "Son las nueve en punto"
+      ]
+    },
+    "answer": "Son las nueve menos cuarto",
+    "accepted_answers": [],
+    "explanation_md": "*Quarter to* indica que falta un cuarto de hora para la hora siguiente: *quarter to nine* = 8:45 (nueve menos cuarto).",
+    "grammar": "telling-time",
+    "vocab": "quarter to"
   },
-  "answer": "I am 18",
-  "accepted_answers": [
-   "I'm 18",
-   "I am 18 years old",
-   "I'm 18 years old"
-  ],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 2,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "Her birthday is ___ April.",
-   "hint": "on / in / at"
+  {
+    "lesson": "u2-l4",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "It's three ___.",
+      "hint": "en punto"
+    },
+    "answer": "o'clock",
+    "accepted_answers": [],
+    "explanation_md": "*O'clock* solo se usa con horas exactas (sin minutos): *It's three o'clock*.",
+    "grammar": "telling-time",
+    "vocab": "o'clock"
   },
-  "answer": "in",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "April"
- },
- {
-  "lesson": "u2-l5",
-  "position": 3,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "The class is ___ Wednesday.",
-   "hint": "on / in / at"
-  },
-  "answer": "on",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "Wednesday"
- },
- {
-  "lesson": "u2-l5",
-  "position": 4,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: ¿Qué hora es?",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "What time is it",
-  "accepted_answers": [
-   "What is the time",
-   "What's the time"
-  ],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 5,
-  "type": "listen_choose",
-  "prompt": "Escucha y elige el significado.",
-  "content": {
-   "audio_text": "It's quarter past ten",
-   "options": [
-    "Son las diez y cuarto",
-    "Son las diez menos cuarto",
-    "Son las diez y media"
-   ]
-  },
-  "answer": "Son las diez y cuarto",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "telling-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 6,
-  "type": "dictation",
-  "prompt": "Escucha y escribe lo que oyes.",
-  "content": {
-   "audio_text": "I am thirty years old"
-  },
-  "answer": "I am thirty years old",
-  "accepted_answers": [
-   "I'm thirty years old"
-  ],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": "thirty"
- },
- {
-  "lesson": "u2-l5",
-  "position": 7,
-  "type": "word_order",
-  "prompt": "Ordena la frase.",
-  "content": {
-   "words": [
-    "old",
-    "is",
-    "How",
-    "your",
-    "brother"
-   ]
-  },
-  "answer": "How old is your brother",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "age-with-be",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 8,
-  "type": "translate_write",
-  "prompt": "Traduce al inglés: Nos vemos el lunes.",
-  "content": {
-   "direction": "es-en"
-  },
-  "answer": "See you on Monday",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": "Monday"
- },
- {
-  "lesson": "u2-l5",
-  "position": 9,
-  "type": "match_pairs",
-  "prompt": "Une cada palabra con su significado.",
-  "content": {
-   "pairs": [
-    [
-     "today",
-     "hoy"
+  {
+    "lesson": "u2-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Son las cinco y media.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "It is half past five",
+    "accepted_answers": [
+      "It's half past five",
+      "It is five thirty",
+      "It's five thirty",
+      "It is 5:30",
+      "It's 5:30"
     ],
-    [
-     "tomorrow",
-     "mañana"
+    "explanation_md": "En español usamos plural (*Son las cinco*), pero en inglés la hora lleva siempre **It is** (*It's*): *It is half past five*.",
+    "grammar": "telling-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la frase.",
+    "content": {
+      "words": [
+        "it",
+        "What",
+        "time",
+        "is"
+      ]
+    },
+    "answer": "What time is it",
+    "accepted_answers": [],
+    "explanation_md": "El orden fijo es *What time* + verbo *is* + sujeto *it*.",
+    "grammar": "telling-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "The class starts ___ eight.",
+      "hint": "on / in / at"
+    },
+    "answer": "at",
+    "accepted_answers": [],
+    "explanation_md": "Para indicar a qué hora empieza o sucede algo se usa **at** (*a las*): *at eight*.",
+    "grammar": "prepositions-of-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Son las tres y cuarto.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "It is quarter past three",
+    "accepted_answers": [
+      "It's quarter past three",
+      "It is a quarter past three",
+      "It's a quarter past three",
+      "It is three fifteen",
+      "It's three fifteen",
+      "It is 3:15",
+      "It's 3:15"
     ],
-    [
-     "week",
-     "semana"
+    "explanation_md": "Con *past* y *to* los minutos van **antes** de la hora: *It is quarter past three* (3:15).",
+    "grammar": "telling-time",
+    "vocab": "quarter past"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 9,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "noon",
+          "mediodía"
+        ],
+        [
+          "midnight",
+          "medianoche"
+        ],
+        [
+          "early",
+          "temprano"
+        ],
+        [
+          "minute",
+          "minuto"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "*Noon* (12:00 p. m.) y *midnight* (12:00 a. m.) son puntos exactos del día y usan *at*: *at noon*, *at midnight*.",
+    "grammar": null,
+    "vocab": "noon"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "It's seven o'clock"
+    },
+    "answer": "It's seven o'clock",
+    "accepted_answers": [
+      "It is seven o'clock",
+      "It's 7 o'clock",
+      "It is 7 o'clock"
     ],
-    [
-     "weekend",
-     "fin de semana"
-    ]
-   ]
+    "explanation_md": "*O'clock* lleva apóstrofo recto después de la *o* y siempre necesita el sujeto *It's* / *It is*.",
+    "grammar": "telling-time",
+    "vocab": null
   },
-  "answer": null,
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "week"
- },
- {
-  "lesson": "u2-l5",
-  "position": 10,
-  "type": "fill_blank",
-  "prompt": "Completa la frase.",
-  "content": {
-   "sentence": "The party is ___ seven o'clock.",
-   "hint": "on / in / at"
+  {
+    "lesson": "u2-l4",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Son las seis menos cuarto.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "It is quarter to six",
+    "accepted_answers": [
+      "It's quarter to six",
+      "It is a quarter to six",
+      "It's a quarter to six",
+      "It is five forty-five",
+      "It's five forty-five",
+      "It is 5:45",
+      "It's 5:45"
+    ],
+    "explanation_md": "*Menos cuarto* es *quarter to* + la hora que está por llegar: *It is quarter to six* (5:45).",
+    "grammar": "telling-time",
+    "vocab": "quarter to"
   },
-  "answer": "at",
-  "accepted_answers": [],
-  "explanation_md": null,
-  "grammar": "prepositions-of-time",
-  "vocab": null
- },
- {
-  "lesson": "u2-l5",
-  "position": 11,
-  "type": "translate_write",
-  "prompt": "Escribe en inglés: 45",
-  "content": {
-   "direction": "es-en"
+  {
+    "lesson": "u2-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la frase: Son las cuatro en punto.",
+    "content": {
+      "incorrect_sentence": "Are four o'clock.",
+      "hint": "Toda oración en inglés lleva sujeto, y la hora es singular"
+    },
+    "answer": "It is four o'clock",
+    "accepted_answers": [
+      "It's four o'clock",
+      "It is 4 o'clock",
+      "It's 4 o'clock"
+    ],
+    "explanation_md": "Nunca empieces con *Is* ni *Are*: para decir la hora el inglés exige **It is** (*It's*): *It is four o'clock*.",
+    "grammar": "telling-time",
+    "vocab": "o'clock"
   },
-  "answer": "forty-five",
-  "accepted_answers": [
-   "forty five"
-  ],
-  "explanation_md": null,
-  "grammar": null,
-  "vocab": "forty"
- }
+  {
+    "lesson": "u2-l4",
+    "position": 13,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "clock",
+          "reloj de pared"
+        ],
+        [
+          "watch",
+          "reloj de pulsera"
+        ],
+        [
+          "hour",
+          "hora (60 min)"
+        ],
+        [
+          "minute",
+          "minuto"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "En inglés se distingue *clock* (de pared o mesa) de *watch* (de pulsera), y *hour* (duración de 60 min, con *h* muda) de *time* (hora del reloj).",
+    "grammar": null,
+    "vocab": "watch"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 14,
+    "type": "match_pairs",
+    "prompt": "Une cada parte del día con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "morning",
+          "mañana (parte del día)"
+        ],
+        [
+          "afternoon",
+          "tarde"
+        ],
+        [
+          "evening",
+          "noche (hasta dormir)"
+        ],
+        [
+          "night",
+          "noche"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Decimos *in the morning*, *in the afternoon* e *in the evening*, pero **at night** (sin *the*).",
+    "grammar": "prepositions-of-time",
+    "vocab": "morning"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa con la preposición correcta.",
+    "content": {
+      "sentence": "I sleep ___ night and study in the morning.",
+      "hint": "on / in / at"
+    },
+    "answer": "at",
+    "accepted_answers": [],
+    "explanation_md": "¡Excepción clave! Mientras *morning, afternoon* y *evening* usan *in the*, *night* siempre va con **at**: *at night*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "night"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 16,
+    "type": "word_order",
+    "prompt": "Ordena la frase: Son las dos y media de la tarde.",
+    "content": {
+      "words": [
+        "past",
+        "two",
+        "It",
+        "is",
+        "half",
+        "in",
+        "afternoon",
+        "the"
+      ]
+    },
+    "answer": "It is half past two in the afternoon",
+    "accepted_answers": [
+      "It's half past two in the afternoon"
+    ],
+    "explanation_md": "En español decimos *dos y media de la tarde*; en inglés es *half past two **in the** afternoon*.",
+    "grammar": "telling-time",
+    "vocab": "afternoon"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 17,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "The party ends at ___.",
+      "hint": "medianoche"
+    },
+    "answer": "midnight",
+    "accepted_answers": [],
+    "explanation_md": "*Midnight* significa medianoche (las 12 de la noche) y se usa con *at*: *at midnight*.",
+    "grammar": "telling-time",
+    "vocab": "midnight"
+  },
+  {
+    "lesson": "u2-l4",
+    "position": 18,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "The class is one hour in the evening, so come early",
+      "options": [
+        "La clase dura una hora por la noche, así que ven temprano",
+        "La clase es a la una de la mañana, así que ven tarde",
+        "El reloj de pared marca la una en punto"
+      ]
+    },
+    "answer": "La clase dura una hora por la noche, así que ven temprano",
+    "accepted_answers": [],
+    "explanation_md": "*One hour* indica una duración de 60 minutos, *in the evening* es por la tarde-noche y *early* significa temprano.",
+    "grammar": "telling-time",
+    "vocab": "hour"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 1,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo 18 años.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "I am 18",
+    "accepted_answers": [
+      "I'm 18",
+      "I am 18 years old",
+      "I'm 18 years old",
+      "I am eighteen",
+      "I'm eighteen",
+      "I am eighteen years old",
+      "I'm eighteen years old"
+    ],
+    "explanation_md": "Recuerda que la edad en inglés usa siempre *to be*: *I am 18 (years old)*, nunca *I have 18*.",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "Her birthday is ___ April.",
+      "hint": "on / in / at"
+    },
+    "answer": "in",
+    "accepted_answers": [],
+    "explanation_md": "Con meses sin número de día se usa **in** y el mes va con mayúscula: *in April*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "April"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "The class is ___ Wednesday.",
+      "hint": "on / in / at"
+    },
+    "answer": "on",
+    "accepted_answers": [],
+    "explanation_md": "Con los días de la semana se usa **on**: *on Wednesday* (el miércoles; la primera *d* de *Wednesday* es muda).",
+    "grammar": "prepositions-of-time",
+    "vocab": "Wednesday"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Qué hora es?",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "What time is it",
+    "accepted_answers": [
+      "What is the time",
+      "What's the time"
+    ],
+    "explanation_md": "*What time is it?* invierte el verbo *is* delante del sujeto *it*.",
+    "grammar": "telling-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "It's quarter past ten",
+      "options": [
+        "Son las diez y cuarto",
+        "Son las diez menos cuarto",
+        "Son las diez y media"
+      ]
+    },
+    "answer": "Son las diez y cuarto",
+    "accepted_answers": [],
+    "explanation_md": "*Quarter past* significa *y cuarto* (15 minutos pasadas las diez); *quarter to* sería *menos cuarto*.",
+    "grammar": "telling-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 6,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "I am thirty years old"
+    },
+    "answer": "I am thirty years old",
+    "accepted_answers": [
+      "I'm thirty years old",
+      "I am 30 years old",
+      "I'm 30 years old"
+    ],
+    "explanation_md": "*Thirty* es 30 y la edad se expresa con *I am ... years old*.",
+    "grammar": "age-with-be",
+    "vocab": "thirty"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena la frase.",
+    "content": {
+      "words": [
+        "old",
+        "is",
+        "How",
+        "your",
+        "brother"
+      ]
+    },
+    "answer": "How old is your brother",
+    "accepted_answers": [],
+    "explanation_md": "Orden en preguntas de edad: *How old* + *is* + sujeto (*your brother*).",
+    "grammar": "age-with-be",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nos vemos el lunes.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "See you on Monday",
+    "accepted_answers": [],
+    "explanation_md": "Con días se usa *on* en lugar del artículo *el*, y el día va con mayúscula: *See you on Monday*.",
+    "grammar": "prepositions-of-time",
+    "vocab": "Monday"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 9,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra con su significado.",
+    "content": {
+      "pairs": [
+        [
+          "today",
+          "hoy"
+        ],
+        [
+          "tomorrow",
+          "mañana"
+        ],
+        [
+          "week",
+          "semana"
+        ],
+        [
+          "weekend",
+          "fin de semana"
+        ]
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "*Today* y *tomorrow* no llevan preposición delante (*See you tomorrow*, nunca *on tomorrow*).",
+    "grammar": null,
+    "vocab": "week"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa la frase.",
+    "content": {
+      "sentence": "The party is ___ seven o'clock.",
+      "hint": "on / in / at"
+    },
+    "answer": "at",
+    "accepted_answers": [],
+    "explanation_md": "Las horas llevan siempre **at**: *at seven o'clock*.",
+    "grammar": "prepositions-of-time",
+    "vocab": null
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Escribe en inglés: 45",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "forty-five",
+    "accepted_answers": [
+      "forty five"
+    ],
+    "explanation_md": "¡Cuidado con la ortografía! *Four* y *fourteen* llevan *u*, pero **forty** (40) se escribe sin *u*. Las decenas compuestas llevan guion: *forty-five*.",
+    "grammar": null,
+    "vocab": "forty"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El examen es el diez de octubre.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "The test is on October tenth",
+    "accepted_answers": [
+      "The test is on October 10th",
+      "The test is on the tenth of October",
+      "The test is on the 10th of October",
+      "The exam is on October tenth",
+      "The exam is on October 10th",
+      "The exam is on the tenth of October",
+      "The exam is on the 10th of October"
+    ],
+    "explanation_md": "Las fechas completas usan **on** y número ordinal: *on October tenth* (*10th*) o *on the tenth of October*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "tenth"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la fecha con el número ordinal.",
+    "content": {
+      "sentence": "Today is the ___ of May.",
+      "hint": "primero (1st)"
+    },
+    "answer": "first",
+    "accepted_answers": [
+      "1st"
+    ],
+    "explanation_md": "El 1 de mayo se dice *the first of May* o *May first* (*1st*).",
+    "grammar": "ordinal-numbers",
+    "vocab": "first"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena la frase: Mi cumpleaños es el tres de agosto.",
+    "content": {
+      "words": [
+        "on",
+        "birthday",
+        "third",
+        "My",
+        "is",
+        "August"
+      ]
+    },
+    "answer": "My birthday is on August third",
+    "accepted_answers": [
+      "My birthday's on August third"
+    ],
+    "explanation_md": "Fecha exacta = *on* + mes con mayúscula + número ordinal: *My birthday is on August third*.",
+    "grammar": "ordinal-numbers",
+    "vocab": "August"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige el significado.",
+    "content": {
+      "audio_text": "Classes start on September second",
+      "options": [
+        "Las clases empiezan el dos de septiembre",
+        "Las clases empiezan el doce de septiembre",
+        "Las clases empiezan el veinte de septiembre"
+      ]
+    },
+    "answer": "Las clases empiezan el dos de septiembre",
+    "accepted_answers": [],
+    "explanation_md": "*Second* (2nd) es el ordinal de *two*, por lo que *September second* es el dos de septiembre.",
+    "grammar": "ordinal-numbers",
+    "vocab": "second"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 16,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que oyes.",
+    "content": {
+      "audio_text": "Today is the twentieth of November"
+    },
+    "answer": "Today is the twentieth of November",
+    "accepted_answers": [
+      "Today is the 20th of November",
+      "Today's the twentieth of November",
+      "Today's the 20th of November"
+    ],
+    "explanation_md": "En *twentieth* (20th) la *y* de *twenty* cambia a *-ieth*, y *November* va con mayúscula.",
+    "grammar": "ordinal-numbers",
+    "vocab": "twentieth"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 17,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi madre tiene cincuenta años.",
+    "content": {
+      "direction": "es-en"
+    },
+    "answer": "My mother is fifty years old",
+    "accepted_answers": [
+      "My mother is fifty",
+      "My mother is 50",
+      "My mother is 50 years old",
+      "My mom is fifty",
+      "My mom is fifty years old",
+      "My mom is 50",
+      "My mom is 50 years old",
+      "My mum is fifty",
+      "My mum is fifty years old"
+    ],
+    "explanation_md": "La edad usa siempre *to be*: *My mother is fifty (years old)*, nunca *has fifty years*.",
+    "grammar": "age-with-be",
+    "vocab": "fifty"
+  },
+  {
+    "lesson": "u2-l5",
+    "position": 18,
+    "type": "reading_comprehension",
+    "prompt": "Lee la ficha de inscripción y responde las preguntas.",
+    "content": {
+      "passage_md": "**Welcome to City English School!**\nHere is your student registration card:\n- **First name:** Laura\n- **Surname:** Gómez\n- **Age:** 24 years old\n- **Email:** laura.gomez@mail.com\n- **Start date:** Monday, September fifth (September 5th)\n- **Classes:** Monday and Wednesday at half past six in the evening",
+      "questions": [
+        {
+          "prompt": "¿Cuántos años tiene Laura?",
+          "options": [
+            "24 años",
+            "14 años",
+            "42 años"
+          ],
+          "answer": "24 años"
+        },
+        {
+          "prompt": "¿Qué fecha empieza el curso?",
+          "options": [
+            "El cinco de septiembre",
+            "El quince de septiembre",
+            "El cuatro de septiembre"
+          ],
+          "answer": "El cinco de septiembre"
+        },
+        {
+          "prompt": "¿Cuándo son las clases?",
+          "options": [
+            "Los lunes y miércoles a las seis y media de la tarde-noche",
+            "Los martes y jueves a las seis en punto de la mañana",
+            "Los viernes a las seis menos cuarto"
+          ],
+          "answer": "Los lunes y miércoles a las seis y media de la tarde-noche"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La ficha reúne los puntos clave de la unidad: edad con *to be* (*24 years old*), fecha de inicio con ordinal (*September fifth*), días con mayúscula (*Monday and Wednesday*) y hora con *at* (*at half past six in the evening*).",
+    "grammar": "ordinal-numbers",
+    "vocab": "date"
+  }
 ]

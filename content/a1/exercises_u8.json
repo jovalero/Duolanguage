@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Profesiones frecuentes: *doctor* (médico/a), *nurse* (enfermero/a), *lawyer* (abogado/a), *driver* (conductor/a) y *farmer* (agricultor/a).",
   "grammar": null,
   "vocab": "doctor"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "an",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con profesiones en singular siempre va *a/an*. Como *engineer* empieza con sonido de vocal, usamos **an**.",
   "grammar": "articles",
   "vocab": "engineer"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "a",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Doctor* empieza con sonido consonántico, por eso lleva **a**: *He is a doctor*.",
   "grammar": "articles",
   "vocab": "doctor"
  },
@@ -76,7 +76,7 @@
   "accepted_answers": [
    "I'm a dentist"
   ],
-  "explanation_md": "Con profesiones hay que usar *a / an*.",
+  "explanation_md": "Diferencia clave con el español (*Soy dentista*): en inglés el artículo indefinido es obligatorio (**I am a dentist**).",
   "grammar": "articles",
   "vocab": "dentist"
  },
@@ -89,8 +89,11 @@
    "direction": "es-en"
   },
   "answer": "My father is a mechanic",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "My father's a mechanic",
+   "My dad is a mechanic"
+  ],
+  "explanation_md": "Recuerda poner **a** antes de la profesión: *My father is **a** mechanic*.",
   "grammar": "articles",
   "vocab": "mechanic"
  },
@@ -104,7 +107,7 @@
   },
   "answer": "She works in a factory",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Tercera persona singular con *-s* (**works**) + lugar de trabajo con **in a** (*in a factory*).",
   "grammar": "present-simple-third-person",
   "vocab": "factory"
  },
@@ -123,7 +126,7 @@
   },
   "answer": "Él es policía",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Police officer** = oficial de policía (sirve para hombre o mujer).",
   "grammar": null,
   "vocab": "police officer"
  },
@@ -144,7 +147,7 @@
   "accepted_answers": [
    "She's a singer"
   ],
-  "explanation_md": null,
+  "explanation_md": "Estructura para decir la profesión: sujeto (*She*) + *is* + **a** + profesión (*singer*).",
   "grammar": "articles",
   "vocab": "singer"
  },
@@ -158,7 +161,7 @@
   },
   "answer": "My sister is a nurse",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Nurse* (enfermera/o) lleva **a** porque empieza con consonante: *My sister is a nurse*.",
   "grammar": "articles",
   "vocab": "nurse"
  },
@@ -174,7 +177,7 @@
   "accepted_answers": [
    "What do you do for a living"
   ],
-  "explanation_md": "*What do you do?* significa ¿a qué te dedicas?, no ¿qué haces ahora?",
+  "explanation_md": "**What do you do?** pregunta por tu profesión u ocupación habitual (*¿A qué te dedicas?*), mientras que *What are you doing?* pregunta qué haces en este momento.",
   "grammar": "present-simple-questions",
   "vocab": "job"
  },
@@ -205,9 +208,135 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Más vocabulario laboral: *office* (oficina), *manager* (gerente), *secretary* (secretario/a) y *artist* (artista).",
   "grammar": null,
   "vocab": "office"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige el error con la profesión (recuerda la regla del artículo).",
+  "content": {
+   "incorrect_sentence": "My aunt is artist in Madrid.",
+   "hint": "Artist empieza con sonido de vocal y es profesión singular"
+  },
+  "answer": "My aunt is an artist in Madrid",
+  "accepted_answers": [
+   "My aunt's an artist in Madrid"
+  ],
+  "explanation_md": "Con profesiones en singular es obligatorio usar *a/an*; como *artist* empieza con vocal, corresponde **an artist**.",
+  "grammar": "articles",
+  "vocab": "artist"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre sujeto adecuado.",
+  "content": {
+   "sentence": "Laura and Pedro work in an office. ___ are managers.",
+   "hint": "ellos (Laura y Pedro)",
+   "options": [
+    "They",
+    "We",
+    "You"
+   ]
+  },
+  "answer": "They",
+  "accepted_answers": [],
+  "explanation_md": "Para reemplazar a dos personas (*Laura and Pedro*) usamos el pronombre sujeto **They** (*Ellos*).",
+  "grammar": "subject-pronouns",
+  "vocab": "manager"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él no es abogado; es conductor de autobús.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He isn't a lawyer; he is a bus driver",
+  "accepted_answers": [
+   "He isn't a lawyer, he is a bus driver",
+   "He is not a lawyer; he is a bus driver",
+   "He's not a lawyer; he's a bus driver",
+   "He isn't a lawyer; he's a bus driver"
+  ],
+  "explanation_md": "Negamos con **isn't** y mantenemos **a** delante de ambas profesiones (*a lawyer*, *a bus driver*).",
+  "grammar": "to-be-negative",
+  "vocab": "lawyer"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "like",
+    "you",
+    "job",
+    "Do",
+    "your"
+   ],
+   "translation": "¿Te gusta tu trabajo?"
+  },
+  "answer": "Do you like your job",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta en presente simple con **Do + you + like + your job?**.",
+  "grammar": "present-simple-questions",
+  "vocab": "job"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "The secretary works in an office from Monday to Friday.",
+   "options": [
+    "La secretaria trabaja en una oficina de lunes a viernes.",
+    "El gerente trabaja en una fábrica los sábados.",
+    "La enfermera no trabaja hoy en el hospital."
+   ]
+  },
+  "answer": "La secretaria trabaja en una oficina de lunes a viernes.",
+  "accepted_answers": [],
+  "explanation_md": "*Secretary* = secretaria/o; *works in an office* = trabaja en una oficina.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "secretary"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "The farmer gets up very early"
+  },
+  "answer": "The farmer gets up very early",
+  "accepted_answers": [],
+  "explanation_md": "*Farmer* = agricultor/a; en tercera persona *get up* lleva **-s** (*gets up*).",
+  "grammar": "present-simple-third-person",
+  "vocab": "farmer"
+ },
+ {
+  "lesson": "u8-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me encanta mi trabajo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I love my job",
+  "accepted_answers": [
+   "I love my work"
+  ],
+  "explanation_md": "*Job* es contable (*empleo / puesto*), ideal con *my*: **I love my job**.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "job"
  },
  {
   "lesson": "u8-l2",
@@ -220,7 +349,7 @@
   },
   "answer": "love",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para expresar que algo nos encanta usamos **love** + sustantivo o verbo con *-ing* (*I love swimming*).",
   "grammar": "like-love-hate-ing",
   "vocab": "love"
  },
@@ -235,7 +364,7 @@
   },
   "answer": "hates",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **she** el verbo *hate* lleva **-s** (**hates**), seguido de verbo con **-ing** (*getting up*).",
   "grammar": "like-love-hate-ing",
   "vocab": "hate"
  },
@@ -249,7 +378,7 @@
   },
   "answer": "I like music",
   "accepted_answers": [],
-  "explanation_md": "En inglés el sujeto es la persona: *I like music*, no *Music likes me*.",
+  "explanation_md": "En español *la música* es sujeto de *me gusta*; en inglés el sujeto es la persona: **I like music** (sin *the* porque hablamos en general).",
   "grammar": "like-love-hate-ing",
   "vocab": "music"
  },
@@ -263,9 +392,11 @@
   },
   "answer": "He likes playing football",
   "accepted_answers": [
-   "He likes to play football"
+   "He likes to play football",
+   "He likes playing soccer",
+   "He likes to play soccer"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con **he** usamos **likes** + verbo con **-ing** (*playing football*; en inglés americano también *soccer*).",
   "grammar": "like-love-hate-ing",
   "vocab": "football"
  },
@@ -280,7 +411,7 @@
   },
   "answer": "her",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Después del verbo (*love*) no puede ir el pronombre sujeto *she*; usamos el pronombre objeto **her**.",
   "grammar": "object-pronouns",
   "vocab": null
  },
@@ -295,7 +426,7 @@
   },
   "answer": "us",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "El pronombre objeto de *we* (nosotros) es **us**, y va después del verbo: *She likes us*.",
   "grammar": "object-pronouns",
   "vocab": null
  },
@@ -312,7 +443,7 @@
    "Please help me",
    "Help me please"
   ],
-  "explanation_md": null,
+  "explanation_md": "En español el pronombre va pegado al imperativo (*ayúda**me***); en inglés va separado después del verbo: **Help me, please**.",
   "grammar": "object-pronouns",
   "vocab": "help"
  },
@@ -330,7 +461,7 @@
   },
   "answer": "I like him",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés el pronombre objeto (**him**) va siempre **después** del verbo: *I like him* (*Él me cae bien*).",
   "grammar": "object-pronouns",
   "vocab": null
  },
@@ -349,7 +480,7 @@
   },
   "answer": "No les gusta cocinar",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Negativa con *like*: **don't like** + verbo con **-ing** (*cooking*).",
   "grammar": "like-love-hate-ing",
   "vocab": "cook"
  },
@@ -363,7 +494,7 @@
   },
   "answer": "I love listening to music",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Después de *love* usamos *-ing* (**listening**), y *listen* siempre pide **to** antes del objeto (*to music*).",
   "grammar": "like-love-hate-ing",
   "vocab": "listen"
  },
@@ -394,9 +525,139 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Parejas sujeto → objeto: *I → me*, *he → him*, *we → us* y *they → them*.",
   "grammar": "object-pronouns",
   "vocab": null
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre objeto correcto.",
+  "content": {
+   "sentence": "These photos are great! Look at ___.",
+   "hint": "ellas (las fotos, plural)",
+   "options": [
+    "them",
+    "they",
+    "it"
+   ]
+  },
+  "answer": "them",
+  "accepted_answers": [],
+  "explanation_md": "Después de una preposición (*at*) usamos el pronombre objeto. Para plurales (personas o cosas como *photos*) es **them**.",
+  "grammar": "object-pronouns",
+  "vocab": "photo"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre objeto correcto.",
+  "content": {
+   "sentence": "Tennis is my favorite sport. I play ___ every Saturday.",
+   "hint": "lo (el tenis, singular)",
+   "options": [
+    "it",
+    "him",
+    "them"
+   ]
+  },
+  "answer": "it",
+  "accepted_answers": [],
+  "explanation_md": "Para referirnos a una cosa o deporte singular (*tennis*) después del verbo usamos **it** (*I play it*).",
+  "grammar": "object-pronouns",
+  "vocab": "sport"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el error con el pronombre después de with.",
+  "content": {
+   "incorrect_sentence": "Come to the gym with we!",
+   "hint": "Después de with va el pronombre objeto, no we"
+  },
+  "answer": "Come to the gym with us",
+  "accepted_answers": [],
+  "explanation_md": "Después de preposiciones (*with, for, to, at*) siempre va el pronombre objeto: *we → **us*** (*with us*).",
+  "grammar": "object-pronouns",
+  "vocab": "gym"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "playing",
+    "loves",
+    "guitar",
+    "She",
+    "the"
+   ],
+   "translation": "A ella le encanta tocar la guitarra."
+  },
+  "answer": "She loves playing the guitar",
+  "accepted_answers": [
+   "She loves to play the guitar"
+  ],
+  "explanation_md": "Con instrumentos musicales (*guitar, piano*) en inglés usamos el artículo **the**: *playing **the** guitar*.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "guitar"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Te gusta jugar videojuegos con ellos?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Do you like playing video games with them",
+  "accepted_answers": [
+   "Do you like to play video games with them"
+  ],
+  "explanation_md": "Combina **Do you like playing...?** con el pronombre objeto **them** después de *with*.",
+  "grammar": "object-pronouns",
+  "vocab": "video game"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My brother plays the piano, and I love listening to him.",
+   "options": [
+    "Mi hermano toca el piano y me encanta escucharlo.",
+    "Mi hermano odia el piano, pero a mí me gusta tocarlo.",
+    "Toco el piano con mi hermano todos los días."
+   ]
+  },
+  "answer": "Mi hermano toca el piano y me encanta escucharlo.",
+  "accepted_answers": [],
+  "explanation_md": "*Listening to him* usa el pronombre objeto masculino **him** después de *to*.",
+  "grammar": "object-pronouns",
+  "vocab": "piano"
+ },
+ {
+  "lesson": "u8-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Odio mirar películas tristes.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I hate watching sad movies",
+  "accepted_answers": [
+   "I hate to watch sad movies",
+   "I hate watching sad films"
+  ],
+  "explanation_md": "Después de **hate** usamos el verbo en **-ing** (*watching*), y el adjetivo *sad* va antes de *movies*.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "movie"
  },
  {
   "lesson": "u8-l3",
@@ -429,7 +690,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Sustantivos del clima: *sun* (sol), *rain* (lluvia), *snow* (nieve), *wind* (viento) y *cloud* (nube).",
   "grammar": null,
   "vocab": "sun"
  },
@@ -444,7 +705,7 @@
   },
   "answer": "It",
   "accepted_answers": [],
-  "explanation_md": "En inglés el clima necesita sujeto: *It is sunny*, no *Is sunny*.",
+  "explanation_md": "En inglés las oraciones de clima necesitan el sujeto impersonal **It**: *It is sunny today*.",
   "grammar": "dummy-it",
   "vocab": "sunny"
  },
@@ -459,7 +720,7 @@
   },
   "answer": "is",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con el sujeto impersonal **It** en presente continuo usamos **is**: *It is raining* (*Está lloviendo*).",
   "grammar": "dummy-it",
   "vocab": null
  },
@@ -475,7 +736,7 @@
   "accepted_answers": [
    "It's cold today"
   ],
-  "explanation_md": null,
+  "explanation_md": "En español decimos *Hace frío* (con *hacer*), pero en inglés se usa **It is** + adjetivo (**It is cold today**), nunca *It makes cold*.",
   "grammar": "dummy-it",
   "vocab": "cold"
  },
@@ -491,7 +752,7 @@
   "accepted_answers": [
    "It's cloudy"
   ],
-  "explanation_md": null,
+  "explanation_md": "*Cloud* (nube) + *-y* forma el adjetivo **cloudy** (*nublado*), usado con **It is**.",
   "grammar": "dummy-it",
   "vocab": "cloudy"
  },
@@ -507,7 +768,7 @@
   "accepted_answers": [
    "It's very windy today"
   ],
-  "explanation_md": null,
+  "explanation_md": "En español decimos *hay mucho viento*, pero en inglés usamos **It is very windy** (adjetivo *windy*).",
   "grammar": "dummy-it",
   "vocab": "windy"
  },
@@ -526,7 +787,7 @@
   },
   "answer": "Está nevando",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*It's snowing* (presente continuo de *snow*) = *Está nevando*.",
   "grammar": "dummy-it",
   "vocab": "snow"
  },
@@ -557,7 +818,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Las cuatro estaciones: *spring* (primavera), *summer* (verano), *autumn* (o *fall* en EE. UU., otoño) y *winter* (invierno).",
   "grammar": null,
   "vocab": "spring"
  },
@@ -578,7 +839,7 @@
   "accepted_answers": [
    "It's warm today"
   ],
-  "explanation_md": null,
+  "explanation_md": "Estructura del clima: **It + is + adjetivo (warm)** + *today*.",
   "grammar": "dummy-it",
   "vocab": "warm"
  },
@@ -594,7 +855,7 @@
   "accepted_answers": [
    "It's hot in summer"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con las estaciones del año usamos la preposición **in** (*in summer*, *in winter*).",
   "grammar": "dummy-it",
   "vocab": "summer"
  },
@@ -608,9 +869,147 @@
   },
   "answer": "It rains in winter",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para un hecho habitual del clima usamos presente simple con *-s* en **It**: **It rains in winter**.",
   "grammar": "dummy-it",
   "vocab": "winter"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico al hablar del clima.",
+  "content": {
+   "incorrect_sentence": "Today makes a lot of heat.",
+   "hint": "En inglés el clima se dice con It is + adjetivo (hot)"
+  },
+  "answer": "It is very hot today",
+  "accepted_answers": [
+   "It's very hot today",
+   "Today it is very hot",
+   "Today it's very hot"
+  ],
+  "explanation_md": "Nunca traduzcas *hace calor* con *makes*: en inglés siempre es **It is hot / very hot**.",
+  "grammar": "dummy-it",
+  "vocab": "weather"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la frase negativa sobre el clima.",
+  "content": {
+   "sentence": "Take off your jacket; it ___ cold outside.",
+   "hint": "no hace frío (negativa de to be)",
+   "options": [
+    "isn't",
+    "doesn't",
+    "aren't"
+   ]
+  },
+  "answer": "isn't",
+  "accepted_answers": [
+   "is not"
+  ],
+  "explanation_md": "Como *cold* es adjetivo y el sujeto es *it*, negamos con **it isn't cold** (no *doesn't*).",
+  "grammar": "to-be-negative",
+  "vocab": "cold"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta sobre el clima.",
+  "content": {
+   "words": [
+    "today",
+    "Is",
+    "rainy",
+    "it",
+    "there"
+   ],
+   "translation": "¿Está lluvioso hoy allí?"
+  },
+  "answer": "Is it rainy there today",
+  "accepted_answers": [
+   "Is it rainy today there"
+  ],
+  "explanation_md": "Para preguntar por el clima invertimos **It is** a **Is it...?** (*Is it rainy?*).",
+  "grammar": "dummy-it",
+  "vocab": "rainy"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 15,
+  "type": "fill_blank",
+  "prompt": "Completa con la preposición correcta.",
+  "content": {
+   "sentence": "Trees are beautiful ___ autumn.",
+   "hint": "at / on / in",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ]
+  },
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": "Con las estaciones del año (*spring, summer, autumn, winter*) usamos siempre **in**.",
+  "grammar": "prepositions-of-time",
+  "vocab": "autumn"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Cómo está el clima en tu ciudad?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "How is the weather in your city",
+  "accepted_answers": [
+   "What is the weather like in your city",
+   "What's the weather like in your city",
+   "How's the weather in your city"
+  ],
+  "explanation_md": "Puedes preguntar **How is the weather...?** o la forma muy común **What is the weather like...?**.",
+  "grammar": "dummy-it",
+  "vocab": "weather"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My favorite season is spring because it is warm and sunny.",
+   "options": [
+    "Mi estación favorita es la primavera porque es templada y soleada.",
+    "En invierno siempre nieva y hace mucho frío.",
+    "Prefiero el otoño porque llueve mucho."
+   ]
+  },
+  "answer": "Mi estación favorita es la primavera porque es templada y soleada.",
+  "accepted_answers": [],
+  "explanation_md": "*Season* = estación del año; **it is warm and sunny** usa el sujeto impersonal *it*.",
+  "grammar": "dummy-it",
+  "vocab": "season"
+ },
+ {
+  "lesson": "u8-l3",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "It isn't snowing right now"
+  },
+  "answer": "It isn't snowing right now",
+  "accepted_answers": [
+   "It is not snowing right now",
+   "It's not snowing right now"
+  ],
+  "explanation_md": "Sujeto de clima **It** + presente continuo negativo (**isn't snowing**).",
+  "grammar": "dummy-it",
+  "vocab": "snow"
  },
  {
   "lesson": "u8-l4",
@@ -623,7 +1022,7 @@
   },
   "answer": "When",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**When** pregunta por el momento o la fecha (*¿Cuándo es tu cumpleaños?*).",
   "grammar": "question-words",
   "vocab": "when"
  },
@@ -638,7 +1037,7 @@
   },
   "answer": "Why",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Preguntamos la causa con **Why** (*¿por qué?*, separado en español) y respondemos con **Because** (*porque*, todo junto).",
   "grammar": "question-words",
   "vocab": "why"
  },
@@ -653,7 +1052,7 @@
   },
   "answer": "How",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**How** pregunta por el modo o estado: *How are you?* (*¿Cómo estás?*).",
   "grammar": "question-words",
   "vocab": "how"
  },
@@ -668,7 +1067,7 @@
   },
   "answer": "Which",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Usamos **Which** (*¿cuál / qué?*) delante de un sustantivo cuando se elige entre opciones concretas (*Which book... ?*).",
   "grammar": "question-words",
   "vocab": "which"
  },
@@ -682,7 +1081,7 @@
   },
   "answer": "Why are you happy",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden interrogativo: **Why + are + you + happy?**.",
   "grammar": "question-words",
   "vocab": "why"
  },
@@ -698,7 +1097,7 @@
   "accepted_answers": [
    "Because it's Friday"
   ],
-  "explanation_md": null,
+  "explanation_md": "Después de **Because** sigue una oración completa con sujeto **it**: *Because it is Friday*.",
   "grammar": "question-words",
   "vocab": "because"
  },
@@ -717,7 +1116,7 @@
   },
   "answer": "When is the class",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden con *to be*: palabra interrogativa (**When**) + verbo (**is**) + sujeto (**the class**).",
   "grammar": "question-words",
   "vocab": "when"
  },
@@ -736,7 +1135,7 @@
   },
   "answer": "¿Cuál es el tuyo?",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Which one is yours?* = *¿Cuál es el tuyo?*.",
   "grammar": "question-words",
   "vocab": "which"
  },
@@ -754,7 +1153,7 @@
    "I'm happy because it is Friday",
    "I am happy because it's Friday"
   ],
-  "explanation_md": null,
+  "explanation_md": "**Because** une el estado (*I am happy*) con su motivo (*it is Friday*).",
   "grammar": "question-words",
   "vocab": "because"
  },
@@ -789,7 +1188,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Repaso de interrogativos esenciales: *when* (cuándo), *why* (por qué), *how* (cómo), *which* (cuál) y *who* (quién).",
   "grammar": "question-words",
   "vocab": "when"
  },
@@ -803,9 +1202,147 @@
   },
   "answer": "How are you",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Saludo cotidiano para preguntar cómo se encuentra alguien: **How are you?**.",
   "grammar": "question-words",
   "vocab": "how"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Elige el conector de contraste adecuado.",
+  "content": {
+   "sentence": "The apartment is small, ___ it is very nice.",
+   "hint": "pero",
+   "options": [
+    "but",
+    "because",
+    "or"
+   ]
+  },
+  "answer": "but",
+  "accepted_answers": [],
+  "explanation_md": "Usamos **but** (*pero*) para contrastar una cualidad menos favorable (*small*) con una positiva (*very nice*).",
+  "grammar": "basic-connectors",
+  "vocab": "but"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Elige el conector de opción.",
+  "content": {
+   "sentence": "Do you go to work by bus ___ by subway?",
+   "hint": "o",
+   "options": [
+    "or",
+    "but",
+    "because"
+   ]
+  },
+  "answer": "or",
+  "accepted_answers": [],
+  "explanation_md": "Para dar a elegir entre dos alternativas usamos **or** (*o*).",
+  "grammar": "basic-connectors",
+  "vocab": "or"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa con because (causa) o so (consecuencia).",
+  "content": {
+   "sentence": "I stay inside today ___ it is raining a lot.",
+   "hint": "porque (introduce el motivo)",
+   "options": [
+    "because",
+    "but",
+    "or"
+   ]
+  },
+  "answer": "because",
+  "accepted_answers": [],
+  "explanation_md": "**Because** introduce la causa (*porque está lloviendo mucho*).",
+  "grammar": "basic-connectors",
+  "vocab": "because"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase con and y also.",
+  "content": {
+   "words": [
+    "plays",
+    "tennis",
+    "basketball",
+    "also",
+    "and",
+    "He"
+   ],
+   "translation": "Él juega al tenis y también al básquetbol."
+  },
+  "answer": "He plays tennis and also basketball",
+  "accepted_answers": [
+   "He also plays tennis and basketball",
+   "He plays basketball and also tennis"
+  ],
+  "explanation_md": "**And** suma elementos (*tennis and...*) y **also** significa *también*.",
+  "grammar": "basic-connectors",
+  "vocab": "also"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me gusta el café, pero no tomo azúcar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I like coffee, but I don't take sugar",
+  "accepted_answers": [
+   "I like coffee but I don't take sugar",
+   "I like coffee, but I don't drink sugar",
+   "I like coffee, but I don't use sugar",
+   "I like coffee, but I do not take sugar"
+  ],
+  "explanation_md": "Unimos ambas oraciones con **but** y repetimos el sujeto **I** en la segunda cláusula (*but I don't...*).",
+  "grammar": "basic-connectors",
+  "vocab": "and"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el orden de la pregunta con to be.",
+  "content": {
+   "incorrect_sentence": "Why your friends are late today?",
+   "hint": "Invierte el verbo are antes del sujeto"
+  },
+  "answer": "Why are your friends late today",
+  "accepted_answers": [],
+  "explanation_md": "Después de una palabra interrogativa (*Why*), el verbo **are** debe ir **antes** del sujeto (*your friends*): *Why are your friends late?*.",
+  "grammar": "to-be-questions",
+  "vocab": "why"
+ },
+ {
+  "lesson": "u8-l4",
+  "position": 18,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "We talk about movies and music, because we have the same hobbies.",
+   "options": [
+    "Hablamos sobre películas y música, porque tenemos los mismos pasatiempos.",
+    "Miramos películas o escuchamos música cuando llueve.",
+    "Solo hablamos de trabajo en la oficina."
+   ]
+  },
+  "answer": "Hablamos sobre películas y música, porque tenemos los mismos pasatiempos.",
+  "accepted_answers": [],
+  "explanation_md": "*Talk about* = hablar sobre; conectado con **and** (suma) y **because** (causa).",
+  "grammar": "basic-connectors",
+  "vocab": "about"
  },
  {
   "lesson": "u8-l5",
@@ -821,7 +1358,7 @@
    "Hi, I am Tom and I am from Spain",
    "Hi, I'm Tom and I'm from Spain"
   ],
-  "explanation_md": null,
+  "explanation_md": "En inglés repetimos el sujeto **I** después de *and* cuando presentamos dos oraciones completas (*I am Tom and I am from Spain*).",
   "grammar": "to-be-affirmative",
   "vocab": null
  },
@@ -837,9 +1374,12 @@
   "accepted_answers": [
    "I'm 30",
    "I am 30 years old",
-   "I'm 30 years old"
+   "I'm 30 years old",
+   "I am thirty",
+   "I'm thirty",
+   "I am thirty years old"
   ],
-  "explanation_md": null,
+  "explanation_md": "Recuerda: la edad en inglés se dice con **to be** (*I am 30*), jamás con *have*.",
   "grammar": "age-with-be",
   "vocab": null
  },
@@ -854,7 +1394,7 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con sustantivos en plural (*two beds*) usamos **There are**.",
   "grammar": "there-is-are",
   "vocab": null
  },
@@ -869,7 +1409,7 @@
   },
   "answer": "gets",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En presente simple afirmativo con **she**, *get* suma **-s**: **gets**.",
   "grammar": "present-simple-third-person",
   "vocab": null
  },
@@ -887,7 +1427,7 @@
    "I don't like to cook",
    "I do not like to cook"
   ],
-  "explanation_md": null,
+  "explanation_md": "Negativa de gustos: **I don't like** + verbo en *-ing* (**cooking**).",
   "grammar": "like-love-hate-ing",
   "vocab": null
  },
@@ -905,7 +1445,7 @@
    "I would like a coffee please",
    "I'd like a coffee please"
   ],
-  "explanation_md": null,
+  "explanation_md": "Fórmula cortés para pedir en cafeterías o restaurantes: **I would like / I'd like a coffee, please**.",
   "grammar": "would-like",
   "vocab": null
  },
@@ -921,7 +1461,7 @@
   "accepted_answers": [
    "Turn left."
   ],
-  "explanation_md": null,
+  "explanation_md": "Imperativo directo para direcciones: **Turn left**.",
   "grammar": "imperatives",
   "vocab": null
  },
@@ -937,7 +1477,7 @@
   "accepted_answers": [
    "I'm studying now"
   ],
-  "explanation_md": null,
+  "explanation_md": "Acción en curso ahora mismo (*now*): **I am studying now**.",
   "grammar": "present-continuous",
   "vocab": null
  },
@@ -956,7 +1496,7 @@
   },
   "answer": "Hoy está lloviendo",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*It is raining today* = *Hoy está lloviendo* (con sujeto obligatorio *It*).",
   "grammar": "dummy-it",
   "vocab": null
  },
@@ -976,7 +1516,7 @@
   },
   "answer": "How much is this jacket",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Pregunta de precio singular cercano: **How much + is + this jacket?**.",
   "grammar": "demonstratives",
   "vocab": null
  },
@@ -990,7 +1530,7 @@
   },
   "answer": "My brother is a doctor and he works in a hospital",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Une profesión con **a** (*a doctor*) y lugar de trabajo en tercera persona con **-s** (*works in a hospital*).",
   "grammar": "present-simple-third-person",
   "vocab": null
  },
@@ -1021,8 +1561,145 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Adverbios principales de frecuencia de 100% a 0%: *always*, *usually*, *sometimes* y *never*.",
   "grammar": "adverbs-of-frequency",
   "vocab": null
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el pronombre objeto correcto.",
+  "content": {
+   "sentence": "Where is Ana? Can you call ___ right now?",
+   "hint": "a ella (objeto)",
+   "options": [
+    "her",
+    "she",
+    "him"
+   ]
+  },
+  "answer": "her",
+  "accepted_answers": [],
+  "explanation_md": "Después del verbo *call*, para referirnos a *Ana* (*ella*) usamos el pronombre objeto **her**.",
+  "grammar": "object-pronouns",
+  "vocab": "only"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: A nosotros nos encanta jugar al básquetbol con él.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We love playing basketball with him",
+  "accepted_answers": [
+   "We love to play basketball with him"
+  ],
+  "explanation_md": "Combina **love + -ing** (*playing basketball*) con el pronombre objeto masculino **him** después de *with*.",
+  "grammar": "object-pronouns",
+  "vocab": "basketball"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige la negación con el verbo to be.",
+  "content": {
+   "incorrect_sentence": "They don't are busy this afternoon.",
+   "hint": "To be no usa don't para negar"
+  },
+  "answer": "They aren't busy this afternoon",
+  "accepted_answers": [
+   "They are not busy this afternoon",
+   "They're not busy this afternoon"
+  ],
+  "explanation_md": "¡Nunca mezcles *don't* con *am/is/are*! El verbo *to be* se niega solo: **They aren't busy**.",
+  "grammar": "to-be-negative",
+  "vocab": "all"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "other",
+    "ready",
+    "Are",
+    "students",
+    "the"
+   ],
+   "translation": "¿Están listos los otros estudiantes?"
+  },
+  "answer": "Are the other students ready",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta con **Are** al inicio antes del sujeto plural *the other students*.",
+  "grammar": "to-be-questions",
+  "vocab": "other"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hace frío afuera, pero el partido está muy bueno.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "It is cold outside, but the game is really good",
+  "accepted_answers": [
+   "It's cold outside, but the game is really good",
+   "It is cold outside, but the game is very good",
+   "It's cold outside, but the game is very good",
+   "It is cold outside but the game is really good"
+  ],
+  "explanation_md": "Integra el clima con **It is cold**, el conector de contraste **but** y *game* (*partido*).",
+  "grammar": "basic-connectors",
+  "vocab": "game"
+ },
+ {
+  "lesson": "u8-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el perfil de Mateo y Valeria y responde las preguntas.",
+  "content": {
+   "passage_md": "**Friends in Montevideo**\n\nMateo is twenty-eight years old, and he is an engineer. He works in a big office near the port from Monday to Friday. In his free time, he loves playing the guitar and taking photos in the park, but he hates getting up early on rainy days.\n\nHis friend Valeria is a nurse at the central hospital. Her job is difficult, because she sometimes works at night, but she really likes helping people. On Sundays, Mateo and Valeria usually meet for coffee or play tennis together when it is sunny.",
+   "questions": [
+    {
+     "prompt": "¿A qué se dedica Mateo y qué le encanta hacer en su tiempo libre?",
+     "options": [
+      "Es ingeniero y le encanta tocar la guitarra y sacar fotos",
+      "Es enfermero y le encanta cocinar y jugar videojuegos",
+      "Es mecánico y toca el piano en un restaurante"
+     ],
+     "answer": "Es ingeniero y le encanta tocar la guitarra y sacar fotos"
+    },
+    {
+     "prompt": "¿Por qué es difícil el trabajo de Valeria?",
+     "options": [
+      "Porque a veces trabaja de noche en el hospital",
+      "Porque el hospital queda muy lejos de su ciudad",
+      "Porque no le gusta ayudar a la gente"
+     ],
+     "answer": "Porque a veces trabaja de noche en el hospital"
+    },
+    {
+     "prompt": "¿Qué hacen generalmente juntos los domingos cuando está soleado?",
+     "options": [
+      "Se juntan a tomar café o juegan al tenis",
+      "Van al cine o estudian inglés en la biblioteca",
+      "Trabajan todo el día en la oficina"
+     ],
+     "answer": "Se juntan a tomar café o juegan al tenis"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "El texto dice *he is an engineer* y *he loves playing the guitar and taking photos*, explica que el trabajo de Valeria es difícil *because she sometimes works at night*, y cuenta que los domingos *usually meet for coffee or play tennis together when it is sunny*.",
+  "grammar": "like-love-hate-ing",
+  "vocab": "tennis"
  }
 ]

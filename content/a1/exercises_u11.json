@@ -1,0 +1,1892 @@
+[
+ {
+  "lesson": "u11-l1",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo regular con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "visit",
+     "visitar"
+    ],
+    [
+     "stay",
+     "quedarse / alojarse"
+    ],
+    [
+     "arrive",
+     "llegar"
+    ],
+    [
+     "enjoy",
+     "disfrutar"
+    ],
+    [
+     "try",
+     "intentar / probar"
+    ],
+    [
+     "decide",
+     "decidir"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Verbos regulares esenciales de viaje y rutina: todos forman el pasado sumando **-ed**, **-d** o **-ied**.",
+  "grammar": "past-simple-regular",
+  "vocab": "visit"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo con su forma en pasado simple.",
+  "content": {
+   "pairs": [
+    [
+     "work",
+     "worked"
+    ],
+    [
+     "arrive",
+     "arrived"
+    ],
+    [
+     "study",
+     "studied"
+    ],
+    [
+     "try",
+     "tried"
+    ],
+    [
+     "plan",
+     "planned"
+    ],
+    [
+     "stay",
+     "stayed"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Ortografía del pasado regular: general **+ed** (*worked, stayed*), terminados en *-e* **+d** (*arrived*), consonante+*y* **→ ied** (*studied, tried*) y CVC duplica consonante (*planned*).",
+  "grammar": "past-simple-regular",
+  "vocab": "plan"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra o expresión con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "miss",
+     "perder (transporte) / extrañar"
+    ],
+    [
+     "check",
+     "revisar"
+    ],
+    [
+     "practice",
+     "practicar"
+    ],
+    [
+     "return",
+     "regresar"
+    ],
+    [
+     "remember",
+     "recordar"
+    ],
+    [
+     "last weekend",
+     "el fin de semana pasado"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Ojo: en inglés *perder el autobús o un vuelo* es **miss** (*I missed the bus*), mientras que perder llaves o dinero es *lose*.",
+  "grammar": null,
+  "vocab": "miss"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado regular del verbo entre paréntesis.",
+  "content": {
+   "sentence": "We ___ my grandparents last weekend.",
+   "hint": "visit",
+   "options": [
+    "visited",
+    "visitted",
+    "visits"
+   ]
+  },
+  "answer": "visited",
+  "accepted_answers": [],
+  "explanation_md": "Con *last weekend* usamos pasado simple: *visit* es regular y agrega **-ed** (**visited**), igual para todas las personas.",
+  "grammar": "past-simple-regular",
+  "vocab": "last weekend"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa cuidando la ortografía de consonante + y.",
+  "content": {
+   "sentence": "She ___ Italian food at the new restaurant yesterday.",
+   "hint": "try (probar)",
+   "options": [
+    "tried",
+    "tryed",
+    "tries"
+   ]
+  },
+  "answer": "tried",
+  "accepted_answers": [],
+  "explanation_md": "Como *try* termina en consonante (*r*) + *y*, cambiamos la *y* por **-ied**: **tried**.",
+  "grammar": "past-simple-regular",
+  "vocab": "try"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 6,
+  "type": "fill_blank",
+  "prompt": "Completa cuidando la ortografía de vocal + y.",
+  "content": {
+   "sentence": "They ___ in a small hotel near the station.",
+   "hint": "stay (alojarse)",
+   "options": [
+    "stayed",
+    "staied",
+    "stayd"
+   ]
+  },
+  "answer": "stayed",
+  "accepted_answers": [],
+  "explanation_md": "Como antes de la *y* hay una vocal (*a*), **no** cambia a *i*; solo agregamos **-ed**: **stayed**.",
+  "grammar": "past-simple-regular",
+  "vocab": "stay"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 7,
+  "type": "error_correction",
+  "prompt": "Corrige la ortografía del verbo terminado en -e.",
+  "content": {
+   "incorrect_sentence": "The train arriveed at nine o'clock.",
+   "hint": "Arrive ya termina en -e; solo agrega -d"
+  },
+  "answer": "The train arrived at nine o'clock",
+  "accepted_answers": [
+   "The train arrived at 9 o'clock",
+   "The train arrived at nine"
+  ],
+  "explanation_md": "Cuando el verbo ya termina en *-e* (*arrive, decide, change, use*), solo sumamos **-d**: **arrived**.",
+  "grammar": "past-simple-regular",
+  "vocab": "arrive"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase en pasado.",
+  "content": {
+   "words": [
+    "watched",
+    "after",
+    "We",
+    "TV",
+    "dinner"
+   ],
+   "translation": "Miramos televisión después de cenar."
+  },
+  "answer": "We watched TV after dinner",
+  "accepted_answers": [],
+  "explanation_md": "Pasado regular de *watch*: **watched** (*We watched TV after dinner*).",
+  "grammar": "past-simple-regular",
+  "vocab": "watch TV"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Estudié inglés ayer por la tarde.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I studied English yesterday afternoon",
+  "accepted_answers": [
+   "Yesterday afternoon I studied English"
+  ],
+  "explanation_md": "*Study* termina en consonante + *y* → **studied**, y decimos **yesterday afternoon** (sin *in the*).",
+  "grammar": "past-simple-regular",
+  "vocab": "practice"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 10,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Perdí el autobús esta mañana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I missed the bus this morning",
+  "accepted_answers": [],
+  "explanation_md": "Para medios de transporte usamos **miss → missed**: *I missed the bus this morning*.",
+  "grammar": "past-simple-regular",
+  "vocab": "miss"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He checked his email and practiced English for an hour.",
+   "options": [
+    "Él revisó su correo y practicó inglés durante una hora.",
+    "Él escribe correos y practica inglés todas las mañanas.",
+    "Ella olvidó revisar su correo electrónico ayer."
+   ]
+  },
+  "answer": "Él revisó su correo y practicó inglés durante una hora.",
+  "accepted_answers": [],
+  "explanation_md": "*Checked* (revisó) y *practiced* (practicó) están ambos en pasado simple regular.",
+  "grammar": "past-simple-regular",
+  "vocab": "check"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa cuidando la consonante doble.",
+  "content": {
+   "sentence": "The taxi ___ in front of the hospital.",
+   "hint": "stop (pasado)",
+   "options": [
+    "stopped",
+    "stoped",
+    "stops"
+   ]
+  },
+  "answer": "stopped",
+  "accepted_answers": [],
+  "explanation_md": "*Stop* es monosílabo consonante-vocal-consonante, por eso duplica la *p* antes de *-ed*: **stopped**.",
+  "grammar": "past-simple-regular",
+  "vocab": "change"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "walk",
+    "decided",
+    "to",
+    "They",
+    "home"
+   ],
+   "translation": "Ellos decidieron caminar a casa."
+  },
+  "answer": "They decided to walk home",
+  "accepted_answers": [],
+  "explanation_md": "**Decided** (*decide + d*) va seguido de **to + verbo base** (*to walk home*).",
+  "grammar": "past-simple-regular",
+  "vocab": "decide"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella recordó mi cumpleaños.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She remembered my birthday",
+  "accepted_answers": [],
+  "explanation_md": "*Remember* suma **-ed**: **She remembered my birthday**.",
+  "grammar": "past-simple-regular",
+  "vocab": "remember"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "We really enjoyed the concert last night"
+  },
+  "answer": "We really enjoyed the concert last night",
+  "accepted_answers": [],
+  "explanation_md": "En inglés *enjoy* no lleva *of* (*disfrutar de*): decimos directo **enjoyed the concert**.",
+  "grammar": "past-simple-regular",
+  "vocab": "enjoy"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "She used my computer and returned home at seven.",
+   "options": [
+    "Ella usó mi computadora y regresó a casa a las siete.",
+    "Ella usa mi computadora todos los días a las siete.",
+    "Él compró una computadora nueva el fin de semana pasado."
+   ]
+  },
+  "answer": "Ella usó mi computadora y regresó a casa a las siete.",
+  "accepted_answers": [],
+  "explanation_md": "*Used* (usó) y *returned* (regresó).",
+  "grammar": "past-simple-regular",
+  "vocab": "use"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el error después de returned.",
+  "content": {
+   "incorrect_sentence": "We returned to home very late.",
+   "hint": "Delante de home no se usa to con verbos de movimiento"
+  },
+  "answer": "We returned home very late",
+  "accepted_answers": [],
+  "explanation_md": "Igual que *go home* y *come home*, con **return home** no se pone la preposición *to*.",
+  "grammar": "past-simple-regular",
+  "vocab": "return"
+ },
+ {
+  "lesson": "u11-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Cociné la cena y limpié la cocina ayer.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I cooked dinner and cleaned the kitchen yesterday",
+  "accepted_answers": [
+   "I cooked dinner and I cleaned the kitchen yesterday",
+   "Yesterday I cooked dinner and cleaned the kitchen"
+  ],
+  "explanation_md": "Dos verbos regulares frecuentes con **-ed**: **cooked** y **cleaned**.",
+  "grammar": "past-simple-regular",
+  "vocab": "last weekend"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo base con su pasado irregular.",
+  "content": {
+   "pairs": [
+    [
+     "go",
+     "went"
+    ],
+    [
+     "have",
+     "had"
+    ],
+    [
+     "do",
+     "did"
+    ],
+    [
+     "get",
+     "got"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Los cuatro verbos irregulares más frecuentes del inglés: *go → went*, *have → had*, *do → did* y *get → got*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "went"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo base con su pasado irregular.",
+  "content": {
+   "pairs": [
+    [
+     "eat",
+     "ate"
+    ],
+    [
+     "drink",
+     "drank"
+    ],
+    [
+     "buy",
+     "bought"
+    ],
+    [
+     "see",
+     "saw"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Cuatro verbos clave para contar salidas y compras: *eat → ate*, *drink → drank*, *buy → bought* y *see → saw*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "bought"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "find",
+     "encontrar"
+    ],
+    [
+     "lose",
+     "perder (un objeto)"
+    ],
+    [
+     "leave",
+     "salir / irse"
+    ],
+    [
+     "homework",
+     "tarea escolar"
+    ],
+    [
+     "shopping",
+     "compras"
+    ],
+    [
+     "coffee shop",
+     "cafetería"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Vocabulario cotidiano que combinamos constantemente con *went, had* y *did*.",
+  "grammar": null,
+  "vocab": "coffee shop"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de go.",
+  "content": {
+   "sentence": "We ___ shopping on Saturday afternoon.",
+   "hint": "fuimos (pasado de go)",
+   "options": [
+    "went",
+    "goed",
+    "gone"
+   ]
+  },
+  "answer": "went",
+  "accepted_answers": [],
+  "explanation_md": "El pasado de *go* es **went** (jamás *goed*): *We went shopping* (*Fuimos de compras*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "shopping"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de have.",
+  "content": {
+   "sentence": "I ___ coffee and toast at a coffee shop.",
+   "hint": "tomé / desayuné (pasado de have)",
+   "options": [
+    "had",
+    "haved",
+    "has"
+   ]
+  },
+  "answer": "had",
+  "accepted_answers": [],
+  "explanation_md": "El pasado de *have / has* es **had** para todas las personas: *I had coffee*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "had"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el verbo irregular mal regularizado.",
+  "content": {
+   "incorrect_sentence": "She buyed a blue dress yesterday.",
+   "hint": "Buy es irregular en pasado"
+  },
+  "answer": "She bought a blue dress yesterday",
+  "accepted_answers": [],
+  "explanation_md": "*Buy* es irregular: su pasado nunca es *buyed*, sino **bought**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "bought"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ayer me levanté a las siete.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I got up at seven yesterday",
+  "accepted_answers": [
+   "Yesterday I got up at seven",
+   "I got up at 7 yesterday",
+   "I got up at seven o'clock yesterday"
+  ],
+  "explanation_md": "El pasado de *get up* es **got up**: *I got up at seven yesterday*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "got"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase en pasado.",
+  "content": {
+   "words": [
+    "movie",
+    "saw",
+    "great",
+    "We",
+    "a",
+    "yesterday"
+   ],
+   "translation": "Vimos una película genial ayer."
+  },
+  "answer": "We saw a great movie yesterday",
+  "accepted_answers": [
+   "Yesterday we saw a great movie"
+  ],
+  "explanation_md": "El pasado de *see* (ver) es **saw**: *We saw a great movie*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "saw"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de eat.",
+  "content": {
+   "sentence": "He ___ two slices of pizza for lunch.",
+   "hint": "comió (pasado de eat)",
+   "options": [
+    "ate",
+    "eated",
+    "eats"
+   ]
+  },
+  "answer": "ate",
+  "accepted_answers": [],
+  "explanation_md": "El pasado de *eat* es **ate** (se pronuncia igual que el número *eight*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "ate"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 10,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de drink.",
+  "content": {
+   "sentence": "They ___ cold orange juice after the match.",
+   "hint": "bebieron (pasado de drink)",
+   "options": [
+    "drank",
+    "drinked",
+    "drunk"
+   ]
+  },
+  "answer": "drank",
+  "accepted_answers": [],
+  "explanation_md": "El pasado simple de *drink* es **drank** (*drink → drank*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "drank"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella hizo su tarea por la tarde.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She did her homework in the afternoon",
+  "accepted_answers": [],
+  "explanation_md": "Aquí **did** es el pasado del verbo principal *do* (*hacer*): *She did her homework*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "homework"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 12,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I went to the supermarket and bought bread, milk, and apples.",
+   "options": [
+    "Fui al supermercado y compré pan, leche y manzanas.",
+    "Voy al supermercado todas las mañanas a comprar pan.",
+    "Comimos pan y manzanas en la cafetería."
+   ]
+  },
+  "answer": "Fui al supermercado y compré pan, leche y manzanas.",
+  "accepted_answers": [],
+  "explanation_md": "*Went* (fui) y *bought* (compré) narran dos acciones seguidas en pasado.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "went"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "home",
+    "got",
+    "ten",
+    "I",
+    "at",
+    "night",
+    "last"
+   ],
+   "translation": "Llegué a casa a las diez anoche."
+  },
+  "answer": "I got home at ten last night",
+  "accepted_answers": [
+   "Last night I got home at ten",
+   "I got home at 10 last night"
+  ],
+  "explanation_md": "**Get home** significa *llegar a casa* (sin *to*); en pasado es **got home**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "get"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el error en tercera persona del pasado.",
+  "content": {
+   "incorrect_sentence": "My brother wents to the cinema on Friday.",
+   "hint": "En pasado simple los verbos NO llevan -s con he/she/it"
+  },
+  "answer": "My brother went to the cinema on Friday",
+  "accepted_answers": [
+   "My brother went to the movie theater on Friday"
+  ],
+  "explanation_md": "¡Buena noticia! En pasado simple no existe la *-s* de tercera persona: es **went** para todos los sujetos.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "see"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "We had lunch together yesterday"
+  },
+  "answer": "We had lunch together yesterday",
+  "accepted_answers": [],
+  "explanation_md": "El pasado de *have lunch* (*almorzar*) es **had lunch**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "did"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No pierdas tu pasaporte.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Don't lose your passport",
+  "accepted_answers": [
+   "Do not lose your passport"
+  ],
+  "explanation_md": "Imperativo negativo con **lose** (*perder un objeto*).",
+  "grammar": "imperatives",
+  "vocab": "lose"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Where are my glasses? I can't find them!",
+   "options": [
+    "¿Dónde están mis anteojos? ¡No puedo encontrarlos!",
+    "¿Dónde compraste esos anteojos? ¡Me encantan!",
+    "Perdí mis llaves cuando salí de casa."
+   ]
+  },
+  "answer": "¿Dónde están mis anteojos? ¡No puedo encontrarlos!",
+  "accepted_answers": [],
+  "explanation_md": "**Find** = encontrar; como *glasses* es plural, se reemplaza por **them**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "find"
+ },
+ {
+  "lesson": "u11-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Vi a mi profesora en la cafetería ayer.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I saw my teacher at the coffee shop yesterday",
+  "accepted_answers": [
+   "I saw my teacher in the coffee shop yesterday",
+   "Yesterday I saw my teacher at the coffee shop"
+  ],
+  "explanation_md": "En inglés no se usa *a* delante de personas (*vi a mi profesora* = **I saw my teacher**, nunca *saw to my teacher*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "leave"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo base con su pasado irregular.",
+  "content": {
+   "pairs": [
+    [
+     "come",
+     "came"
+    ],
+    [
+     "make",
+     "made"
+    ],
+    [
+     "take",
+     "took"
+    ],
+    [
+     "give",
+     "gave"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Segundo bloque de irregulares esenciales: *come → came*, *make → made*, *take → took* y *give → gave*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "took"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada verbo base con su pasado irregular.",
+  "content": {
+   "pairs": [
+    [
+     "speak",
+     "spoke"
+    ],
+    [
+     "meet",
+     "met"
+    ],
+    [
+     "sleep",
+     "slept"
+    ],
+    [
+     "write",
+     "wrote"
+    ],
+    [
+     "win",
+     "won"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Más pasados irregulares frecuentes: *speak → spoke*, *meet → met*, *sleep → slept*, *write → wrote* y *win → won*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "spoke"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada expresión con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "ago",
+     "hace (tiempo atrás)"
+    ],
+    [
+     "two days ago",
+     "hace dos días"
+    ],
+    [
+     "last summer",
+     "el verano pasado"
+    ],
+    [
+     "diary",
+     "diario personal"
+    ],
+    [
+     "story",
+     "historia / cuento"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "¡Contraste clave! En español *hace* va al inicio (*hace dos días*), pero **ago** va **después** de la cantidad de tiempo (**two days ago**).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "ago"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de take.",
+  "content": {
+   "sentence": "It was late, so we ___ a taxi home.",
+   "hint": "tomamos (pasado de take)",
+   "options": [
+    "took",
+    "taked",
+    "takes"
+   ]
+  },
+  "answer": "took",
+  "accepted_answers": [],
+  "explanation_md": "El pasado de *take* es **took**: *we took a taxi*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "took"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la expresión de tiempo pasado.",
+  "content": {
+   "sentence": "I met my best friend five years ___.",
+   "hint": "hace cinco años",
+   "options": [
+    "ago",
+    "last",
+    "before"
+   ]
+  },
+  "answer": "ago",
+  "accepted_answers": [],
+  "explanation_md": "Con un período de tiempo contado hacia atrás desde hoy usamos **período + ago** (*five years ago* = hace cinco años).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "met"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el orden de «hace dos días».",
+  "content": {
+   "incorrect_sentence": "She wrote an email ago two days.",
+   "hint": "Ago va después de two days"
+  },
+  "answer": "She wrote an email two days ago",
+  "accepted_answers": [],
+  "explanation_md": "En inglés primero decimos cuánto tiempo (*two days*) y al final ponemos **ago**: **two days ago**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "two days ago"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 7,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Mi padre preparó una torta deliciosa ayer.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "My father made a delicious cake yesterday",
+  "accepted_answers": [
+   "My dad made a delicious cake yesterday",
+   "Yesterday my father made a delicious cake"
+  ],
+  "explanation_md": "Para cocinar o crear algo usamos *make*, cuyo pasado es **made**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "made"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "gave",
+    "nice",
+    "me",
+    "a",
+    "She",
+    "gift"
+   ],
+   "translation": "Ella me dio un lindo regalo."
+  },
+  "answer": "She gave me a nice gift",
+  "accepted_answers": [],
+  "explanation_md": "Pasado de *give*: **gave** + persona (**me**) + objeto (*a nice gift*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "gave"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 9,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de come.",
+  "content": {
+   "sentence": "My cousins ___ to our house last Sunday.",
+   "hint": "vinieron (pasado de come)",
+   "options": [
+    "came",
+    "comed",
+    "come"
+   ]
+  },
+  "answer": "came",
+  "accepted_answers": [],
+  "explanation_md": "El pasado simple de *come* es **came**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "came"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 10,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "He slept nine hours last night, so he feels great today.",
+   "options": [
+    "Él durmió nueve horas anoche, así que hoy se siente genial.",
+    "Él duerme siempre nueve horas y nunca está cansado.",
+    "Anoche solo pude dormir cinco horas."
+   ]
+  },
+  "answer": "Él durmió nueve horas anoche, así que hoy se siente genial.",
+  "accepted_answers": [],
+  "explanation_md": "**Slept** es el pasado irregular de *sleep* (*dormir*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "slept"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nuestro equipo ganó el partido el fin de semana pasado.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Our team won the match last weekend",
+  "accepted_answers": [
+   "Our team won the game last weekend",
+   "Last weekend our team won the match"
+  ],
+  "explanation_md": "El pasado de *win* (ganar) es **won**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "won"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 12,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "spoke",
+    "doctor",
+    "with",
+    "I",
+    "the",
+    "yesterday"
+   ],
+   "translation": "Hablé con el médico ayer."
+  },
+  "answer": "I spoke with the doctor yesterday",
+  "accepted_answers": [
+   "I spoke to the doctor yesterday",
+   "Yesterday I spoke with the doctor"
+  ],
+  "explanation_md": "El pasado de *speak* es **spoke** (*spoke with / spoke to*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "spoke"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado irregular de write.",
+  "content": {
+   "sentence": "She ___ about her trip in her diary.",
+   "hint": "escribió (pasado de write)",
+   "options": [
+    "wrote",
+    "writed",
+    "written"
+   ]
+  },
+  "answer": "wrote",
+  "accepted_answers": [],
+  "explanation_md": "El pasado simple de *write* es **wrote** (*written* es participio).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "diary"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Fuimos a Italia el verano pasado.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We went to Italy last summer",
+  "accepted_answers": [
+   "Last summer we went to Italy"
+  ],
+  "explanation_md": "Recuerda: **last summer** no lleva el artículo *the*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "last summer"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I met my friends ten minutes ago"
+  },
+  "answer": "I met my friends ten minutes ago",
+  "accepted_answers": [
+   "I met my friends 10 minutes ago"
+  ],
+  "explanation_md": "**Met** (pasado de *meet*) + **ten minutes ago** (*hace diez minutos*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "meet"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "My grandmother read a funny story to the children.",
+   "options": [
+    "Mi abuela les leyó un cuento gracioso a los niños.",
+    "Los niños escribieron una historia en la escuela.",
+    "Mi abuela compra libros de cuentos todas las semanas."
+   ]
+  },
+  "answer": "Mi abuela les leyó un cuento gracioso a los niños.",
+  "accepted_answers": [],
+  "explanation_md": "Curiosidad útil: el pasado de *read* se escribe igual (**read**, sin *-s* con *she*), pero se pronuncia como el color *red*.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "story"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 17,
+  "type": "error_correction",
+  "prompt": "Corrige el verbo irregular.",
+  "content": {
+   "incorrect_sentence": "He taked a lot of photos at the beach.",
+   "hint": "El pasado de take es irregular"
+  },
+  "answer": "He took a lot of photos at the beach",
+  "accepted_answers": [],
+  "explanation_md": "*Sacar fotos* es *take photos*, y en pasado cambia a **took photos**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "wrote"
+ },
+ {
+  "lesson": "u11-l3",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella vino hace una hora y trajo café.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She came an hour ago and had coffee",
+  "accepted_answers": [
+   "She came one hour ago and had coffee",
+   "She came an hour ago and brought coffee",
+   "She came one hour ago and brought coffee"
+  ],
+  "explanation_md": "**Came** (vino) + **an hour ago** (*hace una hora*; la *h* de *hour* es muda, por eso lleva *an*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "win"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 1,
+  "type": "match_pairs",
+  "prompt": "Une cada actividad o lugar con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "holiday",
+     "vacaciones / feriado"
+    ],
+    [
+     "picnic",
+     "picnic"
+    ],
+    [
+     "camp",
+     "acampar"
+    ],
+    [
+     "barbecue",
+     "asado / parrilla"
+    ],
+    [
+     "mall",
+     "centro comercial"
+    ],
+    [
+     "souvenir",
+     "recuerdo (de viaje)"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Actividades clásicas de fin de semana y vacaciones.",
+  "grammar": null,
+  "vocab": "barbecue"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 2,
+  "type": "match_pairs",
+  "prompt": "Une cada lugar turístico con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "lake",
+     "lago"
+    ],
+    [
+     "forest",
+     "bosque"
+    ],
+    [
+     "bridge",
+     "puente"
+    ],
+    [
+     "castle",
+     "castillo"
+    ],
+    [
+     "square",
+     "plaza"
+    ],
+    [
+     "statue",
+     "estatua"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Lugares típicos de excursiones y paseos turísticos.",
+  "grammar": null,
+  "vocab": "castle"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 3,
+  "type": "match_pairs",
+  "prompt": "Une cada palabra con su significado.",
+  "content": {
+   "pairs": [
+    [
+     "vacation",
+     "vacaciones"
+    ],
+    [
+     "tour",
+     "excursión / recorrido"
+    ],
+    [
+     "guide",
+     "guía"
+    ],
+    [
+     "postcard",
+     "postal"
+    ]
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "*Holiday* es más común en Reino Unido y *vacation* en Estados Unidos; ambos significan *vacaciones*.",
+  "grammar": null,
+  "vocab": "tour"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 4,
+  "type": "fill_blank",
+  "prompt": "Completa la negación en pasado (¡cuidado con la forma del verbo!).",
+  "content": {
+   "sentence": "I didn't ___ to the mall yesterday.",
+   "hint": "go / went",
+   "options": [
+    "go",
+    "went",
+    "goes"
+   ]
+  },
+  "answer": "go",
+  "accepted_answers": [],
+  "explanation_md": "¡Regla de oro del pasado simple! Como **didn't** ya está en pasado, el verbo principal vuelve siempre a su **forma base** (**go**, nunca *went*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "mall"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 5,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta en pasado.",
+  "content": {
+   "sentence": "___ you visit the old castle on Sunday?",
+   "hint": "auxiliar de pasado",
+   "options": [
+    "Did",
+    "Do",
+    "Were"
+   ]
+  },
+  "answer": "Did",
+  "accepted_answers": [],
+  "explanation_md": "Con verbos de acción (*visit*) preguntamos en pasado abriendo con **Did** + sujeto + verbo base.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "castle"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 6,
+  "type": "error_correction",
+  "prompt": "Corrige el error más frecuente de los hispanohablantes en pasado.",
+  "content": {
+   "incorrect_sentence": "She didn't bought any souvenirs.",
+   "hint": "Después de didn't el verbo vuelve a su forma base"
+  },
+  "answer": "She didn't buy any souvenirs",
+  "accepted_answers": [
+   "She did not buy any souvenirs"
+  ],
+  "explanation_md": "Nunca pongas dos marcas de pasado juntas: detrás de **didn't** va la base **buy**, jamás *bought*.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "souvenir"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 7,
+  "type": "error_correction",
+  "prompt": "Corrige la pregunta en pasado.",
+  "content": {
+   "incorrect_sentence": "Did they saw the statue in the square?",
+   "hint": "Con Did al inicio, el verbo principal va en forma base"
+  },
+  "answer": "Did they see the statue in the square",
+  "accepted_answers": [],
+  "explanation_md": "Como la pregunta empieza con **Did**, el verbo principal vuelve a la base **see** (*Did they see...?*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "statue"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 8,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta en pasado.",
+  "content": {
+   "words": [
+    "go",
+    "did",
+    "Where",
+    "on",
+    "you",
+    "vacation"
+   ],
+   "translation": "¿Adónde fuiste de vacaciones?"
+  },
+  "answer": "Where did you go on vacation",
+  "accepted_answers": [],
+  "explanation_md": "Estructura: palabra interrogativa (**Where**) + **did** + sujeto (**you**) + verbo base (**go**).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "vacation"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 9,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No desayuné esta mañana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I didn't have breakfast this morning",
+  "accepted_answers": [
+   "I did not have breakfast this morning",
+   "I didn't eat breakfast this morning",
+   "I did not eat breakfast this morning"
+  ],
+  "explanation_md": "Negativa en pasado: **I didn't have breakfast** (*have* en forma base, no *had*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "holiday"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 10,
+  "type": "fill_blank",
+  "prompt": "Completa la respuesta corta en pasado.",
+  "content": {
+   "sentence": "Did you enjoy the city tour? — Yes, I ___.",
+   "hint": "respuesta corta con did",
+   "options": [
+    "did",
+    "was",
+    "enjoyed"
+   ]
+  },
+  "answer": "did",
+  "accepted_answers": [],
+  "explanation_md": "Las preguntas con **Did you...?** se responden en corto con **Yes, I did** o **No, I didn't**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "tour"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 11,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "We didn't camp in the forest because it rained at night.",
+   "options": [
+    "No acampamos en el bosque porque llovió de noche.",
+    "Acampamos en el bosque aunque hacía frío de noche.",
+    "¿Acampaste cerca del lago el verano pasado?"
+   ]
+  },
+  "answer": "No acampamos en el bosque porque llovió de noche.",
+  "accepted_answers": [],
+  "explanation_md": "*Didn't camp* (negativa con base) + *because it rained* (afirmativa con *-ed*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "forest"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Hicieron un asado el domingo? — Sí.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Did they make a barbecue on Sunday? Yes, they did",
+  "accepted_answers": [
+   "Did they have a barbecue on Sunday? Yes, they did",
+   "Did you make a barbecue on Sunday? Yes, we did",
+   "Did you have a barbecue on Sunday? Yes, we did"
+  ],
+  "explanation_md": "En inglés *hacer un asado* puede decirse *have a barbecue* o *make a barbecue*; en pregunta va con **Did...?**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "barbecue"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "time",
+    "arrive",
+    "What",
+    "did",
+    "guide",
+    "the"
+   ],
+   "translation": "¿A qué hora llegó el guía?"
+  },
+  "answer": "What time did the guide arrive",
+  "accepted_answers": [],
+  "explanation_md": "**What time + did + sujeto (the guide) + verbo base (arrive)?**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "guide"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él no envió una postal desde París.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He didn't send a postcard from Paris",
+  "accepted_answers": [
+   "He did not send a postcard from Paris"
+  ],
+  "explanation_md": "**He didn't** + verbo base (*send*). Recuerda que *didn't* es igual para *I, you, he, she, we, they*.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "postcard"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 15,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Did you walk across the old bridge"
+  },
+  "answer": "Did you walk across the old bridge",
+  "accepted_answers": [],
+  "explanation_md": "**Did you walk...?** (base sin *-ed*) + *the old bridge* (*el puente viejo*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "bridge"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "We had a picnic by the lake, and we loved swimming there.",
+   "options": [
+    "Hicimos un picnic junto al lago y nos encantó nadar allí.",
+    "No fuimos al lago porque hacía mucho viento.",
+    "¿Hiciste un picnic en la plaza principal?"
+   ]
+  },
+  "answer": "Hicimos un picnic junto al lago y nos encantó nadar allí.",
+  "accepted_answers": [],
+  "explanation_md": "*Had a picnic by the lake* = hicimos un picnic junto al lago; *loved + swimming* (*verbo-ing*).",
+  "grammar": "like-love-hate-ing",
+  "vocab": "lake"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 17,
+  "type": "fill_blank",
+  "prompt": "Elige entre Was/Were y Did según si hay otro verbo.",
+  "content": {
+   "sentence": "___ she buy coffee in the main square?",
+   "hint": "hay verbo principal (buy)",
+   "options": [
+    "Did",
+    "Was",
+    "Were"
+   ]
+  },
+  "answer": "Did",
+  "accepted_answers": [],
+  "explanation_md": "Como está el verbo en forma base **buy**, usamos **Did** (*Was* solo se usa con *to be* o *-ing*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "square"
+ },
+ {
+  "lesson": "u11-l4",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Viste la película anoche? — No, no la vi.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Did you see the movie last night? No, I didn't",
+  "accepted_answers": [
+   "Did you see the movie last night? No, I did not",
+   "Did you watch the movie last night? No, I didn't"
+  ],
+  "explanation_md": "En inglés la respuesta corta **No, I didn't** ya equivale a *No, no la vi*.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "picnic"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 1,
+  "type": "fill_blank",
+  "prompt": "Elige el auxiliar o verbo correcto.",
+  "content": {
+   "sentence": "What ___ you do last weekend?",
+   "hint": "auxiliar de pasado",
+   "options": [
+    "did",
+    "were",
+    "do"
+   ]
+  },
+  "answer": "did",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta clásica de los lunes: **What did you do last weekend?** (el primer *did* es auxiliar y *do* es el verbo principal *hacer*).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "last weekend"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 2,
+  "type": "error_correction",
+  "prompt": "Corrige la negación en pasado.",
+  "content": {
+   "incorrect_sentence": "We didn't went to work on Monday because it was a holiday.",
+   "hint": "Revisa el verbo después de didn't"
+  },
+  "answer": "We didn't go to work on Monday because it was a holiday",
+  "accepted_answers": [
+   "We did not go to work on Monday because it was a holiday"
+  ],
+  "explanation_md": "Después de **didn't** siempre va la forma base **go**, nunca *went*.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "holiday"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 3,
+  "type": "fill_blank",
+  "prompt": "Completa con el pasado correcto.",
+  "content": {
+   "sentence": "I ___ up late on Sunday and made pancakes.",
+   "hint": "me levanté (pasado de get)",
+   "options": [
+    "got",
+    "getted",
+    "get"
+   ]
+  },
+  "answer": "got",
+  "accepted_answers": [],
+  "explanation_md": "Ambas acciones están en pasado: **got up** (irregular) y **made** (irregular).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "got"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 4,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "stay",
+    "hotel",
+    "Did",
+    "a",
+    "they",
+    "in"
+   ],
+   "translation": "¿Se alojaron ellos en un hotel?"
+  },
+  "answer": "Did they stay in a hotel",
+  "accepted_answers": [],
+  "explanation_md": "**Did + they + stay** (sin *-ed* en la pregunta).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "stay"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 5,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Visitamos el castillo hace dos días.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We visited the castle two days ago",
+  "accepted_answers": [],
+  "explanation_md": "Verbo regular **visited** + período seguido de **ago** (*two days ago*).",
+  "grammar": "past-simple-regular",
+  "vocab": "two days ago"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 6,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella compró un recuerdo, pero no envió postales.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She bought a souvenir, but she didn't send any postcards",
+  "accepted_answers": [
+   "She bought a souvenir, but she didn't send postcards",
+   "She bought a souvenir but she didn't send postcards",
+   "She bought a souvenir, but she did not send postcards"
+  ],
+  "explanation_md": "Afirmativa con pasado irregular (**bought**) y negativa con **didn't + base** (**didn't send**).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "souvenir"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 7,
+  "type": "fill_blank",
+  "prompt": "Distingue entre Was/Were y Did en pasado.",
+  "content": {
+   "sentence": "It rained all day, so we ___ stay at the beach.",
+   "hint": "no nos quedamos (con verbo stay)",
+   "options": [
+    "didn't",
+    "weren't",
+    "don't"
+   ]
+  },
+  "answer": "didn't",
+  "accepted_answers": [
+   "did not"
+  ],
+  "explanation_md": "Como hay un verbo en forma base (*stay*), negamos con **didn't** (*weren't* solo se usa sin otro verbo base).",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "camp"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 8,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "They arrived on Friday night, met their cousins, and had dinner in the square.",
+   "options": [
+    "Llegaron el viernes a la noche, se encontraron con sus primos y cenaron en la plaza.",
+    "Llegan el viernes próximo para cenar con sus primos.",
+    "No pudieron encontrarse con sus primos el viernes pasado."
+   ]
+  },
+  "answer": "Llegaron el viernes a la noche, se encontraron con sus primos y cenaron en la plaza.",
+  "accepted_answers": [],
+  "explanation_md": "Secuencia en pasado: *arrived* (regular) + *met* (irregular) + *had dinner* (irregular).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "met"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 9,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "studied",
+    "hours",
+    "three",
+    "for",
+    "She",
+    "yesterday"
+   ],
+   "translation": "Ella estudió durante tres horas ayer."
+  },
+  "answer": "She studied for three hours yesterday",
+  "accepted_answers": [
+   "Yesterday she studied for three hours"
+  ],
+  "explanation_md": "Pasado ortográfico de *study*: **studied** + duración con **for** (*for three hours*).",
+  "grammar": "past-simple-regular",
+  "vocab": "practice"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 10,
+  "type": "error_correction",
+  "prompt": "Corrige la ortografía del pasado regular.",
+  "content": {
+   "incorrect_sentence": "He enjoyied the football match very much.",
+   "hint": "Enjoy tiene vocal antes de la y"
+  },
+  "answer": "He enjoyed the football match very much",
+  "accepted_answers": [],
+  "explanation_md": "Como *enjoy* tiene vocal (*o*) antes de la *y*, solo suma **-ed**: **enjoyed**.",
+  "grammar": "past-simple-regular",
+  "vocab": "enjoy"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 11,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿A qué hora te dormiste anoche?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "What time did you go to sleep last night",
+  "accepted_answers": [
+   "What time did you fall asleep last night",
+   "What time did you sleep last night"
+  ],
+  "explanation_md": "Pregunta en pasado con **What time did you...?** + verbo base.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "slept"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 12,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I took the train and read my book"
+  },
+  "answer": "I took the train and read my book",
+  "accepted_answers": [],
+  "explanation_md": "Ambos verbos están en pasado irregular: **took** y **read**.",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "took"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con el conector adecuado.",
+  "content": {
+   "sentence": "I missed the early bus, ___ I arrived ten minutes late.",
+   "hint": "así que (resultado)",
+   "options": [
+    "so",
+    "because",
+    "or"
+   ]
+  },
+  "answer": "so",
+  "accepted_answers": [],
+  "explanation_md": "Perder el autobús (causa) → **so** (*así que*) llegué tarde (resultado).",
+  "grammar": "basic-connectors",
+  "vocab": "miss"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Me encantó caminar por el bosque ayer.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I loved walking in the forest yesterday",
+  "accepted_answers": [
+   "I loved to walk in the forest yesterday",
+   "I loved walking through the forest yesterday"
+  ],
+  "explanation_md": "*Love* en pasado regular (**loved**) seguido de **walking** (*verbo + -ing*).",
+  "grammar": "like-love-hate-ing",
+  "vocab": "forest"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 15,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Did your team win the game? No, we didn't, but we played really well.",
+   "options": [
+    "¿Ganó tu equipo el partido? No, pero jugamos muy bien.",
+    "Nuestro equipo ganó el partido fácilmente ayer.",
+    "No jugamos el partido porque llovió todo el día."
+   ]
+  },
+  "answer": "¿Ganó tu equipo el partido? No, pero jugamos muy bien.",
+  "accepted_answers": [],
+  "explanation_md": "*Did your team win...?* — *No, we didn't, but we played really well*.",
+  "grammar": "past-simple-regular",
+  "vocab": "win"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 16,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "drank",
+    "coffee",
+    "and",
+    "ate",
+    "We",
+    "cake"
+   ],
+   "translation": "Tomamos café y comimos torta."
+  },
+  "answer": "We drank coffee and ate cake",
+  "accepted_answers": [
+   "We ate cake and drank coffee"
+  ],
+  "explanation_md": "Pasados irregulares **drank** (*drink*) y **ate** (*eat*).",
+  "grammar": "past-simple-irregular-basic",
+  "vocab": "drank"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Dónde conociste a tu esposo?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Where did you meet your husband",
+  "accepted_answers": [],
+  "explanation_md": "*Conocer a alguien por primera vez* es **meet** (sin *a* antes de la persona): **Where did you meet your husband?**.",
+  "grammar": "past-simple-neg-questions",
+  "vocab": "meet"
+ },
+ {
+  "lesson": "u11-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee el correo de Julián sobre su fin de semana y responde las preguntas.",
+  "content": {
+   "passage_md": "**Subject: Great Weekend at Blue Lake!**\n\nHi Carla,\n\nHow are you? Last weekend I went to Blue Lake with my sister and two friends. We left the city early on Saturday morning and arrived at ten o'clock. We didn't stay in a hotel; we camped in the forest near the water, and the weather was warm and sunny.\n\nOn Saturday afternoon, we walked across an old stone bridge, visited a small castle, and took a lot of photos. At night, my sister made a delicious barbecue, and we talked under the stars. On Sunday we were a bit tired, so we relaxed by the lake and returned home at six. Did you have a good weekend too?\n\nSee you on Tuesday,\nJulián",
+   "questions": [
+    {
+     "prompt": "¿Dónde durmieron Julián, su hermana y sus amigos?",
+     "options": [
+      "No fueron a un hotel; acamparon en el bosque cerca del agua",
+      "En un hotel moderno en la plaza principal",
+      "En la casa de sus abuelos junto al mar"
+     ],
+     "answer": "No fueron a un hotel; acamparon en el bosque cerca del agua"
+    },
+    {
+     "prompt": "¿Qué actividades hicieron el sábado por la tarde y por la noche?",
+     "options": [
+      "Cruzaron un puente antiguo, visitaron un castillo y a la noche hicieron un asado",
+      "Fueron a un centro comercial, miraron una película y pidieron pizza",
+      "Se quedaron adentro de la carpa porque llovió todo el sábado"
+     ],
+     "answer": "Cruzaron un puente antiguo, visitaron un castillo y a la noche hicieron un asado"
+    },
+    {
+     "prompt": "¿A qué hora regresaron a casa el domingo?",
+     "options": [
+      "A las seis de la tarde",
+      "A las diez de la mañana",
+      "A medianoche en tren"
+     ],
+     "answer": "A las seis de la tarde"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Julián escribe *We didn't stay in a hotel; we camped in the forest*, cuenta que el sábado *walked across an old stone bridge, visited a small castle* y su hermana *made a delicious barbecue*, y que el domingo *returned home at six*.",
+  "grammar": "past-simple-regular",
+  "vocab": "lake"
+ }
+]

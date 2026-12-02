@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Rutina de la mañana y la noche: *wake up* (abrir los ojos) vs. *get up* (salir de la cama), *have breakfast* (desayunar) y *go to bed* (acostarse).",
   "grammar": null,
   "vocab": "wake up"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "get",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Get up* significa levantarse de la cama. Con **I** el verbo queda en su forma base: *I get up*.",
   "grammar": "present-simple-affirmative",
   "vocab": "get up"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "have",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés *desayunar* se dice **have breakfast** (no *breakfast* solo como verbo común). Con **we** usamos *have*.",
   "grammar": "present-simple-affirmative",
   "vocab": "have breakfast"
  },
@@ -73,8 +73,10 @@
    "direction": "es-en"
   },
   "answer": "I work in a bank",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I work at a bank"
+  ],
+  "explanation_md": "En inglés el pronombre sujeto (**I**) es obligatorio: *I work in a bank* (nunca *Work in a bank*).",
   "grammar": "present-simple-affirmative",
   "vocab": "work"
  },
@@ -88,7 +90,7 @@
   },
   "answer": "We study English",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **we** el verbo va en forma base (*study*), y los idiomas como **English** siempre empiezan con mayúscula.",
   "grammar": "present-simple-affirmative",
   "vocab": "study"
  },
@@ -107,7 +109,7 @@
   },
   "answer": "Voy a la escuela",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Go to school* significa *ir a la escuela* (sin artículo *the* cuando hablamos de asistir a clases).",
   "grammar": null,
   "vocab": "go to school"
  },
@@ -127,7 +129,7 @@
   },
   "answer": "They have lunch at noon",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden en presente simple: sujeto (*They*) + verbo (*have lunch*) + hora (*at noon* = al mediodía).",
   "grammar": "present-simple-affirmative",
   "vocab": "have lunch"
  },
@@ -142,7 +144,7 @@
   },
   "answer": "have",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **you** usamos **have** (*have dinner* = cenar). *Has* solo se usa con *he, she, it*.",
   "grammar": "present-simple-affirmative",
   "vocab": "have dinner"
  },
@@ -155,8 +157,10 @@
    "audio_text": "I take a shower in the morning"
   },
   "answer": "I take a shower in the morning",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I have a shower in the morning"
+  ],
+  "explanation_md": "*Ducharse* se expresa con **take a shower** (o *have a shower*), y *por la mañana* es **in the morning**.",
   "grammar": "present-simple-affirmative",
   "vocab": "take a shower"
  },
@@ -169,10 +173,162 @@
    "direction": "es-en"
   },
   "answer": "I go to bed at eleven",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "I go to bed at 11",
+   "I go to bed at eleven o'clock"
+  ],
+  "explanation_md": "*Irse a la cama* es **go to bed** (sin *the*), y las horas llevan la preposición **at** (*at eleven*).",
   "grammar": "present-simple-affirmative",
   "vocab": "go to bed"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 11,
+  "type": "fill_blank",
+  "prompt": "Completa la frase con el verbo adecuado.",
+  "content": {
+   "sentence": "I ___ dressed after my shower.",
+   "hint": "vestirse: get / take",
+   "options": [
+    "get",
+    "take",
+    "go"
+   ]
+  },
+  "answer": "get",
+  "accepted_answers": [],
+  "explanation_md": "*Vestirse* en inglés es la expresión **get dressed** (*I get dressed*).",
+  "grammar": "present-simple-affirmative",
+  "vocab": "get dressed"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Vuelvo a casa a las seis.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I go home at six",
+  "accepted_answers": [
+   "I go home at 6",
+   "I go home at six o'clock",
+   "I come home at six"
+  ],
+  "explanation_md": "Ojo: con **home** no se usa *to*: se dice **go home** (nunca *go to home*), y la hora lleva **at**.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "go home"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 13,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "work",
+    "finish",
+    "We",
+    "five",
+    "at"
+   ],
+   "translation": "Terminamos de trabajar a las cinco."
+  },
+  "answer": "We finish work at five",
+  "accepted_answers": [
+   "We finish work at 5"
+  ],
+  "explanation_md": "Con **we** el verbo va en forma base (**finish**): *We finish work at five*.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "finish"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 14,
+  "type": "fill_blank",
+  "prompt": "Completa con la preposición de tiempo correcta.",
+  "content": {
+   "sentence": "They study English ___ the evening.",
+   "hint": "at / on / in",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ]
+  },
+  "answer": "in",
+  "accepted_answers": [],
+  "explanation_md": "Con partes del día (*morning, afternoon, evening*) usamos **in**: *in the evening* (salvo *at night*).",
+  "grammar": "prepositions-of-time",
+  "vocab": "study"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico de hispanohablante (falta algo al inicio).",
+  "content": {
+   "incorrect_sentence": "Wake up at six every day.",
+   "hint": "En inglés las oraciones afirmativas necesitan sujeto"
+  },
+  "answer": "I wake up at six every day",
+  "accepted_answers": [
+   "I wake up at 6 every day"
+  ],
+  "explanation_md": "En inglés no podemos omitir el sujeto: *Me despierto a las seis* es **I wake up at six**.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "wake up"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "We start work at nine in the morning.",
+   "options": [
+    "Empezamos a trabajar a las nueve de la mañana.",
+    "Terminamos de trabajar a las nueve de la noche.",
+    "Vamos al trabajo a las ocho de la mañana."
+   ]
+  },
+  "answer": "Empezamos a trabajar a las nueve de la mañana.",
+  "accepted_answers": [],
+  "explanation_md": "*Start work* = empezar a trabajar; *at nine in the morning* = a las nueve de la mañana.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "start"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I sleep eight hours at night"
+  },
+  "answer": "I sleep eight hours at night",
+  "accepted_answers": [
+   "I sleep 8 hours at night"
+  ],
+  "explanation_md": "Con **I** usamos *sleep* en forma base, y recuerda que *de noche* se dice **at night**.",
+  "grammar": "prepositions-of-time",
+  "vocab": "sleep"
+ },
+ {
+  "lesson": "u5-l1",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Los niños van a la escuela por la mañana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The children go to school in the morning",
+  "accepted_answers": [
+   "The kids go to school in the morning"
+  ],
+  "explanation_md": "*The children* es plural (= *they*), así que el verbo queda sin *-s*: **go to school in the morning**.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "go to school"
  },
  {
   "lesson": "u5-l2",
@@ -185,7 +341,7 @@
   },
   "answer": "works",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En tercera persona singular (**she**) agregamos **-s** al verbo en presente simple: *work → works*.",
   "grammar": "present-simple-third-person",
   "vocab": "work"
  },
@@ -200,7 +356,7 @@
   },
   "answer": "studies",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *study* termina en consonante + *y*, con **he** cambia la *y* por **-ies**: *study → studies*.",
   "grammar": "present-simple-third-person",
   "vocab": "study"
  },
@@ -215,7 +371,7 @@
   },
   "answer": "reads",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*My mother* equivale a *she* (tercera persona singular), por eso el verbo lleva **-s**: *reads*.",
   "grammar": "present-simple-third-person",
   "vocab": "read"
  },
@@ -230,7 +386,7 @@
   },
   "answer": "drives",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*My father* equivale a *he*, así que agregamos **-s**: *drive → drives*.",
   "grammar": "present-simple-third-person",
   "vocab": "drive"
  },
@@ -244,7 +400,7 @@
   },
   "answer": "She lives in Chile",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **she** el verbo suma **-s** (*live → lives*), y para países usamos la preposición **in** (*in Chile*).",
   "grammar": "present-simple-third-person",
   "vocab": "live"
  },
@@ -258,7 +414,7 @@
   },
   "answer": "He cooks every day",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **he** usamos **cooks** (con *-s*). *Todos los días* se escribe separado como sustantivo: **every day**.",
   "grammar": "present-simple-third-person",
   "vocab": "cook"
  },
@@ -277,7 +433,7 @@
   },
   "answer": "She goes to school",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Los verbos terminados en *-o* agregan **-es** con *he, she, it*: *go → goes* (*She goes to school*).",
   "grammar": "present-simple-third-person",
   "vocab": null
  },
@@ -296,7 +452,7 @@
   },
   "answer": "Él juega al fútbol",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Play* tiene vocal antes de la *y*, por eso solo agrega **-s** (*plays*). En inglés no lleva preposición antes del deporte: *plays football*.",
   "grammar": null,
   "vocab": "play"
  },
@@ -311,7 +467,7 @@
   },
   "answer": "has",
   "accepted_answers": [],
-  "explanation_md": "*Have* es irregular: con he/she/it es *has*.",
+  "explanation_md": "*Have* es irregular en tercera persona singular: con *he, she, it* (como *Ana*) cambia a **has**.",
   "grammar": "present-simple-third-person",
   "vocab": null
  },
@@ -325,7 +481,7 @@
   },
   "answer": "My sister teaches English",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Los verbos terminados en *-ch* agregan **-es** con *he, she, it*: *teach → teaches*.",
   "grammar": "present-simple-third-person",
   "vocab": "teach"
  },
@@ -360,9 +516,131 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Resumen de reglas para *he/she/it*: general **+s** (*works*), consonante+y **-ies** (*studies*), *-o/-ch* **+es** (*goes, watches*) e irregular **has**.",
   "grammar": "present-simple-third-person",
   "vocab": null
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa con la forma correcta para he / she.",
+  "content": {
+   "sentence": "He ___ his hands before lunch.",
+   "hint": "wash",
+   "options": [
+    "washes",
+    "wash",
+    "washs"
+   ]
+  },
+  "answer": "washes",
+  "accepted_answers": [],
+  "explanation_md": "Los verbos terminados en **-sh** agregan **-es** con *he, she, it*: *wash → washes*.",
+  "grammar": "present-simple-third-person",
+  "vocab": "wash"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella corre en el parque todos los días.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She runs in the park every day",
+  "accepted_answers": [],
+  "explanation_md": "Con **she** el verbo *run* suma **-s** (*runs*): *She runs in the park every day*.",
+  "grammar": "present-simple-third-person",
+  "vocab": "run"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige la forma del verbo en tercera persona.",
+  "content": {
+   "incorrect_sentence": "My brother clean his room on Saturdays.",
+   "hint": "My brother = he"
+  },
+  "answer": "My brother cleans his room on Saturdays",
+  "accepted_answers": [
+   "My brother cleans his room on Saturday"
+  ],
+  "explanation_md": "Como *my brother* es tercera persona singular (*he*), el verbo debe llevar **-s**: **cleans**.",
+  "grammar": "present-simple-third-person",
+  "vocab": "clean"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "to",
+    "walks",
+    "work",
+    "father",
+    "My"
+   ],
+   "translation": "Mi padre camina al trabajo."
+  },
+  "answer": "My father walks to work",
+  "accepted_answers": [],
+  "explanation_md": "*My father* (*he*) requiere **-s** en el verbo: **walks** (*walks to work*).",
+  "grammar": "present-simple-third-person",
+  "vocab": "walk"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "She writes emails in English and Spanish.",
+   "options": [
+    "Ella escribe correos en inglés y español.",
+    "Ella lee libros en inglés y español.",
+    "Nosotros escribimos correos en inglés."
+   ]
+  },
+  "answer": "Ella escribe correos en inglés y español.",
+  "accepted_answers": [],
+  "explanation_md": "*Writes* es la forma de *write* (escribir) para *she*.",
+  "grammar": "present-simple-third-person",
+  "vocab": "write"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Nosotros viajamos en verano, pero él trabaja.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We travel in summer, but he works",
+  "accepted_answers": [
+   "We travel in summer but he works",
+   "We travel in the summer, but he works"
+  ],
+  "explanation_md": "Contraste clave: con **we** el verbo queda base (**travel**), pero con **he** suma **-s** (**works**).",
+  "grammar": "present-simple-affirmative",
+  "vocab": "travel"
+ },
+ {
+  "lesson": "u5-l2",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "He listens to music in the car"
+  },
+  "answer": "He listens to music in the car",
+  "accepted_answers": [],
+  "explanation_md": "Recuerda dos detalles: con **he** va **listens**, y después de *listen* siempre va **to** (*listens to music*).",
+  "grammar": "present-simple-third-person",
+  "vocab": "listen"
  },
  {
   "lesson": "u5-l3",
@@ -377,7 +655,7 @@
   "accepted_answers": [
    "do not"
   ],
-  "explanation_md": null,
+  "explanation_md": "Para negar en presente simple con *I, you, we, they* usamos el auxiliar **don't** (*do not*) antes del verbo.",
   "grammar": "present-simple-negative",
   "vocab": "work"
  },
@@ -394,7 +672,7 @@
   "accepted_answers": [
    "does not"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con *he, she, it* la negación se forma con **doesn't** (*does not*) + el verbo en forma base (*work*).",
   "grammar": "present-simple-negative",
   "vocab": null
  },
@@ -409,7 +687,7 @@
   },
   "answer": "speak",
   "accepted_answers": [],
-  "explanation_md": "Con *doesn't* el verbo pierde la -s.",
+  "explanation_md": "Regla clave: detrás de **doesn't** el verbo **pierde la -s** y vuelve a su forma base (**speak**, nunca *speaks*).",
   "grammar": "present-simple-negative",
   "vocab": "speak"
  },
@@ -425,7 +703,7 @@
   "accepted_answers": [
    "I do not drink coffee"
   ],
-  "explanation_md": null,
+  "explanation_md": "En español basta con poner *no*, pero en inglés hace falta el auxiliar **don't**: *I don't drink coffee*.",
   "grammar": "present-simple-negative",
   "vocab": "drink"
  },
@@ -441,7 +719,7 @@
   "accepted_answers": [
    "She does not live here"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con **she** negamos usando **doesn't** + verbo base sin *-s*: *She doesn't live here*.",
   "grammar": "present-simple-negative",
   "vocab": "live"
  },
@@ -462,7 +740,7 @@
   "accepted_answers": [
    "We do not eat meat"
   ],
-  "explanation_md": null,
+  "explanation_md": "Orden negativo: sujeto (*We*) + auxiliar negativo (**don't**) + verbo base (*eat*) + objeto (*meat*).",
   "grammar": "present-simple-negative",
   "vocab": "eat"
  },
@@ -481,7 +759,7 @@
   },
   "answer": "Él no sabe",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Know* significa *saber* o *conocer* (la *k* inicial no suena). Con *doesn't* queda en forma base: *He doesn't know*.",
   "grammar": null,
   "vocab": "know"
  },
@@ -497,7 +775,7 @@
   "accepted_answers": [
    "I do not understand"
   ],
-  "explanation_md": null,
+  "explanation_md": "Frase esencial de supervivencia: **I don't understand** (*No entiendo*), siempre con sujeto *I* y auxiliar *don't*.",
   "grammar": "present-simple-negative",
   "vocab": "understand"
  },
@@ -514,7 +792,7 @@
   "accepted_answers": [
    "do not"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con **they** (plural) usamos **don't** (*do not*), no *doesn't*: *They don't want tea*.",
   "grammar": "present-simple-negative",
   "vocab": "want"
  },
@@ -530,7 +808,7 @@
   "accepted_answers": [
    "She does not need a car"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con *she* usamos **doesn't** y el verbo *need* va sin *-s*: *She doesn't need a car*.",
   "grammar": "present-simple-negative",
   "vocab": "need"
  },
@@ -546,9 +824,139 @@
   "accepted_answers": [
    "My brother does not work"
   ],
-  "explanation_md": null,
+  "explanation_md": "*My brother* equivale a *he*, así que negamos con **doesn't** + verbo base (*work*): *My brother doesn't work*.",
   "grammar": "present-simple-negative",
   "vocab": null
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige el error después de doesn't.",
+  "content": {
+   "incorrect_sentence": "She doesn't has a car.",
+   "hint": "Después de doesn't va el verbo en forma base"
+  },
+  "answer": "She doesn't have a car",
+  "accepted_answers": [
+   "She does not have a car"
+  ],
+  "explanation_md": "¡Cuidado! Aunque sea *she*, después de **doesn't** siempre va la forma base **have**, nunca *has*.",
+  "grammar": "present-simple-negative",
+  "vocab": "have"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la frase negativa.",
+  "content": {
+   "sentence": "The bank ___ open on Sunday.",
+   "hint": "negativa para singular (it)",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ]
+  },
+  "answer": "doesn't",
+  "accepted_answers": [
+   "does not"
+  ],
+  "explanation_md": "Como *open* aquí es verbo (*abrir*) y *the bank* es singular (*it*), negamos con **doesn't open**.",
+  "grammar": "present-simple-negative",
+  "vocab": "open"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 14,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No compramos pan todos los días.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "We don't buy bread every day",
+  "accepted_answers": [
+   "We do not buy bread every day"
+  ],
+  "explanation_md": "Con **we** negamos usando **don't** + verbo base (**buy**).",
+  "grammar": "present-simple-negative",
+  "vocab": "buy"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase negativa.",
+  "content": {
+   "words": [
+    "dinner",
+    "make",
+    "doesn't",
+    "He",
+    "tonight"
+   ],
+   "translation": "Él no prepara la cena."
+  },
+  "answer": "He doesn't make dinner tonight",
+  "accepted_answers": [
+   "He does not make dinner tonight"
+  ],
+  "explanation_md": "Con **he** va **doesn't** + verbo base **make** (*make dinner* = preparar la cena).",
+  "grammar": "present-simple-negative",
+  "vocab": "make"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "They don't take the bus; they walk to work.",
+   "options": [
+    "Ellos no toman el autobús; caminan al trabajo.",
+    "Ellos toman el autobús porque no caminan.",
+    "Él no toma el autobús para ir al trabajo."
+   ]
+  },
+  "answer": "Ellos no toman el autobús; caminan al trabajo.",
+  "accepted_answers": [],
+  "explanation_md": "*Take the bus* significa *tomar el autobús/colectivo*, negado con **don't**.",
+  "grammar": "present-simple-negative",
+  "vocab": "take"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Creo que él no viene hoy.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I think he doesn't come today",
+  "accepted_answers": [
+   "I don't think he comes today",
+   "I think he does not come today"
+  ],
+  "explanation_md": "*I think* = creo / pienso; para negar con *he* usamos **doesn't come** (o en inglés muy natural *I don't think he comes*).",
+  "grammar": "present-simple-negative",
+  "vocab": "think"
+ },
+ {
+  "lesson": "u5-l3",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "I don't do homework on weekends"
+  },
+  "answer": "I don't do homework on weekends",
+  "accepted_answers": [
+   "I do not do homework on weekends"
+  ],
+  "explanation_md": "El primer *don't* es el auxiliar negativo y el segundo **do** es el verbo principal (*hacer la tarea*). ¡Ambos son necesarios!",
+  "grammar": "present-simple-negative",
+  "vocab": "do"
  },
  {
   "lesson": "u5-l4",
@@ -565,7 +973,7 @@
   },
   "answer": "Do you live here",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para preguntar con *you* en presente simple colocamos el auxiliar **Do** al inicio: *Do + you + live + here?*.",
   "grammar": "present-simple-questions",
   "vocab": "live"
  },
@@ -580,7 +988,7 @@
   },
   "answer": "Does",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En preguntas con *he, she, it* usamos el auxiliar **Does** al principio, y el verbo principal queda sin *-s* (*work*).",
   "grammar": "present-simple-questions",
   "vocab": null
  },
@@ -594,7 +1002,7 @@
   },
   "answer": "Do you speak English",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En inglés no basta con cambiar la entonación: abrimos la pregunta con **Do**: *Do you speak English?*.",
   "grammar": "present-simple-questions",
   "vocab": "speak"
  },
@@ -608,7 +1016,7 @@
   },
   "answer": "Where does he live",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden con palabra interrogativa: **Where** + auxiliar (**does**) + sujeto (**he**) + verbo base (**live**).",
   "grammar": "present-simple-questions",
   "vocab": null
  },
@@ -623,7 +1031,7 @@
   },
   "answer": "do",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Después de *What time* necesitamos el auxiliar **do** antes del sujeto *you*: *What time do you get up?*.",
   "grammar": "present-simple-questions",
   "vocab": "get up"
  },
@@ -638,7 +1046,7 @@
   },
   "answer": "always",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Always** (*siempre*) se ubica **antes** del verbo principal: *I always get up early*.",
   "grammar": "adverbs-of-frequency",
   "vocab": "always"
  },
@@ -654,7 +1062,7 @@
   "accepted_answers": [
    "She's never late"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con el verbo **to be** (*is*), el adverbio de frecuencia va **después** del verbo: *She is never late*. Recuerda que en inglés no se usa doble negación.",
   "grammar": "adverbs-of-frequency",
   "vocab": "never"
  },
@@ -673,7 +1081,7 @@
   },
   "answer": "I usually drink coffee",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Los adverbios como **usually** (*generalmente*) van entre el sujeto y el verbo principal: *I usually drink coffee*.",
   "grammar": "adverbs-of-frequency",
   "vocab": "usually"
  },
@@ -692,7 +1100,7 @@
   },
   "answer": "a veces",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Sometimes** significa *a veces* (punto intermedio entre *often* y *rarely*).",
   "grammar": null,
   "vocab": "sometimes"
  },
@@ -705,8 +1113,11 @@
    "direction": "es-en"
   },
   "answer": "We go to the cinema once a week",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "We go to the movie theater once a week",
+   "We go to the movies once a week"
+  ],
+  "explanation_md": "Las expresiones largas de frecuencia como **once a week** (*una vez por semana*) van al **final** de la oración.",
   "grammar": "adverbs-of-frequency",
   "vocab": "once a week"
  },
@@ -737,7 +1148,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Escala de frecuencia de mayor a menor: *always* (100%), *often* (a menudo), *rarely* (casi nunca) y *never* (0%).",
   "grammar": "adverbs-of-frequency",
   "vocab": "often"
  },
@@ -753,9 +1164,115 @@
   "accepted_answers": [
    "Yes I do"
   ],
-  "explanation_md": null,
+  "explanation_md": "A preguntas con *Do you...?* respondemos con el mismo auxiliar: **Yes, I do** (o *No, I don't*).",
   "grammar": "present-simple-questions",
   "vocab": null
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la respuesta corta negativa.",
+  "content": {
+   "sentence": "Does your sister live here? — No, she ___.",
+   "hint": "respuesta corta con does",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ]
+  },
+  "answer": "doesn't",
+  "accepted_answers": [
+   "does not"
+  ],
+  "explanation_md": "Si la pregunta empieza con **Does she...?**, respondemos con el mismo auxiliar: **No, she doesn't**.",
+  "grammar": "short-answers",
+  "vocab": "live"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 14,
+  "type": "error_correction",
+  "prompt": "Corrige el error en la pregunta.",
+  "content": {
+   "incorrect_sentence": "Does he works on weekdays?",
+   "hint": "Fíjate en la -s cuando ya está Does"
+  },
+  "answer": "Does he work on weekdays",
+  "accepted_answers": [],
+  "explanation_md": "Como el auxiliar **Does** ya marca la tercera persona, el verbo principal va sin *-s*: **Does he work...?**.",
+  "grammar": "present-simple-questions",
+  "vocab": "weekday"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 15,
+  "type": "word_order",
+  "prompt": "Ordena la frase cuidando la posición del adverbio.",
+  "content": {
+   "words": [
+    "often",
+    "We",
+    "pizza",
+    "eat",
+    "Fridays",
+    "on"
+   ],
+   "translation": "A menudo comemos pizza los viernes."
+  },
+  "answer": "We often eat pizza on Fridays",
+  "accepted_answers": [],
+  "explanation_md": "El adverbio **often** (*a menudo*) se ubica **antes** del verbo principal *eat*.",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "often"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella juega al tenis dos veces por semana.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She plays tennis twice a week",
+  "accepted_answers": [],
+  "explanation_md": "*Dos veces por semana* es **twice a week** (no *two times*) y va al final de la frase.",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "twice a week"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Before work I drink coffee, and then I take the bus.",
+   "options": [
+    "Antes del trabajo tomo café y luego tomo el autobús.",
+    "Después del trabajo tomo café y vuelvo en autobús.",
+    "Nunca tomo café antes de ir al trabajo."
+   ]
+  },
+  "answer": "Antes del trabajo tomo café y luego tomo el autobús.",
+  "accepted_answers": [],
+  "explanation_md": "*Before work* = antes del trabajo; *then* = luego / después.",
+  "grammar": "present-simple-affirmative",
+  "vocab": "before"
+ },
+ {
+  "lesson": "u5-l4",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe la pregunta.",
+  "content": {
+   "audio_text": "Do they study English every week"
+  },
+  "answer": "Do they study English every week",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta plural con **Do + they + study**, y *todas las semanas* = **every week**.",
+  "grammar": "present-simple-questions",
+  "vocab": "every week"
  },
  {
   "lesson": "u5-l5",
@@ -768,7 +1285,7 @@
   },
   "answer": "gets",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **she** en afirmativa el verbo *get* lleva **-s**: *She gets up at seven*.",
   "grammar": "present-simple-third-person",
   "vocab": null
  },
@@ -785,7 +1302,7 @@
   "accepted_answers": [
    "does not"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con **he** negamos usando **doesn't** (*does not*) seguido del verbo base *like*.",
   "grammar": "present-simple-negative",
   "vocab": null
  },
@@ -799,7 +1316,7 @@
   },
   "answer": "We work in an office",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **we** el verbo no lleva *-s* (*work*), y *office* empieza con vocal, por eso lleva **an** (*an office*).",
   "grammar": "present-simple-affirmative",
   "vocab": "office"
  },
@@ -812,8 +1329,10 @@
    "direction": "es-en"
   },
   "answer": "What time do you have lunch",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "What time do you eat lunch"
+  ],
+  "explanation_md": "Pregunta de rutina: **What time + do + you + have lunch?** (*eat lunch* también es válido).",
   "grammar": "present-simple-questions",
   "vocab": "have lunch"
  },
@@ -834,7 +1353,7 @@
   "accepted_answers": [
    "She's never late"
   ],
-  "explanation_md": null,
+  "explanation_md": "El adverbio **never** se coloca **después** del verbo *to be* (*is*): *She is never late*.",
   "grammar": "adverbs-of-frequency",
   "vocab": null
  },
@@ -849,7 +1368,7 @@
   },
   "answer": "Does",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **he** abrimos la pregunta con **Does**, y *play* queda en su forma base sin *-s*.",
   "grammar": "present-simple-questions",
   "vocab": null
  },
@@ -868,7 +1387,7 @@
   },
   "answer": "No entiendo",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*I don't understand* significa *No entiendo* (*know* = saber, *want* = querer).",
   "grammar": "present-simple-negative",
   "vocab": null
  },
@@ -881,8 +1400,11 @@
    "direction": "es-en"
   },
   "answer": "He always has breakfast at eight",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "He always has breakfast at 8",
+   "He always has breakfast at eight o'clock"
+  ],
+  "explanation_md": "**Always** va antes del verbo principal, y con **he** *have* cambia a **has**: *He always has breakfast at eight*.",
   "grammar": "adverbs-of-frequency",
   "vocab": "always"
  },
@@ -895,8 +1417,10 @@
    "audio_text": "We usually have dinner at nine"
   },
   "answer": "We usually have dinner at nine",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "We usually have dinner at 9"
+  ],
+  "explanation_md": "Con **we** usamos *have dinner* y colocamos **usually** antes del verbo principal.",
   "grammar": "adverbs-of-frequency",
   "vocab": "usually"
  },
@@ -927,7 +1451,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Verbos esenciales de aprendizaje: *read* (leer), *write* (escribir), *listen* (escuchar) y *teach* (enseñar).",
   "grammar": null,
   "vocab": "read"
  },
@@ -945,8 +1469,163 @@
    "She doesn't study on Sunday",
    "She does not study on Sunday"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con *she* usamos **doesn't** + verbo base (*study*, sin *-ies*), y con los días de la semana va **on** (*on Sundays*).",
   "grammar": "present-simple-negative",
   "vocab": null
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Responde en inglés a «Do you drink coffee at night?»: No, no tomo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "No, I don't",
+  "accepted_answers": [
+   "No, I do not",
+   "No I don't",
+   "No I do not"
+  ],
+  "explanation_md": "Respuesta corta negativa para *Do you...?*: **No, I don't**.",
+  "grammar": "short-answers",
+  "vocab": "drink"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Elige la opción con el orden correcto.",
+  "content": {
+   "sentence": "My brother ___ tired in the morning.",
+   "hint": "casi nunca está (to be + adverbio)",
+   "options": [
+    "is rarely",
+    "rarely is",
+    "rarely are"
+   ]
+  },
+  "answer": "is rarely",
+  "accepted_answers": [],
+  "explanation_md": "Con el verbo **to be** (*is*), el adverbio de frecuencia (**rarely**) va **después** del verbo: *is rarely tired*.",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "rarely"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "finish",
+    "time",
+    "does",
+    "What",
+    "she",
+    "work"
+   ],
+   "translation": "¿A qué hora termina ella de trabajar?"
+  },
+  "answer": "What time does she finish work",
+  "accepted_answers": [],
+  "explanation_md": "Estructura: **What time + does + she + verbo base (finish)** + *work*.",
+  "grammar": "present-simple-questions",
+  "vocab": "finish"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige la posición del adverbio de frecuencia.",
+  "content": {
+   "incorrect_sentence": "I drink always tea after lunch.",
+   "hint": "¿Dónde va always respecto de drink?"
+  },
+  "answer": "I always drink tea after lunch",
+  "accepted_answers": [],
+  "explanation_md": "Nunca separes el verbo de su objeto (*drink tea*): **always** va **antes** del verbo principal (*I always drink tea*).",
+  "grammar": "adverbs-of-frequency",
+  "vocab": "after"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 16,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Tu padre cocina los domingos? — Sí.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Does your father cook on Sundays? Yes, he does",
+  "accepted_answers": [
+   "Does your father cook on Sunday? Yes, he does",
+   "Does your dad cook on Sundays? Yes, he does",
+   "Does your father cook on Sundays? Yes he does"
+  ],
+  "explanation_md": "Pregunta con **Does your father cook...?** (sin *-s* en *cook*) y respuesta corta **Yes, he does**.",
+  "grammar": "present-simple-questions",
+  "vocab": "cook"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Say it again, please. Do we start at eight?",
+   "options": [
+    "Dilo otra vez, por favor. ¿Empezamos a las ocho?",
+    "Cierra la puerta, por favor. ¿Terminamos a las ocho?",
+    "Dilo después, por favor. Empezamos a las nueve."
+   ]
+  },
+  "answer": "Dilo otra vez, por favor. ¿Empezamos a las ocho?",
+  "accepted_answers": [],
+  "explanation_md": "*Again* = otra vez; *Do we start at eight?* = ¿Empezamos a las ocho?.",
+  "grammar": "present-simple-questions",
+  "vocab": "again"
+ },
+ {
+  "lesson": "u5-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee sobre la rutina de Sofía y su hermano Lucas y responde las preguntas.",
+  "content": {
+   "passage_md": "**Two Different Routines**\n\nSofía and her brother Lucas live in Córdoba, but their routines are very different. On weekdays, Sofía always wakes up at half past six, takes a shower, and has tea and fruit for breakfast. She goes to work by bus and starts at eight o'clock. She finishes work at four in the afternoon and goes to the gym twice a week.\n\nLucas is a university student. He doesn't get up early: he usually wakes up at nine and drinks a big cup of coffee. His classes start at eleven. At night, Sofía goes to bed at ten, because she is tired, while Lucas often studies until midnight.",
+   "questions": [
+    {
+     "prompt": "¿Cómo va Sofía al trabajo y a qué hora empieza?",
+     "options": [
+      "Va en autobús y empieza a las ocho",
+      "Camina al trabajo y empieza a las seis y media",
+      "Va en auto y empieza a las nueve"
+     ],
+     "answer": "Va en autobús y empieza a las ocho"
+    },
+    {
+     "prompt": "¿Qué hace Lucas por la mañana?",
+     "options": [
+      "Generalmente se despierta a las nueve y toma café",
+      "Siempre se levanta a las seis y media y toma té",
+      "Va al gimnasio antes de la universidad"
+     ],
+     "answer": "Generalmente se despierta a las nueve y toma café"
+    },
+    {
+     "prompt": "¿Con qué frecuencia va Sofía al gimnasio?",
+     "options": [
+      "Dos veces por semana",
+      "Todos los días después del trabajo",
+      "Nunca va entre semana"
+     ],
+     "answer": "Dos veces por semana"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "El texto indica *She goes to work by bus and starts at eight o'clock*, que Lucas *usually wakes up at nine and drinks a big cup of coffee* y que Sofía va al gimnasio *twice a week* (dos veces por semana).",
+  "grammar": "present-simple-third-person",
+  "vocab": "twice a week"
  }
 ]

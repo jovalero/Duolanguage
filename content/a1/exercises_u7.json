@@ -30,7 +30,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Lugares esenciales de la ciudad: *bank* (banco), *hospital* (hospital), *library* (biblioteca — ojo: librería donde se compran libros es *bookshop*), *pharmacy* y *airport*.",
   "grammar": null,
   "vocab": "bank"
  },
@@ -45,7 +45,7 @@
   },
   "answer": "next",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "La preposición compuesta para *al lado de* es **next to** (como *to* ya está en la frase, falta **next**).",
   "grammar": "prepositions-of-place",
   "vocab": "bank"
  },
@@ -60,7 +60,7 @@
   },
   "answer": "is",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Como *a park* es singular, usamos **There is** (*Hay un parque*).",
   "grammar": "there-is-are",
   "vocab": "park"
  },
@@ -75,9 +75,10 @@
   "answer": "Is there a pharmacy near here",
   "accepted_answers": [
    "Is there a pharmacy nearby",
-   "Is there a pharmacy near"
+   "Is there a pharmacy near",
+   "Is there a drugstore near here"
   ],
-  "explanation_md": null,
+  "explanation_md": "Pregunta singular de existencia: **Is there a pharmacy near here?** (*near here* = cerca de aquí).",
   "grammar": "there-is-are",
   "vocab": "pharmacy"
  },
@@ -90,8 +91,10 @@
    "direction": "es-en"
   },
   "answer": "The station is opposite the hotel",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "The station is across from the hotel"
+  ],
+  "explanation_md": "**Opposite** significa *enfrente de* (del otro lado de la calle) y va directo sin *of*: *opposite the hotel*.",
   "grammar": "prepositions-of-place",
   "vocab": "opposite"
  },
@@ -110,7 +113,7 @@
   },
   "answer": "El museo está entre el banco y el cine",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Between** (*entre* dos puntos) se une con **and**: *between the bank and the cinema*.",
   "grammar": "prepositions-of-place",
   "vocab": "museum"
  },
@@ -131,7 +134,7 @@
   },
   "answer": "The post office is near the park",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden: sujeto (*The post office*) + *is* + **near** (sin *of*) + *the park*.",
   "grammar": "prepositions-of-place",
   "vocab": "post office"
  },
@@ -146,7 +149,7 @@
   },
   "answer": "any",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En oraciones negativas plurales (*There aren't...*) usamos **any** (*any hotels*).",
   "grammar": "some-any",
   "vocab": "hotel"
  },
@@ -160,7 +163,7 @@
   },
   "answer": "The library is next to the school",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Recuerda el falso amigo: **library** es *biblioteca*, no librería, y *next to* lleva siempre *to*.",
   "grammar": "prepositions-of-place",
   "vocab": "library"
  },
@@ -173,8 +176,10 @@
    "direction": "es-en"
   },
   "answer": "My school is on this street",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "My school is in this street"
+  ],
+  "explanation_md": "En inglés para decir *en una calle* suele usarse **on** (*on this street*; en inglés británico también *in this street*).",
   "grammar": "prepositions-of-place",
   "vocab": "street"
  },
@@ -205,9 +210,136 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Más lugares urbanos frecuentes: *church* (iglesia), *bakery* (panadería), *cinema* (cine) y *station* (estación).",
   "grammar": null,
   "vocab": "church"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 12,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Hay una panadería pequeña en mi pueblo.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "There is a small bakery in my town",
+  "accepted_answers": [
+   "There's a small bakery in my town"
+  ],
+  "explanation_md": "Usamos **There is** para singular, y recuerda poner el adjetivo *small* delante de **bakery** (*a small bakery*).",
+  "grammar": "there-is-are",
+  "vocab": "town"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa con la preposición correcta.",
+  "content": {
+   "sentence": "The pharmacy is ___ the bakery and the post office.",
+   "hint": "entre dos lugares",
+   "options": [
+    "between",
+    "opposite",
+    "under"
+   ]
+  },
+  "answer": "between",
+  "accepted_answers": [],
+  "explanation_md": "Cuando aparecen dos puntos unidos por *and* (*the bakery and the post office*), usamos **between** (*entre*).",
+  "grammar": "prepositions-of-place",
+  "vocab": "bakery"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "airport",
+    "an",
+    "there",
+    "city",
+    "Is",
+    "this",
+    "in"
+   ],
+   "translation": "¿Hay un aeropuerto en esta ciudad?"
+  },
+  "answer": "Is there an airport in this city",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta singular con **Is there...?** y artículo **an** porque *airport* empieza con vocal.",
+  "grammar": "there-is-are",
+  "vocab": "airport"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige la preposición de lugar.",
+  "content": {
+   "incorrect_sentence": "The cinema is opposite of the station.",
+   "hint": "Opposite nunca lleva of"
+  },
+  "answer": "The cinema is opposite the station",
+  "accepted_answers": [
+   "The movie theater is opposite the station"
+  ],
+  "explanation_md": "En español decimos *enfrente de*, pero en inglés **opposite** va directo sin *of*: *opposite the station*.",
+  "grammar": "prepositions-of-place",
+  "vocab": "cinema"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Are there any museums near the church? Yes, there are two.",
+   "options": [
+    "¿Hay museos cerca de la iglesia? Sí, hay dos.",
+    "¿Hay una iglesia detrás del museo? No, no hay.",
+    "Los dos museos están lejos de la iglesia."
+   ]
+  },
+  "answer": "¿Hay museos cerca de la iglesia? Sí, hay dos.",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta plural con **Are there any museums...?** y *near the church* (*cerca de la iglesia*).",
+  "grammar": "there-is-are",
+  "vocab": "museum"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: El hotel está lejos del aeropuerto.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "The hotel is far from the airport",
+  "accepted_answers": [
+   "The hotel's far from the airport"
+  ],
+  "explanation_md": "Cuando mencionamos el punto de referencia, *lejos de* es **far from** (*far from the airport*).",
+  "grammar": "prepositions-of-place",
+  "vocab": "hotel"
+ },
+ {
+  "lesson": "u7-l1",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "There is a hospital in front of the park"
+  },
+  "answer": "There is a hospital in front of the park",
+  "accepted_answers": [
+   "There's a hospital in front of the park"
+  ],
+  "explanation_md": "*In front of* (*delante de*) lleva las tres palabras.",
+  "grammar": "prepositions-of-place",
+  "vocab": "park"
  },
  {
   "lesson": "u7-l2",
@@ -236,7 +368,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Indicaciones esenciales: *turn left* (gira a la izquierda), *turn right* (gira a la derecha), *go straight* (sigue derecho) y *stop* (para).",
   "grammar": null,
   "vocab": "turn left"
  },
@@ -251,7 +383,7 @@
   },
   "answer": "Turn",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "El imperativo empieza directamente con el **verbo base** sin sujeto: **Turn left** (*Gira a la izquierda*).",
   "grammar": "imperatives",
   "vocab": "corner"
  },
@@ -265,9 +397,10 @@
   },
   "answer": "Go straight",
   "accepted_answers": [
-   "Go straight on"
+   "Go straight on",
+   "Go straight ahead"
   ],
-  "explanation_md": null,
+  "explanation_md": "*Sigue derecho* en imperativo es **Go straight** (o *Go straight on / Go straight ahead*).",
   "grammar": "imperatives",
   "vocab": "go straight"
  },
@@ -280,8 +413,10 @@
    "direction": "es-en"
   },
   "answer": "Turn right at the traffic light",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Turn right at the traffic lights"
+  ],
+  "explanation_md": "Imperativo **Turn right** + punto de referencia con **at**: *at the traffic light* (*en el semáforo*).",
   "grammar": "imperatives",
   "vocab": "traffic light"
  },
@@ -297,7 +432,7 @@
   "accepted_answers": [
    "Do not stop"
   ],
-  "explanation_md": null,
+  "explanation_md": "El imperativo negativo se forma siempre con **Don't** (*Do not*) + verbo base: **Don't stop**.",
   "grammar": "imperatives",
   "vocab": "stop"
  },
@@ -316,7 +451,7 @@
   },
   "answer": "Cruza la calle",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Cross the street** significa *Cruza la calle*.",
   "grammar": "imperatives",
   "vocab": "cross"
  },
@@ -327,16 +462,16 @@
   "prompt": "Ordena la frase.",
   "content": {
    "words": [
-    "Go",
     "straight",
-    "to",
+    "bank",
+    "Go",
     "the",
-    "bank"
+    "to"
    ]
   },
   "answer": "Go straight to the bank",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Orden en imperativo: verbo base al inicio (**Go straight**) + destino (**to the bank**).",
   "grammar": "imperatives",
   "vocab": "go straight"
  },
@@ -351,7 +486,7 @@
   },
   "answer": "cross",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **Please** suavizamos el imperativo, seguido del verbo en forma base (**cross**).",
   "grammar": "imperatives",
   "vocab": "cross"
  },
@@ -365,7 +500,7 @@
   },
   "answer": "Turn left at the crossroads",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Crossroads** significa *cruce de calles*, precedido por la preposición **at**.",
   "grammar": "imperatives",
   "vocab": "crossroads"
  },
@@ -384,7 +519,7 @@
   },
   "answer": "No gires a la derecha",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Imperativo negativo: **Don't turn right** = *No gires a la derecha*.",
   "grammar": "imperatives",
   "vocab": null
  },
@@ -400,9 +535,127 @@
   "accepted_answers": [
    "I'm lost"
   ],
-  "explanation_md": null,
+  "explanation_md": "*Estar perdido* se expresa con el verbo **to be** + el adjetivo **lost**: *I am lost*.",
   "grammar": "to-be-affirmative",
   "vocab": "lost"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la indicación en imperativo.",
+  "content": {
+   "sentence": "___ this street for two blocks.",
+   "hint": "sigue (follow)",
+   "options": [
+    "Follow",
+    "Follows",
+    "To follow"
+   ]
+  },
+  "answer": "Follow",
+  "accepted_answers": [],
+  "explanation_md": "El imperativo usa el **verbo base** sin *to* ni *-s*: **Follow this street** (*Sigue esta calle*).",
+  "grammar": "imperatives",
+  "vocab": "follow"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 13,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Toma la primera calle a la izquierda.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Take the first street on the left",
+  "accepted_answers": [],
+  "explanation_md": "*A la izquierda / derecha* como ubicación o desvío se dice **on the left / on the right**.",
+  "grammar": "imperatives",
+  "vocab": "first"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la indicación.",
+  "content": {
+   "words": [
+    "to",
+    "Continue",
+    "roundabout",
+    "the"
+   ],
+   "translation": "Continúa hasta la rotonda."
+  },
+  "answer": "Continue to the roundabout",
+  "accepted_answers": [],
+  "explanation_md": "Imperativo con **Continue** + *to the roundabout* (*hasta la rotonda*).",
+  "grammar": "imperatives",
+  "vocab": "roundabout"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 15,
+  "type": "error_correction",
+  "prompt": "Corrige el imperativo negativo.",
+  "content": {
+   "incorrect_sentence": "No turn left at the second corner.",
+   "hint": "En inglés el imperativo se niega con Don't"
+  },
+  "answer": "Don't turn left at the second corner",
+  "accepted_answers": [
+   "Do not turn left at the second corner"
+  ],
+  "explanation_md": "Nunca uses *No + verbo* para dar una instrucción negativa; usa **Don't** + verbo base: *Don't turn left*.",
+  "grammar": "imperatives",
+  "vocab": "second"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Look at the map! The station is two blocks away.",
+   "options": [
+    "¡Mira el mapa! La estación está a dos cuadras.",
+    "¡Compra un mapa! La estación está en la segunda esquina.",
+    "No mires el mapa; sigue dos cuadras derecho."
+   ]
+  },
+  "answer": "¡Mira el mapa! La estación está a dos cuadras.",
+  "accepted_answers": [],
+  "explanation_md": "*Look at the map* = ¡Mira el mapa!; *two blocks away* = a dos cuadras de distancia.",
+  "grammar": "imperatives",
+  "vocab": "map"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 17,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Please stop at the traffic light"
+  },
+  "answer": "Please stop at the traffic light",
+  "accepted_answers": [],
+  "explanation_md": "Imperativo cortés con **Please stop** + *at the traffic light*.",
+  "grammar": "imperatives",
+  "vocab": "traffic light"
+ },
+ {
+  "lesson": "u7-l2",
+  "position": 18,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Gira a la derecha en la segunda esquina.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Turn right at the second corner",
+  "accepted_answers": [],
+  "explanation_md": "Usamos el ordinal **second** antes de *corner*: *Turn right at the second corner*.",
+  "grammar": "imperatives",
+  "vocab": "corner"
  },
  {
   "lesson": "u7-l3",
@@ -435,7 +688,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Medios de transporte básicos: *car* (auto), *train* (tren), *plane* (avión), *bicycle* (bicicleta) y *boat* (barco).",
   "grammar": null,
   "vocab": "car"
  },
@@ -450,7 +703,7 @@
   },
   "answer": "can",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Can** expresa habilidad o posibilidad (*sé / puedo*) y es igual para todas las personas: *I can swim*.",
   "grammar": "can-ability",
   "vocab": "swim"
  },
@@ -465,7 +718,7 @@
   },
   "answer": "drive",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Después de **can** o **can't** el verbo va en **forma base sin `to`**: *can't drive*.",
   "grammar": "can-ability",
   "vocab": "drive"
  },
@@ -479,7 +732,7 @@
   },
   "answer": "I can dance",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En español decimos *sé bailar*, pero en inglés la habilidad se expresa con **can** (no *know*): **I can dance**.",
   "grammar": "can-ability",
   "vocab": "dance"
  },
@@ -493,9 +746,10 @@
   },
   "answer": "He can't sing",
   "accepted_answers": [
-   "He cannot sing"
+   "He cannot sing",
+   "He can not sing"
   ],
-  "explanation_md": null,
+  "explanation_md": "Negativa de habilidad: **He can't sing** (*cannot* va todo junto en una sola palabra).",
   "grammar": "can-ability",
   "vocab": "sing"
  },
@@ -509,7 +763,7 @@
   },
   "answer": "Can you help me",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "**Can you...?** sirve también para pedir favores: *Can you help me?* (con el pronombre objeto **me** después del verbo).",
   "grammar": "can-ability",
   "vocab": "help"
  },
@@ -527,8 +781,10 @@
    ]
   },
   "answer": "They can ride bicycles",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "They can ride bikes"
+  ],
+  "explanation_md": "Para bicicletas, motos y caballos usamos el verbo **ride**: *They can ride bicycles*.",
   "grammar": "can-ability",
   "vocab": "ride"
  },
@@ -547,7 +803,7 @@
   },
   "answer": "No puedo volar",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*I can't fly* significa *No puedo volar*.",
   "grammar": null,
   "vocab": "fly"
  },
@@ -561,7 +817,7 @@
   },
   "answer": "She can speak English",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Ojo: aunque el sujeto sea **she**, ni *can* ni el verbo principal llevan *-s*: **She can speak English**.",
   "grammar": "can-ability",
   "vocab": "speak"
  },
@@ -592,9 +848,151 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Verbos de actividades y habilidades: *swim* (nadar), *jump* (saltar), *paint* (pintar) y *ski* (esquiar).",
   "grammar": null,
   "vocab": "jump"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 11,
+  "type": "error_correction",
+  "prompt": "Corrige el error típico después de can.",
+  "content": {
+   "incorrect_sentence": "My brother can to ride a motorbike.",
+   "hint": "Can nunca va seguido de to"
+  },
+  "answer": "My brother can ride a motorbike",
+  "accepted_answers": [
+   "My brother can ride a motorcycle"
+  ],
+  "explanation_md": "Después del modal **can** va el verbo base **sin `to`**: *can ride a motorbike*.",
+  "grammar": "can-ability",
+  "vocab": "motorbike"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 12,
+  "type": "error_correction",
+  "prompt": "Corrige el error en tercera persona con can.",
+  "content": {
+   "incorrect_sentence": "She cans paint very well.",
+   "hint": "Can no lleva -s con he/she/it"
+  },
+  "answer": "She can paint very well",
+  "accepted_answers": [],
+  "explanation_md": "Los modales como **can** son invariables: nunca llevan *-s* (*She can paint*, jamás *She cans*).",
+  "grammar": "can-ability",
+  "vocab": "paint"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 13,
+  "type": "fill_blank",
+  "prompt": "Completa la pregunta y la respuesta corta.",
+  "content": {
+   "sentence": "Can we take the subway here? — Yes, we ___.",
+   "hint": "respuesta corta con can",
+   "options": [
+    "can",
+    "do",
+    "are"
+   ]
+  },
+  "answer": "can",
+  "accepted_answers": [],
+  "explanation_md": "Las preguntas con **Can...?** se responden con **can / can't**: *Yes, we can* / *No, we can't*.",
+  "grammar": "can-ability",
+  "vocab": "subway"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la pregunta.",
+  "content": {
+   "words": [
+    "taxi",
+    "call",
+    "you",
+    "Can",
+    "a",
+    "please"
+   ],
+   "translation": "¿Puedes pedir un taxi, por favor?"
+  },
+  "answer": "Can you call a taxi please",
+  "accepted_answers": [
+   "Can you call a taxi, please"
+  ],
+  "explanation_md": "Para pedir un favor invertimos **Can + you + verbo base** (*call a taxi*).",
+  "grammar": "can-ability",
+  "vocab": "taxi"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No sé esquiar, pero sé nadar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "I can't ski, but I can swim",
+  "accepted_answers": [
+   "I can't ski but I can swim",
+   "I cannot ski, but I can swim"
+  ],
+  "explanation_md": "Para decir qué sabes o no sabes hacer (habilidades físicas o idiomas) usamos **can / can't**: *I can't ski, but I can swim*.",
+  "grammar": "can-ability",
+  "vocab": "ski"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Can your dog jump onto the sofa? No, he can't.",
+   "options": [
+    "¿Tu perro puede saltar al sillón? No, no puede.",
+    "¿Tu perro está durmiendo en el sillón? Sí.",
+    "Tu perro salta siempre sobre la cama."
+   ]
+  },
+  "answer": "¿Tu perro puede saltar al sillón? No, no puede.",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta con **Can...?** y respuesta corta negativa **No, he can't**.",
+  "grammar": "can-ability",
+  "vocab": "jump"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: ¿Podemos ir en tren o en barco?",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Can we go by train or by boat",
+  "accepted_answers": [
+   "Can we go by train or boat"
+  ],
+  "explanation_md": "Los medios de transporte con *go* llevan la preposición **by** sin artículo: **by train**, **by boat**, **by bus**.",
+  "grammar": "can-ability",
+  "vocab": "boat"
+ },
+ {
+  "lesson": "u7-l3",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Can you speak Spanish slowly"
+  },
+  "answer": "Can you speak Spanish slowly",
+  "accepted_answers": [],
+  "explanation_md": "Frase muy útil de viaje: **Can you speak...?** para pedir que hablen más despacio.",
+  "grammar": "can-ability",
+  "vocab": "plane"
  },
  {
   "lesson": "u7-l4",
@@ -607,7 +1005,7 @@
   },
   "answer": "studying",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para lo que ocurre **ahora mismo** (*now*) usamos presente continuo: **am/is/are + verbo con -ing** (*studying*).",
   "grammar": "present-continuous",
   "vocab": "study"
  },
@@ -622,7 +1020,7 @@
   },
   "answer": "is",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En presente continuo no olvides el verbo **to be**: con *she* corresponde **is** (*She is cooking*).",
   "grammar": "present-continuous",
   "vocab": "cook"
  },
@@ -638,7 +1036,7 @@
   "accepted_answers": [
    "I'm waiting for the bus"
   ],
-  "explanation_md": null,
+  "explanation_md": "¡Atención! Después de **wait** (*esperar*) siempre va la preposición **for** antes de lo esperado: *waiting **for** the bus*.",
   "grammar": "present-continuous",
   "vocab": "wait"
  },
@@ -654,7 +1052,7 @@
   "accepted_answers": [
    "They're talking"
   ],
-  "explanation_md": null,
+  "explanation_md": "Con **they** usamos **are** + verbo con *-ing*: *They are talking* (*hablando / conversando*).",
   "grammar": "present-continuous",
   "vocab": "talk"
  },
@@ -671,7 +1069,7 @@
    "He is not sleeping",
    "He's not sleeping"
   ],
-  "explanation_md": null,
+  "explanation_md": "Negativa en presente continuo: **isn't** (*is not*) + verbo con *-ing* (*He isn't sleeping*).",
   "grammar": "present-continuous",
   "vocab": "sleep"
  },
@@ -689,7 +1087,7 @@
   },
   "answer": "Are you listening",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "En preguntas de presente continuo invertimos *to be* y sujeto: **Are you listening?**.",
   "grammar": "present-continuous",
   "vocab": "listen"
  },
@@ -708,7 +1106,7 @@
   },
   "answer": "Ella está sonriendo",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Cuando un verbo termina en *-e* muda (*smile*), pierde la *e* al sumar *-ing*: *smile → smiling* (*sonriendo*).",
   "grammar": null,
   "vocab": "smile"
  },
@@ -723,7 +1121,7 @@
   },
   "answer": "sitting",
   "accepted_answers": [],
-  "explanation_md": "Se duplica la consonante: sit → sitting.",
+  "explanation_md": "Los verbos cortos consonante-vocal-consonante como *sit* duplican la consonante final: *sit → **sitting***.",
   "grammar": "present-continuous",
   "vocab": "sit"
  },
@@ -737,7 +1135,7 @@
   },
   "answer": "They are wearing red shirts",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Para ropa que alguien lleva puesta usamos **wear** en continuo: *They are wearing red shirts*.",
   "grammar": "present-continuous",
   "vocab": "wear"
  },
@@ -751,7 +1149,7 @@
   },
   "answer": "What are you doing now",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Pregunta sobre el momento actual: **What + are + you + doing + now?**.",
   "grammar": "present-continuous",
   "vocab": "now"
  },
@@ -782,9 +1180,140 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Verbos frecuentes en escenas cotidianas: *laugh* (reír), *cry* (llorar), *carry* (cargar/llevar) y *answer* (responder).",
   "grammar": null,
   "vocab": "laugh"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Elige el tiempo correcto según la pista temporal.",
+  "content": {
+   "sentence": "Listen! The baby ___ right now.",
+   "hint": "ahora mismo (presente continuo)",
+   "options": [
+    "is crying",
+    "cries",
+    "crying"
+   ]
+  },
+  "answer": "is crying",
+  "accepted_answers": [],
+  "explanation_md": "Con **Listen!** y **right now** (*ahora mismo*) usamos presente continuo: **is crying** (nunca *crying* sin *is*).",
+  "grammar": "present-continuous",
+  "vocab": "right now"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige la oración (falta el auxiliar del presente continuo).",
+  "content": {
+   "incorrect_sentence": "I standing at the bus stop at the moment.",
+   "hint": "Agrega am / is / are antes del verbo con -ing"
+  },
+  "answer": "I am standing at the bus stop at the moment",
+  "accepted_answers": [
+   "I'm standing at the bus stop at the moment"
+  ],
+  "explanation_md": "El verbo con *-ing* no funciona solo: siempre requiere **am / is / are** (*I am standing*).",
+  "grammar": "present-continuous",
+  "vocab": "stand"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la frase.",
+  "content": {
+   "words": [
+    "carrying",
+    "heavy",
+    "He",
+    "is",
+    "bag",
+    "a"
+   ],
+   "translation": "Él está llevando un bolso pesado."
+  },
+  "answer": "He is carrying a heavy bag",
+  "accepted_answers": [
+   "He's carrying a heavy bag"
+  ],
+  "explanation_md": "Al sumar *-ing*, la *-y* final **no** se pierde: *carry → carrying*, *study → studying*.",
+  "grammar": "present-continuous",
+  "vocab": "carry"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Ella está llamando a su madre en este momento.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "She is calling her mother at the moment",
+  "accepted_answers": [
+   "She's calling her mother at the moment",
+   "She is calling her mom at the moment"
+  ],
+  "explanation_md": "En inglés *llamar a alguien* por teléfono no lleva preposición *to*: **calling her mother** + *at the moment*.",
+  "grammar": "present-continuous",
+  "vocab": "at the moment"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 16,
+  "type": "fill_blank",
+  "prompt": " Contrasta rutina vs. ahora mismo.",
+  "content": {
+   "sentence": "I usually walk to work, but today I ___ a taxi.",
+   "hint": "estoy tomando (hoy, excepcionalmente)",
+   "options": [
+    "am taking",
+    "take",
+    "takes"
+   ]
+  },
+  "answer": "am taking",
+  "accepted_answers": [],
+  "explanation_md": "Rutina habitual = presente simple (*I usually walk*); acción temporal de hoy = presente continuo (**am taking**).",
+  "grammar": "present-continuous",
+  "vocab": "call"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 17,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "Look! The teacher is asking a question, and Ana is answering.",
+   "options": [
+    "¡Mira! El profesor está haciendo una pregunta y Ana está respondiendo.",
+    "El profesor siempre hace preguntas difíciles en clase.",
+    "Ana quiere hacerle una pregunta al profesor ahora."
+   ]
+  },
+  "answer": "¡Mira! El profesor está haciendo una pregunta y Ana está respondiendo.",
+  "accepted_answers": [],
+  "explanation_md": "*Ask a question* = hacer una pregunta; *answer* = responder, ambos en presente continuo.",
+  "grammar": "present-continuous",
+  "vocab": "ask"
+ },
+ {
+  "lesson": "u7-l4",
+  "position": 18,
+  "type": "dictation",
+  "prompt": "Escucha y escribe lo que oyes.",
+  "content": {
+   "audio_text": "Are they laughing at the picture"
+  },
+  "answer": "Are they laughing at the picture",
+  "accepted_answers": [],
+  "explanation_md": "Pregunta en presente continuo plural: **Are + they + laughing** (*reírse de algo* = *laugh at*).",
+  "grammar": "present-continuous",
+  "vocab": "look"
  },
  {
   "lesson": "u7-l5",
@@ -797,7 +1326,7 @@
   },
   "answer": "next to",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Al lado de* = **next to** (*The hotel is next to the bank*).",
   "grammar": "prepositions-of-place",
   "vocab": null
  },
@@ -812,7 +1341,7 @@
   },
   "answer": "Turn",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Imperativo para indicaciones: **Turn right** (*Gira a la derecha*).",
   "grammar": "imperatives",
   "vocab": null
  },
@@ -826,7 +1355,7 @@
   },
   "answer": "I can drive",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Habilidad con **can** + verbo base sin *to*: *I can drive*.",
   "grammar": "can-ability",
   "vocab": null
  },
@@ -842,7 +1371,7 @@
   "accepted_answers": [
    "She's reading a book"
   ],
-  "explanation_md": null,
+  "explanation_md": "Acción en progreso con **is + -ing**: *She is reading a book*.",
   "grammar": "present-continuous",
   "vocab": "read"
  },
@@ -861,7 +1390,7 @@
   },
   "answer": "¿Hay un banco cerca?",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "*Is there a bank near here?* pregunta si **hay** un banco cerca.",
   "grammar": "there-is-are",
   "vocab": null
  },
@@ -881,7 +1410,7 @@
   "accepted_answers": [
    "I cannot swim"
   ],
-  "explanation_md": null,
+  "explanation_md": "Orden negativo con modal: sujeto (*I*) + **can't** + verbo base (*swim*).",
   "grammar": "can-ability",
   "vocab": null
  },
@@ -894,8 +1423,10 @@
    "direction": "es-en"
   },
   "answer": "Don't cross the street",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "Do not cross the street"
+  ],
+  "explanation_md": "Imperativo negativo con **Don't** + verbo base: *Don't cross the street*.",
   "grammar": "imperatives",
   "vocab": null
  },
@@ -908,8 +1439,10 @@
    "audio_text": "We are waiting for the train"
   },
   "answer": "We are waiting for the train",
-  "accepted_answers": [],
-  "explanation_md": null,
+  "accepted_answers": [
+   "We're waiting for the train"
+  ],
+  "explanation_md": "Recuerda: *wait* siempre pide **for** (*waiting for the train*).",
   "grammar": "present-continuous",
   "vocab": null
  },
@@ -940,7 +1473,7 @@
   },
   "answer": null,
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Referencias urbanas clave: *street* (calle), *corner* (esquina), *map* (mapa) y *block* (cuadra).",
   "grammar": null,
   "vocab": "street"
  },
@@ -955,7 +1488,7 @@
   },
   "answer": "are",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Con **they** y el marcador **now** usamos **are** en presente continuo (*They are playing*).",
   "grammar": "present-continuous",
   "vocab": null
  },
@@ -969,8 +1502,165 @@
   },
   "answer": "Is there a hospital in your city",
   "accepted_answers": [],
-  "explanation_md": null,
+  "explanation_md": "Pregunta singular con **Is there...?** + lugar (*in your city*).",
   "grammar": "there-is-are",
   "vocab": "hospital"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 12,
+  "type": "fill_blank",
+  "prompt": "Completa la petición cortés.",
+  "content": {
+   "sentence": "Excuse me, ___ you show me the station on the map?",
+   "hint": "¿puedes...?",
+   "options": [
+    "can",
+    "do",
+    "are"
+   ]
+  },
+  "answer": "can",
+  "accepted_answers": [],
+  "explanation_md": "Usamos **Can you...?** para pedir ayuda o indicaciones en la calle con amabilidad.",
+  "grammar": "can-ability",
+  "vocab": "map"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 13,
+  "type": "error_correction",
+  "prompt": "Corrige la elección de tiempo verbal.",
+  "content": {
+   "incorrect_sentence": "Quiet, please! My sister sleeps right now.",
+   "hint": "Right now indica una acción en progreso"
+  },
+  "answer": "Quiet, please! My sister is sleeping right now",
+  "accepted_answers": [
+   "Quiet, please! My sister's sleeping right now",
+   "My sister is sleeping right now"
+  ],
+  "explanation_md": "Con *Quiet, please!* y *right now* describimos lo que pasa en este instante: **is sleeping** (presente continuo).",
+  "grammar": "present-continuous",
+  "vocab": "right now"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 14,
+  "type": "word_order",
+  "prompt": "Ordena la indicación.",
+  "content": {
+   "words": [
+    "at",
+    "left",
+    "Turn",
+    "roundabout",
+    "the"
+   ],
+   "translation": "Gira a la izquierda en la rotonda."
+  },
+  "answer": "Turn left at the roundabout",
+  "accepted_answers": [],
+  "explanation_md": "Imperativo **Turn left** + punto de giro con **at** (*at the roundabout*).",
+  "grammar": "imperatives",
+  "vocab": "roundabout"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 15,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: Él sabe andar en bicicleta, pero no sabe manejar.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "He can ride a bicycle, but he can't drive",
+  "accepted_answers": [
+   "He can ride a bike, but he can't drive",
+   "He can ride a bicycle but he can't drive",
+   "He can ride a bicycle, but he cannot drive"
+  ],
+  "explanation_md": "Expresamos habilidades con **can / can't** + verbo base (*ride a bicycle*, *drive*).",
+  "grammar": "can-ability",
+  "vocab": "bicycle"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 16,
+  "type": "listen_choose",
+  "prompt": "Escucha y elige el significado.",
+  "content": {
+   "audio_text": "I'm standing in front of the bakery. Where are you?",
+   "options": [
+    "Estoy parado delante de la panadería. ¿Dónde estás?",
+    "Voy caminando hacia la panadería. ¿Puedes venir?",
+    "La panadería está detrás de mi casa."
+   ]
+  },
+  "answer": "Estoy parado delante de la panadería. ¿Dónde estás?",
+  "accepted_answers": [],
+  "explanation_md": "*I'm standing* (presente continuo de *stand*) + *in front of the bakery* (delante de la panadería).",
+  "grammar": "present-continuous",
+  "vocab": "bakery"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 17,
+  "type": "translate_write",
+  "prompt": "Traduce al inglés: No tomes un taxi; podemos tomar el subte.",
+  "content": {
+   "direction": "es-en"
+  },
+  "answer": "Don't take a taxi; we can take the subway",
+  "accepted_answers": [
+   "Don't take a taxi, we can take the subway",
+   "Do not take a taxi; we can take the subway",
+   "Don't take a taxi. We can take the subway"
+  ],
+  "explanation_md": "Combina imperativo negativo (**Don't take**) con posibilidad (**we can take**).",
+  "grammar": "imperatives",
+  "vocab": "subway"
+ },
+ {
+  "lesson": "u7-l5",
+  "position": 18,
+  "type": "reading_comprehension",
+  "prompt": "Lee los mensajes entre Clara y Diego y responde las preguntas.",
+  "content": {
+   "passage_md": "**Finding the City Museum**\n\n**Clara (10:15):** Hi Diego! Where are you right now? I am waiting for you at the entrance of the City Museum.\n**Diego (10:16):** Oh no, I think I'm lost! I'm standing opposite the central station, next to a small bakery. Can I walk from here?\n**Clara (10:17):** Yes, you can! It's very near. Don't take a taxi. Cross the street in front of the station and go straight for two blocks. Turn right at the traffic light. The museum is on the left, between the library and the park.\n**Diego (10:18):** Great, I can see the park now! I'm walking fast.",
+   "questions": [
+    {
+     "prompt": "¿Dónde está esperando Clara?",
+     "options": [
+      "En la entrada del Museo de la Ciudad",
+      "Enfrente de la estación central, al lado de una panadería",
+      "Adentro de la biblioteca pública"
+     ],
+     "answer": "En la entrada del Museo de la Ciudad"
+    },
+    {
+     "prompt": "¿Qué indicaciones le da Clara después de cruzar la calle?",
+     "options": [
+      "Seguir derecho dos cuadras y girar a la derecha en el semáforo",
+      "Tomar un taxi y girar a la izquierda en la rotonda",
+      "Seguir cinco cuadras y doblar detrás de la iglesia"
+     ],
+     "answer": "Seguir derecho dos cuadras y girar a la derecha en el semáforo"
+    },
+    {
+     "prompt": "¿Dónde está exactamente el museo?",
+     "options": [
+      "A la izquierda, entre la biblioteca y el parque",
+      "A la derecha, enfrente del hospital",
+      "Al lado del aeropuerto"
+     ],
+     "answer": "A la izquierda, entre la biblioteca y el parque"
+    }
+   ]
+  },
+  "answer": null,
+  "accepted_answers": [],
+  "explanation_md": "Clara escribe *I am waiting for you at the entrance of the City Museum*, le indica *go straight for two blocks. Turn right at the traffic light*, y aclara que el museo está *on the left, between the library and the park*.",
+  "grammar": "imperatives",
+  "vocab": "traffic light"
  }
 ]

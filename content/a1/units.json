@@ -6,5 +6,9 @@
   {"slug": "u5", "position": 5, "title": "Mi rutina diaria", "description": "Presente simple, acciones habituales y frecuencia."},
   {"slug": "u6", "position": 6, "title": "Comida y compras", "description": "Comida, restaurante, cantidades, ropa y precios."},
   {"slug": "u7", "position": 7, "title": "La ciudad y el transporte", "description": "Lugares, direcciones, transporte, can y presente continuo."},
-  {"slug": "u8", "position": 8, "title": "Gustos, trabajo y clima", "description": "Profesiones, pasatiempos, clima y preguntas completas."}
+  {"slug": "u8", "position": 8, "title": "Gustos, trabajo y clima", "description": "Profesiones, pasatiempos, clima, preguntas y conectores básicos."},
+  {"slug": "u9", "position": 9, "title": "Cuerpo, salud y cómo te sientes", "description": "Partes del cuerpo, síntomas básicos, médico y estados de ánimo."},
+  {"slug": "u10", "position": 10, "title": "Ayer y recuerdos", "description": "El verbo to be en pasado (was / were), dónde naciste y qué había."},
+  {"slug": "u11", "position": 11, "title": "El fin de semana pasado", "description": "Pasado simple con verbos regulares (-ed), irregulares esenciales y preguntas con did."},
+  {"slug": "u12", "position": 12, "title": "Viajes, vida digital y planes", "description": "Aeropuerto, hotel, teléfono e internet, planes con going to, invitaciones y examen A1."}
 ]
