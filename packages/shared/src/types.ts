@@ -371,6 +371,13 @@ export interface UserProfileRow {
   reminder_enabled: boolean;
   reminder_hour: number;
   preferred_voice: PreferredVoice;
+  new_cards_per_day: number;
+  max_reviews_per_day: number;
+  day_starts_at: number;
+  autoplay_audio: boolean;
+  show_example_front: boolean;
+  reverse_cards_enabled: boolean;
+  mix_new_with_reviews: boolean;
   timezone: string;
   created_at: string;
   updated_at: string;

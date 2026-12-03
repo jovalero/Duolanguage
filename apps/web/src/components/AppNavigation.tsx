@@ -4,14 +4,18 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import {
+  AlertTriangle,
   BookMarked,
   BookOpen,
   Check,
   Flame,
   Gamepad2,
+  Gift,
+  HelpCircle,
   Layers,
   LogOut,
   Settings,
+  Ticket,
   User,
   UserPlus,
   type LucideIcon,
@@ -19,14 +23,22 @@ import {
 import { createClient } from '@/lib/supabase/client';
 import { readGuestState } from '@/lib/guest-progress';
 import {
+  clearUserLocalData,
+  getDisplayInitials,
+  inspectUnsyncedLocalData,
+  isValidAvatarKey,
+  PENDING_REFERRAL_STORAGE_KEY,
+  type UnsyncedLocalSummary,
+} from '@/lib/account';
+import {
   NAV_ITEMS,
   computeDailyGoalProgress,
   formatLevelProgress,
-  getUserInitials,
   isNavRouteActive,
   type NavTabId,
 } from '@/lib/navigation';
 import { es } from '@/i18n/es';
+import { AVATAR_OPTIONS, accountEs } from '@/i18n/account-es';
 
 const TAB_ICONS: Record<NavTabId, LucideIcon> = {
   learn: BookOpen,
@@ -41,7 +53,10 @@ export interface AppNavigationProps {
   totalLessons: number;
   streakCount: number;
   completedToday: number;
+  dailyTarget?: number;
   userEmail: string | null;
+  displayName?: string | null;
+  avatarKey?: string | null;
   /**
    * Optional list of lesson IDs in the active level so non-path pages
    * (/fichas, /gramatica, /juegos) also hydrate guest localStorage progress.
@@ -56,7 +71,10 @@ export function AppNavigation({
   totalLessons,
   streakCount,
   completedToday,
+  dailyTarget: dailyTargetProp = 1,
   userEmail,
+  displayName = null,
+  avatarKey = null,
   hydrateGuestLessonIds,
   timeZone = 'America/Argentina/Buenos_Aires',
 }: AppNavigationProps) {
@@ -71,6 +89,13 @@ export function AppNavigation({
 
   const [goalPopoverOpen, setGoalPopoverOpen] = useState(false);
   const [accountMenuOpen, setAccountMenuOpen] = useState(false);
+  const [signOutConfirmOpen, setSignOutConfirmOpen] = useState(false);
+  const [unsyncedSummary, setUnsyncedSummary] = useState<UnsyncedLocalSummary>({
+    unsyncedReviewsCount: 0,
+    guestLessonsCount: 0,
+    hasAnyUnsynced: false,
+  });
+  const [signingOut, setSigningOut] = useState(false);
 
   const goalRef = useRef<HTMLDivElement>(null);
   const accountRef = useRef<HTMLDivElement>(null);
@@ -103,7 +128,7 @@ export function AppNavigation({
   }, [userEmail, hydrateGuestLessonIds, timeZone]);
 
   useEffect(() => {
-    if (!goalPopoverOpen && !accountMenuOpen) return;
+    if (!goalPopoverOpen && !accountMenuOpen && !signOutConfirmOpen) return;
 
     const onPointerDown = (event: MouseEvent) => {
       const target = event.target as Node;
@@ -123,6 +148,7 @@ export function AppNavigation({
       if (event.key === 'Escape') {
         setGoalPopoverOpen(false);
         setAccountMenuOpen(false);
+        if (!signingOut) setSignOutConfirmOpen(false);
       }
     };
 
@@ -132,7 +158,16 @@ export function AppNavigation({
       document.removeEventListener('mousedown', onPointerDown);
       document.removeEventListener('keydown', onKeyDown);
     };
-  }, [goalPopoverOpen, accountMenuOpen]);
+  }, [goalPopoverOpen, accountMenuOpen, signOutConfirmOpen, signingOut]);
+
+  useEffect(() => {
+    if (!userEmail || typeof window === 'undefined') return;
+    const pendingRef = window.localStorage.getItem(PENDING_REFERRAL_STORAGE_KEY);
+    if (!pendingRef) return;
+    window.localStorage.removeItem(PENDING_REFERRAL_STORAGE_KEY);
+    const supabase = createClient();
+    void supabase.rpc('claim_referral', { p_code: pendingRef });
+  }, [userEmail]);
 
   const effectiveCompleted = guestHydrated
     ? guestHydrated.completedCount
@@ -154,7 +189,7 @@ export function AppNavigation({
     [effectiveCompleted, totalLessons]
   );
 
-  const dailyTarget = 1;
+  const dailyTarget = Math.max(1, dailyTargetProp);
   const dailyGoalPct = Math.min(
     100,
     Math.round((Math.min(effectiveCompletedToday, dailyTarget) / dailyTarget) * 100)
@@ -165,13 +200,53 @@ export function AppNavigation({
   const ringCircumference = 2 * Math.PI * ringRadius;
   const ringOffset = ringCircumference * (1 - dailyGoalPct / 100);
 
-  const initials = useMemo(() => getUserInitials(userEmail), [userEmail]);
+  const initials = useMemo(
+    () => getDisplayInitials(displayName, userEmail),
+    [displayName, userEmail]
+  );
+  const avatarOption = isValidAvatarKey(avatarKey)
+    ? AVATAR_OPTIONS.find((opt) => opt.key === avatarKey)
+    : undefined;
+  const accountDisplayTitle = displayName?.trim() || userEmail || '';
 
-  const handleSignOut = async () => {
+  const openSignOutPrompt = () => {
     setAccountMenuOpen(false);
+    setUnsyncedSummary(inspectUnsyncedLocalData());
+    setSignOutConfirmOpen(true);
+  };
+
+  const executeSignOut = async () => {
+    setSigningOut(true);
     const supabase = createClient();
-    await supabase.auth.signOut();
-    router.refresh();
+    try {
+      if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+        const reg = await navigator.serviceWorker
+          .getRegistration()
+          .catch(() => undefined);
+        const sub = await reg?.pushManager?.getSubscription().catch(() => null);
+        if (sub) {
+          await sub.unsubscribe().catch(() => undefined);
+        }
+      }
+
+      const {
+        data: { user },
+      } = await supabase.auth.getUser().catch(() => ({ data: { user: null } }));
+      if (user) {
+        await supabase
+          .from('user_profiles')
+          .update({ push_subscription: null })
+          .eq('user_id', user.id);
+      }
+
+      clearUserLocalData();
+      await supabase.auth.signOut();
+      setSignOutConfirmOpen(false);
+      router.push('/');
+      router.refresh();
+    } finally {
+      setSigningOut(false);
+    }
   };
 
   return (
@@ -317,7 +392,7 @@ export function AppNavigation({
                       aria-hidden="true"
                       className="absolute text-[9px] font-extrabold text-slate-700"
                     >
-                      0/1
+                      {Math.min(effectiveCompletedToday, dailyTarget)}/{dailyTarget}
                     </span>
                   )}
                 </span>
@@ -374,7 +449,13 @@ export function AppNavigation({
                   className="flex h-11 w-11 items-center justify-center rounded-xl transition hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
                 >
                   <span className="flex h-9 w-9 items-center justify-center rounded-full border border-emerald-200 bg-emerald-100 text-xs font-extrabold text-emerald-800">
-                    {initials}
+                    {avatarOption ? (
+                      <span aria-hidden="true" className="text-base">
+                        {avatarOption.symbol}
+                      </span>
+                    ) : (
+                      initials
+                    )}
                   </span>
                 </button>
 
@@ -382,14 +463,14 @@ export function AppNavigation({
                   <div
                     role="menu"
                     aria-label={es.header.accountMenuAriaLabel(userEmail)}
-                    className="absolute top-full right-0 z-50 mt-2 w-56 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lg"
+                    className="absolute top-full right-0 z-50 mt-2 w-60 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lg"
                   >
                     <div className="border-b border-slate-100 px-3 py-2">
                       <p className="text-[11px] font-semibold text-slate-500">
                         {es.header.accountSignedInAs}
                       </p>
                       <p className="truncate text-xs font-bold text-slate-900">
-                        {userEmail}
+                        {accountDisplayTitle}
                       </p>
                     </div>
 
@@ -401,7 +482,7 @@ export function AppNavigation({
                         className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
                       >
                         <User aria-hidden="true" className="h-4 w-4 text-slate-500" />
-                        <span>{es.header.menuProfile}</span>
+                        <span>{accountEs.menu.profile}</span>
                       </Link>
 
                       <Link
@@ -414,20 +495,59 @@ export function AppNavigation({
                           aria-hidden="true"
                           className="h-4 w-4 text-slate-500"
                         />
-                        <span>{es.header.menuSettings}</span>
+                        <span>{accountEs.menu.settings}</span>
+                      </Link>
+
+                      <Link
+                        role="menuitem"
+                        href="/cupon"
+                        onClick={() => setAccountMenuOpen(false)}
+                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      >
+                        <Ticket
+                          aria-hidden="true"
+                          className="h-4 w-4 text-slate-500"
+                        />
+                        <span>{accountEs.menu.coupon}</span>
+                      </Link>
+
+                      <Link
+                        role="menuitem"
+                        href="/ayuda"
+                        onClick={() => setAccountMenuOpen(false)}
+                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      >
+                        <HelpCircle
+                          aria-hidden="true"
+                          className="h-4 w-4 text-slate-500"
+                        />
+                        <span>{accountEs.menu.help}</span>
+                      </Link>
+
+                      <Link
+                        role="menuitem"
+                        href="/invitar"
+                        onClick={() => setAccountMenuOpen(false)}
+                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      >
+                        <Gift
+                          aria-hidden="true"
+                          className="h-4 w-4 text-slate-500"
+                        />
+                        <span>{accountEs.menu.invite}</span>
                       </Link>
 
                       <button
                         role="menuitem"
                         type="button"
-                        onClick={handleSignOut}
-                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                        onClick={openSignOutPrompt}
+                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl border-t border-slate-100 px-3 py-2 text-left text-sm font-semibold text-rose-700 transition hover:bg-rose-50 focus-visible:outline-2 focus-visible:outline-emerald-600"
                       >
                         <LogOut
                           aria-hidden="true"
-                          className="h-4 w-4 text-slate-500"
+                          className="h-4 w-4 text-rose-600"
                         />
-                        <span>{es.header.menuSignOut}</span>
+                        <span>{accountEs.menu.signOut}</span>
                       </button>
                     </div>
                   </div>
@@ -483,6 +603,71 @@ export function AppNavigation({
           })}
         </div>
       </nav>
+
+      {/* Sign-out confirmation modal (checks unsynced local reviews & cleans device data) */}
+      {signOutConfirmOpen ? (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="signout-dialog-title"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-slate-900/50 p-4 sm:items-center"
+        >
+          <div className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl">
+            <h2
+              id="signout-dialog-title"
+              className="text-lg font-extrabold text-slate-900"
+            >
+              {accountEs.signOutModal.title}
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              {accountEs.signOutModal.description}
+            </p>
+
+            {unsyncedSummary.hasAnyUnsynced ? (
+              <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-amber-950">
+                <AlertTriangle
+                  aria-hidden="true"
+                  className="mt-0.5 h-5 w-5 shrink-0 text-amber-600"
+                />
+                <div className="text-xs leading-relaxed">
+                  <p className="font-bold">
+                    {accountEs.signOutModal.unsyncedWarningTitle}
+                  </p>
+                  <p className="mt-0.5">
+                    {accountEs.signOutModal.unsyncedWarningBody(
+                      unsyncedSummary.unsyncedReviewsCount,
+                      unsyncedSummary.guestLessonsCount
+                    )}
+                  </p>
+                </div>
+              </div>
+            ) : null}
+
+            <div className="mt-6 flex flex-col gap-2 sm:flex-row-reverse">
+              <button
+                type="button"
+                onClick={() => void executeSignOut()}
+                disabled={signingOut}
+                className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl bg-rose-700 px-4 py-2 text-sm font-bold text-white transition hover:bg-rose-800 disabled:opacity-60"
+              >
+                {signingOut
+                  ? accountEs.signOutModal.signingOut
+                  : unsyncedSummary.hasAnyUnsynced
+                    ? accountEs.signOutModal.confirm
+                    : accountEs.signOutModal.confirmClean}
+              </button>
+              <button
+                type="button"
+                onClick={() => setSignOutConfirmOpen(false)}
+                disabled={signingOut}
+                className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-slate-700 transition hover:bg-slate-50"
+              >
+                {accountEs.signOutModal.cancel}
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </>
   );
 }

@@ -1,30 +1,46 @@
 'use client';
 
+import { readLocalPreferences, type PreferredVoice } from './preferences';
+
 let activeAudio: HTMLAudioElement | null = null;
 
-function pickBestEnglishVoice(accent: 'en-US' | 'en-GB' = 'en-US'): SpeechSynthesisVoice | null {
+export function getEffectiveVoiceAccent(
+  preferredVoice?: PreferredVoice
+): 'en-US' | 'en-GB' {
+  const voice = preferredVoice ?? readLocalPreferences().preferredVoice;
+  return voice === 'uk' ? 'en-GB' : 'en-US';
+}
+
+function pickBestEnglishVoice(
+  accent: 'en-US' | 'en-GB' = 'en-US'
+): SpeechSynthesisVoice | null {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     return null;
   }
   const voices = window.speechSynthesis.getVoices();
   if (voices.length === 0) return null;
 
-  const preferredNames = [
-    'Google US English',
-    'Samantha',
-    'Microsoft Aria Online',
-    'Microsoft Jenny Online',
-    'Google UK English Female',
-    'Daniel',
-  ];
+  const targetPrefix = accent.toLowerCase();
+  const accentPreferredNames =
+    accent === 'en-GB'
+      ? ['Google UK English', 'Daniel', 'Serena', 'Martha', 'Microsoft Libby', 'Microsoft Ryan']
+      : ['Google US English', 'Samantha', 'Microsoft Aria Online', 'Microsoft Jenny Online'];
 
-  for (const name of preferredNames) {
+  for (const name of accentPreferredNames) {
+    const match = voices.find(
+      (v) => v.name.includes(name) && v.lang.toLowerCase().startsWith(targetPrefix)
+    );
+    if (match) return match;
+  }
+
+  for (const name of accentPreferredNames) {
     const match = voices.find((v) => v.name.includes(name));
     if (match) return match;
   }
 
   return (
-    voices.find((v) => v.lang === accent) ||
+    voices.find((v) => v.lang.toLowerCase() === targetPrefix) ||
+    voices.find((v) => v.lang.toLowerCase().startsWith(targetPrefix)) ||
     voices.find((v) => v.lang.toLowerCase().startsWith('en')) ||
     null
   );
@@ -57,9 +73,10 @@ export function playEnglishAudio({
   text,
   audioAssetId,
   slow = false,
-  accent = 'en-US',
+  accent,
   onEnd,
 }: SpeakOptions): void {
+  const effectiveAccent = accent ?? getEffectiveVoiceAccent();
   stopAudio();
 
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -75,16 +92,28 @@ export function playEnglishAudio({
     };
     audio.onerror = () => {
       activeAudio = null;
-      speakWithWebTts(text, slow, accent, onEnd);
+      speakWithWebTts(text, slow, effectiveAccent, onEnd);
     };
     void audio.play().catch(() => {
       activeAudio = null;
-      speakWithWebTts(text, slow, accent, onEnd);
+      speakWithWebTts(text, slow, effectiveAccent, onEnd);
     });
     return;
   }
 
-  speakWithWebTts(text, slow, accent, onEnd);
+  speakWithWebTts(text, slow, effectiveAccent, onEnd);
+}
+
+export function testEnglishVoice(
+  phrase: string,
+  preferredVoice: PreferredVoice,
+  onEnd?: () => void
+): void {
+  playEnglishAudio({
+    text: phrase,
+    accent: getEffectiveVoiceAccent(preferredVoice),
+    onEnd,
+  });
 }
 
 function speakWithWebTts(

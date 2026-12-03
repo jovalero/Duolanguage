@@ -121,6 +121,7 @@ export default async function LessonPage({
   let userContext: {
     userId: string;
     streakCount: number;
+    longestStreak: number;
     lastActivityDate: string | null;
     timezone: string;
   } | null = null;
@@ -128,13 +129,14 @@ export default async function LessonPage({
   if (userId) {
     const { data: profile } = await supabase
       .from('user_profiles')
-      .select('streak_count, last_activity_date, timezone')
+      .select('streak_count, longest_streak, last_activity_date, timezone')
       .eq('user_id', userId)
       .maybeSingle();
 
     userContext = {
       userId,
       streakCount: profile?.streak_count ?? 0,
+      longestStreak: profile?.longest_streak ?? profile?.streak_count ?? 0,
       lastActivityDate: profile?.last_activity_date ?? null,
       timezone: profile?.timezone ?? 'America/Argentina/Buenos_Aires',
     };

@@ -69,6 +69,7 @@ interface LessonPlayerProps {
   userContext: {
     userId: string;
     streakCount: number;
+    longestStreak: number;
     lastActivityDate: string | null;
     timezone: string;
   } | null;
@@ -238,6 +239,14 @@ export function LessonPlayerClient({
           } else {
             setStatus('wrong');
           }
+          if (userContext) {
+            const supabase = createClient();
+            void supabase.rpc('register_attempt', {
+              p_exercise_id: currentExercise.id,
+              p_answer: `pairs_mistakes:${pairMistakes}`,
+              p_is_correct: cleanRun,
+            });
+          }
         }
       } else {
         setPairMistakes((m) => m + 1);
@@ -299,6 +308,19 @@ export function LessonPlayerClient({
     readingAnswers,
   ]);
 
+  const recordExerciseAttempt = useCallback(
+    (exerciseId: string, givenAnswer: string, isCorrect: boolean) => {
+      if (!userContext) return;
+      const supabase = createClient();
+      void supabase.rpc('register_attempt', {
+        p_exercise_id: exerciseId,
+        p_answer: givenAnswer,
+        p_is_correct: isCorrect,
+      });
+    },
+    [userContext]
+  );
+
   const handleCheck = () => {
     if (!currentExercise || status !== 'answering') return;
 
@@ -316,12 +338,18 @@ export function LessonPlayerClient({
       } else {
         setStatus('wrong');
       }
+      recordExerciseAttempt(
+        currentExercise.id,
+        JSON.stringify(readingAnswers),
+        allOk
+      );
       return;
     }
 
     if (currentExercise.type === 'writing_prompt') {
       setCorrectCount((prev) => prev + 1);
       setStatus('correct');
+      recordExerciseAttempt(currentExercise.id, textInput, true);
       return;
     }
 
@@ -352,6 +380,7 @@ export function LessonPlayerClient({
     } else {
       setStatus('wrong');
     }
+    recordExerciseAttempt(currentExercise.id, candidate, ok);
   };
 
   const persistCompletion = useCallback(
@@ -428,6 +457,7 @@ export function LessonPlayerClient({
             {
               user_id: userContext.userId,
               streak_count: computed.streakCount,
+              longest_streak: Math.max(userContext.longestStreak, computed.streakCount),
               last_activity_date: computed.lastActivityDate,
             },
             { onConflict: 'user_id' }

@@ -36,14 +36,28 @@ export const viewport: Viewport = {
   themeColor: '#059669',
 };
 
+const PREFS_BOOTSTRAP_SCRIPT = `
+try {
+  var raw = localStorage.getItem('duolanguage:prefs:v1');
+  if (raw) {
+    var p = JSON.parse(raw);
+    if (p && p.reduceMotion) document.documentElement.dataset.reduceMotion = 'true';
+    if (p && (p.textSize === 'large' || p.textSize === 'xlarge')) {
+      document.documentElement.dataset.textSize = p.textSize;
+    }
+  }
+} catch (_) {}
+`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" suppressHydrationWarning>
       <body className="min-h-dvh bg-slate-50 font-sans text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900">
+        <script dangerouslySetInnerHTML={{ __html: PREFS_BOOTSTRAP_SCRIPT }} />
         {children}
       </body>
     </html>

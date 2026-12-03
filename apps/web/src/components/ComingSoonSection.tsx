@@ -43,7 +43,10 @@ export function ComingSoonSection({
         totalLessons={navData.totalLessons}
         streakCount={navData.streakCount}
         completedToday={navData.completedToday}
+        dailyTarget={navData.dailyTarget}
         userEmail={navData.userEmail}
+        displayName={navData.displayName}
+        avatarKey={navData.avatarKey}
         hydrateGuestLessonIds={navData.lessonIds}
         timeZone={navData.timeZone}
       />

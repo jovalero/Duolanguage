@@ -11,6 +11,7 @@ import {
   type PathUnitItem,
 } from '@/components/LearningPathClient';
 import { computeDailyGoalProgress } from '@/lib/navigation';
+import { normalizeDailyGoalLessons } from '@/lib/preferences';
 
 export default async function HomePage({
   searchParams,
@@ -24,8 +25,15 @@ export default async function HomePage({
   const claims = claimsResult.data?.claims;
   const userId = typeof claims?.sub === 'string' ? claims.sub : null;
   const userEmail = typeof claims?.email === 'string' ? claims.email : null;
+  const userMeta =
+    claims && typeof claims.user_metadata === 'object' && claims.user_metadata !== null
+      ? (claims.user_metadata as Record<string, unknown>)
+      : null;
+  const dailyTarget = normalizeDailyGoalLessons(userMeta?.daily_goal_lessons);
 
   let initialStreak = 0;
+  let displayName: string | null = null;
+  let avatarKey: string | null = null;
   let profileLevelCode = 'A1';
   let timeZone = 'America/Argentina/Buenos_Aires';
   let lastActivityDate: string | null = null;
@@ -36,7 +44,7 @@ export default async function HomePage({
     const [profileRes, progressRes] = await Promise.all([
       supabase
         .from('user_profiles')
-        .select('streak_count, current_level_code, last_activity_date, timezone')
+        .select('streak_count, display_name, avatar_key, current_level_code, last_activity_date, timezone')
         .eq('user_id', userId)
         .maybeSingle(),
       supabase
@@ -46,6 +54,8 @@ export default async function HomePage({
     ]);
 
     initialStreak = profileRes.data?.streak_count ?? 0;
+    displayName = profileRes.data?.display_name ?? null;
+    avatarKey = profileRes.data?.avatar_key ?? null;
     if (profileRes.data?.current_level_code) {
       profileLevelCode = profileRes.data.current_level_code;
     }
@@ -71,7 +81,7 @@ export default async function HomePage({
     completedTimestamps,
     lastActivityDate,
     timeZone,
-    dailyTarget: 1,
+    dailyTarget,
   });
 
   const validCodes = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -215,6 +225,9 @@ export default async function HomePage({
       canDo={canDo}
       units={units}
       userEmail={userEmail}
+      displayName={displayName}
+      avatarKey={avatarKey}
+      dailyTarget={dailyTarget}
       initialStreak={initialStreak}
       initialCompletedToday={dailyGoal.completedToday}
       timeZone={timeZone}

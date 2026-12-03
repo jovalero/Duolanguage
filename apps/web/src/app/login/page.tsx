@@ -1,20 +1,69 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, CheckCircle2, Loader2, Lock, Mail, Sparkles } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Gift, Loader2, Lock, Mail, Sparkles } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { syncGuestProgressToAccount } from '@/lib/guest-progress';
+import {
+  normalizeReferralCode,
+  PENDING_REFERRAL_STORAGE_KEY,
+} from '@/lib/account';
 
 export default function LoginPage() {
   const router = useRouter();
   const [mode, setMode] = useState<'signin' | 'signup'>('signin');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [referralCode, setReferralCode] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [infoMsg, setInfoMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    const rawRef = params.get('ref');
+    if (rawRef) {
+      const clean = normalizeReferralCode(rawRef);
+      if (clean.length === 8) {
+        setReferralCode(clean);
+        setMode('signup');
+        try {
+          window.localStorage.setItem(PENDING_REFERRAL_STORAGE_KEY, clean);
+        } catch {
+          // Ignore
+        }
+        return;
+      }
+    }
+    try {
+      const saved = window.localStorage.getItem(PENDING_REFERRAL_STORAGE_KEY);
+      if (saved && saved.length === 8) {
+        setReferralCode(saved);
+      }
+    } catch {
+      // Ignore
+    }
+  }, []);
+
+  const claimPendingReferralIfAny = async (
+    supabase: ReturnType<typeof createClient>
+  ) => {
+    const codeToClaim =
+      referralCode ??
+      (typeof window !== 'undefined'
+        ? window.localStorage.getItem(PENDING_REFERRAL_STORAGE_KEY)
+        : null);
+    if (!codeToClaim) return;
+    await supabase.rpc('claim_referral', { p_code: codeToClaim });
+    try {
+      window.localStorage.removeItem(PENDING_REFERRAL_STORAGE_KEY);
+    } catch {
+      // Ignore
+    }
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -40,6 +89,7 @@ export default function LoginPage() {
         }
         if (data.user) {
           await syncGuestProgressToAccount(supabase, data.user.id);
+          await claimPendingReferralIfAny(supabase);
         }
         router.push('/');
         router.refresh();
@@ -57,6 +107,7 @@ export default function LoginPage() {
         }
         if (data.user && data.session) {
           await syncGuestProgressToAccount(supabase, data.user.id);
+          await claimPendingReferralIfAny(supabase);
           router.push('/');
           router.refresh();
           return;
@@ -95,6 +146,13 @@ export default function LoginPage() {
               </p>
             </div>
           </div>
+
+          {referralCode ? (
+            <div className="mt-4 flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-800">
+              <Gift className="h-4 w-4 shrink-0 text-emerald-700" />
+              <span>Invitación aplicada · Código {referralCode}</span>
+            </div>
+          ) : null}
 
           <div className="mt-6 grid grid-cols-2 rounded-2xl bg-slate-100 p-1">
             <button

@@ -64,6 +64,9 @@ interface Props {
   canDo: string[];
   units: PathUnitItem[];
   userEmail: string | null;
+  displayName?: string | null;
+  avatarKey?: string | null;
+  dailyTarget?: number;
   initialStreak: number;
   initialCompletedToday?: number;
   timeZone?: string;
@@ -81,6 +84,9 @@ export function LearningPathClient({
   canDo,
   units,
   userEmail,
+  displayName = null,
+  avatarKey = null,
+  dailyTarget = 1,
   initialStreak,
   initialCompletedToday = 0,
   timeZone = 'America/Argentina/Buenos_Aires',
@@ -183,7 +189,10 @@ export function LearningPathClient({
         totalLessons={totalLessons}
         streakCount={effectiveStreak}
         completedToday={effectiveCompletedToday}
+        dailyTarget={dailyTarget}
         userEmail={userEmail}
+        displayName={displayName}
+        avatarKey={avatarKey}
         timeZone={timeZone}
       />
 
