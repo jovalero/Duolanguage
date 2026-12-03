@@ -12,6 +12,86 @@ export type Database = {
   };
   public: {
     Tables: {
+      coupon_attempts: {
+        Row: {
+          attempted_at: string;
+          id: number;
+          user_id: string;
+        };
+        Insert: {
+          attempted_at?: string;
+          id?: never;
+          user_id: string;
+        };
+        Update: {
+          attempted_at?: string;
+          id?: never;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      coupon_redemptions: {
+        Row: {
+          coupon_id: string;
+          redeemed_at: string;
+          user_id: string;
+        };
+        Insert: {
+          coupon_id: string;
+          redeemed_at?: string;
+          user_id: string;
+        };
+        Update: {
+          coupon_id?: string;
+          redeemed_at?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'coupon_redemptions_coupon_id_fkey';
+            columns: ['coupon_id'];
+            isOneToOne: false;
+            referencedRelation: 'coupons';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      coupons: {
+        Row: {
+          active: boolean;
+          code: string;
+          created_at: string;
+          duration_days: number | null;
+          entitlement: string;
+          id: string;
+          max_redemptions: number | null;
+          redemptions: number;
+          valid_until: string | null;
+        };
+        Insert: {
+          active?: boolean;
+          code: string;
+          created_at?: string;
+          duration_days?: number | null;
+          entitlement: string;
+          id?: string;
+          max_redemptions?: number | null;
+          redemptions?: number;
+          valid_until?: string | null;
+        };
+        Update: {
+          active?: boolean;
+          code?: string;
+          created_at?: string;
+          duration_days?: number | null;
+          entitlement?: string;
+          id?: string;
+          max_redemptions?: number | null;
+          redemptions?: number;
+          valid_until?: string | null;
+        };
+        Relationships: [];
+      };
       exercises: {
         Row: {
           accepted_answers: string[];
@@ -260,6 +340,72 @@ export type Database = {
         };
         Relationships: [];
       };
+      referral_codes: {
+        Row: {
+          code: string;
+          created_at: string;
+          user_id: string;
+        };
+        Insert: {
+          code: string;
+          created_at?: string;
+          user_id: string;
+        };
+        Update: {
+          code?: string;
+          created_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      referrals: {
+        Row: {
+          created_at: string;
+          referred_id: string;
+          referrer_id: string;
+        };
+        Insert: {
+          created_at?: string;
+          referred_id: string;
+          referrer_id: string;
+        };
+        Update: {
+          created_at?: string;
+          referred_id?: string;
+          referrer_id?: string;
+        };
+        Relationships: [];
+      };
+      support_messages: {
+        Row: {
+          category: string;
+          created_at: string;
+          email: string | null;
+          id: number;
+          message: string;
+          status: string;
+          user_id: string | null;
+        };
+        Insert: {
+          category: string;
+          created_at?: string;
+          email?: string | null;
+          id?: never;
+          message: string;
+          status?: string;
+          user_id?: string | null;
+        };
+        Update: {
+          category?: string;
+          created_at?: string;
+          email?: string | null;
+          id?: never;
+          message?: string;
+          status?: string;
+          user_id?: string | null;
+        };
+        Relationships: [];
+      };
       units: {
         Row: {
           created_at: string;
@@ -301,6 +447,30 @@ export type Database = {
           },
         ];
       };
+      user_entitlements: {
+        Row: {
+          created_at: string;
+          entitlement: string;
+          expires_at: string | null;
+          source: string;
+          user_id: string;
+        };
+        Insert: {
+          created_at?: string;
+          entitlement: string;
+          expires_at?: string | null;
+          source?: string;
+          user_id: string;
+        };
+        Update: {
+          created_at?: string;
+          entitlement?: string;
+          expires_at?: string | null;
+          source?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       user_lesson_progress: {
         Row: {
           completed_at: string | null;
@@ -338,33 +508,51 @@ export type Database = {
       };
       user_profiles: {
         Row: {
+          avatar_key: string | null;
           created_at: string;
           current_level_code: string;
+          display_name: string | null;
           expo_push_token: string | null;
           last_activity_date: string | null;
+          longest_streak: number;
+          preferred_voice: string;
           push_subscription: Json | null;
+          reminder_enabled: boolean;
+          reminder_hour: number;
           streak_count: number;
           timezone: string;
           updated_at: string;
           user_id: string;
         };
         Insert: {
+          avatar_key?: string | null;
           created_at?: string;
           current_level_code?: string;
+          display_name?: string | null;
           expo_push_token?: string | null;
           last_activity_date?: string | null;
+          longest_streak?: number;
+          preferred_voice?: string;
           push_subscription?: Json | null;
+          reminder_enabled?: boolean;
+          reminder_hour?: number;
           streak_count?: number;
           timezone?: string;
           updated_at?: string;
           user_id: string;
         };
         Update: {
+          avatar_key?: string | null;
           created_at?: string;
           current_level_code?: string;
+          display_name?: string | null;
           expo_push_token?: string | null;
           last_activity_date?: string | null;
+          longest_streak?: number;
+          preferred_voice?: string;
           push_subscription?: Json | null;
+          reminder_enabled?: boolean;
+          reminder_hour?: number;
           streak_count?: number;
           timezone?: string;
           updated_at?: string;
@@ -503,6 +691,10 @@ export type Database = {
       [_ in never]: never;
     };
     Functions: {
+      claim_referral: {
+        Args: { p_code: string };
+        Returns: Json;
+      };
       get_level_exam: {
         Args: { p_level_code: string; p_limit?: number };
         Returns: {
@@ -526,6 +718,18 @@ export type Database = {
           isOneToOne: false;
           isSetofReturn: true;
         };
+      };
+      get_or_create_referral_code: {
+        Args: Record<PropertyKey, never>;
+        Returns: string;
+      };
+      get_referral_stats: {
+        Args: Record<PropertyKey, never>;
+        Returns: number;
+      };
+      redeem_coupon: {
+        Args: { p_code: string };
+        Returns: Json;
       };
     };
     Enums: {

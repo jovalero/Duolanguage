@@ -346,15 +346,52 @@ export interface ExerciseRow {
   updated_at: string;
 }
 
+export type PreferredVoice = 'auto' | 'us' | 'uk';
+export type SupportCategory =
+  | 'cuenta'
+  | 'lecciones'
+  | 'fichas'
+  | 'audio'
+  | 'instalacion'
+  | 'sugerencia'
+  | 'otro';
+export type SupportStatus = 'new' | 'read' | 'answered';
+export type EntitlementCode = 'beta_access' | 'premium';
+
 export interface UserProfileRow {
   user_id: string;
   current_level_code: LevelCode;
   streak_count: number;
+  longest_streak: number;
+  display_name: string | null;
+  avatar_key: string | null;
   last_activity_date: string | null;
   expo_push_token: string | null;
+  push_subscription: Record<string, unknown> | null;
+  reminder_enabled: boolean;
+  reminder_hour: number;
+  preferred_voice: PreferredVoice;
   timezone: string;
   created_at: string;
   updated_at: string;
+}
+
+export interface SupportMessageRow {
+  id: number;
+  user_id: string | null;
+  email: string | null;
+  category: SupportCategory;
+  message: string;
+  status: SupportStatus;
+  created_at: string;
+}
+
+export interface UserEntitlementRow {
+  user_id: string;
+  entitlement: EntitlementCode;
+  expires_at: string | null;
+  source: string;
+  created_at: string;
 }
 
 export interface UserLessonProgressRow {
