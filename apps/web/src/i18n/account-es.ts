@@ -187,6 +187,7 @@ export const accountEs = {
   menu: {
     profile: 'Mi perfil',
     settings: 'Configuración',
+    darkMode: 'Modo oscuro',
     coupon: 'Activa tu cupón',
     help: 'Ayuda',
     invite: 'Invitar a mis amigos',
@@ -326,6 +327,9 @@ export const accountEs = {
     },
     accessibility: {
       heading: 'Accesibilidad',
+      darkModeLabel: 'Modo oscuro',
+      darkModeHelper:
+        'Oscurece los fondos y mejora la comodidad visual en ambientes con poca luz.',
       reduceMotionLabel: 'Reducir movimiento',
       reduceMotionHelper: 'Minimiza animaciones y transiciones en toda la interfaz.',
       textSizeLabel: 'Tamaño de texto',

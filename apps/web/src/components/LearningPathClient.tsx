@@ -316,7 +316,7 @@ export function LearningPathClient({
                 className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xs"
               >
                 {/* Unit Banner */}
-                <div className="border-b border-slate-100 bg-gradient-to-br from-slate-900 to-slate-800 p-5 text-white">
+                <div className="border-b border-slate-100 bg-gradient-to-br from-slate-900 to-slate-800 p-5 text-white dark:border-slate-700 dark:from-slate-800 dark:to-slate-900">
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
                       <span className="inline-block rounded-lg bg-emerald-500/20 px-2.5 py-0.5 text-xs font-bold text-emerald-300">

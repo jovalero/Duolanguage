@@ -345,10 +345,10 @@ export function ProfileClient({
           </div>
           <div className="flex items-center gap-1 text-[11px] font-medium text-slate-500">
             <span>{accountEs.profile.heatmapLess}</span>
-            <span className="h-3 w-3 rounded-[3px] bg-slate-100" aria-hidden="true" />
-            <span className="h-3 w-3 rounded-[3px] bg-emerald-200" aria-hidden="true" />
-            <span className="h-3 w-3 rounded-[3px] bg-emerald-400" aria-hidden="true" />
-            <span className="h-3 w-3 rounded-[3px] bg-emerald-700" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-[3px] bg-slate-100 dark:bg-slate-800" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-[3px] bg-emerald-200 dark:bg-emerald-900" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-[3px] bg-emerald-400 dark:bg-emerald-700" aria-hidden="true" />
+            <span className="h-3 w-3 rounded-[3px] bg-emerald-700 dark:bg-emerald-500" aria-hidden="true" />
             <span>{accountEs.profile.heatmapMore}</span>
           </div>
         </div>
@@ -361,12 +361,12 @@ export function ProfileClient({
           {heatmapCells.map((cell) => {
             const colorClass =
               cell.intensity === 0
-                ? 'bg-slate-100'
+                ? 'bg-slate-100 dark:bg-slate-800'
                 : cell.intensity === 1
-                  ? 'bg-emerald-200'
+                  ? 'bg-emerald-200 dark:bg-emerald-900'
                   : cell.intensity === 2
-                    ? 'bg-emerald-500'
-                    : 'bg-emerald-700';
+                    ? 'bg-emerald-500 dark:bg-emerald-700'
+                    : 'bg-emerald-700 dark:bg-emerald-500';
 
             return (
               <div

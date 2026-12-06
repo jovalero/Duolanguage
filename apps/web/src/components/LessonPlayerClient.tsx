@@ -42,6 +42,7 @@ import {
 import { recordGuestLessonCompletion } from '@/lib/guest-progress';
 import { computeNextStreak, getLocalIsoDate } from '@/lib/streak';
 import { RichText } from './RichText';
+import { ThemeToggleButton } from './ThemeToggleButton';
 
 export interface PlayableExercise {
   id: string;
@@ -827,6 +828,8 @@ export function LessonPlayerClient({
           <span className="text-xs font-bold tabular-nums text-slate-500">
             {currentIndex + 1}/{totalExercises}
           </span>
+
+          <ThemeToggleButton className="-mr-1.5" />
         </div>
       </header>
 

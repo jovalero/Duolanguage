@@ -10,6 +10,7 @@ import {
   normalizeReferralCode,
   PENDING_REFERRAL_STORAGE_KEY,
 } from '@/lib/account';
+import { ThemeToggleButton } from '@/components/ThemeToggleButton';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -124,13 +125,16 @@ export default function LoginPage() {
   return (
     <main className="flex min-h-dvh flex-col justify-between bg-slate-50 px-4 py-6 pb-safe">
       <div className="mx-auto w-full max-w-md">
-        <Link
-          href="/"
-          className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-200/60"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          Volver al curso
-        </Link>
+        <div className="flex items-center justify-between gap-2">
+          <Link
+            href="/"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-200/60"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Volver al curso
+          </Link>
+          <ThemeToggleButton />
+        </div>
 
         <div className="mt-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-xs sm:p-8">
           <div className="flex items-center gap-3">

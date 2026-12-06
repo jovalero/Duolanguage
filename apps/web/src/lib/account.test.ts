@@ -16,6 +16,7 @@ import {
   normalizeDailyGoalLessons,
   normalizePreferredVoice,
   normalizeTextSize,
+  normalizeThemeMode,
   parseLocalPreferences,
 } from './preferences';
 import { isIosDevice, selectVoiceFromList } from './audio';
@@ -98,13 +99,15 @@ describe('account pure helpers', () => {
 });
 
 describe('preferences helpers', () => {
-  it('validates voice, text size, daily goal, and fallback parsing', () => {
+  it('validates voice, text size, daily goal, theme, and fallback parsing', () => {
     assert.equal(normalizePreferredVoice('uk'), 'uk');
     assert.equal(normalizePreferredVoice('invalid'), 'auto');
     assert.equal(normalizeTextSize('xlarge'), 'xlarge');
     assert.equal(normalizeTextSize('bad'), 'normal');
     assert.equal(normalizeDailyGoalLessons(25), 10);
     assert.equal(normalizeDailyGoalLessons(0), 1);
+    assert.equal(normalizeThemeMode('dark'), 'dark');
+    assert.equal(normalizeThemeMode('unknown'), 'light');
 
     const parsed = parseLocalPreferences(
       JSON.stringify({
@@ -112,6 +115,7 @@ describe('preferences helpers', () => {
         reduceMotion: true,
         textSize: 'large',
         dailyGoalLessons: 3,
+        theme: 'dark',
       })
     );
     assert.deepEqual(parsed, {
@@ -119,7 +123,11 @@ describe('preferences helpers', () => {
       reduceMotion: true,
       textSize: 'large',
       dailyGoalLessons: 3,
+      theme: 'dark',
     });
+
+    const parsedDefaults = parseLocalPreferences(JSON.stringify({}));
+    assert.equal(parsedDefaults.theme, 'light');
   });
 
   it('prefers local offline English voices and respects underscore locale tags', () => {

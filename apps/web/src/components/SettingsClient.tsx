@@ -29,9 +29,11 @@ import {
   normalizePreferredVoice,
   normalizeTextSize,
   readLocalPreferences,
+  subscribeLocalPreferences,
   writeLocalPreferences,
   type PreferredVoice,
   type TextSizeOption,
+  type ThemeMode,
 } from '@/lib/preferences';
 import { COMMON_TIMEZONES, accountEs } from '@/i18n/account-es';
 
@@ -144,6 +146,7 @@ export function SettingsClient(props: SettingsClientProps) {
   const [textSize, setTextSize] = useState<TextSizeOption>(
     normalizeTextSize(props.initialTextSize)
   );
+  const [themeMode, setThemeMode] = useState<ThemeMode>('light');
 
   // Privacy section
   const [exporting, setExporting] = useState(false);
@@ -161,12 +164,14 @@ export function SettingsClient(props: SettingsClientProps) {
 
   // Hydrate local preferences for guests & keep DOM synced
   useEffect(() => {
+    const currentLocal = readLocalPreferences();
+    setThemeMode(currentLocal.theme);
     if (!isSignedIn) {
-      const local = readLocalPreferences();
-      setPreferredVoice(local.preferredVoice);
-      setReduceMotion(local.reduceMotion);
-      setTextSize(local.textSize);
-      setDailyGoal(local.dailyGoalLessons);
+      setPreferredVoice(currentLocal.preferredVoice);
+      setReduceMotion(currentLocal.reduceMotion);
+      setTextSize(currentLocal.textSize);
+      setDailyGoal(currentLocal.dailyGoalLessons);
+      applyAccessibilityPreferences(currentLocal);
     } else {
       const synced = writeLocalPreferences({
         preferredVoice: props.initialPreferredVoice,
@@ -176,6 +181,9 @@ export function SettingsClient(props: SettingsClientProps) {
       });
       applyAccessibilityPreferences(synced);
     }
+    return subscribeLocalPreferences((prefs) => {
+      setThemeMode(prefs.theme);
+    });
   }, [
     isSignedIn,
     props.initialDailyGoal,
@@ -1021,7 +1029,19 @@ export function SettingsClient(props: SettingsClientProps) {
                 {accountEs.settings.accessibility.heading}
               </h2>
 
-              <div className="rounded-2xl border border-slate-200 px-4">
+              <div className="divide-y divide-slate-100 rounded-2xl border border-slate-200 px-4">
+                <ToggleRow
+                  label={accountEs.settings.accessibility.darkModeLabel}
+                  helper={accountEs.settings.accessibility.darkModeHelper}
+                  checked={themeMode === 'dark'}
+                  onChange={(checked) => {
+                    const nextTheme: ThemeMode = checked ? 'dark' : 'light';
+                    setThemeMode(nextTheme);
+                    setStatusMsg(null);
+                    writeLocalPreferences({ theme: nextTheme });
+                    setStatusMsg({ type: 'ok', text: accountEs.saveSuccess });
+                  }}
+                />
                 <ToggleRow
                   label={accountEs.settings.accessibility.reduceMotionLabel}
                   helper={accountEs.settings.accessibility.reduceMotionHelper}

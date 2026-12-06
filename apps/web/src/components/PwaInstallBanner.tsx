@@ -99,7 +99,7 @@ export function PwaInstallBanner() {
             <button
               type="button"
               onClick={handleInstallClick}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-2 text-xs font-semibold text-emerald-800 shadow-xs transition active:scale-95"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-2 text-xs font-semibold text-emerald-800 shadow-xs transition hover:bg-emerald-50 active:scale-95 dark:bg-white dark:text-emerald-900 dark:hover:bg-emerald-50"
             >
               <Download className="h-3.5 w-3.5" />
               Instalar

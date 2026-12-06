@@ -45,6 +45,11 @@ try {
     if (p && (p.textSize === 'large' || p.textSize === 'xlarge')) {
       document.documentElement.dataset.textSize = p.textSize;
     }
+    if (p && p.theme === 'dark') {
+      document.documentElement.classList.add('dark');
+      document.documentElement.dataset.theme = 'dark';
+      document.documentElement.style.colorScheme = 'dark';
+    }
   }
 } catch (_) {}
 `;
@@ -56,7 +61,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" suppressHydrationWarning>
-      <body className="min-h-dvh bg-slate-50 font-sans text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900">
+      <body className="min-h-dvh bg-slate-50 font-sans text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900 dark:bg-slate-950 dark:text-slate-100 dark:selection:bg-emerald-900 dark:selection:text-emerald-100">
         <script dangerouslySetInnerHTML={{ __html: PREFS_BOOTSTRAP_SCRIPT }} />
         {children}
       </body>

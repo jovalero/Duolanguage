@@ -39,6 +39,7 @@ import {
 } from '@/lib/navigation';
 import { es } from '@/i18n/es';
 import { AVATAR_OPTIONS, accountEs } from '@/i18n/account-es';
+import { ThemeToggleButton } from './ThemeToggleButton';
 
 const TAB_ICONS: Record<NavTabId, LucideIcon> = {
   learn: BookOpen,
@@ -315,8 +316,8 @@ export function AppNavigation({
             })}
           </nav>
 
-          {/* RIGHT: Streak + Daily Goal Ring + Account Menu (or Save Progress for Guest) */}
-          <div className="flex shrink-0 items-center gap-1.5 lg:gap-2">
+          {/* RIGHT: Streak + Daily Goal Ring + Theme Toggle + Account Menu (or Save Progress for Guest) */}
+          <div className="flex shrink-0 items-center gap-1 sm:gap-1.5 lg:gap-2">
             {/* Streak Pill */}
             <div
               role="status"
@@ -434,6 +435,9 @@ export function AppNavigation({
               ) : null}
             </div>
 
+            {/* Dark/Light Theme Quick Toggle */}
+            <ThemeToggleButton />
+
             {/* Account Menu (Authenticated) OR "Guardar progreso" Button (Guest) */}
             {userEmail ? (
               <div ref={accountRef} className="relative">
@@ -498,6 +502,8 @@ export function AppNavigation({
                         <span>{accountEs.menu.settings}</span>
                       </Link>
 
+                      <ThemeToggleButton variant="menu-item" />
+
                       <Link
                         role="menuitem"
                         href="/cupon"
@@ -556,13 +562,17 @@ export function AppNavigation({
             ) : (
               <Link
                 href="/login"
+                aria-label={es.header.saveProgress}
                 className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-2.5 py-2 text-xs font-semibold whitespace-nowrap text-white transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 active:scale-95 lg:px-3"
               >
                 <UserPlus
                   aria-hidden="true"
                   className="hidden h-3.5 w-3.5 shrink-0 lg:inline"
                 />
-                <span>{es.header.saveProgress}</span>
+                <span className="min-[420px]:hidden">Guardar</span>
+                <span className="hidden min-[420px]:inline">
+                  {es.header.saveProgress}
+                </span>
               </Link>
             )}
           </div>
