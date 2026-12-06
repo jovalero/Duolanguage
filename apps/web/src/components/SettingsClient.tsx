@@ -601,9 +601,18 @@ export function SettingsClient(props: SettingsClientProps) {
           {activeTab === 'account' ? (
             isSignedIn ? (
               <div className="space-y-7">
-                <h2 className="text-lg font-extrabold text-slate-900">
-                  {accountEs.settings.account.heading}
-                </h2>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h2 className="text-lg font-extrabold text-slate-900">
+                    {accountEs.settings.account.heading}
+                  </h2>
+                  <Link
+                    href="/perfil"
+                    className="inline-flex min-h-9 items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100"
+                  >
+                    <User className="h-3.5 w-3.5" />
+                    <span>Editar nombre, país y fecha de nacimiento</span>
+                  </Link>
+                </div>
 
                 <form onSubmit={handleUpdateEmail} className="space-y-3">
                   <label

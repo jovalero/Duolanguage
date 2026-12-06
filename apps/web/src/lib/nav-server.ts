@@ -61,7 +61,15 @@ export async function loadNavHeaderData(
 
     streakCount = profileRes.data?.streak_count ?? 0;
     longestStreak = profileRes.data?.longest_streak ?? streakCount;
-    displayName = profileRes.data?.display_name ?? null;
+    const metaName =
+      typeof userMeta?.display_name === 'string'
+        ? userMeta.display_name
+        : typeof userMeta?.full_name === 'string'
+          ? userMeta.full_name
+          : typeof userMeta?.name === 'string'
+            ? userMeta.name
+            : null;
+    displayName = profileRes.data?.display_name ?? metaName;
     avatarKey = profileRes.data?.avatar_key ?? null;
     if (profileRes.data?.current_level_code) {
       profileLevelCode = profileRes.data.current_level_code;

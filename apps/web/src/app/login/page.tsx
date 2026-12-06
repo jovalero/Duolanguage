@@ -3,18 +3,38 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, CheckCircle2, Gift, Loader2, Lock, Mail, Sparkles } from 'lucide-react';
+import {
+  ArrowLeft,
+  Calendar,
+  CheckCircle2,
+  Gift,
+  Globe,
+  Loader2,
+  Lock,
+  Mail,
+  Sparkles,
+  Target,
+  User,
+} from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { syncGuestProgressToAccount } from '@/lib/guest-progress';
 import {
+  isValidBirthDate,
+  isValidLearningGoal,
   normalizeReferralCode,
   PENDING_REFERRAL_STORAGE_KEY,
+  type LearningGoalCode,
 } from '@/lib/account';
+import { COUNTRY_OPTIONS, LEARNING_GOAL_OPTIONS } from '@/i18n/account-es';
 import { ThemeToggleButton } from '@/components/ThemeToggleButton';
 
 export default function LoginPage() {
   const router = useRouter();
   const [mode, setMode] = useState<'signin' | 'signup'>('signin');
+  const [fullName, setFullName] = useState('');
+  const [birthDate, setBirthDate] = useState('');
+  const [countryCode, setCountryCode] = useState('AR');
+  const [learningGoal, setLearningGoal] = useState<LearningGoalCode>('travel');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [referralCode, setReferralCode] = useState<string | null>(null);
@@ -95,11 +115,36 @@ export default function LoginPage() {
         router.push('/');
         router.refresh();
       } else {
+        const cleanName = fullName.trim().slice(0, 40);
+        if (!cleanName) {
+          setErrorMsg('Por favor ingresa tu nombre y apellido.');
+          return;
+        }
+        if (!birthDate || !isValidBirthDate(birthDate)) {
+          setErrorMsg('Por favor ingresa una fecha de nacimiento válida.');
+          return;
+        }
+
+        const selectedCountry = COUNTRY_OPTIONS.find((c) => c.code === countryCode);
+        const suggestedTz =
+          selectedCountry?.defaultTimezone ?? 'America/Argentina/Buenos_Aires';
+        const safeGoal: LearningGoalCode = isValidLearningGoal(learningGoal)
+          ? learningGoal
+          : 'travel';
+
         const { data, error } = await supabase.auth.signUp({
           email: email.trim(),
           password,
           options: {
             emailRedirectTo: `${window.location.origin}/auth/callback`,
+            data: {
+              display_name: cleanName,
+              full_name: cleanName,
+              birth_date: birthDate,
+              country_code: countryCode,
+              learning_goal: safeGoal,
+              timezone: suggestedTz,
+            },
           },
         });
         if (error) {
@@ -107,6 +152,17 @@ export default function LoginPage() {
           return;
         }
         if (data.user && data.session) {
+          await supabase.from('user_profiles').upsert(
+            {
+              user_id: data.user.id,
+              display_name: cleanName,
+              birth_date: birthDate,
+              country_code: countryCode,
+              learning_goal: safeGoal,
+              timezone: suggestedTz,
+            },
+            { onConflict: 'user_id' }
+          );
           await syncGuestProgressToAccount(supabase, data.user.id);
           await claimPendingReferralIfAny(supabase);
           router.push('/');
@@ -192,6 +248,109 @@ export default function LoginPage() {
           </div>
 
           <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+            {mode === 'signup' ? (
+              <>
+                <div>
+                  <label
+                    htmlFor="full-name"
+                    className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
+                  >
+                    Nombre y apellido
+                  </label>
+                  <div className="relative">
+                    <User className="pointer-events-none absolute top-3.5 left-3.5 h-4 w-4 text-slate-400" />
+                    <input
+                      id="full-name"
+                      type="text"
+                      required
+                      maxLength={40}
+                      autoComplete="name"
+                      value={fullName}
+                      onChange={(e) => setFullName(e.target.value)}
+                      placeholder="Ej.: Juan Valero"
+                      className="w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pr-4 pl-10 text-base text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white focus:ring-2 focus:ring-emerald-500/20"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+                  <div>
+                    <label
+                      htmlFor="birth-date"
+                      className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
+                    >
+                      Fecha de nacimiento
+                    </label>
+                    <div className="relative">
+                      <Calendar className="pointer-events-none absolute top-3.5 left-3.5 h-4 w-4 text-slate-400" />
+                      <input
+                        id="birth-date"
+                        type="date"
+                        required
+                        min="1910-01-01"
+                        max={new Date().toISOString().slice(0, 10)}
+                        autoComplete="bday"
+                        value={birthDate}
+                        onChange={(e) => setBirthDate(e.target.value)}
+                        className="w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pr-3 pl-10 text-sm text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white focus:ring-2 focus:ring-emerald-500/20"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label
+                      htmlFor="country-code"
+                      className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
+                    >
+                      País
+                    </label>
+                    <div className="relative">
+                      <Globe className="pointer-events-none absolute top-3.5 left-3.5 h-4 w-4 text-slate-400" />
+                      <select
+                        id="country-code"
+                        required
+                        value={countryCode}
+                        onChange={(e) => setCountryCode(e.target.value)}
+                        className="min-h-12 w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pr-3 pl-10 text-sm text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white focus:ring-2 focus:ring-emerald-500/20"
+                      >
+                        {COUNTRY_OPTIONS.map((c) => (
+                          <option key={c.code} value={c.code}>
+                            {c.label}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="learning-goal"
+                    className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-600"
+                  >
+                    Objetivo principal
+                  </label>
+                  <div className="relative">
+                    <Target className="pointer-events-none absolute top-3.5 left-3.5 h-4 w-4 text-slate-400" />
+                    <select
+                      id="learning-goal"
+                      value={learningGoal}
+                      onChange={(e) =>
+                        setLearningGoal(e.target.value as LearningGoalCode)
+                      }
+                      className="min-h-12 w-full rounded-2xl border border-slate-200 bg-slate-50 py-3 pr-3 pl-10 text-sm text-slate-900 outline-none transition focus:border-emerald-500 focus:bg-white focus:ring-2 focus:ring-emerald-500/20"
+                    >
+                      {LEARNING_GOAL_OPTIONS.map((g) => (
+                        <option key={g.code} value={g.code}>
+                          {g.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+              </>
+            ) : null}
+
             <div>
               <label
                 htmlFor="email"

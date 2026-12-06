@@ -62,7 +62,9 @@ export default async function PerfilPage() {
   ] = await Promise.all([
     supabase
       .from('user_profiles')
-      .select('display_name, avatar_key, streak_count, longest_streak, timezone')
+      .select(
+        'display_name, avatar_key, birth_date, country_code, learning_goal, phone, streak_count, longest_streak, timezone'
+      )
       .eq('user_id', user.id)
       .maybeSingle(),
     supabase.from('levels').select('id, code, title').order('code', { ascending: true }),
@@ -197,8 +199,12 @@ export default async function PerfilPage() {
         <ProfileClient
           userId={user.id}
           userEmail={navData.userEmail}
-          initialDisplayName={profileRes.data?.display_name ?? null}
+          initialDisplayName={profileRes.data?.display_name ?? navData.displayName}
           initialAvatarKey={profileRes.data?.avatar_key ?? null}
+          initialBirthDate={profileRes.data?.birth_date ?? null}
+          initialCountryCode={profileRes.data?.country_code ?? null}
+          initialLearningGoal={profileRes.data?.learning_goal ?? null}
+          initialPhone={profileRes.data?.phone ?? null}
           streakCount={profileRes.data?.streak_count ?? navData.streakCount}
           longestStreak={profileRes.data?.longest_streak ?? navData.longestStreak}
           completedLessonsCount={completedLessonIds.size}

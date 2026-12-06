@@ -560,6 +560,26 @@ export function LessonPlayerClient({
             throw profileError;
           }
           setNewStreak(computed.streakCount);
+
+          // Automatically create unique FSRS reverse flashcards for completed lesson vocabulary
+          const { data: lessonVocabRows } = await supabase
+            .from('lesson_vocab')
+            .select('vocab_item_id')
+            .eq('lesson_id', lesson.id);
+
+          if (lessonVocabRows && lessonVocabRows.length > 0) {
+            const uniqueVocabIds = Array.from(
+              new Set(lessonVocabRows.map((r) => r.vocab_item_id))
+            );
+            await supabase.from('user_vocab_srs').upsert(
+              uniqueVocabIds.map((vocabId) => ({
+                user_id: activeUserId,
+                vocab_item_id: vocabId,
+                kind: 'reverse' as const,
+              })),
+              { onConflict: 'user_id,vocab_item_id', ignoreDuplicates: true }
+            );
+          }
         }
       } catch {
         // Fallback locally if cloud write failed so progress is never silently lost

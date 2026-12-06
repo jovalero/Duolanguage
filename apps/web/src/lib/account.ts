@@ -29,6 +29,68 @@ export function isValidAvatarKey(value: string | null | undefined): value is Ava
   return Boolean(value && (ACCOUNT_AVATAR_KEYS as readonly string[]).includes(value));
 }
 
+export type LearningGoalCode =
+  | 'travel'
+  | 'work'
+  | 'studies'
+  | 'relocation'
+  | 'culture'
+  | 'other';
+
+export const LEARNING_GOAL_CODES: readonly LearningGoalCode[] = [
+  'travel',
+  'work',
+  'studies',
+  'relocation',
+  'culture',
+  'other',
+] as const;
+
+export function isValidLearningGoal(
+  value: string | null | undefined
+): value is LearningGoalCode {
+  return Boolean(
+    value && (LEARNING_GOAL_CODES as readonly string[]).includes(value)
+  );
+}
+
+export function isValidBirthDate(raw: string | null | undefined): boolean {
+  if (!raw) return true;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(raw)) return false;
+  const parsed = new Date(`${raw}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return false;
+  const todayIso = new Date().toISOString().slice(0, 10);
+  return raw >= '1910-01-01' && raw <= todayIso;
+}
+
+export function resolveAccountName(
+  displayName: string | null | undefined,
+  email: string | null | undefined
+): { name: string; hasCustomName: boolean } {
+  const cleanName = displayName?.trim();
+  if (cleanName) {
+    return { name: cleanName, hasCustomName: true };
+  }
+
+  const cleanEmail = email?.trim() ?? '';
+  const localPart = cleanEmail.split('@')[0] ?? '';
+  const tokens = localPart
+    .replace(/\d+$/g, '')
+    .split(/[._+-]+/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+  if (tokens.length > 0) {
+    const derived = tokens
+      .slice(0, 3)
+      .map((t) => t.charAt(0).toUpperCase() + t.slice(1).toLowerCase())
+      .join(' ');
+    return { name: derived, hasCustomName: false };
+  }
+
+  return { name: cleanEmail || 'Estudiante', hasCustomName: false };
+}
+
 export function getDisplayInitials(
   displayName: string | null | undefined,
   email: string | null | undefined

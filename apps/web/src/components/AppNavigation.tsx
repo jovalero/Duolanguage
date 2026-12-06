@@ -28,6 +28,7 @@ import {
   inspectUnsyncedLocalData,
   isValidAvatarKey,
   PENDING_REFERRAL_STORAGE_KEY,
+  resolveAccountName,
   type UnsyncedLocalSummary,
 } from '@/lib/account';
 import {
@@ -208,7 +209,10 @@ export function AppNavigation({
   const avatarOption = isValidAvatarKey(avatarKey)
     ? AVATAR_OPTIONS.find((opt) => opt.key === avatarKey)
     : undefined;
-  const accountDisplayTitle = displayName?.trim() || userEmail || '';
+  const accountName = useMemo(
+    () => resolveAccountName(displayName, userEmail),
+    [displayName, userEmail]
+  );
 
   const openSignOutPrompt = () => {
     setAccountMenuOpen(false);
@@ -447,12 +451,12 @@ export function AppNavigation({
                     setAccountMenuOpen((prev) => !prev);
                     setGoalPopoverOpen(false);
                   }}
-                  aria-label={es.header.accountMenuAriaLabel(userEmail)}
+                  aria-label={es.header.accountMenuAriaLabel(accountName.name)}
                   aria-haspopup="menu"
                   aria-expanded={accountMenuOpen}
-                  className="flex h-11 w-11 items-center justify-center rounded-xl transition hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-1.5 transition hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 sm:pr-2.5"
                 >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-emerald-200 bg-emerald-100 text-xs font-extrabold text-emerald-800">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-emerald-100 text-xs font-extrabold text-emerald-800">
                     {avatarOption ? (
                       <span aria-hidden="true" className="text-base">
                         {avatarOption.symbol}
@@ -461,21 +465,33 @@ export function AppNavigation({
                       initials
                     )}
                   </span>
+                  <span className="hidden max-w-28 truncate text-xs font-bold text-slate-800 sm:inline">
+                    {accountName.name}
+                  </span>
                 </button>
 
                 {accountMenuOpen ? (
                   <div
                     role="menu"
-                    aria-label={es.header.accountMenuAriaLabel(userEmail)}
-                    className="absolute top-full right-0 z-50 mt-2 w-60 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lg"
+                    aria-label={es.header.accountMenuAriaLabel(accountName.name)}
+                    className="absolute top-full right-0 z-50 mt-2 w-64 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lg"
                   >
-                    <div className="border-b border-slate-100 px-3 py-2">
-                      <p className="text-[11px] font-semibold text-slate-500">
-                        {es.header.accountSignedInAs}
+                    <div className="border-b border-slate-100 px-3 py-2.5">
+                      <p className="truncate text-sm font-extrabold text-slate-900">
+                        {accountName.name}
                       </p>
-                      <p className="truncate text-xs font-bold text-slate-900">
-                        {accountDisplayTitle}
+                      <p className="truncate text-[11px] font-medium text-slate-500">
+                        {userEmail}
                       </p>
+                      {!accountName.hasCustomName ? (
+                        <Link
+                          href="/perfil"
+                          onClick={() => setAccountMenuOpen(false)}
+                          className="mt-1.5 inline-block text-[11px] font-bold text-emerald-700 underline"
+                        >
+                          {accountEs.profile.addNameMenuCta}
+                        </Link>
+                      ) : null}
                     </div>
 
                     <div className="mt-1 space-y-0.5">

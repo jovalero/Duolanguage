@@ -6,11 +6,14 @@ import {
   Award,
   BookMarked,
   BookOpen,
+  Calendar,
   Check,
   Flame,
+  Globe,
   Layers,
   Loader2,
   Pencil,
+  Phone,
   Target,
   Trophy,
 } from 'lucide-react';
@@ -18,9 +21,18 @@ import { createClient } from '@/lib/supabase/client';
 import {
   getDisplayInitials,
   isValidAvatarKey,
+  isValidBirthDate,
+  isValidLearningGoal,
+  resolveAccountName,
   type ActivityDayCell,
+  type LearningGoalCode,
 } from '@/lib/account';
-import { AVATAR_OPTIONS, accountEs } from '@/i18n/account-es';
+import {
+  AVATAR_OPTIONS,
+  COUNTRY_OPTIONS,
+  LEARNING_GOAL_OPTIONS,
+  accountEs,
+} from '@/i18n/account-es';
 
 export interface ProfileLevelProgressItem {
   code: string;
@@ -35,6 +47,10 @@ export interface ProfileClientProps {
   userEmail: string;
   initialDisplayName: string | null;
   initialAvatarKey: string | null;
+  initialBirthDate: string | null;
+  initialCountryCode: string | null;
+  initialLearningGoal: string | null;
+  initialPhone: string | null;
   streakCount: number;
   longestStreak: number;
   completedLessonsCount: number;
@@ -53,6 +69,10 @@ export function ProfileClient({
   userEmail,
   initialDisplayName,
   initialAvatarKey,
+  initialBirthDate,
+  initialCountryCode,
+  initialLearningGoal,
+  initialPhone,
   streakCount,
   longestStreak,
   completedLessonsCount,
@@ -66,8 +86,16 @@ export function ProfileClient({
   levelsProgress,
 }: ProfileClientProps) {
   const router = useRouter();
-  const [editing, setEditing] = useState(false);
+  const isIncomplete =
+    !initialDisplayName?.trim() || !initialBirthDate || !initialCountryCode;
+  const [editing, setEditing] = useState(isIncomplete);
   const [displayName, setDisplayName] = useState(initialDisplayName ?? '');
+  const [birthDate, setBirthDate] = useState(initialBirthDate ?? '');
+  const [countryCode, setCountryCode] = useState(initialCountryCode ?? '');
+  const [learningGoal, setLearningGoal] = useState<string>(
+    isValidLearningGoal(initialLearningGoal) ? initialLearningGoal : ''
+  );
+  const [phone, setPhone] = useState(initialPhone ?? '');
   const [avatarKey, setAvatarKey] = useState<string | null>(
     isValidAvatarKey(initialAvatarKey) ? initialAvatarKey : null
   );
@@ -78,22 +106,44 @@ export function ProfileClient({
   } | null>(null);
 
   const selectedAvatarObj = AVATAR_OPTIONS.find((a) => a.key === avatarKey);
-  const initials = getDisplayInitials(displayName || initialDisplayName, userEmail);
+  const resolvedName = resolveAccountName(
+    displayName || initialDisplayName,
+    userEmail
+  );
+  const initials = getDisplayInitials(resolvedName.name, userEmail);
+  const countryObj = COUNTRY_OPTIONS.find((c) => c.code === countryCode);
+  const goalObj = LEARNING_GOAL_OPTIONS.find((g) => g.code === learningGoal);
 
   const handleSaveProfile = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSaving(true);
     setFeedback(null);
 
-    const cleanName = displayName.trim();
+    const cleanName = displayName.trim().slice(0, 40);
+    const cleanBirth = birthDate.trim();
+    if (cleanBirth && !isValidBirthDate(cleanBirth)) {
+      setFeedback({ type: 'err', text: accountEs.profile.birthDateInvalid });
+      return;
+    }
+
+    setSaving(true);
     const supabase = createClient();
 
     try {
+      const safeGoal: LearningGoalCode | null = isValidLearningGoal(learningGoal)
+        ? learningGoal
+        : null;
+      const cleanCountry = countryCode.trim().toUpperCase() || null;
+      const cleanPhone = phone.trim().slice(0, 30) || null;
+
       const { error } = await supabase.from('user_profiles').upsert(
         {
           user_id: userId,
-          display_name: cleanName.length > 0 ? cleanName.slice(0, 40) : null,
+          display_name: cleanName.length > 0 ? cleanName : null,
           avatar_key: isValidAvatarKey(avatarKey) ? avatarKey : null,
+          birth_date: cleanBirth || null,
+          country_code: cleanCountry,
+          learning_goal: safeGoal,
+          phone: cleanPhone,
         },
         { onConflict: 'user_id' }
       );
@@ -102,6 +152,17 @@ export function ProfileClient({
         setFeedback({ type: 'err', text: accountEs.genericError });
         return;
       }
+
+      await supabase.auth.updateUser({
+        data: {
+          display_name: cleanName || null,
+          full_name: cleanName || null,
+          birth_date: cleanBirth || null,
+          country_code: cleanCountry,
+          learning_goal: safeGoal,
+          phone: cleanPhone,
+        },
+      });
 
       setFeedback({ type: 'ok', text: accountEs.saveSuccess });
       setEditing(false);
@@ -126,12 +187,40 @@ export function ProfileClient({
             </div>
             <div className="min-w-0">
               <h1 className="truncate text-xl font-extrabold text-slate-900 sm:text-2xl">
-                {(displayName || initialDisplayName)?.trim() || userEmail}
+                {resolvedName.name}
               </h1>
               <p className="truncate text-sm text-slate-600">{userEmail}</p>
-              <p className="mt-0.5 text-xs font-medium text-slate-500">
-                {accountEs.profile.memberSince}
-              </p>
+              <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-600">
+                {countryObj ? (
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2 py-0.5">
+                    <Globe aria-hidden="true" className="h-3 w-3 text-emerald-700" />
+                    {countryObj.label}
+                  </span>
+                ) : null}
+                {birthDate ? (
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2 py-0.5">
+                    <Calendar aria-hidden="true" className="h-3 w-3 text-emerald-700" />
+                    {birthDate}
+                  </span>
+                ) : null}
+                {goalObj ? (
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 px-2 py-0.5 text-emerald-800">
+                    <Target aria-hidden="true" className="h-3 w-3" />
+                    {goalObj.label}
+                  </span>
+                ) : null}
+                {phone ? (
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2 py-0.5">
+                    <Phone aria-hidden="true" className="h-3 w-3 text-slate-500" />
+                    {phone}
+                  </span>
+                ) : null}
+                {!countryObj && !birthDate && !goalObj ? (
+                  <span className="text-slate-500">
+                    {accountEs.profile.memberSince}
+                  </span>
+                ) : null}
+              </div>
             </div>
           </div>
 
@@ -147,6 +236,12 @@ export function ProfileClient({
             <span>{accountEs.profile.editProfile}</span>
           </button>
         </div>
+
+        {isIncomplete && !feedback ? (
+          <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs font-semibold text-amber-950">
+            {accountEs.profile.completeInfoNotice}
+          </p>
+        ) : null}
 
         {feedback ? (
           <p
@@ -166,22 +261,104 @@ export function ProfileClient({
             onSubmit={handleSaveProfile}
             className="mt-5 space-y-4 border-t border-slate-100 pt-5"
           >
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div>
+                <label
+                  htmlFor="profile-display-name"
+                  className="block text-xs font-bold uppercase tracking-wide text-slate-600"
+                >
+                  {accountEs.profile.displayNameLabel}
+                </label>
+                <input
+                  id="profile-display-name"
+                  type="text"
+                  maxLength={40}
+                  value={displayName}
+                  onChange={(e) => setDisplayName(e.target.value)}
+                  placeholder={accountEs.profile.displayNamePlaceholder}
+                  className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="profile-birth-date"
+                  className="block text-xs font-bold uppercase tracking-wide text-slate-600"
+                >
+                  {accountEs.profile.birthDateLabel}
+                </label>
+                <input
+                  id="profile-birth-date"
+                  type="date"
+                  min="1910-01-01"
+                  max={new Date().toISOString().slice(0, 10)}
+                  value={birthDate}
+                  onChange={(e) => setBirthDate(e.target.value)}
+                  className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-emerald-600 focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="profile-country"
+                  className="block text-xs font-bold uppercase tracking-wide text-slate-600"
+                >
+                  {accountEs.profile.countryLabel}
+                </label>
+                <select
+                  id="profile-country"
+                  value={countryCode}
+                  onChange={(e) => setCountryCode(e.target.value)}
+                  className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-emerald-600 focus:outline-none"
+                >
+                  <option value="">{accountEs.profile.countryPlaceholder}</option>
+                  {COUNTRY_OPTIONS.map((c) => (
+                    <option key={c.code} value={c.code}>
+                      {c.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="profile-phone"
+                  className="block text-xs font-bold uppercase tracking-wide text-slate-600"
+                >
+                  {accountEs.profile.phoneLabel}
+                </label>
+                <input
+                  id="profile-phone"
+                  type="tel"
+                  maxLength={30}
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
+                  placeholder={accountEs.profile.phonePlaceholder}
+                  className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none"
+                />
+              </div>
+            </div>
+
             <div>
               <label
-                htmlFor="profile-display-name"
+                htmlFor="profile-goal"
                 className="block text-xs font-bold uppercase tracking-wide text-slate-600"
               >
-                {accountEs.profile.displayNameLabel}
+                {accountEs.profile.learningGoalLabel}
               </label>
-              <input
-                id="profile-display-name"
-                type="text"
-                maxLength={40}
-                value={displayName}
-                onChange={(e) => setDisplayName(e.target.value)}
-                placeholder={accountEs.profile.displayNamePlaceholder}
-                className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none"
-              />
+              <select
+                id="profile-goal"
+                value={learningGoal}
+                onChange={(e) => setLearningGoal(e.target.value)}
+                className="mt-1.5 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-emerald-600 focus:outline-none"
+              >
+                <option value="">{accountEs.profile.goalPlaceholder}</option>
+                {LEARNING_GOAL_OPTIONS.map((g) => (
+                  <option key={g.code} value={g.code}>
+                    {g.label}
+                  </option>
+                ))}
+              </select>
             </div>
 
             <div>

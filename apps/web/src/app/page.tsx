@@ -56,7 +56,15 @@ export default async function HomePage({
     ]);
 
     initialStreak = profileRes.data?.streak_count ?? 0;
-    displayName = profileRes.data?.display_name ?? null;
+    const metaName =
+      typeof userMeta?.display_name === 'string'
+        ? userMeta.display_name
+        : typeof userMeta?.full_name === 'string'
+          ? userMeta.full_name
+          : typeof userMeta?.name === 'string'
+            ? userMeta.name
+            : null;
+    displayName = profileRes.data?.display_name ?? metaName;
     avatarKey = profileRes.data?.avatar_key ?? null;
     if (profileRes.data?.current_level_code) {
       profileLevelCode = profileRes.data.current_level_code;

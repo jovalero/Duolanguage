@@ -1,5 +1,5 @@
 import type { SupportCategory, SupportStatus, EntitlementCode } from '@duolanguage/shared';
-import type { AvatarKey, SearchableFaqItem } from '@/lib/account';
+import type { AvatarKey, LearningGoalCode, SearchableFaqItem } from '@/lib/account';
 
 export interface AccountFaqItem extends SearchableFaqItem {
   id: string;
@@ -35,6 +35,43 @@ export const COMMON_TIMEZONES: readonly string[] = [
   'America/New_York',
   'Europe/Madrid',
   'UTC',
+] as const;
+
+export const COUNTRY_OPTIONS: ReadonlyArray<{
+  code: string;
+  label: string;
+  defaultTimezone: string;
+}> = [
+  { code: 'AR', label: 'Argentina', defaultTimezone: 'America/Argentina/Buenos_Aires' },
+  { code: 'MX', label: 'México', defaultTimezone: 'America/Mexico_City' },
+  { code: 'CO', label: 'Colombia', defaultTimezone: 'America/Bogota' },
+  { code: 'ES', label: 'España', defaultTimezone: 'Europe/Madrid' },
+  { code: 'CL', label: 'Chile', defaultTimezone: 'America/Santiago' },
+  { code: 'PE', label: 'Perú', defaultTimezone: 'America/Lima' },
+  { code: 'UY', label: 'Uruguay', defaultTimezone: 'America/Montevideo' },
+  { code: 'VE', label: 'Venezuela', defaultTimezone: 'America/Caracas' },
+  { code: 'EC', label: 'Ecuador', defaultTimezone: 'America/Bogota' },
+  { code: 'BO', label: 'Bolivia', defaultTimezone: 'America/Caracas' },
+  { code: 'PY', label: 'Paraguay', defaultTimezone: 'America/Santiago' },
+  { code: 'CR', label: 'Costa Rica', defaultTimezone: 'America/Mexico_City' },
+  { code: 'DO', label: 'República Dominicana', defaultTimezone: 'America/Caracas' },
+  { code: 'GT', label: 'Guatemala', defaultTimezone: 'America/Mexico_City' },
+  { code: 'PA', label: 'Panamá', defaultTimezone: 'America/Bogota' },
+  { code: 'US', label: 'Estados Unidos', defaultTimezone: 'America/New_York' },
+  { code: 'BR', label: 'Brasil', defaultTimezone: 'America/Argentina/Buenos_Aires' },
+  { code: 'OT', label: 'Otro país', defaultTimezone: 'UTC' },
+] as const;
+
+export const LEARNING_GOAL_OPTIONS: ReadonlyArray<{
+  code: LearningGoalCode;
+  label: string;
+}> = [
+  { code: 'travel', label: 'Viajes y turismo' },
+  { code: 'work', label: 'Trabajo y carrera profesional' },
+  { code: 'studies', label: 'Estudios o exámenes oficiales' },
+  { code: 'relocation', label: 'Vivir o emigrar al exterior' },
+  { code: 'culture', label: 'Películas, series y cultura' },
+  { code: 'other', label: 'Crecimiento personal' },
 ] as const;
 
 export const HELP_FAQS: readonly AccountFaqItem[] = [
@@ -215,10 +252,21 @@ export const accountEs = {
   },
   profile: {
     title: 'Mi perfil',
-    subtitle: 'Tu avance, estadísticas y constancia de estudio.',
-    editProfile: 'Editar perfil',
-    displayNameLabel: 'Nombre visible',
-    displayNamePlaceholder: 'Cómo quieres que te llamemos',
+    subtitle: 'Tu avance, datos personales y constancia de estudio.',
+    editProfile: 'Editar datos',
+    displayNameLabel: 'Nombre y apellido',
+    displayNamePlaceholder: 'Ej.: Juan Valero',
+    birthDateLabel: 'Fecha de nacimiento',
+    birthDateInvalid: 'Ingresa una fecha de nacimiento válida.',
+    countryLabel: 'País',
+    countryPlaceholder: 'Selecciona tu país',
+    phoneLabel: 'Teléfono / WhatsApp (opcional)',
+    phonePlaceholder: 'Ej.: +54 9 11 1234-5678',
+    learningGoalLabel: 'Objetivo principal con el inglés',
+    goalPlaceholder: 'Selecciona un objetivo',
+    completeInfoNotice:
+      'Completa tu nombre, fecha de nacimiento y país para personalizar tu cuenta.',
+    addNameMenuCta: 'Completar tu nombre y datos ›',
     avatarLabel: 'Elige tu avatar',
     useInitials: 'Usar iniciales',
     saveProfile: 'Guardar perfil',

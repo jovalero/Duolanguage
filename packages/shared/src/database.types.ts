@@ -656,16 +656,20 @@ export type Database = {
         Row: {
           autoplay_audio: boolean
           avatar_key: string | null
+          birth_date: string | null
+          country_code: string | null
           created_at: string
           current_level_code: string
           day_starts_at: number
           display_name: string | null
           expo_push_token: string | null
           last_activity_date: string | null
+          learning_goal: string | null
           longest_streak: number
           max_reviews_per_day: number
           mix_new_with_reviews: boolean
           new_cards_per_day: number
+          phone: string | null
           preferred_voice: string
           push_subscription: Json | null
           reminder_enabled: boolean
@@ -681,16 +685,20 @@ export type Database = {
         Insert: {
           autoplay_audio?: boolean
           avatar_key?: string | null
+          birth_date?: string | null
+          country_code?: string | null
           created_at?: string
           current_level_code?: string
           day_starts_at?: number
           display_name?: string | null
           expo_push_token?: string | null
           last_activity_date?: string | null
+          learning_goal?: string | null
           longest_streak?: number
           max_reviews_per_day?: number
           mix_new_with_reviews?: boolean
           new_cards_per_day?: number
+          phone?: string | null
           preferred_voice?: string
           push_subscription?: Json | null
           reminder_enabled?: boolean
@@ -705,16 +713,20 @@ export type Database = {
         Update: {
           autoplay_audio?: boolean
           avatar_key?: string | null
+          birth_date?: string | null
+          country_code?: string | null
           created_at?: string
           current_level_code?: string
           day_starts_at?: number
           display_name?: string | null
           expo_push_token?: string | null
           last_activity_date?: string | null
+          learning_goal?: string | null
           longest_streak?: number
           max_reviews_per_day?: number
           mix_new_with_reviews?: boolean
           new_cards_per_day?: number
+          phone?: string | null
           preferred_voice?: string
           push_subscription?: Json | null
           reminder_enabled?: boolean

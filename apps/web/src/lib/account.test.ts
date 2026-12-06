@@ -9,8 +9,10 @@ import {
   getDisplayInitials,
   inspectUnsyncedLocalData,
   isEntitlementActive,
+  isValidBirthDate,
   normalizeCouponCode,
   normalizeReferralCode,
+  resolveAccountName,
 } from './account';
 import {
   normalizeDailyGoalLessons,
@@ -27,6 +29,26 @@ describe('account pure helpers', () => {
     assert.equal(getDisplayInitials('Ana María', 'otro@example.com'), 'AM');
     assert.equal(getDisplayInitials('Lucas', 'lucas@example.com'), 'LU');
     assert.equal(getDisplayInitials(null, 'carlos.gomez@example.com'), 'CG');
+  });
+
+  it('resolves account display name instead of raw email and validates birth dates', () => {
+    assert.deepEqual(resolveAccountName('Juan Valero', 'jrvalero2000@gmail.com'), {
+      name: 'Juan Valero',
+      hasCustomName: true,
+    });
+    assert.deepEqual(resolveAccountName(null, 'jrvalero2000@gmail.com'), {
+      name: 'Jrvalero',
+      hasCustomName: false,
+    });
+    assert.deepEqual(resolveAccountName('   ', 'carlos.gomez92@example.com'), {
+      name: 'Carlos Gomez',
+      hasCustomName: false,
+    });
+
+    assert.equal(isValidBirthDate('2000-05-14'), true);
+    assert.equal(isValidBirthDate('1890-01-01'), false);
+    assert.equal(isValidBirthDate('2099-01-01'), false);
+    assert.equal(isValidBirthDate('bad-date'), false);
   });
 
   it('builds a 90-day activity heatmap in user timezone', () => {
