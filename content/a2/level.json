@@ -1,12 +1,16 @@
 {
   "language": "en",
   "code": "A2",
+  "position": 2,
   "title": "Elemental (MCER A2)",
+  "description": "Nivel elemental completo del MCER (A2 / Cambridge A2 Key). Consolidarás el pasado simple y continuo, el Present Perfect, comparativos y superlativos, futuros, modales, pronombres indefinidos y reflexivos, cláusulas relativas, voz pasiva básica, phrasal verbs esenciales y comunicación práctica en viajes, salud, compras, trabajo, cocina y vida cotidiana.",
   "can_do": [
-    "Relatar experiencias pasadas, viajes, anécdotas e imprevistos cotidianos combinando el Past Simple y el Past Continuous.",
-    "Comparar ciudades, productos y estilos de vida usando comparativos, superlativos y cuantificadores como 'too' y 'enough'.",
-    "Describir síntomas de salud, pedir y dar consejos con 'should', y expresar obligaciones o reglas con 'have to' y 'mustn't'.",
-    "Conversar sobre experiencias de vida con el Present Perfect, coordinar planes futuros, hacer predicciones con 'will' y plantear condiciones reales."
+    "Relatar recuerdos, viajes, hábitos pasados ('used to') y anécdotas con imprevistos combinando Past Simple, Past Continuous y conectores temporales.",
+    "Comparar ciudades, desplazamientos y experiencias usando comparativos, superlativos, 'as ... as', preposiciones de movimiento y 'What is ... like?'.",
+    "Describir síntomas de salud, dar consejos con 'should', expresar obligaciones o reglas con 'have to / mustn't' y formular hábitos saludables con el Zero Conditional.",
+    "Conversar sobre experiencias y noticias recientes usando el Present Perfect ('ever, never, just, already, yet') y diferenciarlo del Past Simple.",
+    "Desenvolverse en tiendas, restaurantes, alquileres y servicios dominando cuantificadores, 'too / enough', pronombres posesivos e indefinidos y pedidos amables.",
+    "Coordinar planes futuros con 'will', 'going to' y Present Continuous, usar phrasal verbs diarios, describir personas y lugares con cláusulas relativas y comprender mensajes, avisos y textos breves del nivel A2."
   ],
-  "passing_score": 70
+  "passing_score": 80
 }

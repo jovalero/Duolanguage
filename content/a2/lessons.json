@@ -4,10 +4,10 @@
     "unit_slug": "a2-u1-past-experiences",
     "position": 1,
     "title": "Llegadas y Partidas en Pasado",
-    "intro_md": "Relata cómo empezó y terminó un viaje combinando verbos regulares en **-ed** (*arrived, stayed, missed*) con irregulares esenciales como **left**.",
+    "intro_md": "Relata cómo empezó y terminó un viaje combinando verbos regulares en **-ed** (*arrived, stayed, missed, landed*) con irregulares esenciales como **left**.",
     "is_level_exam": false,
     "grammar": ["a2-past-simple-regular-irregular"],
-    "vocab": ["arrive", "stay", "miss", "leave", "flight"]
+    "vocab": ["arrive", "stay", "miss", "leave", "flight", "airport", "delay", "passenger", "land", "suitcase"]
   },
   {
     "slug": "a2-u1-l2",
@@ -17,7 +17,7 @@
     "intro_md": "Domina verbos irregulares de alta frecuencia (**forgot, lost, found, met**) y niega acciones pasadas con **didn't + verbo base**.",
     "is_level_exam": false,
     "grammar": ["a2-past-simple-regular-irregular", "a2-past-simple-neg-questions"],
-    "vocab": ["forget", "lose", "find", "meet", "luggage"]
+    "vocab": ["forget", "lose", "find", "meet", "luggage", "backpack", "check in", "hostel", "postcard", "reception"]
   },
   {
     "slug": "a2-u1-l3",
@@ -27,7 +27,27 @@
     "intro_md": "Formula preguntas abiertas y cerradas con **Did...?** y ubica recuerdos en el tiempo usando **ago** y **last year**.",
     "is_level_exam": false,
     "grammar": ["a2-past-simple-neg-questions"],
-    "vocab": ["ago", "last year", "museum", "souvenir", "trip"]
+    "vocab": ["ago", "last year", "museum", "souvenir", "trip", "camera", "sightseeing", "tour guide", "map", "journey"]
+  },
+  {
+    "slug": "a2-u1-l4",
+    "unit_slug": "a2-u1-past-experiences",
+    "position": 4,
+    "title": "En el Aeropuerto y Pedidos Amables",
+    "intro_md": "Expresa lo que podías o no podías hacer en el pasado con **could / couldn't** y pide ayuda con cortesía usando **Could you / Could I...?**.",
+    "is_level_exam": false,
+    "grammar": ["a2-could-past-ability-requests", "a2-past-simple-neg-questions"],
+    "vocab": ["boarding pass", "gate", "seatbelt", "window seat", "customs", "passport", "platform", "catch", "pack", "ticket office"]
+  },
+  {
+    "slug": "a2-u1-l5",
+    "unit_slug": "a2-u1-past-experiences",
+    "position": 5,
+    "title": "Ordenando Historias y Reservas",
+    "intro_md": "Conecta eventos pasados en orden lógico usando **before, after** y **when** mientras lees diarios breves de viaje.",
+    "is_level_exam": false,
+    "grammar": ["a2-time-clauses-before-after-when", "a2-past-simple-regular-irregular"],
+    "vocab": ["before", "after", "unpack", "exchange", "currency", "brochure", "reservation", "explore", "foreign", "arrive home"]
   },
 
   {
@@ -38,7 +58,7 @@
     "intro_md": "Compara opciones urbanas aplicando **-er than** en adjetivos cortos y **more ... than** en adjetivos largos.",
     "is_level_exam": false,
     "grammar": ["a2-comparative-adjectives"],
-    "vocab": ["quiet", "noisy", "safe", "dangerous", "subway"]
+    "vocab": ["quiet", "noisy", "safe", "dangerous", "subway", "crosswalk", "sidewalk", "tram", "motorbike", "corner"]
   },
   {
     "slug": "a2-u2-l2",
@@ -48,7 +68,7 @@
     "intro_md": "Usa comparativos irregulares (**better, worse**) y expresa igualdad o diferencia con **(not) as + adjetivo + as**.",
     "is_level_exam": false,
     "grammar": ["a2-comparative-adjectives"],
-    "vocab": ["crowded", "modern", "traffic", "neighborhood", "bridge"]
+    "vocab": ["crowded", "modern", "traffic", "neighborhood", "bridge", "lively", "peaceful", "polluted", "convenient", "rush hour"]
   },
   {
     "slug": "a2-u2-l3",
@@ -58,7 +78,27 @@
     "intro_md": "Destaca lugares únicos usando el superlativo (**the -est / the most ... / the best**) seguido de **in**.",
     "is_level_exam": false,
     "grammar": ["a2-superlative-adjectives", "a2-comparative-adjectives"],
-    "vocab": ["building", "square", "comfortable", "popular", "downtown"]
+    "vocab": ["building", "square", "comfortable", "popular", "downtown", "cathedral", "fountain", "statue", "palace", "town hall"]
+  },
+  {
+    "slug": "a2-u2-l4",
+    "unit_slug": "a2-u2-city-comparisons",
+    "position": 4,
+    "title": "Moviéndote por la Ciudad",
+    "intro_md": "Da indicaciones precisas indicando trayectos con preposiciones de movimiento: **across, along, through, into, out of, past** y **towards**.",
+    "is_level_exam": false,
+    "grammar": ["a2-prepositions-of-movement"],
+    "vocab": ["across", "along", "through", "into", "out of", "past", "towards", "around", "tunnel", "turn left"]
+  },
+  {
+    "slug": "a2-u2-l5",
+    "unit_slug": "a2-u2-city-comparisons",
+    "position": 5,
+    "title": "¿Cómo Es Vivir En Ese Barrio?",
+    "intro_md": "Pregunta y describe cómo son distintos barrios o ciudades con **What is / was ... like?** integrando comparativos y superlativos.",
+    "is_level_exam": false,
+    "grammar": ["a2-what-is-it-like", "a2-superlative-adjectives"],
+    "vocab": ["spacious", "historic", "charming", "local", "resident", "market", "park", "view", "public transport", "suburb"]
   },
 
   {
@@ -69,17 +109,17 @@
     "intro_md": "Describe malestares frecuentes y ofrece recomendaciones claras usando **should** y **shouldn't**.",
     "is_level_exam": false,
     "grammar": ["a2-should-advice"],
-    "vocab": ["headache", "fever", "cough", "medicine", "rest"]
+    "vocab": ["headache", "fever", "cough", "medicine", "rest", "cold", "flu", "toothache", "earache", "temperature"]
   },
   {
     "slug": "a2-u3-l2",
     "unit_slug": "a2-u3-health-advice",
     "position": 2,
     "title": "En el Consultorio y Hábitos Sanos",
-    "intro_md": "Pide consejos con **Should I...?** y conversa sobre turnos médicos y bienestar cotidiano.",
+    "intro_md": "Pide consejos con **Should I...?** y conversa sobre turnos médicos, controles y bienestar cotidiano.",
     "is_level_exam": false,
     "grammar": ["a2-should-advice", "a2-have-to-must"],
-    "vocab": ["stomachache", "sore throat", "appointment", "healthy", "exercise"]
+    "vocab": ["stomachache", "sore throat", "appointment", "healthy", "exercise", "dentist", "clinic", "nurse", "checkup", "diet"]
   },
   {
     "slug": "a2-u3-l3",
@@ -89,7 +129,27 @@
     "intro_md": "Distingue con precisión entre **have to** (obligación), **don't have to** (no es necesario) y **mustn't** (prohibido).",
     "is_level_exam": false,
     "grammar": ["a2-have-to-must"],
-    "vocab": ["prescription", "hurt", "stress", "relax", "rule"]
+    "vocab": ["prescription", "hurt", "stress", "relax", "rule", "pharmacy", "tablet", "syrup", "bandage", "allergy"]
+  },
+  {
+    "slug": "a2-u3-l4",
+    "unit_slug": "a2-u3-health-advice",
+    "position": 4,
+    "title": "Cuidarse Uno Mismo (Reflexivos)",
+    "intro_md": "Usa los pronombres reflexivos (**myself, yourself, ourselves**) en accidentes domésticos y cuidado personal (*look after yourself*).",
+    "is_level_exam": false,
+    "grammar": ["a2-reflexive-pronouns", "a2-should-advice"],
+    "vocab": ["myself", "yourself", "himself", "herself", "ourselves", "themselves", "burn", "cut", "look after", "by myself"]
+  },
+  {
+    "slug": "a2-u3-l5",
+    "unit_slug": "a2-u3-health-advice",
+    "position": 5,
+    "title": "Hábitos Saludables y Zero Conditional",
+    "intro_md": "Expresa causas y consecuencias generales sobre descanso, alimentación y prevención mediante el **Zero Conditional**.",
+    "is_level_exam": false,
+    "grammar": ["a2-zero-conditional-habits", "a2-have-to-must"],
+    "vocab": ["dizzy", "tired", "stretch", "breathe", "vitamins", "fresh air", "sunscreen", "symptom", "recover", "fit"]
   },
 
   {
@@ -100,7 +160,7 @@
     "intro_md": "Pregunta por vivencias usando **Have you ever + participio pasado...?** con verbos regulares e irregulares.",
     "is_level_exam": false,
     "grammar": ["a2-present-perfect-ever-never"],
-    "vocab": ["ever", "abroad", "climb", "mountain", "try"]
+    "vocab": ["ever", "abroad", "climb", "mountain", "try", "never", "sail", "surf", "traveler", "continent"]
   },
   {
     "slug": "a2-u4-l2",
@@ -110,7 +170,7 @@
     "intro_md": "Expresa experiencias positivas y negativas con **have/has** y **never** evitando la doble negación.",
     "is_level_exam": false,
     "grammar": ["a2-present-perfect-ever-never"],
-    "vocab": ["win", "prize", "concert", "camping", "desert"]
+    "vocab": ["win", "prize", "concert", "camping", "desert", "contest", "medal", "trophy", "stage", "audience"]
   },
   {
     "slug": "a2-u4-l3",
@@ -120,7 +180,27 @@
     "intro_md": "Abre una conversación con **Present Perfect** (*once, twice*) y pasa al **Past Simple** al dar detalles de cuándo ocurrió.",
     "is_level_exam": false,
     "grammar": ["a2-present-perfect-vs-past-simple", "a2-present-perfect-ever-never"],
-    "vocab": ["ocean", "island", "twice", "once", "experience"]
+    "vocab": ["ocean", "island", "twice", "once", "experience", "memory", "adventure", "sunrise", "campfire", "waterfall"]
+  },
+  {
+    "slug": "a2-u4-l4",
+    "unit_slug": "a2-u4-life-experiences",
+    "position": 4,
+    "title": "Noticias Recientes: Just, Already & Yet",
+    "intro_md": "Comunica novedades acabadas de suceder o tareas pendientes ubicando correctamente **just**, **already** y **yet**.",
+    "is_level_exam": false,
+    "grammar": ["a2-present-perfect-just-already-yet"],
+    "vocab": ["just", "already", "yet", "news", "degree", "driving license", "publish", "score", "finish", "headline"]
+  },
+  {
+    "slug": "a2-u4-l5",
+    "unit_slug": "a2-u4-life-experiences",
+    "position": 5,
+    "title": "¿Fuiste y Volviste o Sigues Allí? (Been vs. Gone)",
+    "intro_md": "Diferencia **have been to** de **have gone to**, repasa participios irregulares y lee crónicas de viajeros.",
+    "is_level_exam": false,
+    "grammar": ["a2-been-vs-gone", "a2-present-perfect-vs-past-simple"],
+    "vocab": ["been", "gone", "volcano", "glacier", "rainforest", "stamp", "jungle", "cruise", "ferry", "take off"]
   },
 
   {
@@ -131,7 +211,7 @@
     "intro_md": "Elige entre **a lot of, much, many, a few** y **a little** al hablar de dinero, clientes y compras.",
     "is_level_exam": false,
     "grammar": ["a2-quantifiers-lot-few-little"],
-    "vocab": ["customer", "cash", "receipt", "discount", "wallet"]
+    "vocab": ["customer", "cash", "receipt", "discount", "wallet", "cashier", "coin", "banknote", "credit card", "price tag"]
   },
   {
     "slug": "a2-u5-l2",
@@ -141,7 +221,7 @@
     "intro_md": "Explica si una prenda es demasiado ajustada (**too tight**) o lo bastante holgada (**loose enough**).",
     "is_level_exam": false,
     "grammar": ["a2-too-and-enough"],
-    "vocab": ["tight", "loose", "enough", "too", "try on"]
+    "vocab": ["tight", "loose", "enough", "too", "try on", "fitting room", "size", "medium", "cotton", "leather"]
   },
   {
     "slug": "a2-u5-l3",
@@ -151,7 +231,27 @@
     "intro_md": "Combina **too much / too many** y **enough + sustantivo** para administrar gastos y hacer cambios en tiendas.",
     "is_level_exam": false,
     "grammar": ["a2-too-and-enough", "a2-quantifiers-lot-few-little"],
-    "vocab": ["return", "spend", "save", "queue", "on sale"]
+    "vocab": ["return", "spend", "save", "queue", "on sale", "bargain", "refund", "budget", "afford", "worth"]
+  },
+  {
+    "slug": "a2-u5-l4",
+    "unit_slug": "a2-u5-shopping-quantifiers",
+    "position": 4,
+    "title": "¿De Quién Es Esto? (Mine, Yours, Hers)",
+    "intro_md": "Evita repetir objetos usando pronombres posesivos (**mine, yours, his, hers, ours, theirs**) y preguntas con **Whose...?**.",
+    "is_level_exam": false,
+    "grammar": ["a2-possessive-pronouns"],
+    "vocab": ["mine", "yours", "his", "hers", "ours", "theirs", "whose", "scarf", "umbrella", "glove"]
+  },
+  {
+    "slug": "a2-u5-l5",
+    "unit_slug": "a2-u5-shopping-quantifiers",
+    "position": 5,
+    "title": "¿Falta Algo? (Someone, Anything, Nothing)",
+    "intro_md": "Domina los pronombres indefinidos con **some-, any-, no-** y **every-** sin cometer doble negación.",
+    "is_level_exam": false,
+    "grammar": ["a2-indefinite-pronouns", "a2-quantifiers-lot-few-little"],
+    "vocab": ["someone", "anyone", "no one", "everyone", "something", "anything", "nothing", "somewhere", "anywhere", "nowhere"]
   },
 
   {
@@ -162,7 +262,7 @@
     "intro_md": "Ofrece ayuda en el acto, haz promesas y expresa opiniones sobre el futuro con **will** y **won't**.",
     "is_level_exam": false,
     "grammar": ["a2-will-predictions-decisions"],
-    "vocab": ["probably", "promise", "hope", "lend", "borrow"]
+    "vocab": ["probably", "promise", "hope", "lend", "borrow", "predict", "decision", "offer", "certain", "unlikely"]
   },
   {
     "slug": "a2-u6-l2",
@@ -172,7 +272,7 @@
     "intro_md": "Contrasta decisiones espontáneas (**will**) con planes decididos de antemano (**be going to**) sobre estudio y trabajo.",
     "is_level_exam": false,
     "grammar": ["a2-will-vs-going-to", "a2-will-predictions-decisions"],
-    "vocab": ["career", "move", "graduate", "interview", "company"]
+    "vocab": ["career", "move", "graduate", "interview", "company", "apply", "resume", "salary", "colleague", "full-time"]
   },
   {
     "slug": "a2-u6-l3",
@@ -182,7 +282,27 @@
     "intro_md": "Coordina invitaciones y compromisos con fecha y hora fija usando el **Present Continuous** con valor de futuro.",
     "is_level_exam": false,
     "grammar": ["a2-will-vs-going-to"],
-    "vocab": ["invite", "celebrate", "guest", "schedule", "soon"]
+    "vocab": ["invite", "celebrate", "guest", "schedule", "soon", "anniversary", "calendar", "reserve", "arrange", "weekend"]
+  },
+  {
+    "slug": "a2-u6-l4",
+    "unit_slug": "a2-u6-plans-predictions",
+    "position": 4,
+    "title": "Rutinas, Proyectos Actuales y Verbos de Estado",
+    "intro_md": "Distingue **Present Simple** de **Present Continuous** y evita el `-ing` con verbos mentales (**know, believe, understand, prefer**).",
+    "is_level_exam": false,
+    "grammar": ["a2-present-simple-vs-continuous-stative"],
+    "vocab": ["commute", "believe", "understand", "prefer", "remember", "belong", "seem", "mean", "manager", "deadline"]
+  },
+  {
+    "slug": "a2-u6-l5",
+    "unit_slug": "a2-u6-plans-predictions",
+    "position": 5,
+    "title": "Estudio y Oficina: Do vs. Make",
+    "intro_md": "Aprende cuándo usar **do** (*homework, a course*) y cuándo usar **make** (*a mistake, a decision*) en contextos laborales y académicos.",
+    "is_level_exam": false,
+    "grammar": ["a2-do-vs-make", "a2-will-vs-going-to"],
+    "vocab": ["homework", "course", "mistake", "favor", "plan", "project", "exam", "grade", "subject", "scholarship"]
   },
 
   {
@@ -190,10 +310,10 @@
     "unit_slug": "a2-u7-storytelling-past",
     "position": 1,
     "title": "¿Qué Estaba Pasando a Esa Hora?",
-    "intro_md": "Ambienta escenas en el pasado describiendo acciones en desarrollo con **was / were + verbo-ing**.",
+    "intro_md": "Ambienta escenas en el pasado describiendo acciones en desarrollo y clima con **was / were + verbo-ing**.",
     "is_level_exam": false,
     "grammar": ["a2-past-continuous"],
-    "vocab": ["shine", "snow", "wait", "carry", "laugh"]
+    "vocab": ["shine", "snow", "wait", "carry", "laugh", "rain", "blow", "fog", "thunder", "lightning"]
   },
   {
     "slug": "a2-u7-l2",
@@ -203,7 +323,7 @@
     "intro_md": "Conecta acciones de fondo (**Past Continuous**) con sucesos repentinos (**Past Simple**) mediante **while** y **when**.",
     "is_level_exam": false,
     "grammar": ["a2-past-continuous-when-while", "a2-past-continuous"],
-    "vocab": ["while", "suddenly", "fall", "drop", "ring"]
+    "vocab": ["while", "suddenly", "fall", "drop", "ring", "slip", "trip over", "spill", "crash", "break"]
   },
   {
     "slug": "a2-u7-l3",
@@ -213,7 +333,27 @@
     "intro_md": "Narra una anécdota completa de principio a fin articulando conectores como **suddenly** y **fortunately**.",
     "is_level_exam": false,
     "grammar": ["a2-past-continuous-when-while"],
-    "vocab": ["happen", "fortunately", "dark", "storm", "neighbor"]
+    "vocab": ["happen", "fortunately", "dark", "storm", "neighbor", "power outage", "flashlight", "ambulance", "police", "safe and sound"]
+  },
+  {
+    "slug": "a2-u7-l4",
+    "unit_slug": "a2-u7-storytelling-past",
+    "position": 4,
+    "title": "¿Cómo Ocurrió? (Adverbios de Manera)",
+    "intro_md": "Precisa el modo en que sucedió una acción con adverbios en **-ly** (*carefully, quietly*) e irregulares (*well, fast, hard*).",
+    "is_level_exam": false,
+    "grammar": ["a2-adverbs-of-manner", "a2-past-continuous-when-while"],
+    "vocab": ["slowly", "carefully", "quietly", "easily", "calmly", "loudly", "well", "fast", "hard", "late"]
+  },
+  {
+    "slug": "a2-u7-l5",
+    "unit_slug": "a2-u7-storytelling-past",
+    "position": 5,
+    "title": "Cómo Eran Antes las Cosas (Used To)",
+    "intro_md": "Habla de rutinas de la infancia y costumbres que cambiaron con **used to / didn't use to**.",
+    "is_level_exam": false,
+    "grammar": ["a2-used-to-past-habits"],
+    "vocab": ["used to", "childhood", "farm", "village", "playground", "collect", "comic book", "board game", "tape", "grandparents"]
   },
 
   {
@@ -224,7 +364,7 @@
     "intro_md": "Explica para qué usas aplicaciones y dispositivos mediante el **infinitivo de propósito** sin caer en *for to*.",
     "is_level_exam": false,
     "grammar": ["a2-infinitive-of-purpose-might"],
-    "vocab": ["laptop", "screen", "password", "download", "charge"]
+    "vocab": ["laptop", "screen", "password", "download", "charge", "keyboard", "mouse", "printer", "app", "website"]
   },
   {
     "slug": "a2-u8-l2",
@@ -234,35 +374,266 @@
     "intro_md": "Plantea causas presentes y resultados futuros reales usando **If + Present Simple, will + verbo base**.",
     "is_level_exam": false,
     "grammar": ["a2-first-conditional"],
-    "vocab": ["recycle", "plastic", "pollution", "protect", "planet"]
+    "vocab": ["recycle", "plastic", "pollution", "protect", "planet", "climate", "solar", "wildlife", "forest", "river"]
   },
   {
     "slug": "a2-u8-l3",
     "unit_slug": "a2-u8-tech-environment-exam",
     "position": 3,
-    "title": "El Futuro Posible con Might y Repaso A2",
-    "intro_md": "Expresa posibilidades futuras con **might** e integra condicionales y vocabulario ambiental antes del examen.",
+    "title": "El Futuro Posible con Might y Vida Digital",
+    "intro_md": "Expresa posibilidades futuras con **might** e integra condicionales y hábitos tecnológicos responsables.",
     "is_level_exam": false,
     "grammar": ["a2-infinitive-of-purpose-might", "a2-first-conditional"],
-    "vocab": ["energy", "waste", "nature", "device", "change"]
+    "vocab": ["energy", "waste", "nature", "device", "change", "battery", "message", "video call", "wifi", "smartwatch"]
   },
   {
     "slug": "a2-u8-l4",
     "unit_slug": "a2-u8-tech-environment-exam",
     "position": 4,
+    "title": "Phrasal Verbs de Tecnología y Rutina",
+    "intro_md": "Incorpora los phrasal verbs más comunes de A2: **turn on/off, plug in, log in, look up, pick up, find out, give up** y **throw away**.",
+    "is_level_exam": false,
+    "grammar": ["a2-phrasal-verbs-daily-tech"],
+    "vocab": ["turn on", "turn off", "plug in", "log in", "look up", "pick up", "put on", "find out", "give up", "throw away"]
+  },
+  {
+    "slug": "a2-u8-l5",
+    "unit_slug": "a2-u8-tech-environment-exam",
+    "position": 5,
+    "title": "Gustos y Decisiones Digitales (-ing vs. to)",
+    "intro_md": "Elige entre **verbo-ing** (*enjoy, finish, avoid, mind*) y **to + verbo** (*decide, learn, hope, plan*) al hablar de hábitos digitales.",
+    "is_level_exam": false,
+    "grammar": ["a2-verb-patterns-ing-to", "a2-infinitive-of-purpose-might"],
+    "vocab": ["enjoy", "mind", "keep", "avoid", "decide", "learn", "install", "attach", "link", "delete"]
+  },
+
+  {
+    "slug": "a2-u9-l1",
+    "unit_slug": "a2-u9-food-home-services",
+    "position": 1,
+    "title": "Manos a la Obra: Verbos de Cocina",
+    "intro_md": "Aprende verbos esenciales para preparar platos (**boil, fry, bake, chop, mix, slice**) y sigue pasos en orden.",
+    "is_level_exam": false,
+    "grammar": ["a2-imperatives-sequencing-cooking"],
+    "vocab": ["boil", "fry", "bake", "chop", "mix", "slice", "oven", "pan", "recipe", "ingredient"]
+  },
+  {
+    "slug": "a2-u9-l2",
+    "unit_slug": "a2-u9-food-home-services",
+    "position": 2,
+    "title": "Sabores y Secuencia de Recetas",
+    "intro_md": "Describe sabores (**spicy, sour, sweet, salty, fresh**) y organiza instrucciones con **First, Next, Then, Finally**.",
+    "is_level_exam": false,
+    "grammar": ["a2-imperatives-sequencing-cooking"],
+    "vocab": ["spicy", "sour", "sweet", "salty", "fresh", "garlic", "onion", "olive oil", "first", "finally"]
+  },
+  {
+    "slug": "a2-u9-l3",
+    "unit_slug": "a2-u9-food-home-services",
+    "position": 3,
+    "title": "En el Restaurante: Pedidos Amables y Alergias",
+    "intro_md": "Pide entradas, platos principales, la cuenta y explica preferencias dietarias con **Could I have...?, Shall we...?** y **Would you mind...?**.",
+    "is_level_exam": false,
+    "grammar": ["a2-modal-requests-offers"],
+    "vocab": ["waiter", "menu", "bill", "tip", "vegetarian", "allergic", "starter", "main course", "dessert", "shall"]
+  },
+  {
+    "slug": "a2-u9-l4",
+    "unit_slug": "a2-u9-food-home-services",
+    "position": 4,
+    "title": "Alquiler, Convivencia y Tareas del Hogar",
+    "intro_md": "Negocia reglas del departamento con compañeros o el propietario usando pedidos corteses (*Would you mind...?*, *Shall I...?*).",
+    "is_level_exam": false,
+    "grammar": ["a2-modal-requests-offers", "a2-do-vs-make"],
+    "vocab": ["apartment", "rent", "landlord", "roommate", "sink", "washing machine", "fridge", "clean", "wash the dishes", "sweep"]
+  },
+  {
+    "slug": "a2-u9-l5",
+    "unit_slug": "a2-u9-food-home-services",
+    "position": 5,
+    "title": "Banco, Correo y Reparaciones (Doble Objeto)",
+    "intro_md": "Usa verbos como **send, give, show** y **buy** con dos objetos (*send me the invoice*) en trámites y arreglos del hogar.",
+    "is_level_exam": false,
+    "grammar": ["a2-verbs-with-two-objects", "a2-modal-requests-offers"],
+    "vocab": ["bank", "post office", "parcel", "envelope", "repair", "invoice", "plumber", "mechanic", "delivery", "lend a hand"]
+  },
+
+  {
+    "slug": "a2-u10-l1",
+    "unit_slug": "a2-u10-people-feelings-culture",
+    "position": 1,
+    "title": "Emociones vs. Estímulos (-ed y -ing I)",
+    "intro_md": "Evita el error clásico entre **bored/boring**, **exhausted/exhausting** y **excited/exciting** al comentar películas y paseos.",
+    "is_level_exam": false,
+    "grammar": ["a2-ed-vs-ing-adjectives"],
+    "vocab": ["bored", "boring", "exhausted", "exhausting", "excited", "exciting", "interested", "interesting", "surprised", "surprising"]
+  },
+  {
+    "slug": "a2-u10-l2",
+    "unit_slug": "a2-u10-people-feelings-culture",
+    "position": 2,
+    "title": "Matices de Opinión (-ed y -ing II)",
+    "intro_md": "Amplía tu vocabulario emocional con pares como **amazed/amazing, annoyed/annoying, disappointed/disappointing** y **relaxed/relaxing**.",
+    "is_level_exam": false,
+    "grammar": ["a2-ed-vs-ing-adjectives"],
+    "vocab": ["amazed", "amazing", "annoyed", "annoying", "disappointed", "disappointing", "frightened", "frightening", "relaxed", "relaxing"]
+  },
+  {
+    "slug": "a2-u10-l3",
+    "unit_slug": "a2-u10-people-feelings-culture",
+    "position": 3,
+    "title": "Describiendo Personas con 'Who / That'",
+    "intro_md": "Describe carácter y rasgos físicos conectando definiciones claras con **who** y **that**.",
+    "is_level_exam": false,
+    "grammar": ["a2-relative-clauses-basic"],
+    "vocab": ["generous", "polite", "honest", "shy", "confident", "patient", "cheerful", "beard", "curly", "glasses"]
+  },
+  {
+    "slug": "a2-u10-l4",
+    "unit_slug": "a2-u10-people-feelings-culture",
+    "position": 4,
+    "title": "Series, Libros y Deportes con 'Which / Where'",
+    "intro_md": "Define objetos, programas, clubes y estadios usando **which, that** y **where**.",
+    "is_level_exam": false,
+    "grammar": ["a2-relative-clauses-basic", "a2-ed-vs-ing-adjectives"],
+    "vocab": ["novel", "comedy", "documentary", "episode", "series", "stadium", "coach", "teammate", "championship", "practice"]
+  },
+  {
+    "slug": "a2-u10-l5",
+    "unit_slug": "a2-u10-people-feelings-culture",
+    "position": 5,
+    "title": "Orden de Adjetivos y Opiniones Compartidas",
+    "intro_md": "Combina adjetivos de opinión, tamaño, color y material en orden natural y responde coincidiendo con **So / Neither / Me too**.",
+    "is_level_exam": false,
+    "grammar": ["a2-adjective-order-modifiers", "a2-relative-clauses-basic"],
+    "vocab": ["silk", "wool", "gold", "silver", "wooden", "pretty", "fairly", "neither", "musical", "match"]
+  },
+
+  {
+    "slug": "a2-u11-l1",
+    "unit_slug": "a2-u11-society-discoveries-get",
+    "position": 1,
+    "title": "Productos y Materiales (Pasiva Presente)",
+    "intro_md": "Expresa dónde se produce o de qué está hecho algo con el presente pasivo (**is / are + participio pasado**).",
+    "is_level_exam": false,
+    "grammar": ["a2-passive-intro-made-built"],
+    "vocab": ["grow", "produce", "export", "speak", "wear", "glass", "paper", "steel", "origin", "region"]
+  },
+  {
+    "slug": "a2-u11-l2",
+    "unit_slug": "a2-u11-society-discoveries-get",
+    "position": 2,
+    "title": "Inventos y Monumentos (Pasiva Pasada)",
+    "intro_md": "Habla de inventos, obras de arte y edificios históricos usando **was / were + participio + by**.",
+    "is_level_exam": false,
+    "grammar": ["a2-passive-intro-made-built"],
+    "vocab": ["invent", "discover", "build", "paint", "write", "castle", "tower", "painting", "scientist", "century"]
+  },
+  {
+    "slug": "a2-u11-l3",
+    "unit_slug": "a2-u11-society-discoveries-get",
+    "position": 3,
+    "title": "Los Mil Usos del Verbo 'Get'",
+    "intro_md": "Domina **get** para expresar *recibir/conseguir*, *ponerse (adjetivo)*, *llegar a (get home)* y *subir o bajar del transporte*.",
+    "is_level_exam": false,
+    "grammar": ["a2-uses-of-get"],
+    "vocab": ["get", "get home", "get dark", "get angry", "get on", "get off", "stop", "station", "fare", "driver"]
+  },
+  {
+    "slug": "a2-u11-l4",
+    "unit_slug": "a2-u11-society-discoveries-get",
+    "position": 4,
+    "title": "¿Quién Llamó vs. A Quién Llamaste?",
+    "intro_md": "Diferencia **preguntas de sujeto** (sin *do/did*) de **preguntas de objeto** (con *do/did*) y ubica preposiciones al final.",
+    "is_level_exam": false,
+    "grammar": ["a2-subject-object-questions"],
+    "vocab": ["caller", "reporter", "reply", "discuss", "explain", "article", "radio", "author", "singer", "winner"]
+  },
+  {
+    "slug": "a2-u11-l5",
+    "unit_slug": "a2-u11-society-discoveries-get",
+    "position": 5,
+    "title": "Duración, Distancia y Frecuencia (How...?)",
+    "intro_md": "Formula preguntas con **How long does it take...?**, **How far is it...?** y **How often...?** y lee artículos breves de divulgación.",
+    "is_level_exam": false,
+    "grammar": ["a2-how-questions-duration-distance", "a2-passive-intro-made-built"],
+    "vocab": ["how long", "how far", "how often", "kilometer", "distance", "duration", "exhibition", "daily", "weekly", "monthly"]
+  },
+
+  {
+    "slug": "a2-u12-l1",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 1,
+    "title": "Avisos, Carteles y Reglas Urbanas",
+    "intro_md": "Interpreta carteles públicos y avisos cotidianos integrando **mustn't, don't have to**, voz pasiva y tiempos verbales.",
+    "is_level_exam": false,
+    "grammar": ["a2-tense-review-present-past-perfect", "a2-have-to-must"],
+    "vocab": ["entrance", "exit", "free entry", "closed", "available", "allowed", "prohibited", "queue here", "warning", "opening hours"]
+  },
+  {
+    "slug": "a2-u12-l2",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 2,
+    "title": "Mensajes, Correos e Invitaciones A2",
+    "intro_md": "Redacta correos cortos y respuestas claras combinando **will, going to, Present Continuous** futuro y cortesía.",
+    "is_level_exam": false,
+    "grammar": ["a2-will-vs-going-to", "a2-tense-review-present-past-perfect"],
+    "vocab": ["dear", "regards", "confirm", "cancel", "event", "invitation", "apologize", "forward", "signature", "note"]
+  },
+  {
+    "slug": "a2-u12-l3",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 3,
+    "title": "Conectando Ideas (Although, However, Instead)",
+    "intro_md": "Enlaza razones y contrastes sin errores usando **because, so, although, however, instead** y **despite**.",
+    "is_level_exam": false,
+    "grammar": ["a2-linking-words-contrast-reason"],
+    "vocab": ["although", "however", "instead", "because", "therefore", "also", "besides", "moreover", "despite", "reason"]
+  },
+  {
+    "slug": "a2-u12-l4",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 4,
+    "title": "Recados y Estilo Indirecto (Say vs. Tell)",
+    "intro_md": "Transmite mensajes, pedidos y reclamos cotidianos diferenciando **say** de **tell + persona + (not) to + verbo**.",
+    "is_level_exam": false,
+    "grammar": ["a2-reported-requests-say-tell", "a2-linking-words-contrast-reason"],
+    "vocab": ["say", "tell", "ask", "remind", "advise", "agree", "warn", "receptionist", "complaint", "solution"]
+  },
+  {
+    "slug": "a2-u12-l5",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 5,
+    "title": "Simulacro Integral Rumbo al Certificado A2",
+    "intro_md": "Integra lectura comprensiva, detección de errores, reescritura con palabra clave y todos los tiempos antes del examen final.",
+    "is_level_exam": false,
+    "grammar": ["a2-tense-review-present-past-perfect", "a2-first-conditional", "a2-relative-clauses-basic"],
+    "vocab": ["paragraph", "summary", "opinion", "choice", "correct", "detail", "advice", "review", "goal", "certificate"]
+  },
+  {
+    "slug": "a2-u12-l6",
+    "unit_slug": "a2-u12-real-world-a2-exam",
+    "position": 6,
     "title": "Examen Final de Certificación A2",
-    "intro_md": "Evaluación integradora del nivel **A2**. Selecciona dinámicamente ejercicios de las 8 unidades mediante `get_level_exam`.",
+    "intro_md": "Evaluación integradora del nivel **MCER A2 (Elemental)** (aprobación con 80% o más). Selecciona dinámicamente ejercicios equilibrados de las 12 unidades mediante `get_level_exam`.",
     "is_level_exam": true,
     "grammar": [
       "a2-past-simple-neg-questions",
       "a2-comparative-adjectives",
       "a2-superlative-adjectives",
       "a2-have-to-must",
+      "a2-present-perfect-just-already-yet",
       "a2-present-perfect-vs-past-simple",
+      "a2-indefinite-pronouns",
       "a2-too-and-enough",
       "a2-will-vs-going-to",
       "a2-past-continuous-when-while",
-      "a2-first-conditional"
+      "a2-first-conditional",
+      "a2-ed-vs-ing-adjectives",
+      "a2-relative-clauses-basic",
+      "a2-passive-intro-made-built",
+      "a2-tense-review-present-past-perfect",
+      "a2-reported-requests-say-tell"
     ],
     "vocab": []
   }

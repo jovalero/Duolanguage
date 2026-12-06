@@ -96,6 +96,157 @@
     "grammar": null,
     "vocab": "laptop"
   },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la frase indicando la finalidad de la compra.",
+    "content": {
+      "sentence": "I bought a quiet wireless keyboard ___ comfortably at night.",
+      "hint": "infinitivo de propósito ('para trabajar')",
+      "options": ["for work", "to work", "for to work"]
+    },
+    "answer": "to work",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar el propósito de una acción (*¿para qué compraste el teclado?*), en inglés usamos **to + verbo base** (**to work**), nunca *for to work* ni *for work* delante de un verbo.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "keyboard"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico del español al expresar finalidad.",
+    "content": {
+      "incorrect_sentence": "She turned on the printer for to print her boarding pass.",
+      "hint": "En inglés nunca se combinan 'for' y 'to' para indicar propósito"
+    },
+    "answer": "She turned on the printer to print her boarding pass.",
+    "accepted_answers": [],
+    "explanation_md": "El calco literal *para + infinitivo -> for to + verbo* es uno de los errores más comunes en hispanohablantes. Solo debes usar **to** (**to print**).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "printer"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Visité el sitio web oficial para descargar el mapa.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Visité el sitio web oficial para descargar el mapa."
+    },
+    "answer": "I visited the official website to download the map.",
+    "accepted_answers": [
+      "I went to the official website to download the map.",
+      "I checked the official website to download the map."
+    ],
+    "explanation_md": "Usamos **to download** para indicar el objetivo de entrar al **website** (*sitio web*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "website"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir para qué usa ese accesorio.",
+    "content": {
+      "words": ["mouse", "uses", "wireless", "edit", "a", "He", "photos", "to"],
+      "translation": "Él usa un mouse inalámbrico para editar fotos."
+    },
+    "answer": "He uses a wireless mouse to edit photos",
+    "accepted_answers": [],
+    "explanation_md": "El adjetivo **wireless** (*inalámbrico*) precede al sustantivo **mouse**, seguido del infinitivo de propósito **to edit photos**.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "mouse"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el hábito de estudio y marca la opción exacta.",
+    "content": {
+      "audio_text": "She uses this free app to practice listening every morning.",
+      "options": [
+        "Check the official museum website to confirm Tuesday's schedule.",
+        "She uses this free app to practice listening every morning.",
+        "I connected my laptop to the office printer to scan a ticket."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She uses this free app to practice listening every morning.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la estructura natural **uses + objeto + to + verbo base** (*to practice listening*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "app"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la instrucción con el dispositivo correcto.",
+    "content": {
+      "sentence": "You have to connect the laptop to the ___ to print those forms.",
+      "hint": "dispositivo que imprime en papel",
+      "options": ["keyboard", "mouse", "printer"]
+    },
+    "answer": "printer",
+    "accepted_answers": [],
+    "explanation_md": "**printer** es *impresora*, conectada aquí con el propósito **to print those forms**.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "printer"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Descargué una aplicación para practicar mi inglés.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Descargué una aplicación para practicar mi inglés."
+    },
+    "answer": "I downloaded an app to practice my English.",
+    "accepted_answers": [
+      "I downloaded an app to practise my English.",
+      "I downloaded an app to practice English.",
+      "I downloaded an app to practise English.",
+      "I downloaded an application to practice my English."
+    ],
+    "explanation_md": "Como **app** empieza con sonido vocal, usamos el artículo **an** (*an app*) y expresamos la finalidad con **to practice** (sin *for*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "app"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error al expresar el propósito de una persona.",
+    "content": {
+      "incorrect_sentence": "Open that website for checking tomorrow's train schedule.",
+      "hint": "Para indicar para qué hace algo una persona, usa 'to + verbo base'"
+    },
+    "answer": "Open that website to check tomorrow's train schedule.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos *for + -ing* para describir la función general de un objeto (*A printer is for printing*), pero para el propósito de una acción usamos **to + verbo base** (**to check**).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "website"
+  },
+  {
+    "lesson_slug": "a2-u8-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa el recordatorio con el accesorio adecuado.",
+    "content": {
+      "sentence": "Charge the wireless ___ tonight to keep using it tomorrow.",
+      "hint": "dispositivo que mueves con la mano junto al teclado",
+      "options": ["mouse", "website", "password"]
+    },
+    "answer": "mouse",
+    "accepted_answers": [],
+    "explanation_md": "**wireless mouse** (*ratón inalámbrico*) combina con el verbo **charge** y la finalidad **to keep using it**.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "mouse"
+  },
 
   {
     "lesson_slug": "a2-u8-l2",
@@ -197,6 +348,163 @@
     "explanation_md": "Vocabulario esencial para hablar del cuidado del medioambiente.",
     "grammar": "a2-first-conditional",
     "vocab": "pollution"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la propuesta ecológica con el adjetivo adecuado.",
+    "content": {
+      "sentence": "If schools install ___ panels, they'll save a lot of electricity.",
+      "hint": "tipo de energía que proviene del sol",
+      "options": ["plastic", "solar", "river"]
+    },
+    "answer": "solar",
+    "accepted_answers": [],
+    "explanation_md": "**solar panels** (*paneles solares*) se combina con **install** y una consecuencia futura en First Conditional (**they'll save**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "solar"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error muy común dentro de la cláusula con 'if'.",
+    "content": {
+      "incorrect_sentence": "If factories will dump trash, the river will become dirty.",
+      "hint": "Nunca uses 'will' inmediatamente después de 'If'"
+    },
+    "answer": "If factories dump trash, the river will become dirty.",
+    "accepted_answers": [
+      "If factories dump trash the river will become dirty"
+    ],
+    "explanation_md": "En la cláusula condicional con **If** siempre usamos **Present Simple** (**If factories dump**), reservando **will** únicamente para el resultado (**the river will become**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "river"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si plantamos árboles nativos, restauraremos el bosque.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si plantamos árboles nativos, restauraremos el bosque."
+    },
+    "answer": "If we plant native trees, we'll restore the forest.",
+    "accepted_answers": [
+      "If we plant native trees, we will restore the forest.",
+      "If we plant native trees we'll restore the forest",
+      "If we plant native trees we will restore the forest"
+    ],
+    "explanation_md": "Condición real en Present Simple (**If we plant**) + consecuencia futura con **will / 'll** (**we'll restore the forest**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "forest"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para advertir sobre el impacto en la fauna.",
+    "content": {
+      "words": ["wildlife", "leave", "it", "tourists", "trash", "will", "If", "harm"],
+      "translation": "Si los turistas dejan basura, dañará a la fauna silvestre."
+    },
+    "answer": "If tourists leave trash it will harm wildlife",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que **wildlife** es incontable y no lleva plural en `-s`. **If tourists leave** (Present Simple) produce **it will harm**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "wildlife"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la predicción ecológica y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "If cities use electric buses, the global climate will improve.",
+      "options": [
+        "Volunteers planted native trees to protect local wildlife.",
+        "If factories stop dumping waste, the river will be clean again.",
+        "If cities use electric buses, the global climate will improve."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If cities use electric buses, the global climate will improve.",
+    "accepted_answers": [],
+    "explanation_md": "Nota la estructura: **If cities use** (Present Simple en la condición) + **will improve** (resultado futuro).",
+    "grammar": "a2-first-conditional",
+    "vocab": "climate"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en First Conditional.",
+    "content": {
+      "audio_text": "If we stop throwing plastic away, the river will stay clean.",
+      "audio_asset_id": null,
+      "hint": "If + Present Simple, ... will + verbo base"
+    },
+    "answer": "If we stop throwing plastic away, the river will stay clean.",
+    "accepted_answers": [
+      "If we stop throwing away plastic, the river will stay clean.",
+      "If we stop throwing plastic away the river will stay clean"
+    ],
+    "explanation_md": "Después de **stop** (*dejar de hacer algo*), el siguiente verbo va en **-ing**: **stop throwing**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "river"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra correcta para completar la advertencia ambiental.",
+    "content": {
+      "sentence": "Local ___ will lose its habitat if we cut down more trees.",
+      "hint": "animales y fauna en estado natural",
+      "options": ["climate", "solar", "wildlife"]
+    },
+    "answer": "wildlife",
+    "accepted_answers": [],
+    "explanation_md": "**wildlife** (*fauna silvestre*) concuerda en singular (**its habitat**) y se enlaza con la condición invertida **if we cut down**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "wildlife"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si reciclamos vidrio y papel, ayudaremos al clima global.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si reciclamos vidrio y papel, ayudaremos al clima global."
+    },
+    "answer": "If we recycle glass and paper, we'll help the global climate.",
+    "accepted_answers": [
+      "If we recycle glass and paper, we will help the global climate.",
+      "If we recycle glass and paper we'll help the global climate",
+      "If we recycle glass and paper we will help the global climate"
+    ],
+    "explanation_md": "Materiales como **glass** y **paper** van sin artículo al hablar en general, y el adjetivo **global** precede a **climate**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "climate"
+  },
+  {
+    "lesson_slug": "a2-u8-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta en First Conditional cuidando la tercera persona.",
+    "content": {
+      "sentence": "What will happen if a fire ___ in the dry forest this summer?",
+      "hint": "en la cláusula con 'if', 'a fire' es singular (3ra persona)",
+      "options": ["starts", "will start", "start"]
+    },
+    "answer": "starts",
+    "accepted_answers": [],
+    "explanation_md": "Como **a fire** equivale a *it*, el Present Simple tras **if** lleva la `-s` final: **if a fire starts** (nunca *will start*).",
+    "grammar": "a2-first-conditional",
+    "vocab": "forest"
   },
 
   {
@@ -302,5 +610,710 @@
     "explanation_md": "Último grupo de vocabulario antes de rendir el Examen Final de Certificación A2.",
     "grammar": null,
     "vocab": "energy"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia con el sustantivo adecuado.",
+    "content": {
+      "sentence": "Turn on energy saver mode, or the ___ might die before we arrive.",
+      "hint": "componente que almacena la carga del dispositivo",
+      "options": ["wifi", "battery", "message"]
+    },
+    "answer": "battery",
+    "accepted_answers": [],
+    "explanation_md": "**battery** (*batería*) es el sujeto de **might die** (*podría agotarse*), una posibilidad probable si no activas el ahorro de energía.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "battery"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar el verbo modal 'might'.",
+    "content": {
+      "incorrect_sentence": "I might to buy a smartwatch to count my daily steps.",
+      "hint": "Después de un modal (might, should, could) el verbo va sin 'to'"
+    },
+    "answer": "I might buy a smartwatch to count my daily steps.",
+    "accepted_answers": [],
+    "explanation_md": "El modal **might** va seguido directamente del verbo en forma base (**might buy**, nunca *might to buy*). El segundo **to** (**to count**) sí es necesario porque indica propósito.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "smartwatch"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Quizás nos unamos a la reunión por videollamada.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Quizás nos unamos a la reunión por videollamada."
+    },
+    "answer": "We might join the meeting by video call.",
+    "accepted_answers": [
+      "We might join the meeting via video call.",
+      "We might join the meeting on a video call.",
+      "Maybe we'll join the meeting by video call.",
+      "Maybe we will join the meeting by video call."
+    ],
+    "explanation_md": "**might + verbo base** (*We might join*) expresa una alternativa posible (~50% de probabilidad), y recuerda que **join** no lleva *to* antes de *the meeting*.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "video call"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para plantear qué harás si falla la conexión.",
+    "content": {
+      "words": ["offline", "wifi", "the", "read", "fails", "I", "If", "will"],
+      "translation": "Si falla el wifi, leeré sin conexión."
+    },
+    "answer": "If the wifi fails I will read offline",
+    "accepted_answers": [],
+    "explanation_md": "En el First Conditional, el Present Simple (**If the wifi fails**) lleva `-s` por ser singular, y el resultado lleva **will + verbo base** (**will read offline**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "wifi"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje sobre el viaje y elige la opción exacta.",
+    "content": {
+      "audio_text": "He sent a quick voice message to confirm his arrival.",
+      "options": [
+        "Does the hostel have free wifi so I can download maps?",
+        "He sent a quick voice message to confirm his arrival.",
+        "Unplug your devices when they are fully charged."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He sent a quick voice message to confirm his arrival.",
+    "accepted_answers": [],
+    "explanation_md": "Combina **voice message** (*mensaje de voz*) con el infinitivo de propósito **to confirm** (*para confirmar*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "message"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la posibilidad futura combinada con First Conditional.",
+    "content": {
+      "sentence": "If the traffic gets worse, we ___ have a video call instead.",
+      "hint": "modal invariable de posibilidad sin 'to' ni '-s'",
+      "options": ["might to", "might", "mights"]
+    },
+    "answer": "might",
+    "accepted_answers": [],
+    "explanation_md": "En la cláusula de resultado del First Conditional también podemos usar **might** en vez de *will* cuando la consecuencia es posible pero no segura (**might have**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "video call"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Uso mi reloj inteligente para registrar mis pasos diarios.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Uso mi reloj inteligente para registrar mis pasos diarios."
+    },
+    "answer": "I use my smartwatch to track my daily steps.",
+    "accepted_answers": [
+      "I use my smart watch to track my daily steps.",
+      "I use my smartwatch to count my daily steps.",
+      "I use my smart watch to count my daily steps."
+    ],
+    "explanation_md": "El propósito se expresa con **to track** (nunca *for track* ni *for to track*). En inglés el adjetivo **daily** va siempre delante del sustantivo (**daily steps**).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "smartwatch"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error de conjugación después del modal 'might not'.",
+    "content": {
+      "incorrect_sentence": "Bring a paper map because the train might not has free wifi.",
+      "hint": "Después de 'might not', el verbo va en forma base (have, no has)"
+    },
+    "answer": "Bring a paper map because the train might not have free wifi.",
+    "accepted_answers": [],
+    "explanation_md": "Todos los verbos modales (**might, will, should, can, could**) son invariables y exigen el **verbo base**: **might not have** (nunca *might not has*).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "wifi"
+  },
+  {
+    "lesson_slug": "a2-u8-l3",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para expresar que algo tal vez ocurra pronto.",
+    "content": {
+      "sentence": "Wait five minutes; she ___ send us a message with the wifi password.",
+      "hint": "forma correcta del modal 'might'",
+      "options": ["might to", "mights", "might"]
+    },
+    "answer": "might",
+    "accepted_answers": [],
+    "explanation_md": "**might** nunca agrega `-s` en tercera persona ni lleva `to` antes del verbo principal: **she might send us**.",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "message"
+  },
+
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el pedido cortés con el phrasal verb adecuado.",
+    "content": {
+      "sentence": "Could you ___ the screen so everyone can see the presentation slides?",
+      "hint": "significa 'encender / prender'",
+      "options": ["turn on", "turn off", "give up"]
+    },
+    "answer": "turn on",
+    "accepted_answers": [],
+    "explanation_md": "**turn on** significa *encender / prender* dispositivos eléctricos o luces, lo opuesto a **turn off** (*apagar*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "turn on"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Apaga la computadora antes de irte a dormir.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Apaga la computadora antes de irte a dormir."
+    },
+    "answer": "Turn off the computer before going to sleep.",
+    "accepted_answers": [
+      "Turn off the computer before you go to sleep.",
+      "Turn off the computer before going to bed.",
+      "Switch off the computer before going to sleep.",
+      "Turn the computer off before going to sleep."
+    ],
+    "explanation_md": "**turn off** (*apagar*) puede llevar el sustantivo al final (*turn off the computer*) o en medio (*turn the computer off*). Tras la preposición **before**, el verbo va en **-ing** (*before going*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "turn off"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una instrucción técnica.",
+    "content": {
+      "words": ["starts", "in", "laptop", "the", "Plug", "before", "your", "class"],
+      "translation": "Enchufa tu computadora portátil antes de que empiece la clase."
+    },
+    "answer": "Plug in your laptop before the class starts",
+    "accepted_answers": [],
+    "explanation_md": "**plug in** significa *enchufar* a la corriente eléctrica, distinto de *turn on* (*encender*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "plug in"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la instrucción digital y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Type your username carefully to log in to the student portal.",
+      "options": [
+        "Look up every new expression in an online dictionary.",
+        "Type your username carefully to log in to the student portal.",
+        "Don't forget to plug in your laptop before the meeting."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Type your username carefully to log in to the student portal.",
+    "accepted_answers": [],
+    "explanation_md": "**log in (to)** significa *iniciar sesión* en una cuenta o plataforma, y se combina con el adverbio de manera **carefully**.",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "log in"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el orden del pronombre objeto en este phrasal verb separable.",
+    "content": {
+      "incorrect_sentence": "The TV is too loud; please turn off it right now.",
+      "hint": "Cuando usas un pronombre como 'it', debe ir ENTRE el verbo y 'off'"
+    },
+    "answer": "The TV is too loud; please turn it off right now.",
+    "accepted_answers": [
+      "The TV is too loud, please turn it off right now."
+    ],
+    "explanation_md": "Regla clave de los phrasal verbs separables: con un sustantivo puedes decir *turn off the TV* o *turn the TV off*, pero con un pronombre (**it / them**) **siempre** va en el medio: **turn it off** (nunca *turn off it*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "turn off"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la posición correcta del pronombre con 'look up'.",
+    "content": {
+      "sentence": "If you don't know that English word, ___ in an online dictionary.",
+      "hint": "el pronombre 'it' va en el medio del phrasal verb",
+      "options": ["look it up", "look up it", "look at it"]
+    },
+    "answer": "look it up",
+    "accepted_answers": [],
+    "explanation_md": "**look up** significa *buscar un dato o palabra en una fuente*. Con pronombre objeto va separado obligatoriamente: **look it up**.",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "look up"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Une cada phrasal verb cotidiano con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "turn on", "es": "encender / prender" },
+        { "en": "log in", "es": "iniciar sesión" },
+        { "en": "find out", "es": "averiguar / enterarse" },
+        { "en": "give up", "es": "rendirse / dejar un hábito" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro phrasal verbs esenciales de tecnología y vida diaria en el nivel A2.",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "give up"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Put on your headphones so your roommate can study quietly.",
+      "audio_asset_id": null,
+      "hint": "phrasal verb para 'ponerse' auriculares o ropa"
+    },
+    "answer": "Put on your headphones so your roommate can study quietly.",
+    "accepted_answers": [
+      "Put on your headphones so your roommate can study quietly"
+    ],
+    "explanation_md": "**put on** se usa tanto para ropa (*put on a jacket*) como para accesorios y dispositivos (*put on headphones / glasses*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "put on"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Te pasaré a buscar afuera de la biblioteca a las seis.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Te pasaré a buscar afuera de la biblioteca a las seis."
+    },
+    "answer": "I'll pick you up outside the library at six.",
+    "accepted_answers": [
+      "I will pick you up outside the library at six.",
+      "I'll pick you up outside the library at six o'clock.",
+      "I will pick you up outside the library at six o'clock.",
+      "I'll pick you up outside the library at 6."
+    ],
+    "explanation_md": "**pick someone up** significa *pasar a buscar / recoger a alguien*, y el pronombre **you** va en medio (**pick you up**).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "pick up"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa el diálogo eligiendo el phrasal verb correcto.",
+    "content": {
+      "sentence": "Let's check the website to ___ when the museum opens on Sunday.",
+      "hint": "significa 'averiguar / descubrir un dato'",
+      "options": ["throw away", "find out", "put on"]
+    },
+    "answer": "find out",
+    "accepted_answers": [],
+    "explanation_md": "**find out** (*averiguar / enterarse*) se diferencia de *look up* (buscar una palabra o número en una lista o diccionario): aquí investigas un dato o hecho.",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "find out"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de estudio y marca la opción exacta.",
+    "content": {
+      "audio_text": "Learning takes patience, so keep trying and never give up.",
+      "options": [
+        "Let's find out which bus goes straight to the park.",
+        "I forgot to log in before the online lesson began.",
+        "Learning takes patience, so keep trying and never give up."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Learning takes patience, so keep trying and never give up.",
+    "accepted_answers": [],
+    "explanation_md": "**give up** significa *rendirse* o *abandonar un hábito* (*give up smoking*), muy distinto de *give* (*dar*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "give up"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el orden del pronombre 'it' en esta promesa.",
+    "content": {
+      "incorrect_sentence": "That expression is new for me; I will look up it later.",
+      "hint": "Con el pronombre 'it', sepáralo: look ___ up"
+    },
+    "answer": "That expression is new for me; I will look it up later.",
+    "accepted_answers": [
+      "That expression is new to me; I will look it up later.",
+      "That expression is new for me; I'll look it up later.",
+      "That expression is new to me; I'll look it up later."
+    ],
+    "explanation_md": "Nunca colocamos el pronombre objeto después de la partícula: **look it up** es la única forma correcta.",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "look up"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar un consejo de reciclaje.",
+    "content": {
+      "words": ["jars", "away", "glass", "not", "throw", "Do", "after", "cooking"],
+      "translation": "No tires frascos de vidrio después de cocinar."
+    },
+    "answer": "Do not throw away glass jars after cooking",
+    "accepted_answers": [],
+    "explanation_md": "**throw away** significa *tirar a la basura / desechar*, y recuerda que tras la preposición **after** usamos el verbo en **-ing** (*after cooking*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "throw away"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No tires esas botellas de plástico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No tires esas botellas de plástico."
+    },
+    "answer": "Don't throw away those plastic bottles.",
+    "accepted_answers": [
+      "Do not throw away those plastic bottles.",
+      "Don't throw those plastic bottles away.",
+      "Do not throw those plastic bottles away."
+    ],
+    "explanation_md": "Con un sustantivo plural (**those plastic bottles**) puedes usar **throw away** junto o separado (**throw those plastic bottles away**).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "throw away"
+  },
+  {
+    "lesson_slug": "a2-u8-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la recomendación antes de salir de casa.",
+    "content": {
+      "sentence": "It's getting chilly outside; ___ your warm coat before leaving.",
+      "hint": "phrasal verb que significa 'ponerse una prenda'",
+      "options": ["put on", "plug in", "log in"]
+    },
+    "answer": "put on",
+    "accepted_answers": [],
+    "explanation_md": "**put on** (*ponerse*) es el phrasal verb correcto para ropa y abrigos (en inglés no usamos un verbo reflexivo como *put yourself*).",
+    "grammar": "a2-phrasal-verbs-daily-tech",
+    "vocab": "put on"
+  },
+
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta después de 'enjoy'.",
+    "content": {
+      "sentence": "I really enjoy ___ short podcasts in English on the subway.",
+      "hint": "'enjoy' siempre va seguido de verbo en '-ing'",
+      "options": ["listening to", "to listen to", "listen to"]
+    },
+    "answer": "listening to",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **enjoy** (*disfrutar*) siempre exige **verbo-ing** (**enjoy listening to**), nunca infinitivo con *to*.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "enjoy"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Decidimos comprar una impresora nueva para la oficina.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Decidimos comprar una impresora nueva para la oficina."
+    },
+    "answer": "We decided to buy a new printer for the office.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *enjoy*, el verbo **decide** (*decidir*) siempre va seguido de **to + verbo base** (**decided to buy**).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "decide"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar un consejo de seguridad digital.",
+    "content": {
+      "words": ["unknown", "avoid", "links", "should", "We", "online", "clicking"],
+      "translation": "Deberíamos evitar hacer clic en enlaces desconocidos en línea."
+    },
+    "answer": "We should avoid clicking unknown links online",
+    "accepted_answers": [],
+    "explanation_md": "**avoid** (*evitar*) es un verbo clave de A2 que siempre lleva **verbo-ing** (**avoid clicking**).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "avoid"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el pedido cortés y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "Do you mind turning down the volume while I take this call?",
+      "options": [
+        "We decided to attach the file before sending the email.",
+        "Do you mind turning down the volume while I take this call?",
+        "Keep practicing ten minutes a day and you'll improve."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Do you mind turning down the volume while I take this call?",
+    "accepted_answers": [],
+    "explanation_md": "**mind** (*importar / molestar*) siempre va seguido de **verbo-ing**: **Do you mind turning down...?**",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "mind"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura correcta después de 'learn'.",
+    "content": {
+      "sentence": "My grandfather is learning ___ video calls on his new tablet.",
+      "hint": "'learn' va seguido de 'to + verbo base'",
+      "options": ["making", "make", "to make"]
+    },
+    "answer": "to make",
+    "accepted_answers": [],
+    "explanation_md": "Verbos de meta o aprendizaje como **learn, decide, hope, plan** van seguidos de **to + verbo base** (**learning to make**). Además recuerda la colocación **make a video call**.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "learn"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error en el patrón verbal después de 'enjoy'.",
+    "content": {
+      "incorrect_sentence": "She enjoys to read science articles before sleeping.",
+      "hint": "'enjoy' no admite infinitivo con 'to'; usa la forma en '-ing'"
+    },
+    "answer": "She enjoys reading science articles before sleeping.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *disfruta leer* (infinitivo), pero en inglés **enjoy** siempre exige gerundio: **enjoys reading** (y tras la preposición **before**, también va **-ing**: *before sleeping*).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "enjoy"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de correo y software con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "install", "es": "instalar" },
+        { "en": "attach", "es": "adjuntar" },
+        { "en": "link", "es": "enlace" },
+        { "en": "delete", "es": "borrar / eliminar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro verbos y sustantivos muy comunes al manejar correos electrónicos y aplicaciones.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "install"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el consejo de constancia.",
+    "content": {
+      "audio_text": "Keep practicing every day and you will notice real progress.",
+      "audio_asset_id": null,
+      "hint": "'Keep' (seguir haciendo algo) exige verbo en '-ing'"
+    },
+    "answer": "Keep practicing every day and you will notice real progress.",
+    "accepted_answers": [
+      "Keep practising every day and you will notice real progress.",
+      "Keep practicing every day and you'll notice real progress.",
+      "Keep practising every day and you'll notice real progress.",
+      "Keep practicing every day and you will notice real progress"
+    ],
+    "explanation_md": "**keep + verbo-ing** significa *seguir haciendo algo sin parar* (**Keep practicing**).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "keep"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No olvides adjuntar el documento antes de enviar el correo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No olvides adjuntar el documento antes de enviar el correo."
+    },
+    "answer": "Don't forget to attach the document before sending the email.",
+    "accepted_answers": [
+      "Do not forget to attach the document before sending the email.",
+      "Don't forget to attach the file before sending the email.",
+      "Don't forget to attach the document before you send the email."
+    ],
+    "explanation_md": "**forget + to + verbo** (*no olvides hacerlo*) se combina aquí con **before + -ing** (*before sending*), porque **before** es una preposición.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "attach"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa la instrucción expresando la finalidad correcta.",
+    "content": {
+      "sentence": "Restart your laptop ___ the new security update safely.",
+      "hint": "infinitivo de propósito ('para instalar')",
+      "options": ["to install", "installing", "for install"]
+    },
+    "answer": "to install",
+    "accepted_answers": [],
+    "explanation_md": "Para indicar para qué reinicias la portátil (*para instalar*), usamos **to + verbo base** (**to install**).",
+    "grammar": "a2-infinitive-of-purpose-might",
+    "vocab": "install"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha cómo liberó espacio en su teléfono y elige la frase exacta.",
+    "content": {
+      "audio_text": "I decided to delete old photos to save space on my phone.",
+      "options": [
+        "Avoid clicking unknown links inside strange text messages.",
+        "Follow these steps to install the latest app update.",
+        "I decided to delete old photos to save space on my phone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I decided to delete old photos to save space on my phone.",
+    "accepted_answers": [],
+    "explanation_md": "Combina **decided to delete** (*verbo + to + infinitivo*) con **to save space** (*infinitivo de propósito*).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "delete"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una recomendación de ciberseguridad.",
+    "content": {
+      "words": ["links", "emails", "Avoid", "strange", "opening", "suspicious", "inside"],
+      "translation": "Evita abrir enlaces sospechosos dentro de correos extraños."
+    },
+    "answer": "Avoid opening suspicious links inside strange emails",
+    "accepted_answers": [],
+    "explanation_md": "En imperativo también **avoid** requiere **-ing** (**Avoid opening**), nunca *Avoid to open*.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "link"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige el verbo que va seguido de '-ing' para animar a alguien.",
+    "content": {
+      "sentence": "Even when a grammar rule feels difficult, ___ trying!",
+      "hint": "significa 'sigue intentando'",
+      "options": ["keep", "decide", "avoid"]
+    },
+    "answer": "keep",
+    "accepted_answers": [],
+    "explanation_md": "**keep trying** (*sigue intentando*) usa **keep + verbo-ing**; *decide* exigiría *to try* y *avoid* daría el sentido opuesto.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "keep"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Evita usar la misma contraseña en todas tus cuentas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Evita usar la misma contraseña en todas tus cuentas."
+    },
+    "answer": "Avoid using the same password on all your accounts.",
+    "accepted_answers": [
+      "Avoid using the same password for all your accounts.",
+      "Avoid using the same password in all your accounts.",
+      "Avoid using the same password on all of your accounts."
+    ],
+    "explanation_md": "Después de **avoid** nunca uses infinitivo con *to*: **Avoid using** (*evita usar*).",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "avoid"
+  },
+  {
+    "lesson_slug": "a2-u8-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el correo de Clara sobre el cuidado de tu nueva computadora y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Clara Gomez (Tech Club)\n**Subject:** Quick tips for your new laptop\n\nHi Nico,\n\nI'm glad you decided to buy a lightweight laptop for your university classes! Before you log in to your college account, make sure to install the latest security update and turn on automatic backups.\n\nTo keep your battery healthy, remember to unplug the charger once it reaches 100%, and avoid clicking strange links in emails—even if they look urgent. Also, if you don't need large video files anymore, delete them regularly to free up space on your screen and hard drive.\n\nIf you ever need help attaching documents to your homework emails, just send me a message. I really enjoy helping new club members!\n\nBest,\nClara",
+      "questions": [
+        {
+          "prompt": "¿Qué le aconseja Clara a Nico ANTES de iniciar sesión en su cuenta universitaria?",
+          "options": [
+            "Instalar la última actualización de seguridad y activar las copias de seguridad automáticas",
+            "Borrar todos los documentos viejos y cambiar de computadora",
+            "Enviar un correo urgente al club tecnológico con su contraseña"
+          ],
+          "answer": "Instalar la última actualización de seguridad y activar las copias de seguridad automáticas"
+        },
+        {
+          "prompt": "Para cuidar la batería del equipo, ¿qué debe recordar hacer Nico?",
+          "options": [
+            "Dejar el cargador enchufado toda la noche aunque llegue al 100%",
+            "Desenchufar el cargador una vez que alcance el 100%",
+            "Apagar la pantalla solo los fines de semana"
+          ],
+          "answer": "Desenchufar el cargador una vez que alcance el 100%"
+        },
+        {
+          "prompt": "¿Por qué Clara le ofrece ayuda a Nico con los archivos adjuntos?",
+          "options": [
+            "Porque necesita que Nico le preste su tableta nueva",
+            "Porque trabaja en una tienda de impresoras cerca de la universidad",
+            "Porque disfruta mucho ayudar a los nuevos integrantes del club"
+          ],
+          "answer": "Porque disfruta mucho ayudar a los nuevos integrantes del club"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El correo integra todos los patrones de la unidad: **decided to buy** (*decide + to*), **avoid clicking** (*avoid + -ing*), **enjoy helping** (*enjoy + -ing*), **to keep / to free up** (infinitivo de propósito) y phrasal verbs como **log in** y **turn on**.",
+    "grammar": "a2-verb-patterns-ing-to",
+    "vocab": "delete"
   }
 ]

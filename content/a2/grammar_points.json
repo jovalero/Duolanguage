@@ -20,6 +20,26 @@
     ]
   },
   {
+    "slug": "a2-could-past-ability-requests",
+    "title": "'Could / couldn't' — Past Ability & Polite Requests",
+    "explanation_md": "El modal **could** cumple dos funciones esenciales en el nivel A2:\n1. **Habilidad o posibilidad en el pasado:** *When I was six, I could swim well.* Negativo: **couldn't** (*I couldn't find my boarding pass*).\n2. **Pedidos amables** en el presente (más cortés que *Can you...?*): *Could you repeat that, please?* / *Could I see your passport?*\n- Siempre va seguido del **verbo en forma base sin `to`** y nunca usa *did* en preguntas.",
+    "examples": [
+      { "en": "Could you help me carry this suitcase, please?", "es": "¿Podrías ayudarme a llevar esta valija, por favor?" },
+      { "en": "We couldn't board because the gate was already closed.", "es": "No pudimos embarcar porque la puerta ya estaba cerrada." },
+      { "en": "When she lived in Rome, she could speak basic Italian.", "es": "Cuando vivió en Roma, sabía hablar italiano básico." }
+    ]
+  },
+  {
+    "slug": "a2-time-clauses-before-after-when",
+    "title": "Time Clauses: before, after & when",
+    "explanation_md": "Para ordenar claramente dos acciones en el pasado o en una rutina usamos conectores temporales:\n- **before** (*antes de*) y **after** (*después de*) pueden unirse a una cláusula completa (*after we checked in*) o directamente a un sustantivo o **verbo-ing** (*before boarding*, *after landing*).\n- **when** introduce el momento en que ocurrió algo (*When we arrived at the station, the train left*).\n- Si la cláusula temporal va **primero**, lleva **coma** antes de la oración principal.",
+    "examples": [
+      { "en": "After we checked in, we looked for our gate.", "es": "Después de hacer el check-in, buscamos nuestra puerta de embarque." },
+      { "en": "Show your passport before boarding the plane.", "es": "Muestra tu pasaporte antes de abordar el avión." },
+      { "en": "When the flight landed, everybody clapped.", "es": "Cuando el vuelo aterrizó, todo el mundo aplaudió." }
+    ]
+  },
+  {
     "slug": "a2-comparative-adjectives",
     "title": "Comparatives (-er than, more ... than & as ... as)",
     "explanation_md": "Para comparar dos lugares, personas o cosas:\n- **Adjetivos cortos (1 sílaba o 2 terminados en `-y`):** agregan **-er + than** (*quiet -> quieter than*, *safe -> safer than*, *noisy -> noisier than*, *big -> bigger than*).\n- **Adjetivos largos (2+ sílabas):** usan **more + adjetivo + than** (*more modern than*, *more comfortable than*).\n- **Irregulares:** `good -> better`, `bad -> worse`, `far -> further`.\n- **Igualdad:** **(not) as + adjetivo base + as** (*The bus isn't as fast as the subway*).",
@@ -37,6 +57,26 @@
       { "en": "This is the most popular square in the city.", "es": "Esta es la plaza más popular de la ciudad." },
       { "en": "Subway Line B is the fastest way to get downtown.", "es": "La línea B de subte es la forma más rápida de llegar al centro." },
       { "en": "What is the best restaurant in your neighborhood?", "es": "¿Cuál es el mejor restaurante de tu barrio?" }
+    ]
+  },
+  {
+    "slug": "a2-prepositions-of-movement",
+    "title": "Prepositions of Movement (across, along, through, into, past)",
+    "explanation_md": "Mientras que en A1 vimos dónde están las cosas (*in, on, under*), en A2 describimos **hacia dónde se mueve alguien**:\n- **across:** cruzar de un lado al otro (*walk across the bridge*).\n- **along:** avanzar siguiendo una calle, avenida o costa (*walk along the avenue*).\n- **through:** atravesar un espacio cerrado o rodeado (*go through the tunnel / park*).\n- **into / out of:** entrar o salir de un lugar cerrado (*go into the station*, *get out of the taxi*).\n- **past:** pasar por delante sin detenerse (*walk past the bank*).",
+    "examples": [
+      { "en": "Walk across the pedestrian crossing and turn left.", "es": "Cruza por el paso de cebra y dobla a la izquierda." },
+      { "en": "The cyclist rode along the river until the bridge.", "es": "El ciclista anduvo a lo largo del río hasta el puente." },
+      { "en": "Go past the museum and enter into the main square.", "es": "Pasa de largo el museo y entra en la plaza principal." }
+    ]
+  },
+  {
+    "slug": "a2-what-is-it-like",
+    "title": "'What is / was ... like?' — Asking for Descriptions",
+    "explanation_md": "Para pedir una **descripción general** de un lugar, persona, comida o clima en inglés no preguntamos *How is...* sino:\n- **What is + sujeto + like?** (*¿Cómo es...?*) -> *What is your new neighborhood like? — It's quiet and green.*\n- En pasado: **What was the weather like?** (*¿Cómo estuvo el clima?*).\n- ¡Cuidado! La palabra **like** aquí significa *parecido / cómo* (preposición), así que **nunca se repite** en la respuesta (*It's amazing*, nunca *It's like amazing*).",
+    "examples": [
+      { "en": "What's the public transport like in your town?", "es": "¿Cómo es el transporte público en tu ciudad?" },
+      { "en": "What was the new theater like inside?", "es": "¿Cómo era por dentro el teatro nuevo?" },
+      { "en": "It's modern and very spacious.", "es": "Es moderno y muy espacioso." }
     ]
   },
   {
@@ -60,6 +100,26 @@
     ]
   },
   {
+    "slug": "a2-reflexive-pronouns",
+    "title": "Reflexive Pronouns (myself, yourself, ourselves...)",
+    "explanation_md": "Usamos los **pronombres reflexivos** cuando el sujeto y el objeto son la misma persona:\n- **Singulares (-self):** *myself, yourself, himself, herself, itself*.\n- **Plurales (-selves):** *ourselves, yourselves, themselves*.\n- Usos muy frecuentes en A2: *hurt yourself* (*lastimarse*), *look after yourself* (*cuidarse*), *enjoy ourselves* (*divertirse*), o **by myself** (*yo solo / sin ayuda*).\n- Ojo: verbos de higiene diaria como *shower, dress, shave, relax* normalmente NO llevan reflexivo en inglés.",
+    "examples": [
+      { "en": "I burned myself while cooking dinner.", "es": "Me quemé mientras cocinaba la cena." },
+      { "en": "Take care of yourself and get enough sleep.", "es": "Cuídate mucho y duerme lo suficiente." },
+      { "en": "She went to the clinic by herself.", "es": "Ella fue a la clínica sola." }
+    ]
+  },
+  {
+    "slug": "a2-zero-conditional-habits",
+    "title": "Zero Conditional (If / When + Present Simple, Present Simple)",
+    "explanation_md": "El **Zero Conditional** expresa hechos generales, hábitos repetidos o reglas que se cumplen **siempre** que ocurre una condición:\n- Estructura: **If / When + Present Simple, Present Simple**.\n- También podemos usar un **imperativo** en la segunda parte para dar instrucciones: *If you feel dizzy, sit down immediately.*\n- A diferencia del First Conditional (futuro específico), aquí **no usamos `will`**.",
+    "examples": [
+      { "en": "If I drink coffee at night, I don't sleep well.", "es": "Si tomo café de noche, no duermo bien." },
+      { "en": "When you exercise regularly, you feel more energetic.", "es": "Cuando haces ejercicio con regularidad, te sientes con más energía." },
+      { "en": "If the cut bleeds, press it with a clean bandage.", "es": "Si el corte sangra, presiónalo con una venda limpia." }
+    ]
+  },
+  {
     "slug": "a2-present-perfect-ever-never",
     "title": "Present Perfect for Life Experiences (ever & never)",
     "explanation_md": "Usamos el **Present Perfect** (**have / has + participio pasado**) para hablar de experiencias de vida en cualquier momento hasta hoy, **sin mencionar cuándo ocurrieron**:\n- **Participios:** regulares en **-ed** (*climbed, tried*); irregulares propios (*be -> been*, *go -> gone*, *win -> won*, *eat -> eaten*, *see -> seen*).\n- **ever** (*¿alguna vez?*) en preguntas: `Have you ever traveled abroad?`\n- **never** (*nunca*) con verbo afirmativo: `She has never seen the ocean.`",
@@ -76,6 +136,26 @@
     "examples": [
       { "en": "I've been to Brazil twice. I went to Rio last year.", "es": "He estado en Brasil dos veces. Fui a Río el año pasado." },
       { "en": "Have you ever been to a rock concert? Yes, I saw Coldplay in 2023.", "es": "¿Alguna vez fuiste a un recital de rock? Sí, vi a Coldplay en 2023." }
+    ]
+  },
+  {
+    "slug": "a2-present-perfect-just-already-yet",
+    "title": "Present Perfect with 'just', 'already' & 'yet'",
+    "explanation_md": "En A2 incorporamos tres adverbios fundamentales del **Present Perfect** para hablar de novedades y tareas recientes:\n- **just** (*acabar de*): va entre `have/has` y el participio en afirmativas -> *I've **just** arrived!* (*¡Acabo de llegar!*).\n- **already** (*ya*): entre `have/has` y el participio cuando algo ocurrió antes de lo esperado -> *She has **already** finished the book.*\n- **yet** (*todavía / ya*): **siempre al final** en **negativas** (*I haven't packed **yet***) y **preguntas** (*Have you called them **yet**?*).",
+    "examples": [
+      { "en": "We've just heard the great news!", "es": "¡Acabamos de escuchar la gran noticia!" },
+      { "en": "He has already bought the concert tickets.", "es": "Él ya ha comprado las entradas del concierto." },
+      { "en": "Have you finished your essay yet? — No, I haven't started yet.", "es": "¿Ya terminaste tu ensayo? — No, todavía no he empezado." }
+    ]
+  },
+  {
+    "slug": "a2-been-vs-gone",
+    "title": "'Have been to' vs. 'Have gone to' & Irregular Participles",
+    "explanation_md": "El verbo **go** tiene dos participios pasados según el sentido:\n- **have / has been to:** la persona fue a un lugar **y ya volvió** (experiencia de visita): *My parents have been to Japan twice.*\n- **have / has gone to:** la persona se fue **y todavía está allí** o en camino: *Ana isn't here; she's gone to the bank.*\n- Participios irregulares clave para no confundir con el Past Simple: *write -> written*, *speak -> spoken*, *take -> taken*, *break -> broken*, *fly -> flown*.",
+    "examples": [
+      { "en": "Where is Mateo? — He's gone to the post office.", "es": "¿Dónde está Mateo? — Se fue al correo (sigue allá)." },
+      { "en": "I've been to the post office this morning, so we have stamps now.", "es": "Fui al correo esta mañana, así que ya tenemos estampillas." },
+      { "en": "Have you ever flown in a small plane?", "es": "¿Alguna vez has volado en una avioneta?" }
     ]
   },
   {
@@ -99,6 +179,26 @@
     ]
   },
   {
+    "slug": "a2-possessive-pronouns",
+    "title": "Possessive Pronouns (mine, yours, hers...) & 'Whose...?'",
+    "explanation_md": "En A1 aprendimos adjetivos posesivos antes de un sustantivo (*my bag*). En A2 usamos **pronombres posesivos** solos, para no repetir el objeto:\n- `my -> mine`, `your -> yours`, `his -> his`, `her -> hers`, `our -> ours`, `their -> theirs` (**nunca** llevan apóstrofo como *your's* ni artículo *the*).\n- Preguntamos de quién es algo con **Whose + objeto...?**: *Whose wallet is this? — It's mine.*",
+    "examples": [
+      { "en": "Is this scarf yours or hers?", "es": "¿Esta bufanda es tuya o de ella?" },
+      { "en": "Our suitcase is blue; theirs is the silver one.", "es": "Nuestra valija es azul; la de ellos es la plateada." },
+      { "en": "Whose umbrella is by the door? — It's mine.", "es": "¿De quién es el paraguas que está junto a la puerta? — Es mío." }
+    ]
+  },
+  {
+    "slug": "a2-indefinite-pronouns",
+    "title": "Indefinite Pronouns (someone, anything, nothing, everywhere)",
+    "explanation_md": "Combinamos **some-, any-, no-, every-** con **-one/-body** (personas), **-thing** (cosas) y **-where** (lugares):\n- **some-** en afirmativas y ofrecimientos (*someone, something, somewhere*).\n- **any-** en preguntas y negaciones con `not` (*I didn't buy anything*).\n- **no-** con verbo **afirmativo** para evitar doble negación (*Nothing is on sale*, nunca *Nothing isn't*).\n- Todos concuerdan siempre con verbo en **tercera persona singular** (*Everyone **is** ready*).",
+    "examples": [
+      { "en": "Did you buy anything nice at the market?", "es": "¿Compraste algo lindo en el mercado?" },
+      { "en": "There is nobody waiting at the checkout counter.", "es": "No hay nadie esperando en la caja." },
+      { "en": "Everybody loves a good weekend discount.", "es": "A todo el mundo le encanta un buen descuento de fin de semana." }
+    ]
+  },
+  {
     "slug": "a2-will-predictions-decisions",
     "title": "Future with 'will / won't' — Predictions, Offers & Decisions",
     "explanation_md": "Usamos el modal **will** (`'ll`) y su negativo **won't** (*will not*) + **verbo base** en tres casos principales:\n1. **Decisiones espontáneas** tomadas en el momento de hablar: *I'm thirsty — I'll get some water.*\n2. **Promesas y ofrecimientos:** *I'll lend you my umbrella.* / *I promise I won't be late.*\n3. **Predicciones basadas en opinión** (frecuente con *I think, I hope, probably*): *She'll probably get the job.*",
@@ -116,6 +216,26 @@
       { "en": "She's going to study software engineering after she graduates.", "es": "Ella va a estudiar ingeniería de software después de graduarse." },
       { "en": "We're celebrating Leo's birthday on Saturday night.", "es": "Festejamos el cumpleaños de Leo el sábado a la noche (ya organizado)." },
       { "en": "Oh, my bag is heavy! — Wait, I'll carry it for you.", "es": "¡Uy, mi bolso está pesado! — Espera, yo te lo llevo." }
+    ]
+  },
+  {
+    "slug": "a2-present-simple-vs-continuous-stative",
+    "title": "Present Simple vs. Present Continuous & Stative Verbs",
+    "explanation_md": "Contrastamos dos usos del presente y un grupo especial de verbos:\n- **Present Simple:** rutinas, hechos permanentes y horarios fijos (*The meeting starts at 9:00*).\n- **Present Continuous:** acciones en este momento o temporales (*This week I'm working from home*).\n- **Verbos de estado (stative verbs):** describen mente, gustos o posesión (**know, understand, believe, prefer, remember, need, want, belong**) y **casi nunca llevan `-ing`** (*I need help*, nunca *I'm needing help*).",
+    "examples": [
+      { "en": "I usually commute by train, but this week I'm cycling.", "es": "Normalmente viajo en tren, pero esta semana estoy yendo en bicicleta." },
+      { "en": "Do you understand the assignment? — Yes, I know what to do.", "es": "¿Entiendes la tarea? — Sí, sé qué hay que hacer." },
+      { "en": "She works in marketing, and right now she's writing a report.", "es": "Ella trabaja en marketing, y ahora mismo está redactando un informe." }
+    ]
+  },
+  {
+    "slug": "a2-do-vs-make",
+    "title": "'Do' vs. 'Make' — Essential Everyday Collocations",
+    "explanation_md": "En español traducimos ambos por *hacer*, pero en inglés cambian según la palabra:\n- **DO** se usa para tareas, deberes, trabajo y actividades generales: **do homework, do exercises, do a course, do housework, do your best, do someone a favor**.\n- **MAKE** se usa para crear, producir o decisiones/planes/comunicación: **make a decision, make a mistake, make an appointment, make plans, make coffee/dinner, make friends, make noise**.",
+    "examples": [
+      { "en": "Don't worry if you make a few mistakes while practicing.", "es": "No te preocupes si cometes algunos errores mientras practicas." },
+      { "en": "I have to do my English homework before dinner.", "es": "Tengo que hacer mi tarea de inglés antes de cenar." },
+      { "en": "We made an appointment to meet the manager tomorrow.", "es": "Concertamos una cita para reunirnos con el gerente mañana." }
     ]
   },
   {
@@ -139,6 +259,26 @@
     ]
   },
   {
+    "slug": "a2-adverbs-of-manner",
+    "title": "Adverbs of Manner (-ly & Irregular: well, fast, hard)",
+    "explanation_md": "Los adverbios de manera describen **cómo** ocurre una acción y van después del verbo o del objeto:\n- **Regulares:** adjetivo + **-ly** (*slow -> slowly*, *careful -> carefully*, *quiet -> quietly*, *easy -> easily*).\n- **Irregulares clave:** `good -> well` (*She drives well*, nunca *drives good*), `fast -> fast`, `hard -> hard` (*study hard*, distinto de *hardly* = casi nada), `late -> late`.",
+    "examples": [
+      { "en": "Please drive carefully because the road is wet.", "es": "Por favor maneja con cuidado porque el camino está mojado." },
+      { "en": "Even though it was late, they ran very fast.", "es": "Aunque era tarde, corrieron muy rápido." },
+      { "en": "Everyone reacted calmly during the power outage.", "es": "Todos reaccionaron con calma durante el corte de luz." }
+    ]
+  },
+  {
+    "slug": "a2-used-to-past-habits",
+    "title": "Past Habits & States with 'used to / didn't use to'",
+    "explanation_md": "Usamos **used to + verbo base** para costumbres o estados repetidos del pasado que **ya no son así hoy**:\n- **Afirmativa:** *When I was a child, I **used to** ride my bike every afternoon.*\n- **Negativa (sin la `-d` final):** *We **didn't use to** have smartphones.*\n- **Pregunta (sin la `-d` final):** *Did you **use to** live near the coast?*\n- Nunca se usa para algo que ocurrió una sola vez (para eso usamos Past Simple) ni para hábitos actuales.",
+    "examples": [
+      { "en": "I used to spend summers at my grandparents' farm.", "es": "Solía pasar los veranos en la chacra de mis abuelos." },
+      { "en": "She didn't use to like spicy food, but now she loves it.", "es": "Antes no le gustaba la comida picante, pero ahora le encanta." },
+      { "en": "Did your dad use to work at that factory?", "es": "¿Tu papá solía trabajar en esa fábrica?" }
+    ]
+  },
+  {
     "slug": "a2-first-conditional",
     "title": "First Conditional (If + Present Simple, will + verb)",
     "explanation_md": "Usamos el **First Conditional** para causas y consecuencias reales o probables en el futuro:\n- Estructura: **If + Present Simple**, **will / won't + verbo base**.\n- ¡Error típico del español a evitar! Nunca uses *will* dentro de la cláusula con **if**: decimos *If we **recycle** more...* (nunca *If we will recycle*).\n- También podemos invertir el orden sin coma: *We'll save energy if we turn off the screen.*",
@@ -156,6 +296,156 @@
       { "en": "She downloaded the app to practice English on the train.", "es": "Ella descargó la aplicación para practicar inglés en el tren." },
       { "en": "I might buy a new device next month, but I'm not sure yet.", "es": "Quizás compre un dispositivo nuevo el mes que viene, pero aún no estoy seguro." },
       { "en": "We walk to work to save energy.", "es": "Caminamos al trabajo para ahorrar energía." }
+    ]
+  },
+  {
+    "slug": "a2-phrasal-verbs-daily-tech",
+    "title": "Essential A2 Phrasal Verbs (turn on/off, look up, look after, give up)",
+    "explanation_md": "Un **phrasal verb** combina un verbo simple + una partícula cuyo significado cambia:\n- **Tecnología y hogar:** *turn on / turn off* (encender/apagar), *plug in* (enchufar), *log in / log out* (iniciar/cerrar sesión), *look up* (buscar un dato en internet o diccionario).\n- **Rutina y cuidado:** *pick up* (recoger/pasar a buscar), *put on / take off* (ponerse/quitarse ropa), *look after* (cuidar), *give up* (rendirse/dejar un hábito), *find out* (averiguar).\n- Con pronombres objeto en medio (*turn it off*, nunca *turn off it*).",
+    "examples": [
+      { "en": "Don't forget to turn off the printer before you leave.", "es": "No olvides apagar la impresora antes de irte." },
+      { "en": "If you don't know that word, look it up online.", "es": "Si no conoces esa palabra, búscala en internet." },
+      { "en": "Our neighbor looked after our cat while we traveled.", "es": "Nuestra vecina cuidó a nuestro gato mientras viajamos." }
+    ]
+  },
+  {
+    "slug": "a2-verb-patterns-ing-to",
+    "title": "Verb Patterns: Verb + '-ing' vs. Verb + 'to + infinitive'",
+    "explanation_md": "Cuando un verbo va seguido de otro verbo en inglés, el primero decide la forma del segundo:\n- **Seguidos de `-ing`:** *enjoy, finish, keep, mind, avoid, miss* -> *I **enjoy reading** ebooks.* / *She **finished updating** the app.*\n- **Seguidos de `to + verbo`:** *want, decide, hope, plan, learn, need, agree, forget* -> *They **decided to install** solar panels.*\n- Después de cualquier **preposición** (*interested in, good at, without, before*), el verbo va siempre en **-ing** (*good at fixing*). ",
+    "examples": [
+      { "en": "I enjoy listening to science podcasts on the subway.", "es": "Disfruto escuchar podcasts de ciencia en el subte." },
+      { "en": "We decided to repair our old laptop instead of throwing it away.", "es": "Decidimos reparar nuestra laptop vieja en lugar de tirarla." },
+      { "en": "She's really good at taking nature photos.", "es": "Ella es muy buena sacando fotos de naturaleza." }
+    ]
+  },
+  {
+    "slug": "a2-imperatives-sequencing-cooking",
+    "title": "Sequencing Instructions (First, Next, Then, Finally)",
+    "explanation_md": "Para explicar recetas, pasos de mantenimiento o cómo usar un servicio usamos imperativos enlazados con marcadores de orden:\n- **First,** (*primero*), **Next,** (*luego*), **Then,** (*después*), **Finally,** (*por último*) seguidos de verbo base sin sujeto: *First, chop the onions. Then, heat the oil.*\n- Advertencias útiles: **Make sure to + verbo** (*asegúrate de*) o **Be careful not to + verbo** (*ten cuidado de no*).",
+    "examples": [
+      { "en": "First, wash the vegetables; then, chop them into small pieces.", "es": "Primero, lava las verduras; después, córtalas en trozos pequeños." },
+      { "en": "Finally, bake the bread for twenty minutes until golden.", "es": "Por último, hornea el pan durante veinte minutos hasta que esté dorado." },
+      { "en": "Make sure to turn off the oven when you finish.", "es": "Asegúrate de apagar el horno cuando termines." }
+    ]
+  },
+  {
+    "slug": "a2-modal-requests-offers",
+    "title": "Polite Requests & Offers (Shall I...?, Could I have...?, Would you mind...?)",
+    "explanation_md": "En restaurantes, trámites y convivencia cortés en inglés A2 usamos fórmulas clave:\n- **Ofrecer ayuda o proponer:** **Shall I + verbo...?** (*¿Te ayudo con...?*) / **Shall we + verbo...?** (*¿Hacemos...?*). Nunca uses *Will I?* para ofrecer.\n- **Pedir con amabilidad:** **Could I have the bill, please?** / **Would you mind + verbo-ing?** (*¿Te molestaría...?*, p. ej., *Would you mind closing the window?*).",
+    "examples": [
+      { "en": "Shall I carry those plates to the table for you?", "es": "¿Te llevo esos platos a la mesa?" },
+      { "en": "Could I have a glass of still water and the menu, please?", "es": "¿Me daría un vaso de agua sin gas y la carta, por favor?" },
+      { "en": "Would you mind lowering the volume a little?", "es": "¿Te molestaría bajar un poco el volumen?" }
+    ]
+  },
+  {
+    "slug": "a2-verbs-with-two-objects",
+    "title": "Verbs with Two Objects (give / send / buy + person + thing)",
+    "explanation_md": "Verbos cotidianos como **give, send, show, lend, bring, buy** pueden ordenarse de dos formas equivalentes:\n1. **Verbo + persona + cosa (sin preposición):** *Send **me** the invoice.* / *She bought **her roommate** a plant.*\n2. **Verbo + cosa + `to` / `for` + persona:** *Send the invoice **to me**.* / *She bought a plant **for her roommate**.*\n- ¡Error común! Nunca digas *Give to me the receipt* ni *Explain me* (*explain* siempre lleva `to me`).",
+    "examples": [
+      { "en": "Could you send me the receipt by email?", "es": "¿Podrías enviarme el recibo por correo electrónico?" },
+      { "en": "The waiter brought our table fresh bread.", "es": "El mozo nos trajo pan fresco a nuestra mesa." },
+      { "en": "He fixed the sink for his neighbor.", "es": "Él arregló la pileta para su vecino." }
+    ]
+  },
+  {
+    "slug": "a2-ed-vs-ing-adjectives",
+    "title": "Adjectives Ending in '-ed' vs. '-ing' (bored / boring)",
+    "explanation_md": "Este es uno de los contrastes más evaluados en el nivel A2 porque en español cambian el verbo (*estar* vs *ser*), pero en inglés cambia la terminación del adjetivo:\n- **-ed** describe **cómo se siente** una persona: *I'm **bored**.* (*Estoy aburrido*) / *She felt **tired**.* / *We were **excited**.*\n- **-ing** describe **qué provoca** ese sentimiento (la película, clase, viaje o persona): *The movie was **boring**.* (*La película fue aburrida*) / *What an **exciting** match!*",
+    "examples": [
+      { "en": "After walking all day, I felt exhausted, even though the tour was exciting.", "es": "Después de caminar todo el día, me sentía agotado, aunque el paseo fue emocionante." },
+      { "en": "The comedy wasn't funny; actually, it was quite boring.", "es": "La comedia no fue graciosa; de hecho, estuvo bastante aburrida." },
+      { "en": "I'm interested in photography because it's a relaxing hobby.", "es": "Estoy interesado en la fotografía porque es un pasatiempo relajante." }
+    ]
+  },
+  {
+    "slug": "a2-relative-clauses-basic",
+    "title": "Defining Relative Clauses (who, which, that, where)",
+    "explanation_md": "Para definir o dar información clave sobre una persona, objeto o lugar unimos dos frases con pronombres relativos:\n- **who / that** -> personas (*A coach is a person **who** trains a team.*).\n- **which / that** -> cosas o animales (*This is the book **which / that** won the prize.*).\n- **where** -> lugares (*That's the stadium **where** we watched the final.*).\n- ¡Ojo! Nunca repitas el pronombre sujeto después: *the woman who lives next door* (nunca *who she lives*).",
+    "examples": [
+      { "en": "She's the friend who recommended this comedy series.", "es": "Ella es la amiga que recomendó esta serie de comedia." },
+      { "en": "I love cafes where people can read quietly.", "es": "Me encantan los cafés donde la gente puede leer tranquila." },
+      { "en": "That's the guitar which my uncle bought in Spain.", "es": "Esa es la guitarra que mi tío compró en España." }
+    ]
+  },
+  {
+    "slug": "a2-adjective-order-modifiers",
+    "title": "Adjective Order, Intensity Modifiers & Short Agreements (So / Neither)",
+    "explanation_md": "- **Orden básico de adjetivos** antes del sustantivo: **Opinión -> Tamaño/Edad -> Color -> Material** (*a nice small brown leather bag*; los adjetivos de opinión van primero).\n- **Modificadores:** *quite / fairly* (*bastante*), *pretty*, *really* (*muy / realmente*), *a bit* (con adjetivos negativos: *a bit shy*).\n- **Coincidir en charlas:** *I love jazz — **So do I / Me too**.* | *I don't like horror movies — **Neither do I / Me neither**.* | *I think so / I hope not.*",
+    "examples": [
+      { "en": "He's wearing an interesting old green cotton jacket.", "es": "Lleva puesta una campera vieja e interesante de algodón verde." },
+      { "en": "I'm really excited about the concert! — So am I!", "es": "¡Estoy muy entusiasmado con el concierto! — ¡Yo también!" },
+      { "en": "My brother isn't keen on musicals, and neither am I.", "es": "A mi hermano no le gustan los musicales, y a mí tampoco." }
+    ]
+  },
+  {
+    "slug": "a2-passive-intro-made-built",
+    "title": "Introduction to the Passive Voice (Present & Past Simple)",
+    "explanation_md": "Usamos la **voz pasiva** cuando importa más el **objeto, invento o edificio** que quién realizó la acción:\n- **Presente pasivo (`am / is / are + participio`):** *Tea is grown in India.* / *Those shoes are made of recycled leather.*\n- **Pasado pasivo (`was / were + participio`):** *The telephone was invented by Alexander Graham Bell.* / *These bridges were built in 1920.*\n- Si queremos mencionar al autor o creador usamos **by** (*by Marie Curie*).",
+    "examples": [
+      { "en": "Spanish is spoken in more than twenty countries.", "es": "El español se habla en más de veinte países." },
+      { "en": "This historic bridge was built over a century ago.", "es": "Este puente histórico fue construido hace más de un siglo." },
+      { "en": "Is paper made from wood?", "es": "¿El papel se hace a partir de madera?" }
+    ]
+  },
+  {
+    "slug": "a2-uses-of-get",
+    "title": "Everyday Meanings of the Verb 'get'",
+    "explanation_md": "**get** es uno de los verbos más versátiles del inglés A2. Cambia su traducción según lo que venga después:\n1. **get + sustantivo = recibir / conseguir / comprar:** *get a message*, *get a job*, *get tickets*.\n2. **get + adjetivo = ponerse / volverse / cambiar de estado:** *get dark*, *get tired*, *get married*, *get angry*.\n3. **get + lugar = llegar a:** *get home* (sin `to`), *get to school / to the station*.\n4. **get on / get off = subir o bajar de transporte público:** *get on the bus*.",
+    "examples": [
+      { "en": "What time did you get home last night?", "es": "¿A qué hora llegaste a casa anoche?" },
+      { "en": "Take a coat; it gets cold quickly after sunset.", "es": "Lleva abrigo; se pone frío rápido después de la puesta del sol." },
+      { "en": "Did you get my text message about the change?", "es": "¿Recibiste mi mensaje de texto sobre el cambio?" }
+    ]
+  },
+  {
+    "slug": "a2-subject-object-questions",
+    "title": "Subject vs. Object Questions & Questions Ending with Prepositions",
+    "explanation_md": "En inglés hay dos tipos de preguntas con **Who / What**:\n- **Pregunta de objeto (lleva `do / does / did`):** cuando buscas quién recibió la acción -> *Who **did** you call?* (*¿A quién llamaste?* -> I called **Sofía**).\n- **Pregunta de sujeto (SIN `do / does / did`):** cuando **Who/What** es quien realiza la acción -> *Who **called** you?* (*¿Quién te llamó?* -> **Sofía** called me).\n- **Preposiciones al final:** *What are you talking **about**?* / *Who did you go **with**?*",
+    "examples": [
+      { "en": "Who invented the radio? — Marconi did.", "es": "¿Quién inventó la radio? — Marconi." },
+      { "en": "Who did you invite to the presentation?", "es": "¿A quién invitaste a la presentación?" },
+      { "en": "What is this article about?", "es": "¿Sobre qué trata este artículo?" }
+    ]
+  },
+  {
+    "slug": "a2-how-questions-duration-distance",
+    "title": "Questions with 'How long / How far / How often / How much'",
+    "explanation_md": "Para conversar con soltura sobre traslados, hábitos y tiempo preguntamos con frases encabezadas por **How**:\n- **How long does it take (to + verbo)?** = *¿Cuánto tiempo lleva...?* -> *It takes twenty minutes by train.*\n- **How far is it from A to B?** = *¿Qué tan lejos está...?* -> *It's about five kilometers away.*\n- **How often do you...?** = *¿Con qué frecuencia...?*\n- **How long have you + participio...?** = *¿Desde hace cuánto tiempo...?* (conexión hacia B1).",
+    "examples": [
+      { "en": "How long does it take to get to the airport?", "es": "¿Cuánto tiempo lleva llegar al aeropuerto?" },
+      { "en": "How far is your house from the train station?", "es": "¿Qué tan lejos está tu casa de la estación de tren?" },
+      { "en": "How often do they update the city museum exhibition?", "es": "¿Con qué frecuencia actualizan la exposición del museo de la ciudad?" }
+    ]
+  },
+  {
+    "slug": "a2-tense-review-present-past-perfect",
+    "title": "A2 Tense Integration (Present, Past & Present Perfect)",
+    "explanation_md": "Para aprobar A2 debes elegir el tiempo verbal correcto según la pista temporal de la situación:\n- **Hábito o verdad general:** Present Simple (*every day, usually*).\n- **Ahora / futuro agendado:** Present Continuous (*right now, on Friday at 6*).\n- **Momento pasado cerrado:** Past Simple (*yesterday, in 2021, two days ago*) o escena en progreso (**Past Continuous** + *when/while*).\n- **Experiencia o resultado hasta hoy sin fecha:** Present Perfect (*ever, never, just, already, yet*).",
+    "examples": [
+      { "en": "I've visited Madrid twice; the first time I went was in 2019.", "es": "He visitado Madrid dos veces; la primera vez que fui fue en 2019." },
+      { "en": "While I was checking my messages, the bus arrived.", "es": "Mientras revisaba mis mensajes, llegó el colectivo." },
+      { "en": "She usually walks to school, though today she's taking the subway.", "es": "Ella suele caminar a la escuela, aunque hoy está tomando el subte." }
+    ]
+  },
+  {
+    "slug": "a2-linking-words-contrast-reason",
+    "title": "Linking Words for Coherence (because, so, although, however, instead)",
+    "explanation_md": "En mensajes, notas y respuestas completas del nivel A2 conectamos oraciones con claridad:\n- **Causa y efecto:** **because** (*porque* + causa) vs **so** (*así que / por lo tanto* + consecuencia).\n- **Contraste:** **although** (*aunque* + cláusula completa, sin usar *but* en la misma frase!) vs **however,** (*sin embargo,* seguido de coma al empezar oración).\n- **Alternativa:** **instead** (*en su lugar*) o **instead of + sustantivo / -ing**.",
+    "examples": [
+      { "en": "Although the museum was crowded, we enjoyed the exhibition.", "es": "Aunque el museo estaba lleno de gente, disfrutamos la exposición." },
+      { "en": "The train was delayed; however, we arrived before the meeting started.", "es": "El tren se retrasó; sin embargo, llegamos antes de que empezara la reunión." },
+      { "en": "Let's walk instead of driving because traffic is terrible.", "es": "Caminemos en lugar de manejar porque el tránsito está terrible." }
+    ]
+  },
+  {
+    "slug": "a2-reported-requests-say-tell",
+    "title": "Everyday Reported Speech & Requests ('say' vs. 'tell')",
+    "explanation_md": "Para contar recados, avisos o lo que otra persona dijo en A2 distinguimos **say** de **tell**:\n- **tell + persona** (*She told **me** that the class was canceled* — siempre lleva persona objeto después!).\n- **say (to + persona)** (*He **said** (that) he was running late* — nunca *He said me*!).\n- **Reportar pedidos u órdenes:** **tell / ask + persona + (not) to + verbo** (*The doctor told me **to rest*** / *She asked us **not to arrive** late*).",
+    "examples": [
+      { "en": "Carlos said that the entrance was on the left side.", "es": "Carlos dijo que la entrada estaba del lado izquierdo." },
+      { "en": "The receptionist told me to confirm my booking online.", "es": "La recepcionista me dijo que confirmara mi reserva en línea." },
+      { "en": "Our teacher asked us not to forget our dictionaries.", "es": "Nuestra profesora nos pidió que no olvidáramos nuestros diccionarios." }
     ]
   }
 ]

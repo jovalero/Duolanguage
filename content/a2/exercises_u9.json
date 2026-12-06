@@ -1,0 +1,1334 @@
+[
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el primer paso de la receta usando el imperativo correcto.",
+    "content": {
+      "sentence": "First, ___ two liters of water in a large pot before adding the pasta.",
+      "hint": "imperativo: forma base del verbo ('hervir')",
+      "options": ["boil", "boiling", "to boil"]
+    },
+    "answer": "boil",
+    "accepted_answers": [],
+    "explanation_md": "Para dar instrucciones de cocina usamos el **imperativo** (verbo en forma base sin sujeto ni `to`): **First, boil...**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "boil"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Pica las verduras con cuidado antes de cocinar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Pica las verduras con cuidado antes de cocinar."
+    },
+    "answer": "Chop the vegetables carefully before cooking.",
+    "accepted_answers": [
+      "Chop the vegetables carefully before you cook.",
+      "Carefully chop the vegetables before cooking."
+    ],
+    "explanation_md": "**chop** es *picar / trocear*, el adverbio de manera va tras el objeto (**chop the vegetables carefully**), y después de la preposición **before** usamos **-ing** (*before cooking*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "chop"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una instrucción de cocina.",
+    "content": {
+      "words": ["bowl", "eggs", "the", "a", "Mix", "flour", "and", "in"],
+      "translation": "Mezcla la harina y los huevos en un bol."
+    },
+    "answer": "Mix the flour and eggs in a bowl",
+    "accepted_answers": [],
+    "explanation_md": "El imperativo encabeza la instrucción (**Mix**), seguido de los ingredientes (**the flour and eggs**) y el recipiente (**in a bowl**).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "mix"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el paso de la receta y elige la opción exacta.",
+    "content": {
+      "audio_text": "Bake the vegetable tart in a hot oven for thirty minutes.",
+      "options": [
+        "Boil the potatoes in salted water for twenty minutes.",
+        "Bake the vegetable tart in a hot oven for thirty minutes.",
+        "Slice the bread thinly and warm it in a pan."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Bake the vegetable tart in a hot oven for thirty minutes.",
+    "accepted_answers": [],
+    "explanation_md": "**bake** (*hornear*) se usa siempre con el horno (**oven**), y la duración va introducida por **for** (*for thirty minutes*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "bake"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el error al iniciar una instrucción de receta.",
+    "content": {
+      "incorrect_sentence": "To preheat the oven ten minutes before baking the cake.",
+      "hint": "El imperativo en inglés no lleva 'to' delante del verbo"
+    },
+    "answer": "Preheat the oven ten minutes before baking the cake.",
+    "accepted_answers": [],
+    "explanation_md": "En inglés nunca comenzamos una orden o paso de receta con infinitivo con *to* (*To preheat*). El imperativo usa el verbo directo: **Preheat the oven...**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "oven"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la instrucción con el utensilio de cocina correcto.",
+    "content": {
+      "sentence": "Heat a little butter in a ___ and fry the mushrooms gently.",
+      "hint": "recipiente plano que se usa sobre la hornalla para freír",
+      "options": ["oven", "recipe", "pan"]
+    },
+    "answer": "pan",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **pan** (*sartén*) sobre el fuego para freír (**fry**), mientras que **oven** (*horno*) se usa para hornear (**bake**).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "fry"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Conecta cada verbo de cocina con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "boil", "es": "hervir" },
+        { "en": "fry", "es": "freír / saltear" },
+        { "en": "bake", "es": "hornear" },
+        { "en": "chop", "es": "picar / trocear" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro verbos básicos para entender y explicar cualquier receta en inglés.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "boil"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el paso de preparación.",
+    "content": {
+      "audio_text": "Slice the tomatoes thinly and place them on the plate.",
+      "audio_asset_id": null,
+      "hint": "verbo 'slice' + adverbio en -ly"
+    },
+    "answer": "Slice the tomatoes thinly and place them on the plate.",
+    "accepted_answers": [
+      "Slice the tomatoes thinly and place them on the plate"
+    ],
+    "explanation_md": "**slice** significa *cortar en rodajas o rebanadas*, distinto de **chop** (*picar en cubitos*). El adverbio **thinly** describe cómo cortarlos.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "slice"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esta receta fácil solo necesita cuatro ingredientes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esta receta fácil solo necesita cuatro ingredientes."
+    },
+    "answer": "This easy recipe only needs four ingredients.",
+    "accepted_answers": [
+      "This simple recipe only needs four ingredients.",
+      "This easy recipe needs only four ingredients."
+    ],
+    "explanation_md": "Recuerda que el adjetivo **easy** va delante del sustantivo (**easy recipe**), y **recipe** (*receta de cocina*) no se confunde con *prescription* (*receta médica*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "recipe"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra adecuada para completar la recomendación.",
+    "content": {
+      "sentence": "Check every ___ on the table before you start cooking.",
+      "hint": "cada elemento o alimento que lleva un plato",
+      "options": ["ingredient", "oven", "pan"]
+    },
+    "answer": "ingredient",
+    "accepted_answers": [],
+    "explanation_md": "Después de **every** siempre va un sustantivo en singular (**every ingredient**), nunca en plural.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "ingredient"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia de seguridad en la cocina y marca la frase exacta.",
+    "content": {
+      "audio_text": "Be careful not to touch the hot pan without a glove.",
+      "options": [
+        "Make sure to check every ingredient before starting.",
+        "Mix the flour, eggs, and milk until completely smooth.",
+        "Be careful not to touch the hot pan without a glove."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Be careful not to touch the hot pan without a glove.",
+    "accepted_answers": [],
+    "explanation_md": "Para advertir en negativo usamos **Be careful not to + verbo base** (*ten cuidado de no tocar*), poniendo **not** delante de **to**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "pan"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la estructura de advertencia 'Make sure...'.",
+    "content": {
+      "incorrect_sentence": "Make sure turn off the oven when you finish baking.",
+      "hint": "Después de 'Make sure' falta una partícula antes de 'turn off'"
+    },
+    "answer": "Make sure to turn off the oven when you finish baking.",
+    "accepted_answers": [
+      "Make sure you turn off the oven when you finish baking."
+    ],
+    "explanation_md": "La expresión útil **Make sure to + verbo base** (*asegúrate de...*) necesita **to** (o un sujeto completo como *Make sure you turn off...*). Nunca juntes dos verbos seguidos sin **to**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "oven"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir cómo saltear los champiñones.",
+    "content": {
+      "words": ["slowly", "a", "the", "pan", "Fry", "large", "mushrooms", "in"],
+      "translation": "Fríe los champiñones despacio en una sartén grande."
+    },
+    "answer": "Fry the mushrooms slowly in a large pan",
+    "accepted_answers": [],
+    "explanation_md": "El adverbio de manera (**slowly**) va después del objeto (**the mushrooms**), antes del lugar (**in a large pan**).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "fry"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Asegúrate de apagar el horno después de cenar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Asegúrate de apagar el horno después de cenar."
+    },
+    "answer": "Make sure to turn off the oven after dinner.",
+    "accepted_answers": [
+      "Make sure to switch off the oven after dinner.",
+      "Be sure to turn off the oven after dinner.",
+      "Make sure you turn off the oven after dinner."
+    ],
+    "explanation_md": "**Make sure to turn off** combina una fórmula clave de instrucción con el phrasal verb **turn off** (*apagar*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "oven"
+  },
+  {
+    "lesson_slug": "a2-u9-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia negativa cuidando el orden de 'not to'.",
+    "content": {
+      "sentence": "Be careful not ___ your fingers when you slice the bread!",
+      "hint": "después de 'Be careful not' va 'to + verbo'",
+      "options": ["to cut", "cut", "cutting"]
+    },
+    "answer": "to cut",
+    "accepted_answers": [],
+    "explanation_md": "La estructura fija de advertencia es **Be careful not to + verbo base** (**Be careful not to cut**).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "slice"
+  },
+
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el marcador de secuencia correcto para iniciar la receta.",
+    "content": {
+      "sentence": "___, wash the fresh tomatoes; then, cut them into small cubes.",
+      "hint": "marcador para el paso número uno",
+      "options": ["First", "Finally", "Spicy"]
+    },
+    "answer": "First",
+    "accepted_answers": [],
+    "explanation_md": "Organizamos los pasos de una receta con **First,** (*Primero*) al principio y **Finally,** (*Por último*) al cierre.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "first"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Calienta dos cucharadas de aceite de oliva en la sartén.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Calienta dos cucharadas de aceite de oliva en la sartén."
+    },
+    "answer": "Heat two spoons of olive oil in the pan.",
+    "accepted_answers": [
+      "Heat two tablespoons of olive oil in the pan.",
+      "Warm two spoons of olive oil in the pan."
+    ],
+    "explanation_md": "Comenzamos con el imperativo **Heat** (*Calienta*), seguido de la medida (**two spoons / tablespoons of olive oil**) sin artículo antes de *olive oil*.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "olive oil"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar el siguiente paso de la receta.",
+    "content": {
+      "words": ["onion", "thinly", "the", "and", "Next", "slice", "garlic"],
+      "translation": "Luego corta en rodajas finas la cebolla y el ajo."
+    },
+    "answer": "Next slice the onion and garlic thinly",
+    "accepted_answers": [],
+    "explanation_md": "**Next** introduce el paso siguiente, seguido del imperativo **slice**, los ingredientes y el adverbio **thinly** al final.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "onion"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción del plato y marca la opción exacta.",
+    "content": {
+      "audio_text": "This pepper sauce is very spicy, so serve it with yogurt.",
+      "options": [
+        "Fresh lemons taste sour unless you add some sugar.",
+        "This pepper sauce is very spicy, so serve it with yogurt.",
+        "The soup tasted slightly salty, so we added water."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This pepper sauce is very spicy, so serve it with yogurt.",
+    "accepted_answers": [],
+    "explanation_md": "**spicy** (*picante*) describe el sabor, y **so** (*así que*) introduce la sugerencia práctica en imperativo (**serve it with yogurt**).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "spicy"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el imperativo negativo mal formado en esta advertencia.",
+    "content": {
+      "incorrect_sentence": "Not add too much salt, or the soup will taste salty.",
+      "hint": "En inglés, los imperativos negativos empiezan con 'Don't' (no 'Not')"
+    },
+    "answer": "Don't add too much salt, or the soup will taste salty.",
+    "accepted_answers": [
+      "Do not add too much salt, or the soup will taste salty."
+    ],
+    "explanation_md": "¡Error típico del español (*No agregues* -> *Not add*)! Todos los imperativos negativos en inglés comienzan con **Don't + verbo base**: **Don't add**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "salty"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el sabor correcto.",
+    "content": {
+      "sentence": "Fresh lemons taste quite ___ unless you mix them with sugar.",
+      "hint": "sabor propio del limón o el vinagre",
+      "options": ["sweet", "salty", "sour"]
+    },
+    "answer": "sour",
+    "accepted_answers": [],
+    "explanation_md": "**sour** significa *ácido / agrio*, en contraste con **sweet** (*dulce*) y **salty** (*salado*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "sour"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada adjetivo de sabor con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "spicy", "es": "picante / condimentado" },
+        { "en": "sour", "es": "ácido / agrio" },
+        { "en": "sweet", "es": "dulce" },
+        { "en": "salty", "es": "salado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro adjetivos fundamentales para describir comidas y gustos personales.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "sweet"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe este paso intermedio de la receta.",
+    "content": {
+      "audio_text": "Then, add fresh herbs and mix everything gently.",
+      "audio_asset_id": null,
+      "hint": "conector 'Then,' + dos imperativos unidos por 'and'"
+    },
+    "answer": "Then, add fresh herbs and mix everything gently.",
+    "accepted_answers": [
+      "Then add fresh herbs and mix everything gently",
+      "Then, add fresh herbs and mix everything gently"
+    ],
+    "explanation_md": "**fresh herbs** (*hierbas frescas*) lleva el adjetivo delante y sin plural (`fresh`, nunca *freshes*!).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "fresh"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Primero, pica el ajo y la cebolla bien fino.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Primero, pica el ajo y la cebolla bien fino."
+    },
+    "answer": "First, chop the garlic and onion very finely.",
+    "accepted_answers": [
+      "First chop the garlic and onion very finely.",
+      "First, chop the garlic and the onion very finely.",
+      "First, chop the garlic and onion finely."
+    ],
+    "explanation_md": "**First,** inicia la secuencia y **chop** indica *picar*, acompañado por **very finely** (*bien fino*) después de los ingredientes.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "garlic"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el conector de cierre para terminar la receta.",
+    "content": {
+      "sentence": "___, sprinkle cheese on top and serve the hot pasta immediately.",
+      "hint": "marcador que indica el último paso",
+      "options": ["Finally", "First", "Fresh"]
+    },
+    "answer": "Finally",
+    "accepted_answers": [],
+    "explanation_md": "**Finally,** (*Finalmente / Por último*) siempre marca el último paso de una secuencia de instrucciones.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "finally"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta sobre gustos culinarios y elige la frase exacta.",
+    "content": {
+      "audio_text": "Do you prefer sweet pastries or salty snacks with coffee?",
+      "options": [
+        "First, wash your hands cleanly before touching raw food.",
+        "Drizzle two spoons of olive oil over the fresh salad.",
+        "Do you prefer sweet pastries or salty snacks with coffee?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Do you prefer sweet pastries or salty snacks with coffee?",
+    "accepted_answers": [],
+    "explanation_md": "Contrasta **sweet pastries** (*facturas o pasteles dulces*) con **salty snacks** (*bocadillos salados*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "sweet"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el toque final para la ensalada.",
+    "content": {
+      "audio_text": "Pour a little olive oil over the fresh salad before serving.",
+      "audio_asset_id": null,
+      "hint": "verbo 'pour' (verter) + cuantificador 'a little' para incontables"
+    },
+    "answer": "Pour a little olive oil over the fresh salad before serving.",
+    "accepted_answers": [
+      "Pour a little olive oil over the fresh salad before serving"
+    ],
+    "explanation_md": "Como **olive oil** es incontable, usamos **a little** (*un poco de*), y tras **before** el verbo va en **-ing** (*before serving*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "olive oil"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para completar el último paso de la receta.",
+    "content": {
+      "words": ["soup", "with", "Finally", "bread", "the", "serve", "fresh", "warm"],
+      "translation": "Finalmente sirve la sopa caliente con pan fresco."
+    },
+    "answer": "Finally serve the warm soup with fresh bread",
+    "accepted_answers": [],
+    "explanation_md": "Los adjetivos (**warm, fresh**) preceden siempre a los sustantivos (**soup, bread**) detrás del marcador **Finally**.",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "finally"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esta sopa está demasiado salada, así que agrega un poco de agua.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esta sopa está demasiado salada, así que agrega un poco de agua."
+    },
+    "answer": "This soup is too salty, so add a little water.",
+    "accepted_answers": [
+      "This soup is too salty so add a little water",
+      "This soup is too salty, so add some water.",
+      "This soup tastes too salty, so add a little water."
+    ],
+    "explanation_md": "Integra **too + adjetivo** (*too salty* = demasiado salada) con **so + imperativo** (*so add a little water*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "salty"
+  },
+  {
+    "lesson_slug": "a2-u9-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la instrucción con el ingrediente adecuado.",
+    "content": {
+      "sentence": "Cook the sliced ___ for five minutes until it turns soft and golden.",
+      "hint": "verdura en capas que suele dorarse en la sartén",
+      "options": ["onion", "sour", "finally"]
+    },
+    "answer": "onion",
+    "accepted_answers": [],
+    "explanation_md": "**the sliced onion** (*la cebolla cortada en rodajas*) concuerda con el pronombre singular **it** (*until it turns soft and golden*).",
+    "grammar": "a2-imperatives-sequencing-cooking",
+    "vocab": "onion"
+  },
+
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar correcto para ofrecer ayuda o servicio con cortesía.",
+    "content": {
+      "sentence": "___ I bring you a glass of cold water while you read the menu?",
+      "hint": "fórmula educada con 'I' para ofrecer hacer algo",
+      "options": ["Shall", "Will", "Would mind"]
+    },
+    "answer": "Shall",
+    "accepted_answers": [],
+    "explanation_md": "Para ofrecer ayuda o proponer algo con **I / we**, usamos **Shall I...?** o **Shall we...?** (nunca *Will I...?*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "shall"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Me podría traer la cuenta, por favor?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Me podría traer la cuenta, por favor?"
+    },
+    "answer": "Could I have the bill, please?",
+    "accepted_answers": [
+      "Could you bring me the bill, please?",
+      "Can I have the bill, please?",
+      "Could we have the bill, please?",
+      "Could you bring the bill, please?"
+    ],
+    "explanation_md": "En un restaurante, la fórmula más natural y cortés en inglés es **Could I have the bill, please?** (o *Could you bring me the bill, please?*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "bill"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para pedir la carta de postres con amabilidad.",
+    "content": {
+      "words": ["dessert", "we", "please", "menu", "Could", "the", "see"],
+      "translation": "¿Podríamos ver el menú de postres, por favor?"
+    },
+    "answer": "Could we see the dessert menu please",
+    "accepted_answers": [],
+    "explanation_md": "**Could we + verbo base** (*Could we see...*) es una forma muy amable de pedir en bares y restaurantes.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "menu"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la consulta alimentaria y marca la opción exacta.",
+    "content": {
+      "audio_text": "I'm allergic to nuts; does this dish contain almonds?",
+      "options": [
+        "Two friends at our table are vegetarian, so we ordered pasta.",
+        "I'm allergic to nuts; does this dish contain almonds?",
+        "Service wasn't included, so we left a ten percent tip."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'm allergic to nuts; does this dish contain almonds?",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la preposición fija: **allergic to** (*alérgico a*), nunca *allergic of* ni *allergic with*.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "allergic"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar usado para hacer una sugerencia con 'we'.",
+    "content": {
+      "incorrect_sentence": "Will we share a tomato soup as a starter?",
+      "hint": "Para proponer planes juntos en inglés no usamos 'Will we', sino 'Shall we'"
+    },
+    "answer": "Shall we share a tomato soup as a starter?",
+    "accepted_answers": [],
+    "explanation_md": "Cuando en español proponemos *¿Compartimos una sopa?* y la traducimos con futuro, muchos usan *Will we...?*, pero en inglés la fórmula correcta para sugerir con **I / we** es **Shall we...?**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "shall"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa el diálogo en el restaurante dirigiéndote a quien atiende la mesa.",
+    "content": {
+      "sentence": "Excuse me, ___, would you mind bringing us two extra napkins?",
+      "hint": "persona que atiende en el restaurante",
+      "options": ["tip", "starter", "waiter"]
+    },
+    "answer": "waiter",
+    "accepted_answers": [],
+    "explanation_md": "Llamamos la atención con **Excuse me, waiter** (*Disculpe, mozo / camarero*) y continuamos con el pedido amable **would you mind + -ing**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "waiter"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Une cada término del restaurante con su traducción en español.",
+    "content": {
+      "pairs": [
+        { "en": "starter", "es": "entrada (primer plato)" },
+        { "en": "main course", "es": "plato principal" },
+        { "en": "dessert", "es": "postre" },
+        { "en": "bill", "es": "cuenta" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Las cuatro palabras indispensables para pedir de principio a fin en cualquier restaurante.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "starter"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta del cliente.",
+    "content": {
+      "audio_text": "Excuse me, do you have any vegetarian options for the main course?",
+      "audio_asset_id": null,
+      "hint": "pregunta cortés con 'any' + 'vegetarian options'"
+    },
+    "answer": "Excuse me, do you have any vegetarian options for the main course?",
+    "accepted_answers": [
+      "Excuse me do you have any vegetarian options for the main course",
+      "Excuse me, do you have any vegetarian options for the main course"
+    ],
+    "explanation_md": "En preguntas sobre disponibilidad en plural usamos **any** (*any vegetarian options*). Además observa la diferencia entre **for the main course** (*de plato principal*) y *as a starter* (*de entrada*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "vegetarian"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Dejamos una propina del diez por ciento para el mozo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Dejamos una propina del diez por ciento para el mozo."
+    },
+    "answer": "We left a ten percent tip for the waiter.",
+    "accepted_answers": [
+      "We left a 10% tip for the waiter.",
+      "We left a 10 percent tip for the waiter.",
+      "We left a ten-percent tip for the waiter."
+    ],
+    "explanation_md": "El pasado irregular de *leave* es **left**, y decimos **leave a tip for someone** (*dejar propina para alguien*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "tip"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa el pedido amable eligiendo la forma verbal correcta tras 'Would you mind'.",
+    "content": {
+      "sentence": "Would you mind ___ us ten more minutes before ordering our main course?",
+      "hint": "'Would you mind' siempre exige verbo terminado en '-ing'",
+      "options": ["to give", "giving", "give"]
+    },
+    "answer": "giving",
+    "accepted_answers": [],
+    "explanation_md": "La fórmula **Would you mind + verbo-ing?** (*¿Le molestaría...?*) **nunca** lleva `to`: decimos **Would you mind giving us...?**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "main course"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la propuesta sobre el cierre de la cena y elige la opción exacta.",
+    "content": {
+      "audio_text": "Shall I order chocolate cake or fruit salad for dessert?",
+      "options": [
+        "Could I have a glass of sparkling water and the menu, please?",
+        "For my main course, I'd like grilled salmon with potatoes.",
+        "Shall I order chocolate cake or fruit salad for dessert?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Shall I order chocolate cake or fruit salad for dessert?",
+    "accepted_answers": [],
+    "explanation_md": "**Shall I order...?** consulta amablemente la preferencia del grupo, y **for dessert** significa *de postre*.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "dessert"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón verbal en esta petición con 'Would you mind'.",
+    "content": {
+      "incorrect_sentence": "Would you mind to show us today's menu?",
+      "hint": "Después de 'mind', usa siempre '-ing' en lugar de 'to + verbo'"
+    },
+    "answer": "Would you mind showing us today's menu?",
+    "accepted_answers": [],
+    "explanation_md": "Un fallo clásico es decir *Would you mind to...*. Recuerda que **mind** siempre va seguido de gerundio (**showing**).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "menu"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para proponer una entrada para compartir.",
+    "content": {
+      "words": ["bread", "as", "we", "garlic", "starter", "Shall", "order", "a"],
+      "translation": "¿Pedimos pan con ajo como entrada?"
+    },
+    "answer": "Shall we order garlic bread as a starter",
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en la expresión **as a starter** (*como entrada / de entrada*), que sí lleva artículo **a**, a diferencia de *for dessert*.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "starter"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Soy alérgico a las nueces, así que pediré una ensalada.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Soy alérgico a las nueces, así que pediré una ensalada."
+    },
+    "answer": "I'm allergic to nuts, so I'll order a salad.",
+    "accepted_answers": [
+      "I am allergic to nuts, so I'll order a salad.",
+      "I'm allergic to nuts, so I will order a salad.",
+      "I am allergic to nuts, so I will order a salad.",
+      "I'm allergic to nuts so I'll order a salad."
+    ],
+    "explanation_md": "Usa **allergic to** (con *to*, no *of*) y la decisión tomada en el acto en el restaurante con **I'll order** (*will*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "allergic"
+  },
+  {
+    "lesson_slug": "a2-u9-l3",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la frase sobre el pago en el restaurante.",
+    "content": {
+      "sentence": "Service wasn't included on the bill, so we left a small ___.",
+      "hint": "dinero extra voluntario por la buena atención",
+      "options": ["tip", "menu", "dessert"]
+    },
+    "answer": "tip",
+    "accepted_answers": [],
+    "explanation_md": "**tip** significa *propina* en el contexto de restaurantes y servicios (aunque en otros contextos también puede significar *consejo*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "tip"
+  },
+
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la negociación entre compañeros de piso.",
+    "content": {
+      "sentence": "If I make dinner tonight, would you mind ___ after we eat?",
+      "hint": "'would you mind' + verbo-ing ('lavar los platos')",
+      "options": ["washing the dishes", "to wash the dishes", "wash the dishes"]
+    },
+    "answer": "washing the dishes",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda dos puntos clave: **make dinner** (*preparar la cena*, con *make*) y **would you mind washing the dishes** (*-ing* tras *mind*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "wash the dishes"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Te molestaría ayudarme a limpiar el departamento el sábado?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Te molestaría ayudarme a limpiar el departamento el sábado?"
+    },
+    "answer": "Would you mind helping me clean the apartment on Saturday?",
+    "accepted_answers": [
+      "Would you mind helping me to clean the apartment on Saturday?",
+      "Would you mind helping me clean the flat on Saturday?"
+    ],
+    "explanation_md": "Después de **Would you mind** va **helping** (-ing). Con **help**, el segundo verbo puede ir directo (**helping me clean**) o con *to*, y los días llevan **on** (*on Saturday*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "apartment"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para organizar la limpieza con tu compañero.",
+    "content": {
+      "words": ["kitchen", "Shall", "clean", "we", "the", "with", "our", "roommate"],
+      "translation": "¿Limpiamos la cocina con nuestro compañero de cuarto?"
+    },
+    "answer": "Shall we clean the kitchen with our roommate",
+    "accepted_answers": [],
+    "explanation_md": "**Shall we + verbo base?** propone una acción compartida de manera amable, y **roommate** es el compañero con quien compartes vivienda.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "roommate"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el pedido por un problema en el hogar y elige la frase exacta.",
+    "content": {
+      "audio_text": "Could you call the landlord about the leaking tap today?",
+      "options": [
+        "Put the leftover soup inside the fridge once it cools.",
+        "Could you call the landlord about the leaking tap today?",
+        "Could you check if the washing machine has already finished?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Could you call the landlord about the leaking tap today?",
+    "accepted_answers": [],
+    "explanation_md": "**landlord** es el *propietario / casero* que alquila la vivienda, y **call the landlord** no lleva *to* delante de *the landlord*.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "landlord"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico entre 'do' y 'make' en las tareas del hogar.",
+    "content": {
+      "incorrect_sentence": "Before cleaning the apartment, let's make the housework together.",
+      "hint": "Las tareas y trabajos de limpieza van con 'do', no con 'make'"
+    },
+    "answer": "Before cleaning the apartment, let's do the housework together.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *hacer las tareas del hogar*, pero en inglés todas las tareas domésticas generales van con **do**: **do the housework**, **do the dishes**, **do the laundry**.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "clean"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige entre 'do' y 'make' para hablar de lavar la ropa.",
+    "content": {
+      "sentence": "I'll ___ the laundry right after the washing machine stops.",
+      "hint": "colocación fija para lavar la ropa ('___ the laundry')",
+      "options": ["make", "do", "did"]
+    },
+    "answer": "do",
+    "accepted_answers": [],
+    "explanation_md": "Siempre decimos **do the laundry** (*lavar la ropa*) con **do** (nunca *make the laundry*), y tras **'ll (will)** va en forma base.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "washing machine"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término del hogar y convivencia con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "landlord", "es": "propietario / casero" },
+        { "en": "roommate", "es": "compañero de piso" },
+        { "en": "sink", "es": "pileta / lavabo" },
+        { "en": "fridge", "es": "heladera / nevera" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Palabras clave para hablar de alquileres, reparaciones y convivencia diaria.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "fridge"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta sobre el costo mensual.",
+    "content": {
+      "audio_text": "How much rent do you pay for this two-bedroom apartment?",
+      "audio_asset_id": null,
+      "hint": "'rent' (alquiler) es incontable aquí y usa 'How much'"
+    },
+    "answer": "How much rent do you pay for this two-bedroom apartment?",
+    "accepted_answers": [
+      "How much rent do you pay for this two bedroom apartment?",
+      "How much rent do you pay for this two-bedroom apartment"
+    ],
+    "explanation_md": "Al preguntar por el monto del alquiler usamos **How much rent** (*¿Cuánto alquiler...?*), y **two-bedroom** funciona como adjetivo invariable sin `-s`.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "rent"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Por favor guarda la leche en la heladera.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por favor guarda la leche en la heladera."
+    },
+    "answer": "Please put the milk in the fridge.",
+    "accepted_answers": [
+      "Please put the milk inside the fridge.",
+      "Please keep the milk in the fridge.",
+      "Please put the milk in the refrigerator."
+    ],
+    "explanation_md": "En inglés cotidiano **fridge** (*heladera / nevera*) es la forma más frecuente (abreviatura de *refrigerator*) y se combina con **put ... in the fridge**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "fridge"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa el ofrecimiento para ayudar en casa.",
+    "content": {
+      "sentence": "___ I sweep the hallway floor while you put the groceries away?",
+      "hint": "auxiliar para ofrecer hacer algo ('¿Barro yo...?')",
+      "options": ["Would mind", "Do", "Shall"]
+    },
+    "answer": "Shall",
+    "accepted_answers": [],
+    "explanation_md": "**Shall I sweep...?** es la forma natural de ofrecerte a hacer una tarea del hogar.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "sweep"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el pedido sobre la cocina y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Please rinse your mug instead of leaving it in the kitchen sink.",
+      "options": [
+        "My roommate and I share the weekly cleaning duties.",
+        "I usually sweep the balcony every Saturday morning.",
+        "Please rinse your mug instead of leaving it in the kitchen sink."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Please rinse your mug instead of leaving it in the kitchen sink.",
+    "accepted_answers": [],
+    "explanation_md": "**sink** es la *pileta / bacha*, y después de la preposición **instead of** el verbo va siempre en **-ing** (*instead of leaving*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "sink"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error después de 'Would you mind'.",
+    "content": {
+      "incorrect_sentence": "Would you mind wash the dishes before our guests arrive?",
+      "hint": "Con 'Would you mind', el verbo que sigue debe terminar en '-ing'"
+    },
+    "answer": "Would you mind washing the dishes before our guests arrive?",
+    "accepted_answers": [],
+    "explanation_md": "Nunca uses forma base ni infinitivo con *to* tras **Would you mind**: siempre exige gerundio (**Would you mind washing the dishes...?**).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "wash the dishes"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir dónde alquilan.",
+    "content": {
+      "words": ["apartment", "park", "rent", "the", "a", "near", "They", "sunny"],
+      "translation": "Ellos alquilan un departamento luminoso cerca del parque."
+    },
+    "answer": "They rent a sunny apartment near the park",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **rent** funciona igual para *alquilar como inquilino* o *rentar una propiedad*, y el adjetivo **sunny** va delante de **apartment**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "rent"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Siempre hago mi cama y barro el cuarto por la mañana.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Siempre hago mi cama y barro el cuarto por la mañana."
+    },
+    "answer": "I always make my bed and sweep the room in the morning.",
+    "accepted_answers": [
+      "I always make my bed and sweep my room in the morning.",
+      "I always make the bed and sweep the room in the morning.",
+      "I always make my bed and sweep the bedroom in the morning."
+    ],
+    "explanation_md": "¡Ojo con **do vs. make**! Aunque la limpieza general lleva *do* (*do the housework*), tender la cama es siempre **make my bed** (con *make*!).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "sweep"
+  },
+  {
+    "lesson_slug": "a2-u9-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la colocación correcta con 'do' o 'make'.",
+    "content": {
+      "sentence": "We need to ___ a plan with the landlord before fixing the fridge.",
+      "hint": "los planes y decisiones se construyen con 'make'",
+      "options": ["make", "do", "sweep"]
+    },
+    "answer": "make",
+    "accepted_answers": [],
+    "explanation_md": "Con decisiones, acuerdos y planes siempre usamos **make**: **make a plan**, **make an appointment**, **make a decision**.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "landlord"
+  },
+
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta en una estructura con doble objeto.",
+    "content": {
+      "sentence": "The bank sent ___ a new debit card in a sealed envelope.",
+      "hint": "orden: verbo + persona (sin 'to' ni 'for') + cosa",
+      "options": ["to me", "me", "for me"]
+    },
+    "answer": "me",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la persona va **directamente después del verbo** (*sent me a new debit card*), **no** se pone *to* ni *for*. Solo decimos *to me* si va después de la cosa (*sent a card to me*).",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "bank"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Podrías enviarme la factura por correo electrónico?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Podrías enviarme la factura por correo electrónico?"
+    },
+    "answer": "Could you send me the invoice by email?",
+    "accepted_answers": [
+      "Could you send the invoice to me by email?",
+      "Can you send me the invoice by email?",
+      "Could you email me the invoice?"
+    ],
+    "explanation_md": "Integra el pedido amable **Could you...?** con el doble objeto **send me the invoice** (o *send the invoice to me*). Recuerda decir **by email**.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "invoice"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar usando dos objetos sin preposición.",
+    "content": {
+      "words": ["office", "the", "Did", "send", "you", "post", "parcel", "the"],
+      "translation": "¿La oficina de correos te envió el paquete?"
+    },
+    "answer": "Did the post office send you the parcel",
+    "accepted_answers": [],
+    "explanation_md": "En **send you the parcel**, la persona (**you**) precede al objeto directo (**the parcel**) sin usar *to*.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "parcel"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el taller y marca la opción exacta.",
+    "content": {
+      "audio_text": "The mechanic showed us the broken part before starting the repair.",
+      "options": [
+        "We called a plumber to fix the leaking bathroom pipe.",
+        "The mechanic showed us the broken part before starting the repair.",
+        "The courier delivered the heavy parcel to our office yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The mechanic showed us the broken part before starting the repair.",
+    "accepted_answers": [],
+    "explanation_md": "**show** admite doble objeto: **showed us the broken part** (*nos mostró la pieza rota*), sin preposición *to* delante de *us*.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "mechanic"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura invertida (cosa + preposición + persona).",
+    "content": {
+      "sentence": "I went to the post office to send a birthday parcel ___ my cousin.",
+      "hint": "con 'send', cuando la persona va al final usamos 'to'",
+      "options": ["for", "to", "at"]
+    },
+    "answer": "to",
+    "accepted_answers": [],
+    "explanation_md": "Verbos de entrega o transferencia como **send, give, show, lend, bring** usan **to** cuando el destinatario va al final: **send a parcel to my cousin**.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "post office"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico de orden y preposición con 'give'.",
+    "content": {
+      "incorrect_sentence": "Please give to me the yellow envelope on the desk.",
+      "hint": "Nunca pongas 'to me' inmediatamente delante de la cosa; di 'give me + cosa'"
+    },
+    "answer": "Please give me the yellow envelope on the desk.",
+    "accepted_answers": [
+      "Please give the yellow envelope on the desk to me."
+    ],
+    "explanation_md": "Los hispanohablantes suelen decir *give to me the envelope* por analogía con *dame a mí*. En inglés es incorrecto: debes decir **give me the envelope** (o poner *to me* al final: *give the envelope to me*).",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "envelope"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de trámites y servicios con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "parcel", "es": "paquete / encomienda" },
+        { "en": "envelope", "es": "sobre" },
+        { "en": "invoice", "es": "factura" },
+        { "en": "plumber", "es": "plomero / fontanero" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para resolver envíos, pagos y arreglos en inglés.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "plumber"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el envío.",
+    "content": {
+      "audio_text": "The store offered us free delivery on Tuesday morning.",
+      "audio_asset_id": null,
+      "hint": "doble objeto: 'offered us free delivery' + preposición 'on' para días"
+    },
+    "answer": "The store offered us free delivery on Tuesday morning.",
+    "accepted_answers": [
+      "The store offered us free delivery on Tuesday morning"
+    ],
+    "explanation_md": "**offer** también acepta doble objeto (**offered us free delivery**), y partes de un día específico llevan **on** (*on Tuesday morning*).",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "delivery"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Te molestaría llamar al plomero para reparar la pileta?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Te molestaría llamar al plomero para reparar la pileta?"
+    },
+    "answer": "Would you mind calling the plumber to repair the sink?",
+    "accepted_answers": [
+      "Would you mind calling a plumber to repair the sink?",
+      "Would you mind calling the plumber to fix the sink?",
+      "Would you mind calling a plumber to fix the sink?"
+    ],
+    "explanation_md": "Combina **Would you mind + -ing** (*calling*), **call** sin *to* delante del plomero, y el infinitivo de propósito **to repair** (*para reparar*, nunca *for repair*).",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "plumber"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta cuando 'buy' va seguido primero de la cosa.",
+    "content": {
+      "sentence": "Our neighbor bought a spare cable ___ us to repair the lamp.",
+      "hint": "con 'buy, cook, repair', el beneficiario al final lleva 'for'",
+      "options": ["to", "at", "for"]
+    },
+    "answer": "for",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos como **buy, cook, make, find** en la forma larga (*cosa + preposición + persona*), usamos **for** (*bought a cable for us*), no *to*.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "repair"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el ofrecimiento de ayuda y marca la frase exacta.",
+    "content": {
+      "audio_text": "Shall I lend you a hand with those heavy delivery boxes?",
+      "options": [
+        "Write the postal code clearly on the front of the envelope.",
+        "Please send the company the final invoice before Friday.",
+        "Shall I lend you a hand with those heavy delivery boxes?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Shall I lend you a hand with those heavy delivery boxes?",
+    "accepted_answers": [],
+    "explanation_md": "**lend someone a hand** (*echar una mano / ayudar*) usa el mismo patrón de doble objeto (**lend you a hand**) combinado con el ofrecimiento **Shall I...?**.",
+    "grammar": "a2-modal-requests-offers",
+    "vocab": "lend a hand"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para agradecer la ayuda recibida.",
+    "content": {
+      "words": ["a", "lending", "today", "Thanks", "us", "for", "hand"],
+      "translation": "Gracias por echarnos una mano hoy."
+    },
+    "answer": "Thanks for lending us a hand today",
+    "accepted_answers": [],
+    "explanation_md": "Después de **Thanks for**, el verbo siempre va en **-ing** (**lending**), seguido del doble objeto **us a hand**.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "lend a hand"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta cuidando el doble objeto con 'show'.",
+    "content": {
+      "sentence": "Can you show ___ the delivery receipt when the driver arrives?",
+      "hint": "pronombre objeto directo después del verbo (sin 'to')",
+      "options": ["her", "to her", "for her"]
+    },
+    "answer": "her",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la persona (**her**) va inmediatamente después de **show**, no usamos preposición: **show her the delivery receipt**.",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "delivery"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El mecánico le dio a mi hermano el recibo de la reparación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El mecánico le dio a mi hermano el recibo de la reparación."
+    },
+    "answer": "The mechanic gave my brother the repair receipt.",
+    "accepted_answers": [
+      "The mechanic gave the repair receipt to my brother.",
+      "The mechanic gave my brother the receipt for the repair.",
+      "The mechanic gave the receipt for the repair to my brother."
+    ],
+    "explanation_md": "Con **gave** puedes poner primero a la persona (**gave my brother the repair receipt**) o primero la cosa + **to** (**gave the repair receipt to my brother**).",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "repair"
+  },
+  {
+    "lesson_slug": "a2-u9-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el mensaje de Diego al servicio de reparaciones y responde las preguntas.",
+    "content": {
+      "passage_md": "**To:** Green Street Plumbing & Home Repairs\n**From:** Diego Silva (Apt 4B, 118 Maple Road)\n**Subject:** Kitchen sink repair & invoice\n\nHello,\n\nI rent apartment 4B with my roommate, and our kitchen sink started leaking yesterday evening. Our landlord agreed to cover the cost, so could you send a plumber to repair it tomorrow morning before 11:00? Would you mind ringing the doorbell twice because the washing machine is quite noisy?\n\nAlso, please send me the final invoice by email once the job is finished, or leave it in a sealed envelope with our building receptionist. My bank only processes transfers on weekdays, so I'll pay you immediately on Friday.\n\nBy the way, I won't be home between 12:30 and 1:30 because I have to go to the post office to pick up a parcel. Thank you for lending us a hand quickly!\n\nBest regards,\nDiego Silva",
+      "questions": [
+        {
+          "prompt": "¿Por qué pide Diego que toquen el timbre dos veces al llegar?",
+          "options": [
+            "Porque su compañero de piso está durmiendo hasta tarde",
+            "Porque el lavarropas hace bastante ruido",
+            "Porque el mecánico va a estar trabajando en la entrada"
+          ],
+          "answer": "Porque el lavarropas hace bastante ruido"
+        },
+        {
+          "prompt": "¿Cómo prefiere Diego recibir la factura final y cuándo va a pagar?",
+          "options": [
+            "Por correo electrónico o en un sobre cerrado con el recepcionista, y pagará el viernes por banco",
+            "En efectivo apenas llegue el plomero antes de las once de la mañana",
+            "Por envío postal junto con su paquete el próximo lunes"
+          ],
+          "answer": "Por correo electrónico o en un sobre cerrado con el recepcionista, y pagará el viernes por banco"
+        },
+        {
+          "prompt": "¿Por qué no estará Diego en el departamento entre las 12:30 y la 1:30?",
+          "options": [
+            "Porque tiene que ir al banco a pedir una tarjeta nueva",
+            "Porque saldrá a comer con su propietario",
+            "Porque tiene que ir a la oficina de correos a retirar un paquete"
+          ],
+          "answer": "Porque tiene que ir a la oficina de correos a retirar un paquete"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El mensaje aplica el vocabulario de trámites y hogar junto con pedidos corteses (**could you send...**, **Would you mind ringing...**) y verbos con doble objeto (**send me the final invoice**, **lending us a hand**).",
+    "grammar": "a2-verbs-with-two-objects",
+    "vocab": "invoice"
+  }
+]

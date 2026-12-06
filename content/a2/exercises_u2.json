@@ -96,6 +96,147 @@
     "grammar": null,
     "vocab": "quiet"
   },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la comparación entre el tranvía y la motocicleta.",
+    "content": {
+      "sentence": "Taking the tram is ___ than riding a noisy motorbike.",
+      "hint": "adjetivo corto comparativo de 'quiet'",
+      "options": ["quietter", "quieter", "more quiet"]
+    },
+    "answer": "quieter",
+    "accepted_answers": [],
+    "explanation_md": "**quiet** tiene una sílaba (o se comporta como adjetivo corto) y forma el comparativo con **-er**: **quieter than** (sin duplicar la `t`).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "tram"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el comparativo mal formado de un adjetivo corto.",
+    "content": {
+      "incorrect_sentence": "A motorbike is more fast than a bicycle in the city.",
+      "hint": "Con adjetivos de una sílaba como 'fast' no usamos 'more'"
+    },
+    "answer": "A motorbike is faster than a bicycle in the city.",
+    "accepted_answers": ["A motorbike is faster than a bike in the city."],
+    "explanation_md": "Error frecuente del español (*más rápido*): en inglés jamás combinamos *more* con adjetivos cortos de una sílaba; siempre añadimos **-er**: **faster than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "motorbike"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cruzar por la senda peatonal es más seguro.",
+    "content": { "direction": "es-en", "source_text": "Cruzar por la senda peatonal es más seguro." },
+    "answer": "Crossing at the crosswalk is safer.",
+    "accepted_answers": [
+      "Crossing at a crosswalk is safer.",
+      "It is safer to cross at the crosswalk.",
+      "It's safer to cross at the crosswalk."
+    ],
+    "explanation_md": "Cuando una acción funciona como sujeto (*Cruzar...*) usamos el verbo en **-ing** (**Crossing**), y **safe** solo agrega `-r` (**safer**).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "crosswalk"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción de la vereda y marca la opción exacta.",
+    "content": {
+      "audio_text": "The sidewalk on this corner is wider than the old one.",
+      "options": [
+        "The crosswalk on this corner is safer than the old one.",
+        "The sidewalk on that corner is narrower than before.",
+        "The sidewalk on this corner is wider than the old one."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The sidewalk on this corner is wider than the old one.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **on this corner** (*en esta esquina*) y **wider than** (de *wide*, terminado en `-e` -> solo agrega `-r`).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "sidewalk"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la ortografía correcta del comparativo de 'busy'.",
+    "content": {
+      "sentence": "The bakery on the corner is ___ at eight than at noon.",
+      "hint": "adjetivo terminado en consonante + y",
+      "options": ["busyer", "more busy", "busier"]
+    },
+    "answer": "busier",
+    "accepted_answers": [],
+    "explanation_md": "En adjetivos de dos sílabas terminados en consonante + `-y` (**busy, noisy, lively**), cambiamos la `-y` por **-ier**: **busier**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "corner"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para comparar dos medios de transporte.",
+    "content": {
+      "words": ["subway", "slower", "The", "tram", "than", "is", "the", "old"],
+      "translation": "El tranvía viejo es más lento que el subte."
+    },
+    "answer": "The old tram is slower than the subway",
+    "accepted_answers": [],
+    "explanation_md": "Estructura completa del comparativo: **sujeto (The old tram) + is + adjetivo-er (slower) + than + segundo término (the subway)**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "tram"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el conector comparativo equivocado.",
+    "content": {
+      "incorrect_sentence": "Walking on the sidewalk is safer that walking in the street.",
+      "hint": "En inglés el 'que' de las comparaciones se dice 'than', nunca 'that'"
+    },
+    "answer": "Walking on the sidewalk is safer than walking in the street.",
+    "accepted_answers": ["Walking on the sidewalk is safer than walking on the street."],
+    "explanation_md": "Error típico de hispanohablantes: traducir *más seguro que* con *that*. En comparativos usamos siempre **than** (**safer than**).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "sidewalk"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa con el comparativo correcto del adjetivo largo 'convenient'.",
+    "content": {
+      "sentence": "Motorbikes are often ___ than buses during heavy traffic.",
+      "hint": "adjetivo de tres sílabas en comparación",
+      "options": ["more convenient", "convenienter", "most convenient"]
+    },
+    "answer": "more convenient",
+    "accepted_answers": [],
+    "explanation_md": "**convenient** tiene tres sílabas y significa *práctico / cómodo para moverse*, por lo que forma el comparativo con **more convenient than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "motorbike"
+  },
+  {
+    "lesson_slug": "a2-u2-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La calle de la esquina es más ruidosa que nuestra cuadra.",
+    "content": { "direction": "es-en", "source_text": "La calle de la esquina es más ruidosa que nuestra cuadra." },
+    "answer": "The street on the corner is noisier than our block.",
+    "accepted_answers": ["The street on the corner is louder than our block."],
+    "explanation_md": "Recuerda la preposición **on the corner** (*en la esquina*) y el cambio de `-y` a **-ier** en **noisier than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "corner"
+  },
 
   {
     "lesson_slug": "a2-u2-l2",
@@ -195,6 +336,148 @@
     "grammar": null,
     "vocab": "crowded"
   },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta dentro de la estructura 'as ... as'.",
+    "content": {
+      "sentence": "Our neighborhood isn't as ___ as downtown, so we sleep better.",
+      "hint": "entre 'as ... as' el adjetivo no lleva -er ni more",
+      "options": ["livelier", "more lively", "lively"]
+    },
+    "answer": "lively",
+    "accepted_answers": [],
+    "explanation_md": "En comparaciones con **(not) as + adjetivo + as** usamos siempre el adjetivo en su forma simple: **as lively as** (nunca *as livelier as*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "lively"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el comparativo doble incorrecto.",
+    "content": {
+      "incorrect_sentence": "Morning rush hour is more worse than afternoon traffic.",
+      "hint": "'worse' ya es comparativo irregular; no puede llevar 'more' adelante"
+    },
+    "answer": "Morning rush hour is worse than afternoon traffic.",
+    "accepted_answers": ["The morning rush hour is worse than afternoon traffic."],
+    "explanation_md": "Jamás digas *more worse* o *more better*: **worse** ya significa *peor* (comparativo irregular de *bad*), así que se usa solo (**worse than**).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "rush hour"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El parque junto al puente es tan tranquilo como un pueblo.",
+    "content": { "direction": "es-en", "source_text": "El parque junto al puente es tan tranquilo como un pueblo." },
+    "answer": "The park next to the bridge is as peaceful as a village.",
+    "accepted_answers": [
+      "The park by the bridge is as peaceful as a village.",
+      "The park next to the bridge is as peaceful as a town.",
+      "The park near the bridge is as peaceful as a village."
+    ],
+    "explanation_md": "Para expresar igualdad (*tan ... como*) usamos **as + adjetivo + as**: **as peaceful as**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "peaceful"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el río y elige la frase exacta.",
+    "content": {
+      "audio_text": "The river isn't as polluted today as it was ten years ago.",
+      "options": [
+        "The river is more polluted today than ten years ago.",
+        "The river isn't as polluted today as it was ten years ago.",
+        "The neighborhood isn't as noisy today as it was last year."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The river isn't as polluted today as it was ten years ago.",
+    "accepted_answers": [],
+    "explanation_md": "Comparamos el presente con el pasado usando **isn't as polluted today as it was...** (*no está tan contaminado hoy como lo estaba...*).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "polluted"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la comparación sobre la hora pico.",
+    "content": {
+      "sentence": "Taking the subway at rush hour is ___ than driving.",
+      "hint": "comparativo de adjetivo largo seguido de 'than'",
+      "options": ["convenienter", "more convenient", "as convenient"]
+    },
+    "answer": "more convenient",
+    "accepted_answers": [],
+    "explanation_md": "Como aparece **than**, necesitamos un comparativo de superioridad: **more convenient than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "convenient"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para comparar dos días de la semana.",
+    "content": {
+      "words": ["Mondays", "more", "are", "here", "than", "Sundays", "peaceful"],
+      "translation": "Los domingos aquí son más tranquilos que los lunes."
+    },
+    "answer": "Sundays here are more peaceful than Mondays",
+    "accepted_answers": [],
+    "explanation_md": "**peaceful** lleva **more ... than** en comparativo (**more peaceful than**), y los días de la semana van siempre en mayúscula.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "peaceful"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el transporte en hora pico.",
+    "content": {
+      "audio_text": "Buses aren't as fast as trains during rush hour.",
+      "audio_asset_id": null,
+      "hint": "Negación 'aren't' + estructura de igualdad 'as fast as'"
+    },
+    "answer": "Buses aren't as fast as trains during rush hour.",
+    "accepted_answers": ["Buses are not as fast as trains during rush hour."],
+    "explanation_md": "**rush hour** (*hora pico*) no lleva artículo después de *during* (**during rush hour**), y entre *as ... as* usamos **fast** sin `-er`.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "rush hour"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la forma comparativa correcta de 'polluted'.",
+    "content": {
+      "sentence": "Big avenues are usually ___ than quiet residential streets.",
+      "hint": "adjetivo largo de tres sílabas con 'than'",
+      "options": ["more polluted", "polluteder", "the most polluted"]
+    },
+    "answer": "more polluted",
+    "accepted_answers": [],
+    "explanation_md": "Los adjetivos participios como **polluted** y **crowded** siempre usan **more** en comparativo: **more polluted than**.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "polluted"
+  },
+  {
+    "lesson_slug": "a2-u2-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Este barrio es más práctico que el antiguo.",
+    "content": { "direction": "es-en", "source_text": "Este barrio es más práctico que el antiguo." },
+    "answer": "This neighborhood is more convenient than the old one.",
+    "accepted_answers": ["This neighbourhood is more convenient than the old one."],
+    "explanation_md": "Recuerda usar **one** al final (*the old one*) para no repetir *neighborhood*, y **convenient** para expresar que un lugar resulta cómodo o práctico.",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "convenient"
+  },
 
   {
     "lesson_slug": "a2-u2-l3",
@@ -293,5 +576,667 @@
     "explanation_md": "Cierre de vocabulario de la Unidad 2 sobre vida en la ciudad.",
     "grammar": "a2-superlative-adjectives",
     "vocab": "building"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa con la forma superlativa correcta de 'old'.",
+    "content": {
+      "sentence": "This historic cathedral is ___ church in the whole region.",
+      "hint": "el superlativo siempre lleva el artículo 'the'",
+      "options": ["oldest", "the oldest", "the most old"]
+    },
+    "answer": "the oldest",
+    "accepted_answers": [],
+    "explanation_md": "En superlativos de adjetivos cortos es obligatorio incluir **the**: **the oldest church in the whole region**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "cathedral"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición equivocada después del superlativo.",
+    "content": {
+      "incorrect_sentence": "The royal palace is the most famous monument of the city.",
+      "hint": "Después de superlativos seguidos de lugares usamos 'in', no 'of'"
+    },
+    "answer": "The royal palace is the most famous monument in the city.",
+    "accepted_answers": [],
+    "explanation_md": "Error clásico al traducir del español (*de la ciudad*): con espacios o lugares después de un superlativo se usa **in** (**in the city**, **in the world**), nunca *of*.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "palace"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esta es la fuente más bonita de la plaza.",
+    "content": { "direction": "es-en", "source_text": "Esta es la fuente más bonita de la plaza." },
+    "answer": "This is the prettiest fountain in the square.",
+    "accepted_answers": [
+      "This is the most beautiful fountain in the square.",
+      "This is the nicest fountain in the square."
+    ],
+    "explanation_md": "**pretty** termina en consonante + `-y`, por lo que cambia a **the prettiest**, seguido de **in the square**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "fountain"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la información sobre la estatua y elige la frase exacta.",
+    "content": {
+      "audio_text": "That bronze statue is the tallest monument in the park.",
+      "options": [
+        "That bronze statue is taller than the cathedral.",
+        "This marble fountain is the oldest monument in the square.",
+        "That bronze statue is the tallest monument in the park."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "That bronze statue is the tallest monument in the park.",
+    "accepted_answers": [],
+    "explanation_md": "En inglés el material va justo antes del sustantivo (**bronze statue**), y el superlativo de *tall* es **the tallest**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "statue"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para comparar dos edificios.",
+    "content": {
+      "sentence": "The town hall is ___ than the library next door.",
+      "hint": "compara dos lugares usando 'than' y doblando consonante",
+      "options": ["the biggest", "biger", "bigger"]
+    },
+    "answer": "bigger",
+    "accepted_answers": [],
+    "explanation_md": "Como aparece **than** entre dos edificios, usamos el comparativo **bigger** (doblando la `g` de *big* por ser consonante-vocal-consonante).",
+    "grammar": "a2-comparative-adjectives",
+    "vocab": "town hall"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar la fama de un palacio.",
+    "content": {
+      "words": ["visited", "museum", "is", "most", "That", "the", "palace"],
+      "translation": "Ese palacio es el museo más visitado."
+    },
+    "answer": "That palace is the most visited museum",
+    "accepted_answers": [],
+    "explanation_md": "Con adjetivos o participios largos como *visited* colocamos **the most** delante: **the most visited museum**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "palace"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error entre comparativo ('more') y superlativo ('most').",
+    "content": {
+      "incorrect_sentence": "This statue is the more interesting work in the museum.",
+      "hint": "En español usamos 'el más...' para ambos, pero en inglés el superlativo usa 'the most'"
+    },
+    "answer": "This statue is the most interesting work in the museum.",
+    "accepted_answers": [],
+    "explanation_md": "En español *más* sirve para comparativo y superlativo, pero en inglés **the more** es incorrecto aquí: el superlativo de adjetivos largos es siempre **the most interesting**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "statue"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige el superlativo irregular de 'good'.",
+    "content": {
+      "sentence": "Which is ___ fountain to take photos at sunset?",
+      "hint": "superlativo irregular de 'good' con artículo 'the'",
+      "options": ["the best", "the goodest", "best"]
+    },
+    "answer": "the best",
+    "accepted_answers": [],
+    "explanation_md": "El superlativo irregular de *good* es **the best** (y siempre lleva **the** delante del sustantivo).",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "fountain"
+  },
+  {
+    "lesson_slug": "a2-u2-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El ayuntamiento es el edificio más antiguo del centro.",
+    "content": { "direction": "es-en", "source_text": "El ayuntamiento es el edificio más antiguo del centro." },
+    "answer": "The town hall is the oldest building downtown.",
+    "accepted_answers": [
+      "The town hall is the oldest building in the center.",
+      "The town hall is the oldest building in the city center.",
+      "The town hall is the oldest building in downtown."
+    ],
+    "explanation_md": "**town hall** equivale a *ayuntamiento / municipalidad*, y recuerda que **downtown** funciona como adverbio de lugar sin necesitar *in*.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "town hall"
+  },
+
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Une cada preposición de movimiento con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "across", "es": "cruzando / de un lado al otro" },
+        { "en": "along", "es": "a lo largo de / siguiendo" },
+        { "en": "through", "es": "atravesando por dentro" },
+        { "en": "past", "es": "pasando por delante de" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Preposiciones clave para dar y seguir indicaciones precisas por la ciudad.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "across"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta para describir el recorrido del subte.",
+    "content": {
+      "sentence": "The subway train goes ___ a long tunnel under the river.",
+      "hint": "atravesar un espacio cerrado por dentro",
+      "options": ["across", "through", "along"]
+    },
+    "answer": "through",
+    "accepted_answers": [],
+    "explanation_md": "Para espacios cerrados o rodeados como túneles, parques o bosques usamos **through** (*go through a tunnel*); *across* es para superficies abiertas como calles o puentes.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "through"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la indicación para entrar a un edificio.",
+    "content": {
+      "sentence": "Walk ___ the bank and talk to the clerk on the right.",
+      "hint": "movimiento desde afuera hacia adentro",
+      "options": ["out of", "past", "into"]
+    },
+    "answer": "into",
+    "accepted_answers": [],
+    "explanation_md": "**into** indica desplazamiento hacia el interior de un espacio cerrado (*walk into the bank*).",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "into"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el paseo y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "We walked slowly along the river until the stone bridge.",
+      "options": [
+        "We walked slowly across the river by the stone bridge.",
+        "We walked slowly along the river until the stone bridge.",
+        "We cycled quickly around the stone bridge."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We walked slowly along the river until the stone bridge.",
+    "accepted_answers": [],
+    "explanation_md": "**along** indica seguir una línea o borde continuo, como un río, costa o avenida (*walk along the river*).",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "along"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una indicación paso a paso.",
+    "content": {
+      "words": ["turn", "and", "bank", "past", "left", "Walk", "the"],
+      "translation": "Pasa por delante del banco y dobla a la izquierda."
+    },
+    "answer": "Walk past the bank and turn left",
+    "accepted_answers": [],
+    "explanation_md": "**walk past** significa pasar por el frente de un lugar sin entrar, y **turn left** se dice sin artículo (*left*, nunca *the left* con *turn*).",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "turn left"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición compuesta incompleta.",
+    "content": {
+      "incorrect_sentence": "When she walked out the museum, it started to rain.",
+      "hint": "Cuando mencionamos el lugar del que salimos, usamos 'out of'"
+    },
+    "answer": "When she walked out of the museum, it started to rain.",
+    "accepted_answers": ["When she walked out of the museum it started to rain."],
+    "explanation_md": "Para salir de un lugar cerrado nombrando ese lugar usamos la preposición completa **out of** (**walked out of the museum**), no *out* solo.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "out of"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cruza la avenida con cuidado por la senda peatonal.",
+    "content": { "direction": "es-en", "source_text": "Cruza la avenida con cuidado por la senda peatonal." },
+    "answer": "Walk across the avenue carefully at the crosswalk.",
+    "accepted_answers": [
+      "Cross the avenue carefully at the crosswalk.",
+      "Go across the avenue carefully at the crosswalk."
+    ],
+    "explanation_md": "Combina **walk across** (*cruzar a pie*) o el verbo **cross** con el adverbio **carefully** y el punto exacto **at the crosswalk**.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "across"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición que indica dirección sin llegar necesariamente a entrar.",
+    "content": {
+      "sentence": "Follow the signs ___ the north exit of the station.",
+      "hint": "en dirección a un lugar",
+      "options": ["towards", "through", "into"]
+    },
+    "answer": "towards",
+    "accepted_answers": [],
+    "explanation_md": "**towards** significa *hacia / en dirección a* un punto o salida.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "towards"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe el recorrido en bicicleta.",
+    "content": {
+      "audio_text": "They rode their bikes around the park for forty minutes.",
+      "audio_asset_id": null,
+      "hint": "Pasado de 'ride' (rode) + preposición 'around'"
+    },
+    "answer": "They rode their bikes around the park for forty minutes.",
+    "accepted_answers": ["They rode their bikes around the park for 40 minutes."],
+    "explanation_md": "**ride -> rode** es irregular, y **around the park** indica un recorrido circular por el perímetro o distintos puntos del parque.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "around"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la regla vial y marca la opción exacta.",
+    "content": {
+      "audio_text": "Drivers must turn on their lights inside the tunnel.",
+      "options": [
+        "Drivers mustn't stop outside the tunnel.",
+        "Drivers have to turn left after the tunnel.",
+        "Drivers must turn on their lights inside the tunnel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Drivers must turn on their lights inside the tunnel.",
+    "accepted_answers": [],
+    "explanation_md": "Observa **must turn on** (*deben encender*, sin *to*) e **inside the tunnel** (*dentro del túnel*).",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "tunnel"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Pasa de largo el museo y cruza el puente.",
+    "content": { "direction": "es-en", "source_text": "Pasa de largo el museo y cruza el puente." },
+    "answer": "Walk past the museum and cross the bridge.",
+    "accepted_answers": [
+      "Go past the museum and cross the bridge.",
+      "Walk past the museum and go across the bridge.",
+      "Go past the museum and walk across the bridge."
+    ],
+    "explanation_md": "**walk past / go past** significa pasar de largo frente a un edificio sin detenerse.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "past"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la redundancia frecuente después del verbo 'enter'.",
+    "content": {
+      "incorrect_sentence": "He entered into the ticket office to ask the time.",
+      "hint": "El verbo 'enter' ya significa 'entrar en'; no se combina con 'into'"
+    },
+    "answer": "He entered the ticket office to ask the time.",
+    "accepted_answers": ["He went into the ticket office to ask the time."],
+    "explanation_md": "Error muy común por influencia del español (*entró en*): **enter** es transitivo y nunca lleva *into* (**entered the ticket office**). Si quieres usar *into*, usa **went into**.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "into"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una indicación rápida.",
+    "content": {
+      "words": ["now", "towards", "gate", "Run", "main", "the"],
+      "translation": "Corre hacia la puerta principal ahora."
+    },
+    "answer": "Run towards the main gate now",
+    "accepted_answers": [],
+    "explanation_md": "Verbo de movimiento + **towards** (*hacia*) + destino (**the main gate**).",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "towards"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta para bajar de un auto o taxi.",
+    "content": {
+      "sentence": "Get ___ the taxi at the corner and walk one block.",
+      "hint": "salir hacia afuera de un auto",
+      "options": ["out of", "into", "across"]
+    },
+    "answer": "out of",
+    "accepted_answers": [],
+    "explanation_md": "Con autos y taxis usamos **get into** (entrar) y **get out of** (salir); para colectivos, trenes y aviones se usa *get on / get off*.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "out of"
+  },
+  {
+    "lesson_slug": "a2-u2-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El tren pasó por un túnel largo y salió a la ciudad.",
+    "content": { "direction": "es-en", "source_text": "El tren pasó por un túnel largo y salió a la ciudad." },
+    "answer": "The train went through a long tunnel and came out into the city.",
+    "accepted_answers": [
+      "The train went through a long tunnel and entered the city.",
+      "The train passed through a long tunnel and came out into the city."
+    ],
+    "explanation_md": "**go through** describe atravesar el interior de un túnel (*went through a long tunnel*) antes de salir al exterior.",
+    "grammar": "a2-prepositions-of-movement",
+    "vocab": "tunnel"
+  },
+
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Une cada término para describir barrios con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "spacious", "es": "espacioso / amplio" },
+        { "en": "historic", "es": "histórico" },
+        { "en": "charming", "es": "encantador / pintoresco" },
+        { "en": "suburb", "es": "barrio residencial / afueras" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Adjetivos y sustantivos muy útiles para opinar sobre cómo es vivir en un lugar.",
+    "grammar": null,
+    "vocab": "spacious"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta para pedir una descripción general.",
+    "content": {
+      "sentence": "___ the public transport like in your suburb?",
+      "hint": "en inglés no se usa 'How is...' cuando termina con 'like'",
+      "options": ["How is", "What is", "What does"]
+    },
+    "answer": "What is",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar *¿Cómo es...?* (descripción general) la fórmula obligatoria es **What is ... like?** (nunca *How is ... like?*).",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "public transport"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la forma superlativa correcta para describir el parque.",
+    "content": {
+      "sentence": "Everyone says this is ___ park in the entire city.",
+      "hint": "superlativo de adjetivo de una sílaba",
+      "options": ["greenest", "the most green", "the greenest"]
+    },
+    "answer": "the greenest",
+    "accepted_answers": [],
+    "explanation_md": "**green** es de una sílaba y forma el superlativo con **the + greenest**, seguido de **in** para el lugar.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "park"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el minidiálogo sobre el mercado y elige la opción exacta.",
+    "content": {
+      "audio_text": "What was the street market like? Colorful and very lively!",
+      "options": [
+        "What is the supermarket like? Quiet and empty.",
+        "What was the street market like? Colorful and very lively!",
+        "Where was the historic market? Near the train station."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "What was the street market like? Colorful and very lively!",
+    "accepted_answers": [],
+    "explanation_md": "En pasado usamos **What was ... like?** (*¿Cómo estuvo / era...?*), y respondemos directamente con adjetivos sin repetir *like*.",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "market"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar cómo es la zona antigua.",
+    "content": {
+      "words": ["like", "is", "historic", "What", "center", "the"],
+      "translation": "¿Cómo es el centro histórico?"
+    },
+    "answer": "What is the historic center like",
+    "accepted_answers": [],
+    "explanation_md": "La palabra **like** va siempre al final de la pregunta: **What + is + sujeto + like?**",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "historic"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error frecuente al responder a 'What is ... like?'.",
+    "content": {
+      "incorrect_sentence": "It's like charming and quiet.",
+      "hint": "La palabra 'like' de la pregunta nunca se repite delante de los adjetivos en la respuesta"
+    },
+    "answer": "It's charming and quiet.",
+    "accepted_answers": ["It is charming and quiet."],
+    "explanation_md": "¡Trampa clásica del A2! Aunque la pregunta lleve *like* al final, en la respuesta **nunca** se incluye *like* delante de los adjetivos (**It's charming and quiet**, jamás *It's like charming*).",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "charming"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Desde el parque tienes la mejor vista de la ciudad.",
+    "content": { "direction": "es-en", "source_text": "Desde el parque tienes la mejor vista de la ciudad." },
+    "answer": "From the park you have the best view of the city.",
+    "accepted_answers": [
+      "From the park, you have the best view of the city.",
+      "You get the best view of the city from the park.",
+      "From the park you get the best view of the city."
+    ],
+    "explanation_md": "**the best** es el superlativo irregular de *good*, y hablamos de **the best view of...** (*la mejor vista de...*).",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "view"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la descripción superlativa del café local.",
+    "content": {
+      "sentence": "This local cafe makes ___ pastries in the neighborhood.",
+      "hint": "superlativo de 'fresh'",
+      "options": ["fresher", "the freshest", "most fresh"]
+    },
+    "answer": "the freshest",
+    "accepted_answers": [],
+    "explanation_md": "**fresh** es de una sílaba y forma el superlativo con **the freshest** (*los más frescos*).",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "local"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la opinión de los vecinos.",
+    "content": {
+      "audio_text": "Local residents say it's a peaceful and safe suburb.",
+      "audio_asset_id": null,
+      "hint": "Contracción 'it's' + dos adjetivos antes del sustantivo 'suburb'"
+    },
+    "answer": "Local residents say it's a peaceful and safe suburb.",
+    "accepted_answers": ["Local residents say it is a peaceful and safe suburb."],
+    "explanation_md": "**suburb** en inglés significa un barrio residencial tranquilo en las afueras (a diferencia de *suburbio* en español, no tiene connotación negativa).",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "resident"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha cómo es el nuevo departamento y marca la respuesta correcta.",
+    "content": {
+      "audio_text": "Their new apartment is sunny, modern, and really spacious.",
+      "options": [
+        "Their new apartment is sunny, modern, and really spacious.",
+        "Their old apartment was dark, small, and noisy.",
+        "Their new neighborhood is crowded and very polluted."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Their new apartment is sunny, modern, and really spacious.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos varios adjetivos coordinados sin repetir *like* para responder cómo es un departamento o barrio (**really spacious**).",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "spacious"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cómo es vivir en ese barrio residencial?",
+    "content": { "direction": "es-en", "source_text": "¿Cómo es vivir en ese barrio residencial?" },
+    "answer": "What is it like to live in that suburb?",
+    "accepted_answers": [
+      "What's it like to live in that suburb?",
+      "What is living in that suburb like?",
+      "What's living in that suburb like?"
+    ],
+    "explanation_md": "Para preguntar cómo es una experiencia (*¿Cómo es vivir...?*) usamos la estructura fija **What is it like to + verbo...?**",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "suburb"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir la calle más tranquila.",
+    "content": {
+      "words": ["for", "quietest", "is", "residents", "the", "street", "It"],
+      "translation": "Es la calle más tranquila para los residentes."
+    },
+    "answer": "It is the quietest street for residents",
+    "accepted_answers": [],
+    "explanation_md": "Superlativo regular de dos sílabas con **-est** (**the quietest street**) seguido de **for residents**.",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "resident"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige la forma superlativa correcta de 'charming'.",
+    "content": {
+      "sentence": "San Telmo is one of ___ areas for weekend visitors.",
+      "hint": "adjetivo de dos sílabas terminado en -ing",
+      "options": ["the charmingest", "more charming", "the most charming"]
+    },
+    "answer": "the most charming",
+    "accepted_answers": [],
+    "explanation_md": "Los adjetivos participios terminados en `-ing` o `-ed` (como **charming, crowded**) siempre forman el superlativo con **the most** (**the most charming**).",
+    "grammar": "a2-superlative-adjectives",
+    "vocab": "charming"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cómo estuvo el transporte público esta mañana?",
+    "content": { "direction": "es-en", "source_text": "¿Cómo estuvo el transporte público esta mañana?" },
+    "answer": "What was the public transport like this morning?",
+    "accepted_answers": ["What was public transport like this morning?"],
+    "explanation_md": "Cambiamos *is* por **was** para pedir una descripción en pasado: **What was ... like this morning?**",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "public transport"
+  },
+  {
+    "lesson_slug": "a2-u2-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el mensaje de Clara sobre su nuevo barrio y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Clara\n**Subject:** My new neighborhood!\n\nHi Mateo,\nYou asked me what my new suburb is like. Well, our apartment is much more spacious than the small flat we rented downtown, and the street is quieter too. On Saturday mornings, we walk along the river path and go past the greenest park in town before reaching the local street market. It's the liveliest market in the area, with fresh fruit and charming cafes. Public transport isn't as frequent as it is downtown, so it takes longer to get to work, but from our balcony we get the best view of the city hills!\n\nSee you soon,\nClara",
+      "questions": [
+        {
+          "prompt": "How is Clara's new apartment different from her old flat downtown?",
+          "options": [
+            "It is much bigger and on a quieter street",
+            "It is noisier and closer to the train station",
+            "It is smaller but has better public transport"
+          ],
+          "answer": "It is much bigger and on a quieter street"
+        },
+        {
+          "prompt": "What do Clara and her family do on Saturday mornings?",
+          "options": [
+            "They take the subway to the historic cathedral",
+            "They walk by the river and the park to the local market",
+            "They drive across the bridge to buy modern furniture"
+          ],
+          "answer": "They walk by the river and the park to the local market"
+        },
+        {
+          "prompt": "What is one disadvantage of living in the suburb?",
+          "options": [
+            "The street market doesn't sell fresh fruit",
+            "The local residents aren't very friendly",
+            "Public transport comes less often than downtown"
+          ],
+          "answer": "Public transport comes less often than downtown"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra los temas de toda la Unidad 2: **What is my new suburb like?** (*spacious, quieter*), preposiciones de movimiento (*walk along, go past*), superlativos (*the greenest park, the liveliest market, the best view*) y comparación de igualdad (*isn't as frequent as*).",
+    "grammar": "a2-what-is-it-like",
+    "vocab": "market"
   }
 ]

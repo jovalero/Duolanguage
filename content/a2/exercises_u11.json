@@ -1,0 +1,1302 @@
+[
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en voz pasiva presente sobre dónde se cultiva el café.",
+    "content": {
+      "sentence": "High-quality coffee ___ in the mountains of Colombia.",
+      "hint": "'coffee' es singular -> is + participio pasado",
+      "options": ["is grown", "grows", "are grown"]
+    },
+    "answer": "is grown",
+    "accepted_answers": [],
+    "explanation_md": "El café no cultiva por sí solo, sino que **es cultivado**: formamos el presente pasivo con **is + participio pasado (grown)**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "grow"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasiva correcta en plural.",
+    "content": {
+      "sentence": "Both English and French ___ in Canada.",
+      "hint": "dos idiomas (sujeto plural) -> are + participio",
+      "options": ["are spoken", "is spoken", "spoke"]
+    },
+    "answer": "are spoken",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto es plural (*Both English and French*), usamos **are** seguido del participio irregular **spoken** (*se hablan*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "speak"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta cuando el material sigue siendo visible.",
+    "content": {
+      "sentence": "These green bottles are made ___ recycled glass.",
+      "hint": "el vidrio sigue viéndose como vidrio -> made ...",
+      "options": ["of", "by", "from to"]
+    },
+    "answer": "of",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **made of** cuando el material original no cambia de naturaleza y sigue reconociéndose (*glass, wood, steel*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "glass"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Selecciona la preposición adecuada cuando el material se transforma.",
+    "content": {
+      "sentence": "Modern paper is usually made ___ wood from managed forests.",
+      "hint": "la madera se transforma químicamente en papel -> made ...",
+      "options": ["from", "by", "at"]
+    },
+    "answer": "from",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la materia prima cambia por completo en el producto final (como *wood -> paper* o *grapes -> wine*), preferimos **made from**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "paper"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: En esta región se produce excelente aceite de oliva.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En esta región se produce excelente aceite de oliva."
+    },
+    "answer": "Excellent olive oil is produced in this region.",
+    "accepted_answers": [
+      "Great olive oil is produced in this region.",
+      "In this region, excellent olive oil is produced.",
+      "In this region excellent olive oil is produced."
+    ],
+    "explanation_md": "La pasiva refleja del español (*se produce*) se expresa en inglés con **is produced** (nunca *produces itself*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "produce"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estas frutas frescas se exportan a Europa cada verano.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Estas frutas frescas se exportan a Europa cada verano."
+    },
+    "answer": "These fresh fruits are exported to Europe every summer.",
+    "accepted_answers": [
+      "Fresh fruits are exported to Europe every summer.",
+      "These fresh fruit are exported to Europe every summer."
+    ],
+    "explanation_md": "Con sujeto plural (*These fresh fruits*) usamos **are + participio regular (exported)** + **to Europe**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "export"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: En invierno se usan abrigos gruesos de lana aquí.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En invierno se usan abrigos gruesos de lana aquí."
+    },
+    "answer": "Thick wool coats are worn here in winter.",
+    "accepted_answers": [
+      "Heavy wool coats are worn here in winter.",
+      "Warm wool coats are worn here in winter."
+    ],
+    "explanation_md": "El participio pasado irregular de **wear** (*usar ropa*) es **worn** (*wear -> wore -> worn*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "wear"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar de qué están hechos los puentes.",
+    "content": {
+      "words": ["bridges", "of", "steel", "Modern", "made", "are", "strong"],
+      "translation": "Los puentes modernos están hechos de acero resistente."
+    },
+    "answer": "Modern bridges are made of strong steel",
+    "accepted_answers": [],
+    "explanation_md": "Estructura presente pasiva: **sujeto plural (Modern bridges) + are made of + material (strong steel)**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "steel"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar dónde figura el origen.",
+    "content": {
+      "words": ["is", "the", "printed", "label", "origin", "The", "on"],
+      "translation": "El origen está impreso en la etiqueta."
+    },
+    "answer": "The origin is printed on the label",
+    "accepted_answers": [],
+    "explanation_md": "**Is printed on** usa la preposición **on** porque el texto está sobre la superficie de la etiqueta.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "origin"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el dato productivo y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Traditional pottery and wool blankets are still produced by families in this northern region.",
+      "options": [
+        "Traditional pottery and wool blankets are still produced by families in this northern region.",
+        "Modern steel skyscrapers are built across this southern airport.",
+        "Spanish and Portuguese are spoken by tourists near the beach."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Traditional pottery and wool blankets are still produced by families in this northern region.",
+    "accepted_answers": [],
+    "explanation_md": "En voz pasiva, **still** se ubica entre el verbo *to be* y el participio pasado: **are still produced**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "region"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta en voz pasiva y marca la opción exacta.",
+    "content": {
+      "audio_text": "Is recycled paper used to print all the local school notebooks?",
+      "options": [
+        "Is recycled paper used to print all the local school notebooks?",
+        "Are glass jars collected by volunteers every Tuesday morning?",
+        "Is dark chocolate exported from this region every autumn?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Is recycled paper used to print all the local school notebooks?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas pasivas invertimos **Is / Are + sujeto + participio**: *Is recycled paper used...?*",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "paper"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el dato cultural.",
+    "content": {
+      "audio_text": "Spanish is spoken in more than twenty countries.",
+      "audio_asset_id": null,
+      "hint": "participio pasado irregular de 'speak'"
+    },
+    "answer": "Spanish is spoken in more than twenty countries.",
+    "accepted_answers": [
+      "Spanish is spoken in more than 20 countries."
+    ],
+    "explanation_md": "Nunca decimos *Spanish speaks* para decir *se habla español*, sino **Spanish is spoken**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "speak"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal de la voz pasiva.",
+    "content": {
+      "incorrect_sentence": "Sweet apples are grow in the southern valleys every year.",
+      "hint": "la pasiva necesita el participio pasado, no la forma base"
+    },
+    "answer": "Sweet apples are grown in the southern valleys every year.",
+    "accepted_answers": [],
+    "explanation_md": "Después de *are* en voz pasiva va siempre el **participio pasado** (**grown**, nunca *grow*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "grow"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia entre sujeto y verbo.",
+    "content": {
+      "incorrect_sentence": "Thousands of tons of rice is exported from this port.",
+      "hint": "el núcleo del sujeto ('thousands of tons') es plural"
+    },
+    "answer": "Thousands of tons of rice are exported from this port.",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto principal es plural (**thousands of tons**), el verbo pasivo debe ir en plural: **are exported**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "export"
+  },
+  {
+    "lesson_slug": "a2-u11-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada material o término geográfico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "glass", "es": "vidrio" },
+        { "en": "paper", "es": "papel" },
+        { "en": "steel", "es": "acero" },
+        { "en": "region", "es": "región" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos esenciales para hablar de materiales, industria y procedencia.",
+    "grammar": null,
+    "vocab": "steel"
+  },
+
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración histórica en pasado pasivo.",
+    "content": {
+      "sentence": "The ballpoint pen ___ by Laszlo Biro in the 1930s.",
+      "hint": "sujeto singular en pasado -> was + participio",
+      "options": ["was invented", "invented", "were invented"]
+    },
+    "answer": "was invented",
+    "accepted_answers": [],
+    "explanation_md": "El bolígrafo **fue inventado** en el pasado: usamos **was + participio pasado (invented)**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "invent"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el pasado pasivo en plural para estos puentes históricos.",
+    "content": {
+      "sentence": "Those stone bridges ___ over two hundred years ago.",
+      "hint": "'stone bridges' es plural -> were + participio",
+      "options": ["were built", "was built", "are built"]
+    },
+    "answer": "were built",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto plural en pasado (**those stone bridges** + *ago*) usamos **were built** (*build -> built -> built*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "build"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la preposición correcta para indicar el autor o descubridor.",
+    "content": {
+      "sentence": "Penicillin was discovered ___ the Scottish scientist Alexander Fleming.",
+      "hint": "equivale a 'por' en voz pasiva",
+      "options": ["by", "for", "from"]
+    },
+    "answer": "by",
+    "accepted_answers": [],
+    "explanation_md": "Para mencionar quién realizó la acción en una oración pasiva usamos siempre **by** (nunca *for*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "scientist"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta histórica en voz pasiva.",
+    "content": {
+      "sentence": "When ___ Edinburgh Castle built on that volcanic rock?",
+      "hint": "pregunta en pasado pasivo (sin 'did')",
+      "options": ["was", "did", "were"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas pasivas nunca usamos *did*, sino el auxiliar **was / were**: **When was Edinburgh Castle built?**",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "castle"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Este famoso cuadro fue pintado en 1889.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Este famoso cuadro fue pintado en 1889."
+    },
+    "answer": "This famous painting was painted in 1889.",
+    "accepted_answers": [
+      "This famous picture was painted in 1889."
+    ],
+    "explanation_md": "Recuerda la diferencia entre el sustantivo **painting** (*cuadro / pintura*) y el verbo participio **painted**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "paint"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esa novela histórica fue escrita por una autora joven.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esa novela histórica fue escrita por una autora joven."
+    },
+    "answer": "That historical novel was written by a young author.",
+    "accepted_answers": [
+      "That historic novel was written by a young author."
+    ],
+    "explanation_md": "El participio pasado de **write** es **written** (con doble *t*), nunca *wrote* ni *writed*.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "write"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar cuándo ocurrió este hallazgo.",
+    "content": {
+      "words": ["discovered", "were", "When", "X-rays"],
+      "translation": "¿Cuándo se descubrieron los rayos X?"
+    },
+    "answer": "When were X-rays discovered",
+    "accepted_answers": [],
+    "explanation_md": "**X-rays** es plural, así que la pregunta en pasado pasivo lleva **were** y participio regular **discovered**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "discover"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar cuándo se construyó la torre.",
+    "content": {
+      "words": ["century", "built", "tower", "The", "was", "last", "stone"],
+      "translation": "La torre de piedra fue construida el siglo pasado."
+    },
+    "answer": "The stone tower was built last century",
+    "accepted_answers": [],
+    "explanation_md": "**Last century** (*el siglo pasado*) funciona como marcador de tiempo pasado sin artículo *the*.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "tower"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha la noticia del museo y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Several rare paintings were moved to the new museum gallery yesterday morning.",
+      "options": [
+        "Several rare paintings were moved to the new museum gallery yesterday morning.",
+        "Two historic castles were closed to visitors during the winter storm.",
+        "A famous scientist wrote three articles about solar energy last month."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Several rare paintings were moved to the new museum gallery yesterday morning.",
+    "accepted_answers": [],
+    "explanation_md": "**Rare paintings** lleva plural **were moved** en pasado pasivo.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "painting"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el dato histórico y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "The central railway station was opened at the beginning of the twentieth century.",
+      "options": [
+        "The central railway station was opened at the beginning of the twentieth century.",
+        "The tall glass tower was designed by a local architect in 2015.",
+        "The old wooden bridge was repaired before the festival started."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The central railway station was opened at the beginning of the twentieth century.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la expresión **at the beginning of the twentieth century** (*a comienzos del siglo XX*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "century"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración histórica.",
+    "content": {
+      "audio_text": "The radio was invented more than a century ago.",
+      "audio_asset_id": null,
+      "hint": "'ago' siempre va al final"
+    },
+    "answer": "The radio was invented more than a century ago.",
+    "accepted_answers": [],
+    "explanation_md": "Combina pasado pasivo (**was invented**) con el marcador temporal **more than a century ago**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "invent"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe esta oración sobre ciencia.",
+    "content": {
+      "audio_text": "Two important planets were discovered by female scientists.",
+      "audio_asset_id": null,
+      "hint": "revisa la ortografía de 'scientists'"
+    },
+    "answer": "Two important planets were discovered by female scientists.",
+    "accepted_answers": [],
+    "explanation_md": "**Were discovered by** introduce en plural quién realizó el descubrimiento científico.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "scientist"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo pasivo de esta oración histórica.",
+    "content": {
+      "incorrect_sentence": "This old castle builded in the fifteenth century.",
+      "hint": "falta 'was' y el participio irregular de 'build'"
+    },
+    "answer": "This old castle was built in the fifteenth century.",
+    "accepted_answers": [],
+    "explanation_md": "**Build** es irregular: su participio pasado es **built** (nunca *builded*), y la voz pasiva requiere **was**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "build"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige los dos errores típicos de la voz pasiva en esta frase.",
+    "content": {
+      "incorrect_sentence": "Don Quixote was wrote for Miguel de Cervantes.",
+      "hint": "participio de 'write' + preposición de autor ('by')"
+    },
+    "answer": "Don Quixote was written by Miguel de Cervantes.",
+    "accepted_answers": [],
+    "explanation_md": "Dos correcciones clave: el participio pasado es **written** (no *wrote*) y el autor se introduce con **by** (nunca *for*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "write"
+  },
+  {
+    "lesson_slug": "a2-u11-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada sustantivo histórico o artístico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "castle", "es": "castillo" },
+        { "en": "tower", "es": "torre" },
+        { "en": "painting", "es": "pintura / cuadro" },
+        { "en": "century", "es": "siglo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente en textos sobre historia, monumentos y museos.",
+    "grammar": null,
+    "vocab": "tower"
+  },
+
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta usando 'get' con sentido de 'recibir'.",
+    "content": {
+      "sentence": "Did you ___ my text message about the train delay?",
+      "hint": "después de 'Did' el verbo va en forma base ('recibir')",
+      "options": ["get", "got", "arrive"]
+    },
+    "answer": "get",
+    "accepted_answers": [],
+    "explanation_md": "**Get + sustantivo** significa *recibir / conseguir*: **Did you get my text message?** (en forma base después de *Did*).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la expresión natural con 'get' para decir 'oscurecer'.",
+    "content": {
+      "sentence": "Take your flashlight because it starts to ___ around six in winter.",
+      "hint": "get + adjetivo para cambio de estado",
+      "options": ["get dark", "get to dark", "make dark"]
+    },
+    "answer": "get dark",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **get + adjetivo** para expresar cambios de estado (*hacerse de noche / ponerse oscuro*): **get dark**.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get dark"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la instrucción para subir al transporte público.",
+    "content": {
+      "sentence": "Quick! Let's ___ the bus before the doors close.",
+      "hint": "subir a un colectivo o tren",
+      "options": ["get on", "get in", "get off"]
+    },
+    "answer": "get on",
+    "accepted_answers": [],
+    "explanation_md": "Para colectivos, trenes, subtes y aviones usamos **get on** (subir) y **get off** (bajar); reservamos *get in / get out of* para autos o taxis.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get on"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta al chofer para saber dónde bajar.",
+    "content": {
+      "sentence": "Excuse me, driver, do we ___ at the next stop for the museum?",
+      "hint": "bajar del colectivo",
+      "options": ["get off", "get on", "get up"]
+    },
+    "answer": "get off",
+    "accepted_answers": [],
+    "explanation_md": "**Get off** significa *bajar* de un transporte grande como un autobús, tranvía o tren.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get off"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿A qué hora llegaste a casa anoche?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿A qué hora llegaste a casa anoche?"
+    },
+    "answer": "What time did you get home last night?",
+    "accepted_answers": [
+      "At what time did you get home last night?",
+      "When did you get home last night?"
+    ],
+    "explanation_md": "**Home** funciona como adverbio de dirección y **nunca** lleva la preposición *to*: decimos **get home**, no *get to home*.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get home"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No te enojes si el tren llega cinco minutos tarde.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No te enojes si el tren llega cinco minutos tarde."
+    },
+    "answer": "Don't get angry if the train arrives five minutes late.",
+    "accepted_answers": [
+      "Do not get angry if the train arrives five minutes late.",
+      "Don't get angry if the train is five minutes late.",
+      "Don't get angry if the train arrives 5 minutes late."
+    ],
+    "explanation_md": "**Get angry** (*ponerse enojado / enojarse*) sigue el patrón **get + adjetivo** para cambios emocionales.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get angry"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Conseguí una tarifa más barata reservando en línea.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Conseguí una tarifa más barata reservando en línea."
+    },
+    "answer": "I got a cheaper fare by booking online.",
+    "accepted_answers": [
+      "I got a cheaper fare booking online."
+    ],
+    "explanation_md": "Aquí **got** (*pasado de get*) equivale a *conseguí* (**I got a cheaper fare**).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "fare"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar cuánto lleva llegar a la estación.",
+    "content": {
+      "words": ["get", "It", "minutes", "to", "station", "twenty", "the", "takes", "to"],
+      "translation": "Lleva veinte minutos llegar a la estación."
+    },
+    "answer": "It takes twenty minutes to get to the station",
+    "accepted_answers": [],
+    "explanation_md": "Con cualquier destino que no sea *home* o *here/there*, usamos **get to + lugar** (*get to the station*).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "station"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar en qué parada bajaron.",
+    "content": {
+      "words": ["bus", "at", "off", "got", "They", "central", "the", "stop"],
+      "translation": "Se bajaron en la parada central de colectivos."
+    },
+    "answer": "They got off at the central bus stop",
+    "accepted_answers": [],
+    "explanation_md": "**Got off at + parada** combina el pasado de *get off* con la preposición de punto exacto **at**.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "stop"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la indicación del chofer y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "The friendly bus driver told us to get off two stops past the square.",
+      "options": [
+        "The friendly bus driver told us to get off two stops past the square.",
+        "The train driver asked passengers to pay their fare at the entrance.",
+        "The tired traveler got home quickly after getting off the ferry."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The friendly bus driver told us to get off two stops past the square.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la combinación de **get off** con la preposición de movimiento **past** (*dos paradas después de la plaza*).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "driver"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha lo que le pasó y elige la frase exacta.",
+    "content": {
+      "audio_text": "She was really excited when she got an email offering her the job.",
+      "options": [
+        "She was really excited when she got an email offering her the job.",
+        "She got angry when she lost her train pass near the subway station.",
+        "She got dark quickly before reaching the mountain village."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She was really excited when she got an email offering her the job.",
+    "accepted_answers": [],
+    "explanation_md": "**Got an email** es la forma más natural y cotidiana de decir *recibió un correo electrónico*.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta sobre el pasaje.",
+    "content": {
+      "audio_text": "Do children have to pay the full bus fare?",
+      "audio_asset_id": null,
+      "hint": "'children' ya es plural (no lleva -s)"
+    },
+    "answer": "Do children have to pay the full bus fare?",
+    "accepted_answers": [],
+    "explanation_md": "**Fare** es el precio del boleto o tarifa del viaje (*bus fare, train fare, taxi fare*).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "fare"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Elimina la preposición sobrante en esta oración.",
+    "content": {
+      "incorrect_sentence": "I got to home at midnight because traffic was terrible.",
+      "hint": "'home' nunca lleva 'to' delante con verbos de movimiento"
+    },
+    "answer": "I got home at midnight because traffic was terrible.",
+    "accepted_answers": [],
+    "explanation_md": "¡Regla fija! Con *go, come, arrive* y **get**, la palabra **home** va **sin `to`**: **got home** (nunca *got to home*).",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get home"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo equivocado para decir 'no te enojes'.",
+    "content": {
+      "incorrect_sentence": "Please don't make angry; it was an honest mistake.",
+      "hint": "para cambios de estado emocional usamos 'get'"
+    },
+    "answer": "Please don't get angry; it was an honest mistake.",
+    "accepted_answers": [
+      "Please do not get angry; it was an honest mistake.",
+      "Please don't get angry, it was an honest mistake.",
+      "Please don't get angry. It was an honest mistake."
+    ],
+    "explanation_md": "Para expresar *ponerse / volverse + adjetivo* usamos **get** (**get angry**, *get tired*, *get cold*), nunca *make*.",
+    "grammar": "a2-uses-of-get",
+    "vocab": "get angry"
+  },
+  {
+    "lesson_slug": "a2-u11-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada expresión con 'get' o de transporte con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "get home", "es": "llegar a casa" },
+        { "en": "get dark", "es": "oscurecer" },
+        { "en": "get on", "es": "subir al transporte" },
+        { "en": "fare", "es": "tarifa / pasaje" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro usos cotidianos imprescindibles para moverte en transporte y relatar rutinas.",
+    "grammar": null,
+    "vocab": "get on"
+  },
+
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta de sujeto sobre quién realizó la llamada.",
+    "content": {
+      "sentence": "Who ___ the radio show this morning? — A caller from Mendoza.",
+      "hint": "pregunta de sujeto en pasado (SIN 'did')",
+      "options": ["called", "did call", "did called"]
+    },
+    "answer": "called",
+    "accepted_answers": [],
+    "explanation_md": "La respuesta es el **sujeto** (*A caller called*), así que preguntamos sin auxiliar *did*: **Who called...?**",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "caller"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta de objeto sobre a quién entrevistó el periodista.",
+    "content": {
+      "sentence": "Who ___ the reporter interview yesterday?",
+      "hint": "el sujeto ya está ('the reporter') -> usa el auxiliar de pasado",
+      "options": ["did", "was", "is"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "Como ya conocemos quién hizo la acción (*the reporter*) y preguntamos por el **objeto**, sí usamos el auxiliar: **Who did the reporter interview?**",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "reporter"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Ubica la preposición correcta al final de la pregunta.",
+    "content": {
+      "sentence": "Who did the author reply ___ first?",
+      "hint": "'reply' va siempre seguido de la preposición 'a' -> ...",
+      "options": ["to", "at", "for"]
+    },
+    "answer": "to",
+    "accepted_answers": [],
+    "explanation_md": "En inglés cotidiano las preposiciones de los verbos (**reply to, listen to, talk about**) van al **final** de la pregunta: *Who did the author reply **to**?*",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "reply"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta para preguntar por la ganadora.",
+    "content": {
+      "sentence": "Which singer ___ the national music prize last night?",
+      "hint": "'Which singer' es el sujeto -> no lleva 'did'",
+      "options": ["won", "did win", "was won"]
+    },
+    "answer": "won",
+    "accepted_answers": [],
+    "explanation_md": "**Which singer** pregunta por quien realizó la acción (sujeto), por lo tanto el verbo va directo en pasado: **won**.",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "winner"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Qué autor escribió este artículo?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Qué autor escribió este artículo?"
+    },
+    "answer": "Which author wrote this article?",
+    "accepted_answers": [
+      "What author wrote this article?"
+    ],
+    "explanation_md": "Pregunta de sujeto: *Which author* realiza la acción de escribir, así que usamos **wrote** directamente sin *did*.",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "author"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Quién te explicó las reglas?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Quién te explicó las reglas?"
+    },
+    "answer": "Who explained the rules to you?",
+    "accepted_answers": [],
+    "explanation_md": "Dos puntos clave: sin *did* (**Who explained...**) y **explain + cosa + to + persona** (*explained the rules to you*, nunca *explained you*).",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "explain"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿A quién escuchaste en la radio ayer?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿A quién escuchaste en la radio ayer?"
+    },
+    "answer": "Who did you listen to on the radio yesterday?",
+    "accepted_answers": [
+      "Whom did you listen to on the radio yesterday?"
+    ],
+    "explanation_md": "Pregunta de objeto (**did you listen**) con la preposición **to** al final del verbo (*listen to*).",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "radio"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar qué tema debatieron.",
+    "content": {
+      "words": ["meeting", "in", "did", "discuss", "What", "the", "they"],
+      "translation": "¿Qué debatieron en la reunión?"
+    },
+    "answer": "What did they discuss in the meeting",
+    "accepted_answers": [],
+    "explanation_md": "Pregunta de objeto (**What did they discuss...?**). ¡Ojo! El verbo **discuss** nunca lleva *about* después.",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "discuss"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar quién actuó en el estadio.",
+    "content": {
+      "words": ["in", "sang", "stadium", "Which", "the", "singer"],
+      "translation": "¿Qué cantante cantó en el estadio?"
+    },
+    "answer": "Which singer sang in the stadium",
+    "accepted_answers": [],
+    "explanation_md": "Pregunta de sujeto en pasado: **Which singer + sang** (pasado irregular de *sing*, sin auxiliar *did*).",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "singer"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el intercambio y elige la opción exacta.",
+    "content": {
+      "audio_text": "What is the newspaper article about? — It's about solar ferries.",
+      "options": [
+        "What is the newspaper article about? — It's about solar ferries.",
+        "Who wrote the newspaper article? — I read it on Tuesday morning.",
+        "Where did the reporter go? — She interviewed the winner at noon."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "What is the newspaper article about? — It's about solar ferries.",
+    "accepted_answers": [],
+    "explanation_md": "Fíjate cómo **about** va al final de la pregunta: *What is the article **about**?*",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "article"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Who answered the caller's question on the live radio program?",
+      "options": [
+        "Who answered the caller's question on the live radio program?",
+        "Who did the caller meet outside the radio station?",
+        "What did the singer reply to the journalist's email?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Who answered the caller's question on the live radio program?",
+    "accepted_answers": [],
+    "explanation_md": "Pregunta de sujeto directa: **Who answered...?**",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "caller"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe exactamente la pregunta.",
+    "content": {
+      "audio_text": "Who did the reporter interview at the stadium?",
+      "audio_asset_id": null,
+      "hint": "pregunta de objeto -> lleva 'did'"
+    },
+    "answer": "Who did the reporter interview at the stadium?",
+    "accepted_answers": [],
+    "explanation_md": "Como *the reporter* es quien hace la entrevista, preguntamos por el objeto con **Who did the reporter interview...?**",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "reporter"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Elimina el auxiliar innecesario en esta pregunta de sujeto.",
+    "content": {
+      "incorrect_sentence": "Who did win the photography contest last weekend?",
+      "hint": "el pronombre 'Who' es el sujeto de la oración"
+    },
+    "answer": "Who won the photography contest last weekend?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de sujeto nunca usamos *did + verbo base*: **Who won...?** equivale al orden directo *Someone won...*",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "winner"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Ordena naturalmente la preposición en esta pregunta.",
+    "content": {
+      "incorrect_sentence": "To who did the famous author reply?",
+      "hint": "en inglés cotidiano la preposición va al final"
+    },
+    "answer": "Who did the famous author reply to?",
+    "accepted_answers": [
+      "Whom did the famous author reply to?"
+    ],
+    "explanation_md": "A diferencia del español (*¿A quién...?*), en inglés natural ubicamos la preposición **to** al final: **Who did the famous author reply to?**",
+    "grammar": "a2-subject-object-questions",
+    "vocab": "reply"
+  },
+  {
+    "lesson_slug": "a2-u11-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada profesión o rol de medios con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "caller", "es": "persona que llama" },
+        { "en": "reporter", "es": "reportero / periodista" },
+        { "en": "author", "es": "autor / autora" },
+        { "en": "winner", "es": "ganador / ganadora" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para comprender entrevistas, programas de radio y noticias.",
+    "grammar": null,
+    "vocab": "article"
+  },
+
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la pregunta correcta para averiguar la duración del trayecto.",
+    "content": {
+      "sentence": "___ does it take to walk from the square to the museum?",
+      "hint": "pregunta por duración ('¿cuánto tiempo?')",
+      "options": ["How long", "How far", "How often"]
+    },
+    "answer": "How long",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar cuánto dura un viaje o trayecto usamos **How long does it take (to + verbo)?**",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how long"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la fórmula correcta para preguntar la distancia.",
+    "content": {
+      "sentence": "___ is the science exhibition from the central train station?",
+      "hint": "pregunta por distancia ('¿qué tan lejos?')",
+      "options": ["How far", "How long", "How many"]
+    },
+    "answer": "How far",
+    "accepted_answers": [],
+    "explanation_md": "Preguntamos por la distancia en kilómetros o cuadras con **How far is ... from ...?**",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how far"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre la frecuencia de una tarea.",
+    "content": {
+      "sentence": "___ do they clean the art gallery? — Every day.",
+      "hint": "pregunta por frecuencia ('¿con qué frecuencia?')",
+      "options": ["How often", "How far", "How long"]
+    },
+    "answer": "How often",
+    "accepted_answers": [],
+    "explanation_md": "Como la respuesta indica periodicidad (*Every day*), la pregunta lleva **How often**.",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how often"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en pasado pasivo sobre la exposición.",
+    "content": {
+      "sentence": "The new robotics exhibition ___ by local university engineers.",
+      "hint": "pasado pasivo singular -> was + participio",
+      "options": ["was organized", "organized", "were organized"]
+    },
+    "answer": "was organized",
+    "accepted_answers": [],
+    "explanation_md": "La exposición **fue organizada** por los ingenieros: **was organized by...**",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "exhibition"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Está a unos cuatro kilómetros de la estación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Está a unos cuatro kilómetros de la estación."
+    },
+    "answer": "It is about four kilometers from the station.",
+    "accepted_answers": [
+      "It's about four kilometers from the station.",
+      "It is about 4 kilometers from the station.",
+      "It's about 4 kilometers from the station.",
+      "It is about four kilometres from the station.",
+      "It's about four kilometres from the station."
+    ],
+    "explanation_md": "Usamos el sujeto impersonal **It is about + distancia + from...** para responder preguntas con *How far*.",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "kilometer"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Este boletín mensual se envía por correo electrónico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Este boletín mensual se envía por correo electrónico."
+    },
+    "answer": "This monthly newsletter is sent by email.",
+    "accepted_answers": [
+      "This monthly bulletin is sent by email.",
+      "This monthly report is sent by email."
+    ],
+    "explanation_md": "Integra el adjetivo de frecuencia **monthly** con el presente pasivo **is sent** (participio irregular de *send*).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "monthly"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar la distancia entre dos estaciones.",
+    "content": {
+      "words": ["the", "between", "is", "both", "stations", "distance", "What"],
+      "translation": "¿Cuál es la distancia entre ambas estaciones?"
+    },
+    "answer": "What is the distance between both stations",
+    "accepted_answers": [],
+    "explanation_md": "Además de *How far is it...?*, podemos preguntar **What is the distance between...?**",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "distance"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar cuándo se publican los artículos.",
+    "content": {
+      "words": ["published", "weekly", "Science", "are", "online", "articles"],
+      "translation": "Los artículos de ciencia se publican semanalmente en línea."
+    },
+    "answer": "Science articles are published weekly online",
+    "accepted_answers": [],
+    "explanation_md": "Presente pasivo en plural (**are published**) acompañado del adverbio de frecuencia **weekly**.",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "weekly"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso del museo y elige la opción exacta.",
+    "content": {
+      "audio_text": "The duration of the guided tour is forty-five minutes, and tours run daily.",
+      "options": [
+        "The duration of the guided tour is forty-five minutes, and tours run daily.",
+        "The distance to the stadium is four kilometers along the river.",
+        "The weekly science magazine is printed on recycled paper."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The duration of the guided tour is forty-five minutes, and tours run daily.",
+    "accepted_answers": [],
+    "explanation_md": "**Duration** indica cuánto dura la visita, y **daily** señala que se ofrece todos los días.",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "duration"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la información del transporte y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "How often do buses leave for the airport? — Every twenty minutes daily.",
+      "options": [
+        "How often do buses leave for the airport? — Every twenty minutes daily.",
+        "How long does the flight take? — About two hours and a half.",
+        "How far is the hotel from downtown? — Just three kilometers away."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "How often do buses leave for the airport? — Every twenty minutes daily.",
+    "accepted_answers": [],
+    "explanation_md": "Pregunta de frecuencia con **How often** respondida con intervalo + **daily**.",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "daily"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta completa.",
+    "content": {
+      "audio_text": "How long does it take to get there?",
+      "audio_asset_id": null,
+      "hint": "estructura fija: How long does it take to + verbo"
+    },
+    "answer": "How long does it take to get there?",
+    "accepted_answers": [],
+    "explanation_md": "Memoriza el bloque **How long does it take to get...?** (*¿Cuánto tiempo lleva llegar...?*), que siempre usa **it** y **to + verbo**.",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how long"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el orden de la pregunta con 'How long'.",
+    "content": {
+      "incorrect_sentence": "How long it takes to get to the museum?",
+      "hint": "en preguntas de Present Simple hace falta el auxiliar 'does'"
+    },
+    "answer": "How long does it take to get to the museum?",
+    "accepted_answers": [],
+    "explanation_md": "Nunca olvides invertir el auxiliar **does** antes de *it*: **How long does it take...?** (no *How long it takes?*).",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how long"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 13,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de frecuencia y tiempo con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "daily", "es": "diario / todos los días" },
+        { "en": "weekly", "es": "semanal" },
+        { "en": "monthly", "es": "mensual" },
+        { "en": "duration", "es": "duración" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Adjetivos y sustantivos muy usados en folletos, horarios y guías culturales.",
+    "grammar": null,
+    "vocab": "daily"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 14,
+    "type": "rephrase",
+    "prompt": "Formula la pregunta equivalente usando la palabra clave.",
+    "content": {
+      "original_sentence": "What is the distance between your house and the library?",
+      "keyword": "far"
+    },
+    "answer": "How far is your house from the library?",
+    "accepted_answers": [
+      "How far is the library from your house?",
+      "How far is it from your house to the library?"
+    ],
+    "explanation_md": "*What is the distance between A and B?* equivale de forma natural a **How far is A from B?**",
+    "grammar": "a2-how-questions-duration-distance",
+    "vocab": "how far"
+  },
+  {
+    "lesson_slug": "a2-u11-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee este folleto informativo estilo Cambridge A2 Key y responde las preguntas.",
+    "content": {
+      "passage_md": "**City Science Museum — Special Exhibition: Everyday Inventions**\n\nCome and discover how everyday objects **were invented**! In Hall B, visitors can see early bicycles that **were built** in 1885 and read letters that **were written** by famous **scientists**. Our **daily** guided tours start at 10:00 a.m. and 3:00 p.m., and their **duration** is forty minutes. **How far** is the museum from Central Station? It is just two **kilometers** away — it takes ten minutes by bus, or twenty minutes on foot. A **weekly** workshop for teenagers is held every Saturday, and a **monthly** prize is given to the best young inventor!",
+      "questions": [
+        {
+          "prompt": "How long does each guided tour last?",
+          "options": [
+            "Forty minutes",
+            "Twenty minutes",
+            "Ten minutes"
+          ],
+          "answer": "Forty minutes"
+        },
+        {
+          "prompt": "What can visitors see in Hall B?",
+          "options": [
+            "Old bicycles from 1885 and letters by scientists",
+            "Modern solar cars and weekly cinema shows",
+            "Oil paintings from the twentieth century"
+          ],
+          "answer": "Old bicycles from 1885 and letters by scientists"
+        },
+        {
+          "prompt": "How long does it take to walk from Central Station to the museum?",
+          "options": [
+            "Twenty minutes",
+            "Ten minutes",
+            "Forty minutes"
+          ],
+          "answer": "Twenty minutes"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Repaso integral de la Unidad 11: voz pasiva en pasado y presente (**were invented, were built, is held, is given**) junto con **How far**, **duration** y frecuencias (**daily, weekly, monthly**).",
+    "grammar": "a2-passive-intro-made-built",
+    "vocab": "exhibition"
+  }
+]

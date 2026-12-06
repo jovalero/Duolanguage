@@ -3,48 +3,72 @@
     "slug": "a2-u1-past-experiences",
     "position": 1,
     "title": "Recuerdos, Viajes y Experiencias Pasadas",
-    "description": "Narra viajes y eventos terminados en el pasado con verbos regulares ('-ed') e irregulares esenciales, preguntas con 'did' y expresiones con 'ago'."
+    "description": "Narra viajes, aeropuertos y eventos terminados en el pasado con verbos regulares e irregulares, preguntas con 'did', 'could / couldn't' y cláusulas temporales con 'before, after, when'."
   },
   {
     "slug": "a2-u2-city-comparisons",
     "position": 2,
     "title": "Vida Urbana, Barrios y Comparaciones",
-    "description": "Compara barrios, medios de transporte y ciudades usando adjetivos comparativos, igualdad con 'as ... as' y superlativos."
+    "description": "Compara barrios y transportes con comparativos, 'as ... as' y superlativos, da indicaciones con preposiciones de movimiento ('across, along, through') y describe lugares con 'What's ... like?'."
   },
   {
     "slug": "a2-u3-health-advice",
     "position": 3,
     "title": "Salud, Bienestar y Obligaciones",
-    "description": "Expresa síntomas médicos, da recomendaciones con 'should / shouldn't' y distingue obligaciones o prohibiciones con 'have to', 'don't have to' y 'mustn't'."
+    "description": "Expresa síntomas médicos, aconseja con 'should / shouldn't', distingue obligaciones y prohibiciones ('have to, don't have to, mustn't'), usa reflexivos y formula hábitos con el Zero Conditional."
   },
   {
     "slug": "a2-u4-life-experiences",
     "position": 4,
-    "title": "Experiencias de Vida: ¿Alguna Vez...?",
-    "description": "Habla de logros y vivencias sin fecha específica mediante el Present Perfect ('ever / never') y contrástalo con el Past Simple."
+    "title": "Experiencias de Vida y Noticias Recientes",
+    "description": "Habla de vivencias con Present Perfect ('ever, never'), contrasta 'been' y 'gone', da novedades con 'just, already, yet' y combina el Present Perfect con detalles en Past Simple."
   },
   {
     "slug": "a2-u5-shopping-quantifiers",
     "position": 5,
-    "title": "Consumo, Tiendas y Cantidades",
-    "description": "Domina cuantificadores cotidianos ('a lot of, a few, a little') y expresa exceso o suficiencia al comprar con 'too', 'too much/many' y 'enough'."
+    "title": "Consumo, Dinero, Posesión y Cantidades",
+    "description": "Domina cuantificadores ('a lot of, a few, a little'), expresa exceso o suficiencia ('too, enough'), indica pertenencia con 'mine / yours / Whose' y usa pronombres indefinidos ('something, anyone, nothing')."
   },
   {
     "slug": "a2-u6-plans-predictions",
     "position": 6,
-    "title": "Planes, Acuerdos y Predicciones",
-    "description": "Diferencia decisiones espontáneas y predicciones con 'will / won't' frente a intenciones con 'going to' y citas confirmadas en Present Continuous."
+    "title": "Trabajo, Estudio, Planes y Predicciones",
+    "description": "Diferencia 'will', 'going to' y Present Continuous futuro, contrasta rutinas con acciones y verbos de estado, y domina colocaciones escolares y laborales con 'do' y 'make'."
   },
   {
     "slug": "a2-u7-storytelling-past",
     "position": 7,
-    "title": "Anécdotas, Relatos e Imprevistos",
-    "description": "Ambienta historias con el Past Continuous y conecta acciones en progreso con interrupciones puntuales usando 'when' y 'while'."
+    "title": "Anécdotas, Hábitos Pasados e Imprevistos",
+    "description": "Ambienta relatos con el Past Continuous, conecta interrupciones con 'when' y 'while', describe acciones con adverbios de manera ('slowly, well, hard') y habla de costumbres con 'used to'."
   },
   {
     "slug": "a2-u8-tech-environment-exam",
     "position": 8,
-    "title": "Tecnología, Naturaleza y Examen Final A2",
-    "description": "Expresa propósito con 'to + verbo', posibilidades con 'might' y causas reales con el First Conditional antes de rendir el examen certificador A2."
+    "title": "Tecnología, Phrasal Verbs y Medio Ambiente",
+    "description": "Expresa propósito con 'to + verbo', posibilidades con 'might', causas reales con el First Conditional, incorpora phrasal verbs digitales esenciales y distingue patrones con '-ing' e infinitivo."
+  },
+  {
+    "slug": "a2-u9-food-home-services",
+    "position": 9,
+    "title": "Cocina, Restaurantes, Hogar y Servicios",
+    "description": "Sigue y da instrucciones de cocina con conectores de secuencia, pide con cortesía en restaurantes y trámites ('Would you mind...?'), y construye verbos con doble objeto al enviar, prestar o comprar."
+  },
+  {
+    "slug": "a2-u10-people-feelings-culture",
+    "position": 10,
+    "title": "Personas, Emociones (-ed/-ing) y Entretenimiento",
+    "description": "Describe apariencia y personalidad, diferencia adjetivos en '-ed' y '-ing' ('bored vs. boring'), define personas, objetos y lugares con cláusulas relativas ('who, which, that, where') y expresa acuerdos."
+  },
+  {
+    "slug": "a2-u11-society-discoveries-get",
+    "position": 11,
+    "title": "Inventos, Cultura, Voz Pasiva y el Verbo 'Get'",
+    "description": "Introduce la voz pasiva básica en presente y pasado ('is made of, was built by'), domina los usos clave de 'get', distingue preguntas de sujeto y objeto, y pregunta duración y distancia con 'How long / far / often'."
+  },
+  {
+    "slug": "a2-u12-real-world-a2-exam",
+    "position": 12,
+    "title": "Mundo Real, Mensajes y Examen Final A2",
+    "description": "Integra todos los tiempos verbales, conecta ideas con 'although, however, instead', transmite recados con 'say / tell' y supera el simulacro y Examen Final de Certificación A2."
   }
 ]

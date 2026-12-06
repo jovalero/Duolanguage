@@ -96,6 +96,150 @@
     "grammar": null,
     "vocab": "medicine"
   },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la recomendación negativa correcta.",
+    "content": {
+      "sentence": "If you have a bad toothache, you ___ eat hard candies.",
+      "hint": "consejo negativo con modal invariable",
+      "options": ["should to", "shouldn't", "don't should"]
+    },
+    "answer": "shouldn't",
+    "accepted_answers": [],
+    "explanation_md": "**should** es un verbo modal: se niega directamente como **shouldn't** (*should not*) sin usar *don't* ni *to*.",
+    "grammar": "a2-should-advice",
+    "vocab": "toothache"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error común después del modal 'should'.",
+    "content": {
+      "incorrect_sentence": "He has the flu, so he should to stay in bed.",
+      "hint": "Después de 'should' el verbo nunca lleva 'to'"
+    },
+    "answer": "He has the flu, so he should stay in bed.",
+    "accepted_answers": ["He has the flu so he should stay in bed."],
+    "explanation_md": "Error frecuente del español (*debería quedarse*): tras **should** o **shouldn't** el verbo siempre va en forma base sin `to` (**should stay**, nunca *should to stay*).",
+    "grammar": "a2-should-advice",
+    "vocab": "flu"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tienes un resfriado fuerte; deberías tomar té caliente.",
+    "content": { "direction": "es-en", "source_text": "Tienes un resfriado fuerte; deberías tomar té caliente." },
+    "answer": "You have a bad cold; you should drink hot tea.",
+    "accepted_answers": [
+      "You have a bad cold, you should drink hot tea.",
+      "You've got a bad cold; you should drink hot tea.",
+      "You have a heavy cold; you should drink hot tea."
+    ],
+    "explanation_md": "Para *un resfriado fuerte* en inglés decimos **a bad cold** (con artículo *a*), y las bebidas siempre usan el verbo **drink** (*drink hot tea*).",
+    "grammar": "a2-should-advice",
+    "vocab": "cold"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo médico y elige la oración exacta.",
+    "content": {
+      "audio_text": "My brother has an earache, so he shouldn't go swimming today.",
+      "options": [
+        "My brother has a toothache, so he should see the dentist today.",
+        "My brother had an earache, so he didn't go swimming yesterday.",
+        "My brother has an earache, so he shouldn't go swimming today."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My brother has an earache, so he shouldn't go swimming today.",
+    "accepted_answers": [],
+    "explanation_md": "Como **earache** empieza con sonido vocálico, usamos el artículo **an** (**has an earache**), seguido de **shouldn't go swimming**.",
+    "grammar": "a2-should-advice",
+    "vocab": "earache"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el término clínico adecuado.",
+    "content": {
+      "sentence": "The nurse took my ___ because my forehead felt hot.",
+      "hint": "medición corporal con termómetro",
+      "options": ["toothache", "cough", "temperature"]
+    },
+    "answer": "temperature",
+    "accepted_answers": [],
+    "explanation_md": "La expresión fija para *tomar la fiebre / temperatura* es **take someone's temperature** (*took my temperature*).",
+    "grammar": "a2-should-advice",
+    "vocab": "temperature"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una recomendación de salud.",
+    "content": {
+      "words": ["flu", "out", "shouldn't", "the", "go", "with", "You"],
+      "translation": "No deberías salir con gripe."
+    },
+    "answer": "You shouldn't go out with the flu",
+    "accepted_answers": ["You should not go out with the flu"],
+    "explanation_md": "A diferencia de otros síntomas con *a*, para la gripe decimos **the flu** (*with the flu*).",
+    "grammar": "a2-should-advice",
+    "vocab": "flu"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el artículo faltante delante del síntoma.",
+    "content": {
+      "incorrect_sentence": "Elena has earache, so she should see a doctor.",
+      "hint": "En inglés los dolores terminados en '-ache' llevan el artículo 'a' o 'an'"
+    },
+    "answer": "Elena has an earache, so she should see a doctor.",
+    "accepted_answers": ["Elena has got an earache, so she should see a doctor."],
+    "explanation_md": "En español decimos *tiene dolor de oído* sin artículo, pero en inglés **earache, headache, toothache** y **stomachache** necesitan **a / an** (**has an earache**).",
+    "grammar": "a2-should-advice",
+    "vocab": "earache"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para pedir un consejo.",
+    "content": {
+      "sentence": "___ I take vitamin C when I get a cold?",
+      "hint": "pregunta directa con modal sin auxiliar 'do'",
+      "options": ["Should", "Do should", "Should to"]
+    },
+    "answer": "Should",
+    "accepted_answers": [],
+    "explanation_md": "Para pedir consejo invertimos directamente el modal y el sujeto (**Should I take...?**), sin usar jamás *Do*.",
+    "grammar": "a2-should-advice",
+    "vocab": "cold"
+  },
+  {
+    "lesson_slug": "a2-u3-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo dolor de muela y debería llamar al dentista.",
+    "content": { "direction": "es-en", "source_text": "Tengo dolor de muela y debería llamar al dentista." },
+    "answer": "I have a toothache and I should call the dentist.",
+    "accepted_answers": [
+      "I have a toothache and should call the dentist.",
+      "I've got a toothache and I should call the dentist."
+    ],
+    "explanation_md": "Recuerda usar **a toothache** con artículo indefinido y **should call** sin *to*.",
+    "grammar": "a2-should-advice",
+    "vocab": "toothache"
+  },
 
   {
     "lesson_slug": "a2-u3-l2",
@@ -194,6 +338,151 @@
     "grammar": null,
     "vocab": "healthy"
   },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la norma de ingreso en la clínica.",
+    "content": {
+      "sentence": "You ___ bring your ID when you register at the clinic.",
+      "hint": "obligación externa con 'you'",
+      "options": ["should to", "have to", "has to"]
+    },
+    "answer": "have to",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar una regla u obligación externa con *you* usamos **have to + verbo base** (*have to bring*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "clinic"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la pregunta con 'Should'.",
+    "content": {
+      "incorrect_sentence": "Should I to call the dentist for an appointment?",
+      "hint": "El verbo que sigue a 'Should I...' va sin 'to'"
+    },
+    "answer": "Should I call the dentist for an appointment?",
+    "accepted_answers": [],
+    "explanation_md": "Después de **should** no se escribe *to*: la pregunta correcta es **Should I call the dentist...?**",
+    "grammar": "a2-should-advice",
+    "vocab": "dentist"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La enfermera tiene que revisar mi temperatura en la clínica.",
+    "content": { "direction": "es-en", "source_text": "La enfermera tiene que revisar mi temperatura en la clínica." },
+    "answer": "The nurse has to check my temperature at the clinic.",
+    "accepted_answers": [
+      "The nurse must check my temperature at the clinic.",
+      "The nurse has to take my temperature at the clinic."
+    ],
+    "explanation_md": "Con la tercera persona singular (**the nurse**) la obligación se conjuga como **has to** (*The nurse has to check...*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "nurse"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo preventivo y marca la frase exacta.",
+    "content": {
+      "audio_text": "Everyone should schedule an annual checkup with their doctor.",
+      "options": [
+        "Everyone has to cancel their annual checkup today.",
+        "Everyone should schedule an annual checkup with their doctor.",
+        "Nobody should go to the clinic for a checkup."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Everyone should schedule an annual checkup with their doctor.",
+    "accepted_answers": [],
+    "explanation_md": "**checkup** significa *chequeo o control médico general*, y tras **everyone** usamos **should schedule**.",
+    "grammar": "a2-should-advice",
+    "vocab": "checkup"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la recomendación médica correcta.",
+    "content": {
+      "sentence": "People with high blood pressure ___ eat a low-salt diet.",
+      "hint": "consejo médico invariable",
+      "options": ["shoulds", "mustn't", "should"]
+    },
+    "answer": "should",
+    "accepted_answers": [],
+    "explanation_md": "**should** nunca agrega `-s` ni siquiera en plural o tercera persona; expresa una recomendación médica clara (**should eat**).",
+    "grammar": "a2-should-advice",
+    "vocab": "diet"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un compromiso médico.",
+    "content": {
+      "words": ["dentist", "tomorrow", "visit", "to", "has", "She", "the"],
+      "translation": "Ella tiene que visitar al dentista mañana."
+    },
+    "answer": "She has to visit the dentist tomorrow",
+    "accepted_answers": [],
+    "explanation_md": "En tercera persona singular usamos **has to + verbo base** (**She has to visit...**).",
+    "grammar": "a2-have-to-must",
+    "vocab": "dentist"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre los tiempos de espera.",
+    "content": {
+      "audio_text": "We don't have to wait long for a morning checkup.",
+      "audio_asset_id": null,
+      "hint": "Ausencia de necesidad con contracción 'don't have to'"
+    },
+    "answer": "We don't have to wait long for a morning checkup.",
+    "accepted_answers": ["We do not have to wait long for a morning checkup."],
+    "explanation_md": "**don't have to** indica que algo no es necesario (*no tenemos que esperar mucho*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "checkup"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la forma negativa que indica que algo no es necesario.",
+    "content": {
+      "sentence": "The nurse ___ work this Sunday because the clinic is closed.",
+      "hint": "tercera persona singular negativa de 'have to'",
+      "options": ["doesn't have to", "don't have to", "mustn't"]
+    },
+    "answer": "doesn't have to",
+    "accepted_answers": [],
+    "explanation_md": "Con *the nurse* (*he/she*) negamos la necesidad usando **doesn't have to** (nunca *don't have to* ni *mustn't*, que significa prohibido).",
+    "grammar": "a2-have-to-must",
+    "vocab": "nurse"
+  },
+  {
+    "lesson_slug": "a2-u3-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Deberías seguir una dieta equilibrada y dormir bien.",
+    "content": { "direction": "es-en", "source_text": "Deberías seguir una dieta equilibrada y dormir bien." },
+    "answer": "You should follow a balanced diet and sleep well.",
+    "accepted_answers": [
+      "You should keep a balanced diet and sleep well.",
+      "You should have a balanced diet and sleep well.",
+      "You should eat a balanced diet and sleep well."
+    ],
+    "explanation_md": "Recuerda coordinar ambos verbos en forma base después de **should**: **follow ... and sleep well** (el adverbio de *good* es **well**).",
+    "grammar": "a2-should-advice",
+    "vocab": "diet"
+  },
 
   {
     "lesson_slug": "a2-u3-l3",
@@ -288,5 +577,679 @@
     "explanation_md": "Combina recomendación con **should relax** y vocabulario de bienestar (**stress**).",
     "grammar": "a2-should-advice",
     "vocab": "stress"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de farmacia y primeros auxilios con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "pharmacy", "es": "farmacia" },
+        { "en": "tablet", "es": "pastilla / comprimido" },
+        { "en": "syrup", "es": "jarabe" },
+        { "en": "bandage", "es": "venda / curita" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para comprar medicamentos y explicar cuidados en la farmacia.",
+    "grammar": null,
+    "vocab": "pharmacy"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige la forma que expresa prohibición estricta por salud.",
+    "content": {
+      "sentence": "She has a nut allergy, so she ___ eat food with peanuts.",
+      "hint": "prohibido por riesgo médico",
+      "options": ["doesn't have to", "mustn't", "don't have to"]
+    },
+    "answer": "mustn't",
+    "accepted_answers": [],
+    "explanation_md": "Por una alergia grave no es opcional sino peligroso y prohibido: usamos **mustn't** (*no debe bajo ningún concepto*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "allergy"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error al expresar que algo no es obligatorio pagar.",
+    "content": {
+      "incorrect_sentence": "You don't must pay for this simple advice at the pharmacy.",
+      "hint": "'must' nunca usa 'don't'; para decir que algo no es necesario usa 'don't have to'"
+    },
+    "answer": "You don't have to pay for this simple advice at the pharmacy.",
+    "accepted_answers": [
+      "You do not have to pay for this simple advice at the pharmacy.",
+      "You don't need to pay for this simple advice at the pharmacy."
+    ],
+    "explanation_md": "Jamás existe *don't must* en inglés: para indicar falta de obligación (*no tienes que pagar*) decimos **don't have to** (o *don't need to*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "pharmacy"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tienes que tomar una pastilla después del desayuno.",
+    "content": { "direction": "es-en", "source_text": "Tienes que tomar una pastilla después del desayuno." },
+    "answer": "You have to take one tablet after breakfast.",
+    "accepted_answers": [
+      "You have to take a tablet after breakfast.",
+      "You must take one tablet after breakfast.",
+      "You must take a tablet after breakfast."
+    ],
+    "explanation_md": "Para medicamentos usamos el verbo **take** (**take one tablet**), y las comidas como *breakfast* van sin artículo después de *after*.",
+    "grammar": "a2-have-to-must",
+    "vocab": "tablet"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la indicación en la farmacia y marca la opción exacta.",
+    "content": {
+      "audio_text": "You don't have to show a prescription for this cough syrup.",
+      "options": [
+        "You mustn't buy this cough syrup without a prescription.",
+        "You have to show a prescription for every tablet here.",
+        "You don't have to show a prescription for this cough syrup."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "You don't have to show a prescription for this cough syrup.",
+    "accepted_answers": [],
+    "explanation_md": "Aquí **don't have to show** significa que la receta médica no hace falta para este jarabe (*cough syrup*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "syrup"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre una obligación en tercera persona.",
+    "content": {
+      "sentence": "Does he ___ change the bandage every evening?",
+      "hint": "después de 'Does', el verbo vuelve a su forma base",
+      "options": ["has to", "must", "have to"]
+    },
+    "answer": "have to",
+    "accepted_answers": [],
+    "explanation_md": "Aunque el sujeto sea *he*, al preguntar con **Does** usamos siempre **have to** (nunca *Does he has to* ni *Does he must*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "bandage"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una norma de prohibición.",
+    "content": {
+      "words": ["inside", "mustn't", "flowers", "Visitors", "bring"],
+      "translation": "Los visitantes no deben traer flores adentro."
+    },
+    "answer": "Visitors mustn't bring flowers inside",
+    "accepted_answers": ["Visitors must not bring flowers inside"],
+    "explanation_md": "**mustn't + verbo base (bring)** expresa una prohibición hospitalaria (por ejemplo, por alergias).",
+    "grammar": "a2-have-to-must",
+    "vocab": "allergy"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia del verbo con el sujeto 'He'.",
+    "content": {
+      "incorrect_sentence": "He have to take two tablets before going to sleep.",
+      "hint": "En tercera persona singular ('he / she / it') no usamos 'have to'"
+    },
+    "answer": "He has to take two tablets before going to sleep.",
+    "accepted_answers": [
+      "He must take two tablets before going to sleep.",
+      "He has to take 2 tablets before going to sleep."
+    ],
+    "explanation_md": "Recuerda conjugar **have to** en tercera persona singular: **He has to take...** (nunca *He have to*). También nota **before going** con `-ing`.",
+    "grammar": "a2-have-to-must",
+    "vocab": "tablet"
+  },
+  {
+    "lesson_slug": "a2-u3-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No hace falta que cambies la venda hoy.",
+    "content": { "direction": "es-en", "source_text": "No hace falta que cambies la venda hoy." },
+    "answer": "You don't have to change the bandage today.",
+    "accepted_answers": [
+      "You do not have to change the bandage today.",
+      "You don't need to change the bandage today."
+    ],
+    "explanation_md": "*No hace falta que...* indica ausencia de obligación, por eso traducimos con **don't have to** (jamás *mustn't*, que significaría *tienes prohibido*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "bandage"
+  },
+
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Une cada pronombre reflexivo con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "myself", "es": "yo mismo / me" },
+        { "en": "yourself", "es": "tú mismo / te" },
+        { "en": "ourselves", "es": "nosotros mismos / nos" },
+        { "en": "themselves", "es": "ellos mismos / se" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa que los singulares terminan en **-self** y los plurales cambian a **-selves**.",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "myself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia con el pronombre reflexivo correcto.",
+    "content": {
+      "sentence": "Be careful with the hot pan so you don't burn ___.",
+      "hint": "reflexivo que concuerda con 'you'",
+      "options": ["myself", "yourself", "herself"]
+    },
+    "answer": "yourself",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto de la cláusula es *you* (singular), el pronombre reflexivo correspondiente es **yourself** (**burn yourself** = quemarse).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "burn"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre reflexivo que concuerda con 'Tomas'.",
+    "content": {
+      "sentence": "Tomas cut ___ slightly while slicing onions for dinner.",
+      "hint": "sujeto masculino singular",
+      "options": ["himself", "herself", "him"]
+    },
+    "answer": "himself",
+    "accepted_answers": [],
+    "explanation_md": "Cuando quien corta y quien se lastima son la misma persona (*Tomas*), usamos el reflexivo **himself** (no el objeto *him*).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "himself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha cómo aprendió Lucía y elige la oración exacta.",
+    "content": {
+      "audio_text": "Lucia taught herself yoga by watching short morning videos.",
+      "options": [
+        "Lucia hurt herself during a long yoga class.",
+        "Lucia taught herself yoga by watching short morning videos.",
+        "Lucia taught himself yoga after dinner."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Lucia taught herself yoga by watching short morning videos.",
+    "accepted_answers": [],
+    "explanation_md": "**teach oneself** significa aprender por cuenta propia (*taught herself*), y para femenino singular usamos **herself**.",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "herself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar un consejo de cuidado personal.",
+    "content": {
+      "words": ["yourself", "should", "after", "properly", "look", "You"],
+      "translation": "Deberías cuidarte como corresponde."
+    },
+    "answer": "You should look after yourself properly",
+    "accepted_answers": [],
+    "explanation_md": "El phrasal verb **look after** significa *cuidar de*, y con el sujeto *you* usamos **look after yourself**.",
+    "grammar": "a2-should-advice",
+    "vocab": "look after"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la ortografía del pronombre reflexivo plural.",
+    "content": {
+      "incorrect_sentence": "Patients shouldn't give medicine to themselfs without advice.",
+      "hint": "En plural la terminación '-f' cambia a '-ves' (como en 'knives' o 'leaves')"
+    },
+    "answer": "Patients shouldn't give medicine to themselves without advice.",
+    "accepted_answers": ["Patients should not give medicine to themselves without advice."],
+    "explanation_md": "Error ortográfico muy común: los plurales de *self* cambian a **-selves**, por lo que escribimos **themselves** (y nunca *themselfs* ni *theirself*).",
+    "grammar": "a2-should-advice",
+    "vocab": "themselves"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Me corté mientras cocinaba.",
+    "content": { "direction": "es-en", "source_text": "Me corté mientras cocinaba." },
+    "answer": "I cut myself while cooking.",
+    "accepted_answers": [
+      "I cut myself while I was cooking.",
+      "I cut my finger while cooking."
+    ],
+    "explanation_md": "**cut** tiene la misma forma en presente y en Past Simple (*I cut myself*), y usamos **while + -ing** (*while cooking*).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "cut"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa con el reflexivo correcto para 'We'.",
+    "content": {
+      "sentence": "We prepared healthy lunches for ___ every day this week.",
+      "hint": "plural de 'myself' (concuerda con 'we')",
+      "options": ["ourself", "themselves", "ourselves"]
+    },
+    "answer": "ourselves",
+    "accepted_answers": [],
+    "explanation_md": "Con *we* usamos siempre **ourselves** terminado en **-selves** (jamás existe *ourself*).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "ourselves"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el esfuerzo físico.",
+    "content": {
+      "audio_text": "I couldn't lift the heavy box by myself.",
+      "audio_asset_id": null,
+      "hint": "Modal negativo 'couldn't' + expresión 'by myself' (solo)"
+    },
+    "answer": "I couldn't lift the heavy box by myself.",
+    "accepted_answers": ["I could not lift the heavy box by myself."],
+    "explanation_md": "La expresión **by myself** significa *yo solo / sin ayuda de nadie*.",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "by myself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha lo que pasó en la vereda y marca la opción exacta.",
+    "content": {
+      "audio_text": "I hurt myself when I slipped on the wet sidewalk.",
+      "options": [
+        "I cut myself when I cooked dinner yesterday.",
+        "I hurt myself when I slipped on the wet sidewalk.",
+        "He hurt himself when he jumped across the street."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I hurt myself when I slipped on the wet sidewalk.",
+    "accepted_answers": [],
+    "explanation_md": "Igual que *cut*, el pasado de **hurt** es **hurt**, y para decir *me lastimé* usamos **I hurt myself**.",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "myself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Deberías cuidarte y descansar más.",
+    "content": { "direction": "es-en", "source_text": "Deberías cuidarte y descansar más." },
+    "answer": "You should look after yourself and rest more.",
+    "accepted_answers": ["You should take care of yourself and rest more."],
+    "explanation_md": "Tanto **look after yourself** como *take care of yourself* equivalen a *cuidarse* cuando das un consejo con **should**.",
+    "grammar": "a2-should-advice",
+    "vocab": "yourself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Elimina el pronombre reflexivo innecesario en inglés.",
+    "content": {
+      "incorrect_sentence": "I relax myself in the park every Sunday afternoon.",
+      "hint": "Verbos cotidianos como 'relax', 'shower' o 'dress' normalmente NO llevan reflexivo en inglés"
+    },
+    "answer": "I relax in the park every Sunday afternoon.",
+    "accepted_answers": [],
+    "explanation_md": "Falsa transferencia del español (*me relajo*): en inglés **relax**, *shower, shave, wake up* y *feel* NO llevan *myself* (**I relax**, nunca *I relax myself*).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "myself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar que fuiste sin compañía.",
+    "content": {
+      "words": ["clinic", "by", "walked", "myself", "the", "I", "to"],
+      "translation": "Caminé a la clínica por mi cuenta."
+    },
+    "answer": "I walked to the clinic by myself",
+    "accepted_answers": [],
+    "explanation_md": "Ubicamos **by myself** (*por mi cuenta / solo*) al final de la oración después del destino (**to the clinic**).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "by myself"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el reflexivo adecuado para 'Maria'.",
+    "content": {
+      "sentence": "Maria didn't burn ___, because she used oven gloves.",
+      "hint": "sujeto femenino singular",
+      "options": ["herself", "himself", "myself"]
+    },
+    "answer": "herself",
+    "accepted_answers": [],
+    "explanation_md": "Tras *didn't burn*, usamos **herself** porque concuerda con el sujeto femenino *Maria*.",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "burn"
+  },
+  {
+    "lesson_slug": "a2-u3-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ellos mismos limpiaron el departamento después de la fiesta.",
+    "content": { "direction": "es-en", "source_text": "Ellos mismos limpiaron el departamento después de la fiesta." },
+    "answer": "They cleaned the apartment themselves after the party.",
+    "accepted_answers": [
+      "They cleaned the flat themselves after the party.",
+      "They themselves cleaned the apartment after the party.",
+      "They cleaned the apartment by themselves after the party."
+    ],
+    "explanation_md": "Podemos usar **themselves** para enfatizar que hicieron la limpieza sin ayuda (*They cleaned the apartment themselves*).",
+    "grammar": "a2-reflexive-pronouns",
+    "vocab": "themselves"
+  },
+
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Empareja cada palabra de cuidado y hábitos sanos con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "dizzy", "es": "mareado" },
+        { "en": "stretch", "es": "estirar / elongar" },
+        { "en": "breathe", "es": "respirar" },
+        { "en": "sunscreen", "es": "protector solar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para hablar de prevención, deporte y síntomas leves.",
+    "grammar": null,
+    "vocab": "dizzy"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo verbal correcto en el Zero Conditional.",
+    "content": {
+      "sentence": "When I skip breakfast, I always ___ tired before noon.",
+      "hint": "hecho habitual general: ambas partes en Present Simple",
+      "options": ["will feel", "feel", "felt"]
+    },
+    "answer": "feel",
+    "accepted_answers": [],
+    "explanation_md": "El **Zero Conditional** describe consecuencias habituales o verdades generales: usamos **Present Simple** en ambas cláusulas (**When I skip..., I feel...**).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "tired"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la regla física con el verbo correcto después de 'If'.",
+    "content": {
+      "sentence": "If you ___ your legs after running, your muscles recover faster.",
+      "hint": "Present Simple después de 'If'",
+      "options": ["will stretch", "stretching", "stretch"]
+    },
+    "answer": "stretch",
+    "accepted_answers": [],
+    "explanation_md": "Después de **If** en condicionales reales o generales usamos siempre **Present Simple** (**If you stretch...**), nunca *will* ni gerundio.",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "stretch"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de bienestar y elige la oración exacta.",
+    "content": {
+      "audio_text": "If you open the window, fresh air helps clear your head.",
+      "options": [
+        "If you close the window, you feel dizzy indoors.",
+        "If you open the window, fresh air helps clear your head.",
+        "When you go outside, breathe deeply in the park."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If you open the window, fresh air helps clear your head.",
+    "accepted_answers": [],
+    "explanation_md": "Nota la concordancia en tercera persona de la consecuencia general: **fresh air helps** (*el aire fresco ayuda*).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "fresh air"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una instrucción breve.",
+    "content": {
+      "words": ["deeply", "rises", "breathe", "stress", "When"],
+      "translation": "Cuando sube el estrés, respira profundo."
+    },
+    "answer": "When stress rises breathe deeply",
+    "accepted_answers": [],
+    "explanation_md": "El Zero Conditional también combina **When + Present Simple** con un **imperativo** (**breathe deeply**, sin `e` muda al final sería *breath* que es el sustantivo).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "breathe"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal en esta instrucción general de primeros auxilios.",
+    "content": {
+      "incorrect_sentence": "If you feel dizzy, you will sit down immediately.",
+      "hint": "Para dar una orden o regla general en Zero Conditional usa el imperativo o Present Simple, no 'will'"
+    },
+    "answer": "If you feel dizzy, sit down immediately.",
+    "accepted_answers": ["If you feel dizzy, you sit down immediately.", "If you feel dizzy, you should sit down immediately."],
+    "explanation_md": "Cuando damos una instrucción médica general (*Si te mareas, siéntate*), usamos **imperativo** (**sit down**) o Present Simple, no *will sit down*.",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "dizzy"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si comes fruta fresca, obtienes vitaminas naturales.",
+    "content": { "direction": "es-en", "source_text": "Si comes fruta fresca, obtienes vitaminas naturales." },
+    "answer": "If you eat fresh fruit, you get natural vitamins.",
+    "accepted_answers": [
+      "When you eat fresh fruit, you get natural vitamins.",
+      "If you eat fresh fruits, you get natural vitamins."
+    ],
+    "explanation_md": "En inglés **fruit** suele usarse en singular incontable (*fresh fruit*), y ambos verbos van en Present Simple (**eat ... get**).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "vitamins"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la regla de cuidado bajo el sol.",
+    "content": {
+      "sentence": "You ___ put on sunscreen when you spend noon outdoors in summer.",
+      "hint": "regla necesaria de cuidado de la piel",
+      "options": ["mustn't", "have to", "don't have to"]
+    },
+    "answer": "have to",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos **have to + phrasal verb (put on sunscreen)** (*ponerse protector solar*) con una cláusula temporal habitual.",
+    "grammar": "a2-have-to-must",
+    "vocab": "sunscreen"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la advertencia médica.",
+    "content": {
+      "audio_text": "If a symptom lasts more than three days, don't ignore it.",
+      "audio_asset_id": null,
+      "hint": "Zero Conditional con imperativo negativo 'don't ignore it'"
+    },
+    "answer": "If a symptom lasts more than three days, don't ignore it.",
+    "accepted_answers": [
+      "If a symptom lasts more than three days, do not ignore it.",
+      "If a symptom lasts more than 3 days, don't ignore it.",
+      "If a symptom lasts more than 3 days, do not ignore it."
+    ],
+    "explanation_md": "Como *a symptom* es singular, el verbo lleva `-s` (**lasts**), y el imperativo negativo se forma con **don't + verbo base (ignore)**.",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "symptom"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el dato sobre el descanso y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "People recover much faster when they sleep without phones.",
+      "options": [
+        "People recover much faster when they sleep without phones.",
+        "People feel dizzy when they sleep without screens.",
+        "Students recover faster when they take extra vitamins."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "People recover much faster when they sleep without phones.",
+    "accepted_answers": [],
+    "explanation_md": "En español *la gente* es singular, pero en inglés **people** es siempre plural y concuerda con el verbo sin `-s`: **People recover** (y **they sleep**).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "recover"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cuando nadas dos veces por semana, te mantienes en forma.",
+    "content": { "direction": "es-en", "source_text": "Cuando nadas dos veces por semana, te mantienes en forma." },
+    "answer": "When you swim twice a week, you stay fit.",
+    "accepted_answers": [
+      "If you swim twice a week, you stay fit.",
+      "When you swim twice a week, you keep fit.",
+      "If you swim twice a week, you keep fit."
+    ],
+    "explanation_md": "Para expresar frecuencia usamos **twice a week** (*dos veces por semana*) y **stay fit / keep fit** (*mantenerse en forma*, sin pronombre reflexivo).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "fit"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar cómo se recupera el cuerpo.",
+    "content": {
+      "words": ["well", "sleep", "faster", "people", "recover", "when", "Bodies"],
+      "translation": "Los cuerpos se recuperan más rápido cuando las personas duermen bien."
+    },
+    "answer": "Bodies recover faster when people sleep well",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **when** va en el medio de la oración no hace falta poner coma delante.",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "recover"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige el modal que prohíbe descuidar un síntoma serio.",
+    "content": {
+      "sentence": "Patients ___ ignore a high fever; they should call a doctor.",
+      "hint": "algo que no se debe hacer de ninguna manera",
+      "options": ["don't have to", "have to", "mustn't"]
+    },
+    "answer": "mustn't",
+    "accepted_answers": [],
+    "explanation_md": "**mustn't** transmite una advertencia firme (*no deben ignorar una fiebre alta*), mientras que *don't have to* significaría que es opcional.",
+    "grammar": "a2-have-to-must",
+    "vocab": "symptom"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No tienes que pagar un gimnasio para respirar aire fresco.",
+    "content": { "direction": "es-en", "source_text": "No tienes que pagar un gimnasio para respirar aire fresco." },
+    "answer": "You don't have to pay for a gym to breathe fresh air.",
+    "accepted_answers": [
+      "You do not have to pay for a gym to breathe fresh air.",
+      "You don't have to pay a gym to breathe fresh air."
+    ],
+    "explanation_md": "Usamos **don't have to** (*no hace falta*) y **pay for a gym** (*pagar un gimnasio*); además, **breathe** con `-e` final es el verbo (*respirar*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "fresh air"
+  },
+  {
+    "lesson_slug": "a2-u3-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la guía de bienestar de la clínica universitaria y responde las preguntas.",
+    "content": {
+      "passage_md": "**Campus Clinic: Look After Yourself This Semester**\n\nMany students feel tired or get headaches during exam weeks, so follow these simple rules to stay fit. First, you don't have to join an expensive gym: when you walk outside for twenty minutes a day, fresh air helps your brain recover faster. Always put on sunscreen if you study outdoors at midday. Second, if you feel dizzy or notice a fever, sit down, drink water, and breathe calmly. Students mustn't take strong tablets without a prescription from our nurse or doctor. Remember: stretch your shoulders every hour, eat food rich in vitamins, and make an appointment if any symptom lasts more than three days.",
+      "questions": [
+        {
+          "prompt": "According to the clinic guide, what happens when students walk outside every day?",
+          "options": [
+            "They don't need to study for exams",
+            "Fresh air helps their brains recover faster",
+            "They get headaches from the warm weather"
+          ],
+          "answer": "Fresh air helps their brains recover faster"
+        },
+        {
+          "prompt": "What are students prohibited from doing without a prescription?",
+          "options": [
+            "Taking strong tablets",
+            "Walking twenty minutes a day",
+            "Eating food with natural vitamins"
+          ],
+          "answer": "Taking strong tablets"
+        },
+        {
+          "prompt": "When should a student make an appointment at the clinic?",
+          "options": [
+            "Before stretching their shoulders outdoors",
+            "If any symptom continues for over three days",
+            "Only when they want to buy sunscreen"
+          ],
+          "answer": "If any symptom continues for over three days"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La guía integra toda la Unidad 3: **don't have to** (opcionalidad), **mustn't** (prohibición de pastillas sin receta), imperativos con **if / when** (Zero Conditional) y vocabulario de salud (*tired, headaches, fit, fresh air, sunscreen, dizzy, breathe, tablets, prescription, stretch, vitamins, symptom*).",
+    "grammar": "a2-zero-conditional-habits",
+    "vocab": "fit"
   }
 ]

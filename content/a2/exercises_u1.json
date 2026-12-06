@@ -97,6 +97,147 @@
     "grammar": null,
     "vocab": "arrive"
   },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición equivocada después de 'arrived'.",
+    "content": {
+      "incorrect_sentence": "We arrived to the airport two hours early.",
+      "hint": "Con lugares o edificios como 'the airport' no usamos 'to', sino 'at'"
+    },
+    "answer": "We arrived at the airport two hours early.",
+    "accepted_answers": ["We arrived at the airport 2 hours early."],
+    "explanation_md": "En español decimos *llegar a*, pero en inglés **arrive** nunca lleva *to*: usamos **arrive at** para edificios o estaciones (*arrived at the airport*) y **arrive in** para ciudades o países.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "airport"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige el pasado simple correcto de 'land'.",
+    "content": {
+      "sentence": "The plane ___ safely despite the strong wind.",
+      "hint": "verbo regular terminado en consonante + d",
+      "options": ["landded", "landed", "lands"]
+    },
+    "answer": "landed",
+    "accepted_answers": [],
+    "explanation_md": "**land** (*aterrizar*) es regular y forma el pasado simplemente agregando **-ed** (**landed**, sin duplicar la `d`).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "land"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Dejé mi valija en la estación.",
+    "content": { "direction": "es-en", "source_text": "Dejé mi valija en la estación." },
+    "answer": "I left my suitcase at the station.",
+    "accepted_answers": ["I left my suitcase in the station.", "I left my bag at the station."],
+    "explanation_md": "El pasado irregular de **leave** (*dejar / salir*) es **left**, y con lugares puntuales como *the station* usamos **at**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "suitcase"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso sobre el vuelo y marca la oración correcta.",
+    "content": {
+      "audio_text": "Every passenger waited calmly during the long delay.",
+      "options": [
+        "Every passenger wait calmly for the flight.",
+        "No passenger stayed in the airport during the storm.",
+        "Every passenger waited calmly during the long delay."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every passenger waited calmly during the long delay.",
+    "accepted_answers": [],
+    "explanation_md": "**every passenger** concuerda en singular y **waited** es el pasado regular de *wait*, seguido de **during the long delay** (*durante la larga demora*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "passenger"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa con el pasado irregular de 'have'.",
+    "content": {
+      "sentence": "We ___ a three-hour delay before boarding.",
+      "hint": "pasado irregular de 'have'",
+      "options": ["haved", "has", "had"]
+    },
+    "answer": "had",
+    "accepted_answers": [],
+    "explanation_md": "El pasado de **have** es **had** para todos los sujetos (nunca *haved*); recuerda que en inglés *tener una demora* es **have a delay**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "delay"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar cómo salieron del aeropuerto.",
+    "content": {
+      "words": ["airport", "taxi", "left", "by", "They", "the"],
+      "translation": "Ellos salieron del aeropuerto en taxi."
+    },
+    "answer": "They left the airport by taxi",
+    "accepted_answers": [],
+    "explanation_md": "Nota que **leave** (*left*) va directo al lugar sin *of* ni *from* (*left the airport*), y el medio de transporte usa **by** sin artículo (**by taxi**).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "airport"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo equivocado al hablar de un vuelo.",
+    "content": {
+      "incorrect_sentence": "I lost the morning flight to Madrid yesterday.",
+      "hint": "En inglés no se usa 'lose' para un avión o tren que no llegas a tomar"
+    },
+    "answer": "I missed the morning flight to Madrid yesterday.",
+    "accepted_answers": ["I missed my morning flight to Madrid yesterday."],
+    "explanation_md": "Error clásico de hispanohablantes: traducir *perder el vuelo* con *lose*. Para aviones, trenes o colectivos siempre usamos **miss -> missed**; **lose** es solo para objetos extraviados.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "miss"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa cuidando la ortografía de 'stay' en pasado.",
+    "content": {
+      "sentence": "After landing, we ___ at a small hotel near the terminal.",
+      "hint": "vocal + y mantiene la y antes de -ed",
+      "options": ["stayed", "staid", "staied"]
+    },
+    "answer": "stayed",
+    "accepted_answers": [],
+    "explanation_md": "Como antes de la `-y` en **stay** hay una vocal (`a`), la `-y` no cambia a `-i`: escribimos **stayed**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "stay"
+  },
+  {
+    "lesson_slug": "a2-u1-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El avión aterrizó tarde por la demora.",
+    "content": { "direction": "es-en", "source_text": "El avión aterrizó tarde por la demora." },
+    "answer": "The plane landed late because of the delay.",
+    "accepted_answers": [
+      "The airplane landed late because of the delay.",
+      "The plane landed late due to the delay.",
+      "The aircraft landed late because of the delay."
+    ],
+    "explanation_md": "Para expresar causa seguida de sustantivo (*por la demora*) usamos **because of + sustantivo** (nunca *because the delay* sin *of*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "land"
+  },
 
   {
     "lesson_slug": "a2-u1-l2",
@@ -196,6 +337,148 @@
     "grammar": "a2-past-simple-regular-irregular",
     "vocab": "forget"
   },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa con el phrasal verb correcto.",
+    "content": {
+      "sentence": "We arrived late, so we didn't ___ until midnight.",
+      "hint": "verbo en forma base tras didn't",
+      "options": ["checked in", "check in", "checking in"]
+    },
+    "answer": "check in",
+    "accepted_answers": [],
+    "explanation_md": "Como **didn't** ya indica el pasado, el verbo **check in** (*registrarse*) permanece en forma base sin `-ed`.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "check in"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la pregunta en Past Simple.",
+    "content": {
+      "incorrect_sentence": "Did you forgot your backpack on the bus?",
+      "hint": "Con el auxiliar 'Did', el verbo principal vuelve a su forma base"
+    },
+    "answer": "Did you forget your backpack on the bus?",
+    "accepted_answers": ["Did you forget your backpack in the bus?"],
+    "explanation_md": "Es muy común en español querer conjugar dos veces el pasado (*Did you forgot*), pero cuando aparece **Did**, el verbo principal va en infinitivo sin `to`: **forget**.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "backpack"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nos registramos en un hostal cerca del centro.",
+    "content": { "direction": "es-en", "source_text": "Nos registramos en un hostal cerca del centro." },
+    "answer": "We checked in at a hostel near downtown.",
+    "accepted_answers": [
+      "We checked in at a hostel near the center.",
+      "We checked in at a hostel near the city center.",
+      "We checked into a hostel near downtown.",
+      "We checked into a hostel near the city center."
+    ],
+    "explanation_md": "**check in** es regular (**checked in**). Se combina con **at + lugar** (*checked in at a hostel*) o *into*.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "hostel"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje sobre la recepción y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "The clerk at reception found my passport and gave it back.",
+      "options": [
+        "The clerk at reception lost my passport yesterday.",
+        "The clerk at reception asked for my hostel postcard.",
+        "The clerk at reception found my passport and gave it back."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The clerk at reception found my passport and gave it back.",
+    "accepted_answers": [],
+    "explanation_md": "Escucha los dos verbos irregulares seguidos en pasado: **found** (*encontró*, de *find*) y **gave** (*dio*, de *give*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "reception"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar qué enviaste durante el viaje.",
+    "content": {
+      "words": ["postcard", "my", "sent", "a", "friends", "I"],
+      "translation": "Les envié una postal a mis amigos."
+    },
+    "answer": "I sent my friends a postcard",
+    "accepted_answers": [],
+    "explanation_md": "**send -> sent** es irregular y puede ir seguido directamente de la persona + el objeto (**sent my friends a postcard**) sin usar *to*.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "postcard"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasada correcta de 'leave'.",
+    "content": {
+      "sentence": "I ___ my backpack at reception before going out for dinner.",
+      "hint": "pasado irregular de 'leave'",
+      "options": ["leaved", "leave", "left"]
+    },
+    "answer": "left",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que **leave** significa tanto *salir* como *dejar algo en un lugar*, y su pasado es siempre **left**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "reception"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error con el sustantivo incontable 'luggage'.",
+    "content": {
+      "incorrect_sentence": "They lost their luggages at the bus station.",
+      "hint": "'luggage' es incontable en inglés y nunca lleva -s"
+    },
+    "answer": "They lost their luggage at the bus station.",
+    "accepted_answers": ["They lost their bags at the bus station."],
+    "explanation_md": "En español decimos *equipajes*, pero en inglés **luggage** (igual que *baggage*) es siempre incontable singular: nunca agregues `-s` (*luggage*, no *luggages*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre el hostal.",
+    "content": {
+      "sentence": "Did you ___ any friendly travelers at the hostel?",
+      "hint": "forma base después de 'Did'",
+      "options": ["meet", "met", "meets"]
+    },
+    "answer": "meet",
+    "accepted_answers": [],
+    "explanation_md": "Después de **Did** colocamos el verbo principal en forma base (**meet**, nunca *met*), y en preguntas usamos **any**.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "hostel"
+  },
+  {
+    "lesson_slug": "a2-u1-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No compré una postal porque perdí mi billetera.",
+    "content": { "direction": "es-en", "source_text": "No compré una postal porque perdí mi billetera." },
+    "answer": "I didn't buy a postcard because I lost my wallet.",
+    "accepted_answers": ["I did not buy a postcard because I lost my wallet."],
+    "explanation_md": "Combina la negación (**didn't buy**, con *buy* en base) con la causa afirmativa en pasado irregular (**lost**, de *lose*).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "postcard"
+  },
 
   {
     "lesson_slug": "a2-u1-l3",
@@ -294,5 +577,669 @@
     "explanation_md": "Expresiones de tiempo y sustantivos frecuentes al conversar sobre viajes pasados.",
     "grammar": "a2-past-simple-neg-questions",
     "vocab": "museum"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta usando el verbo en su forma correcta.",
+    "content": {
+      "sentence": "Did you ___ your camera on the mountain trip?",
+      "hint": "verbo base después de 'Did'",
+      "options": ["brought", "bring", "brings"]
+    },
+    "answer": "bring",
+    "accepted_answers": [],
+    "explanation_md": "Aunque el pasado irregular de *bring* es *brought*, al preguntar con **Did** el verbo regresa a su forma base: **Did you bring...?**",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "camera"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige dos errores típicos en pasado y en la expresión temporal.",
+    "content": {
+      "incorrect_sentence": "We didn't went to the museum the last year.",
+      "hint": "Revisa el verbo después de 'didn't' y recuerda que 'last year' no lleva 'the'"
+    },
+    "answer": "We didn't go to the museum last year.",
+    "accepted_answers": ["We did not go to the museum last year."],
+    "explanation_md": "Dos reglas clave juntas: tras **didn't** usamos **go** (nunca *went*), y en expresiones como **last year / last month / last week** jamás agregamos el artículo *the*.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "last year"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El guía turístico no nos mostró el mapa.",
+    "content": { "direction": "es-en", "source_text": "El guía turístico no nos mostró el mapa." },
+    "answer": "The tour guide didn't show us the map.",
+    "accepted_answers": [
+      "The tour guide did not show us the map.",
+      "The tour guide didn't show the map to us.",
+      "The tour guide did not show the map to us."
+    ],
+    "explanation_md": "Negación en pasado con **didn't show** + pronombre objeto **us** (*nos*) sin preposición delante del sustantivo (**show us the map**).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "tour guide"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha cuándo hicieron turismo y elige la oración exacta.",
+    "content": {
+      "audio_text": "We went sightseeing around the old town two days ago.",
+      "options": [
+        "We go sightseeing around the old town every day.",
+        "We went sightseeing around the old town two days ago.",
+        "We didn't go sightseeing because we lost the map."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We went sightseeing around the old town two days ago.",
+    "accepted_answers": [],
+    "explanation_md": "La expresión fija es **go sightseeing** (*hacer turismo / recorrer lugares*) en pasado **went sightseeing**, y **two days ago** significa *hace dos días*.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "sightseeing"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar correcto para la pregunta en pasado.",
+    "content": {
+      "sentence": "How long ___ the train journey take?",
+      "hint": "hay otro verbo principal en forma base ('take')",
+      "options": ["was", "does", "did"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "Como la pregunta tiene el verbo principal **take** (*durar / llevar tiempo*), necesitamos el auxiliar **did** (**How long did ... take?**), nunca *was*.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "journey"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hacer una pregunta negativa en pasado.",
+    "content": {
+      "words": ["map", "check", "didn't", "Why", "the", "you"],
+      "translation": "¿Por qué no miraste el mapa?"
+    },
+    "answer": "Why didn't you check the map",
+    "accepted_answers": ["Why did you not check the map"],
+    "explanation_md": "En preguntas negativas en pasado seguimos el orden **Wh-word + didn't + sujeto + verbo base**: *Why didn't you check...?*",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "map"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el trayecto.",
+    "content": {
+      "audio_text": "The bus journey didn't take two hours.",
+      "audio_asset_id": null,
+      "hint": "Contracción negativa 'didn't' + verbo base 'take'"
+    },
+    "answer": "The bus journey didn't take two hours.",
+    "accepted_answers": [
+      "The bus journey did not take two hours.",
+      "The bus journey didn't take 2 hours.",
+      "The bus journey did not take 2 hours."
+    ],
+    "explanation_md": "**journey** se refiere al trayecto o recorrido de un viaje largo (*The bus journey*), y con **didn't** el verbo **take** no cambia.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "journey"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la actividad turística que completa la oración.",
+    "content": {
+      "sentence": "They didn't go ___ because it rained all morning.",
+      "hint": "actividad de recorrer lugares de interés",
+      "options": ["sightseeing", "souvenir", "journey"]
+    },
+    "answer": "sightseeing",
+    "accepted_answers": [],
+    "explanation_md": "Después de **go** usamos **sightseeing** (terminación `-ing` para actividades de paseo: *go sightseeing*).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "sightseeing"
+  },
+  {
+    "lesson_slug": "a2-u1-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cuándo sacaste estas fotos con tu cámara?",
+    "content": { "direction": "es-en", "source_text": "¿Cuándo sacaste estas fotos con tu cámara?" },
+    "answer": "When did you take these photos with your camera?",
+    "accepted_answers": [
+      "When did you take these pictures with your camera?"
+    ],
+    "explanation_md": "En inglés las fotos se *toman* con **take** (**take photos**, nunca *make photos* o *pull out photos*). Tras **did**, va **take** en forma base.",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "camera"
+  },
+
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra de aeropuerto o viaje con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "boarding pass", "es": "tarjeta de embarque" },
+        { "en": "gate", "es": "puerta de embarque" },
+        { "en": "seatbelt", "es": "cinturón de seguridad" },
+        { "en": "customs", "es": "aduana" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario imprescindible para moverte en aeropuertos y controles fronterizos.",
+    "grammar": null,
+    "vocab": "boarding pass"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa el pedido amable en el mostrador.",
+    "content": {
+      "sentence": "___ I see your passport and boarding pass, please?",
+      "hint": "modal cortés para pedir permiso o documentos",
+      "options": ["Did", "Could", "Was"]
+    },
+    "answer": "Could",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **Could I...? / Could you...?** para hacer pedidos educados en inglés (más cortés que *Can*).",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "passport"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre lo que lograron hacer en el aeropuerto.",
+    "content": {
+      "sentence": "We ran fast, so we ___ reach Gate 12 before boarding closed.",
+      "hint": "habilidad o posibilidad lograda en el pasado",
+      "options": ["could to", "can't", "could"]
+    },
+    "answer": "could",
+    "accepted_answers": [],
+    "explanation_md": "**could** expresa capacidad o posibilidad en el pasado y se une directamente al verbo base **sin `to`**: **could reach**.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "gate"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el pedido en el check-in y elige la opción exacta.",
+    "content": {
+      "audio_text": "Could I have a window seat on this flight, please?",
+      "options": [
+        "Could I change my gate on this flight, please?",
+        "Could I have a window seat on this flight, please?",
+        "Did you have a window seat on your last flight?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Could I have a window seat on this flight, please?",
+    "accepted_answers": [],
+    "explanation_md": "Para pedir algo en un mostrador, restaurante o avión la fórmula estándar es **Could I have..., please?** (*¿Me podría dar...?*).",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "window seat"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar con cortesía en la estación.",
+    "content": {
+      "words": ["platform", "me", "Could", "the", "tell", "you"],
+      "translation": "¿Podrías decirme el andén?"
+    },
+    "answer": "Could you tell me the platform",
+    "accepted_answers": [],
+    "explanation_md": "Con **tell** colocamos inmediatamente a la persona (**tell me**), nunca *tell to me*.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "platform"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical después del verbo modal 'couldn't'.",
+    "content": {
+      "incorrect_sentence": "Passengers couldn't to stand up because the seatbelt sign was on.",
+      "hint": "Los verbos modales como 'could / couldn't' nunca llevan 'to' después"
+    },
+    "answer": "Passengers couldn't stand up because the seatbelt sign was on.",
+    "accepted_answers": ["Passengers could not stand up because the seatbelt sign was on."],
+    "explanation_md": "Error muy común al traducir del español (*no podían levantarse*): después de **could** o **couldn't** el verbo siempre va sin `to` (**couldn't stand up**, nunca *couldn't to stand up*).",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "seatbelt"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Empacaste tu pasaporte en la mochila?",
+    "content": { "direction": "es-en", "source_text": "¿Empacaste tu pasaporte en la mochila?" },
+    "answer": "Did you pack your passport in your backpack?",
+    "accepted_answers": ["Did you pack your passport in the backpack?"],
+    "explanation_md": "En preguntas pasadas usamos **Did + sujeto + verbo base (pack)**, y en inglés suele usarse el posesivo **your** para objetos personales (*your backpack*).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "pack"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige la forma negativa correcta de 'could'.",
+    "content": {
+      "sentence": "They left the hotel too late, so they ___ catch the early train.",
+      "hint": "'could' no necesita el auxiliar 'didn't'",
+      "options": ["couldn't", "didn't could", "could"]
+    },
+    "answer": "couldn't",
+    "accepted_answers": [],
+    "explanation_md": "**could** es un modal: se niega directamente añadiendo *not* (**couldn't** / *could not*), jamás usando *didn't could*.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "catch"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe lo que ocurrió en la estación.",
+    "content": {
+      "audio_text": "I couldn't find the ticket office at the station.",
+      "audio_asset_id": null,
+      "hint": "Modal negativo 'couldn't' + verbo base 'find'"
+    },
+    "answer": "I couldn't find the ticket office at the station.",
+    "accepted_answers": ["I could not find the ticket office at the station."],
+    "explanation_md": "**ticket office** (*boletería*) se combina con la preposición **at** cuando indica ubicación dentro de la estación.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "ticket office"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "How long did you wait at customs after landing?",
+      "options": [
+        "How long did you waited at customs yesterday?",
+        "How long were you at the ticket office?",
+        "How long did you wait at customs after landing?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "How long did you wait at customs after landing?",
+    "accepted_answers": [],
+    "explanation_md": "**customs** (*la aduana*) lleva `s` al final pero se usa sin artículo (*at customs*, no *at the customs*).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "customs"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Podrías mostrarme tu tarjeta de embarque, por favor?",
+    "content": { "direction": "es-en", "source_text": "¿Podrías mostrarme tu tarjeta de embarque, por favor?" },
+    "answer": "Could you show me your boarding pass, please?",
+    "accepted_answers": [
+      "Could you show your boarding pass to me, please?",
+      "Could you show me your boarding pass please?"
+    ],
+    "explanation_md": "Estructura cortés estándar: **Could you + verbo base (show) + me + objeto**, sin agregar *to* delante de *me*.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "boarding pass"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo irregular mal conjugado en la pregunta.",
+    "content": {
+      "incorrect_sentence": "Did they caught the last train from Platform 4?",
+      "hint": "Después de 'Did', el verbo 'catch' debe ir en su forma base"
+    },
+    "answer": "Did they catch the last train from Platform 4?",
+    "accepted_answers": ["Did they catch the last train from platform four?"],
+    "explanation_md": "El pasado de **catch** (*tomar un transporte*) es *caught*, pero cuando **Did** encabeza la pregunta usamos siempre la forma base: **Did they catch...?**",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "catch"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar qué no empacó ella.",
+    "content": {
+      "words": ["boots", "pack", "didn't", "heavy", "She"],
+      "translation": "Ella no empacó botas pesadas."
+    },
+    "answer": "She didn't pack heavy boots",
+    "accepted_answers": ["She did not pack heavy boots"],
+    "explanation_md": "En inglés el adjetivo va **antes** del sustantivo (**heavy boots**) y nunca toma plural (*heavys* sería incorrecto).",
+    "grammar": "a2-past-simple-neg-questions",
+    "vocab": "pack"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para expresar lo que pudiste hacer.",
+    "content": {
+      "sentence": "I ___ see the mountains clearly because I had a window seat.",
+      "hint": "habilidad o posibilidad en pasado afirmativo",
+      "options": ["couldn't", "could", "did could"]
+    },
+    "answer": "could",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **could** para indicar que gracias al asiento junto a la ventanilla (*window seat*) lograste ver las montañas.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "window seat"
+  },
+  {
+    "lesson_slug": "a2-u1-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No pudimos comprar pasajes en la boletería.",
+    "content": { "direction": "es-en", "source_text": "No pudimos comprar pasajes en la boletería." },
+    "answer": "We couldn't buy tickets at the ticket office.",
+    "accepted_answers": [
+      "We could not buy tickets at the ticket office.",
+      "We couldn't buy any tickets at the ticket office."
+    ],
+    "explanation_md": "**couldn't + verbo base (buy)** expresa imposibilidad en el pasado sin usar *didn't*.",
+    "grammar": "a2-could-past-ability-requests",
+    "vocab": "ticket office"
+  },
+
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 1,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de viajes y reservas con su equivalente.",
+    "content": {
+      "pairs": [
+        { "en": "unpack", "es": "desempacar" },
+        { "en": "exchange", "es": "cambiar (dinero)" },
+        { "en": "currency", "es": "moneda / divisa" },
+        { "en": "reservation", "es": "reserva" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para organizar llegadas, hospedaje y dinero en otro país.",
+    "grammar": null,
+    "vocab": "reservation"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el conector temporal adecuado según el orden lógico.",
+    "content": {
+      "sentence": "Check your passport and hotel reservation ___ leaving for the airport.",
+      "hint": "previo a salir hacia el aeropuerto",
+      "options": ["before", "after", "when"]
+    },
+    "answer": "before",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **before + verbo-ing** (*before leaving*, literalmente 'antes de salir') para indicar lo que debe hacerse primero.",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "before"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el pasado correcto de 'unpack'.",
+    "content": {
+      "sentence": "After we arrived at the hostel, we ___ our suitcases right away.",
+      "hint": "pasado simple regular de 'unpack'",
+      "options": ["unpack", "unpacked", "unpacking"]
+    },
+    "answer": "unpacked",
+    "accepted_answers": [],
+    "explanation_md": "En la oración principal también usamos Past Simple (**unpacked**); nota la coma obligatoria cuando la cláusula con **After** va primero.",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "unpack"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato y selecciona exactamente lo que hicieron.",
+    "content": {
+      "audio_text": "We exchanged some currency before we visited the local market.",
+      "options": [
+        "We visited the local market before exchanging currency.",
+        "We didn't exchange any currency at the local market.",
+        "We exchanged some currency before we visited the local market."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We exchanged some currency before we visited the local market.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el orden temporal: primero cambiaron dinero (**exchanged some currency**) y luego visitaron el mercado (**before we visited...**).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "exchange"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir qué hicieron después de cenar.",
+    "content": {
+      "words": ["after", "town", "explored", "the", "dinner", "old", "We"],
+      "translation": "Exploramos el casco antiguo después de cenar."
+    },
+    "answer": "We explored the old town after dinner",
+    "accepted_answers": [],
+    "explanation_md": "**after** puede ir seguido directamente de un sustantivo (**after dinner**) o de una cláusula completa, y en ese orden final no lleva coma.",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "explore"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Leí un folleto turístico en el autobús.",
+    "content": { "direction": "es-en", "source_text": "Leí un folleto turístico en el autobús." },
+    "answer": "I read a tourist brochure on the bus.",
+    "accepted_answers": [
+      "I read a brochure on the bus.",
+      "I read a travel brochure on the bus."
+    ],
+    "explanation_md": "El pasado de **read** se escribe igual pero se pronuncia `/red/`, y para transportes públicos como *bus, train* o *plane* usamos **on** (*on the bus*).",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "brochure"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el pasado irregular correcto de 'speak'.",
+    "content": {
+      "sentence": "She ___ two foreign languages when she worked as a tour guide.",
+      "hint": "pasado irregular de 'speak'",
+      "options": ["speaked", "spoke", "speak"]
+    },
+    "answer": "spoke",
+    "accepted_answers": [],
+    "explanation_md": "**speak** es irregular: su Past Simple es **spoke** (nunca *speaked*), y los adjetivos como **foreign** van antes del sustantivo.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "foreign"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal prohibida después de 'After'.",
+    "content": {
+      "incorrect_sentence": "After to unpack our bags, we went out for lunch.",
+      "hint": "Después de preposiciones como 'before' o 'after', el verbo va en -ing (no 'to + verbo')"
+    },
+    "answer": "After unpacking our bags, we went out for lunch.",
+    "accepted_answers": ["After we unpacked our bags, we went out for lunch."],
+    "explanation_md": "Error clásico del español (*después de desempacar*): nunca uses *to + infinitivo* tras **before** o **after**. Usa **After unpacking...** o una cláusula completa (**After we unpacked...**).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "after"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el dinero del viaje.",
+    "content": {
+      "audio_text": "We didn't exchange foreign currency before landing.",
+      "audio_asset_id": null,
+      "hint": "Negación 'didn't' + verbo base + 'before' seguido de -ing"
+    },
+    "answer": "We didn't exchange foreign currency before landing.",
+    "accepted_answers": ["We did not exchange foreign currency before landing."],
+    "explanation_md": "Nota los dos verbos: **didn't exchange** (forma base tras *didn't*) y **before landing** (`-ing` tras la preposición *before*).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "currency"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la oración y elige lo que ocurrió cuando volvieron.",
+    "content": {
+      "audio_text": "When they arrived home at midnight, they felt exhausted.",
+      "options": [
+        "When they arrived home at midnight, they felt exhausted.",
+        "Before they arrived home, they lost their suitcases.",
+        "When they left home at midnight, they unpacked their bags."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "When they arrived home at midnight, they felt exhausted.",
+    "accepted_answers": [],
+    "explanation_md": "**arrive home** no lleva preposición *to* ni *at* delante de *home*, y el pasado irregular de *feel* es **felt**.",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "arrive home"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cuando llegamos al hotel, confirmamos nuestra reserva.",
+    "content": { "direction": "es-en", "source_text": "Cuando llegamos al hotel, confirmamos nuestra reserva." },
+    "answer": "When we arrived at the hotel, we confirmed our reservation.",
+    "accepted_answers": [
+      "When we got to the hotel, we confirmed our reservation.",
+      "We confirmed our reservation when we arrived at the hotel."
+    ],
+    "explanation_md": "Si la cláusula con **When** encabeza la oración, colocamos una **coma** antes de la acción principal (*we confirmed...*).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "reservation"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar una recomendación de viaje.",
+    "content": {
+      "words": ["before", "home", "passport", "leaving", "your", "Pack"],
+      "translation": "Empaca tu pasaporte antes de salir de casa."
+    },
+    "answer": "Pack your passport before leaving home",
+    "accepted_answers": [],
+    "explanation_md": "Imperativo seguido de **before + verbo-ing** (**before leaving home**, sin *of* ni *to*).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "before"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la anécdota con el pasado de 'explore'.",
+    "content": {
+      "sentence": "Before we went home, we ___ the old market and bought postcards.",
+      "hint": "verbo regular terminado en -e",
+      "options": ["explore", "exploring", "explored"]
+    },
+    "answer": "explored",
+    "accepted_answers": [],
+    "explanation_md": "**explore** termina en `-e`, así que solo agrega **-d** (**explored**), coordinando en Past Simple con **bought**.",
+    "grammar": "a2-past-simple-regular-irregular",
+    "vocab": "explore"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Después de llegar a casa, desempacamos las mochilas.",
+    "content": { "direction": "es-en", "source_text": "Después de llegar a casa, desempacamos las mochilas." },
+    "answer": "After arriving home, we unpacked our backpacks.",
+    "accepted_answers": [
+      "After we arrived home, we unpacked our backpacks.",
+      "After we arrived home, we unpacked the backpacks.",
+      "After arriving home, we unpacked the backpacks."
+    ],
+    "explanation_md": "**After arriving home** usa la forma `-ing` después de *after* y evita el error de poner *to* delante de *home*.",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "arrive home"
+  },
+  {
+    "lesson_slug": "a2-u1-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el correo de Lucía sobre su viaje a Lisboa y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Lucia\n**Subject:** Back from Lisbon!\n\nHi Leo,\nI arrived home last night after four amazing days in Lisbon. Before leaving the airport on Thursday, I exchanged some currency and picked up a free city brochure at reception. Unfortunately, I couldn't check in at my hostel until three o'clock, so I left my suitcase there and went sightseeing on a yellow tram. When the weather got sunny after lunch, I explored the historic center with a local tour guide. On Saturday I didn't buy expensive souvenirs, but I sent you a funny postcard from the castle!\n\nTalk soon,\nLucia",
+      "questions": [
+        {
+          "prompt": "What did Lucia do before she left the airport?",
+          "options": [
+            "She exchanged currency and got a free brochure",
+            "She checked in at her hostel and unpacked",
+            "She bought expensive souvenirs for her friends"
+          ],
+          "answer": "She exchanged currency and got a free brochure"
+        },
+        {
+          "prompt": "Why did Lucia leave her suitcase at the hostel?",
+          "options": [
+            "Because she lost her passport at customs",
+            "Because she couldn't check in before three o'clock",
+            "Because the hostel was closed until Saturday"
+          ],
+          "answer": "Because she couldn't check in before three o'clock"
+        },
+        {
+          "prompt": "What did Lucia buy for Leo on Saturday?",
+          "options": [
+            "A tram ticket",
+            "A travel camera",
+            "A funny postcard"
+          ],
+          "answer": "A funny postcard"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El correo integra toda la Unidad 1: **Before leaving...** (*exchanged some currency and picked up a free city brochure*), imposibilidad pasada (**couldn't check in... until three o'clock**) y verbos regulares e irregulares (**left, went, explored, didn't buy, sent**).",
+    "grammar": "a2-time-clauses-before-after-when",
+    "vocab": "brochure"
   }
 ]

@@ -101,6 +101,157 @@
     "grammar": null,
     "vocab": "wallet"
   },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el cuantificador correcto para sustantivos contables plurales.",
+    "content": {
+      "sentence": "Do you have ___ coins for the parking meter?",
+      "hint": "'coins' es contable plural ('unas pocas monedas')",
+      "options": ["a little", "a few", "much"]
+    },
+    "answer": "a few",
+    "accepted_answers": [],
+    "explanation_md": "Como **coins** se puede contar en plural, usamos **a few** (*unas pocas*); *a little* y *much* son solo para incontables.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "coin"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por el flujo de clientes.",
+    "content": {
+      "words": ["have", "Did", "cashier", "many", "the", "customers"],
+      "translation": "¿Tuvo muchos clientes el cajero?"
+    },
+    "answer": "Did the cashier have many customers",
+    "accepted_answers": ["Did the cashier have many customers?"],
+    "explanation_md": "En preguntas con sustantivos contables plurales (**customers**) usamos **many** después de *Did + sujeto + have*.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "cashier"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el cuantificador según si 'cash' es contable o incontable.",
+    "content": {
+      "incorrect_sentence": "I only have a few cash, just one banknote.",
+      "hint": "'cash' es incontable en inglés: cambia 'a few'"
+    },
+    "answer": "I only have a little cash, just one banknote.",
+    "accepted_answers": ["I only have a little cash, just one banknote"],
+    "explanation_md": "Un error frecuente es confundir *cash* con *bills/coins*: **cash** es siempre incontable, así que se combina con **a little** (nunca *a few cash*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "banknote"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No tengo mucho efectivo; pagaré con tarjeta de crédito.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No tengo mucho efectivo; pagaré con tarjeta de crédito."
+    },
+    "answer": "I don't have much cash; I'll pay by credit card.",
+    "accepted_answers": [
+      "I do not have much cash; I will pay by credit card.",
+      "I don't have much cash, so I'll pay by credit card.",
+      "I don't have a lot of cash; I'll pay by credit card.",
+      "I don't have much cash; I'll pay with a credit card."
+    ],
+    "explanation_md": "En negativas con incontables usamos **don't have much cash**, y para métodos de pago se usa **pay by credit card** (o *pay in cash*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "credit card"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario en la tienda y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "This jacket doesn't have a price tag, so let's ask the cashier.",
+      "options": [
+        "This coat has a discount tag, so let's pay by credit card.",
+        "This jacket doesn't have a price tag, so let's ask the cashier.",
+        "Every jacket has a clear price tag near the pocket."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This jacket doesn't have a price tag, so let's ask the cashier.",
+    "accepted_answers": [],
+    "explanation_md": "**price tag** es la etiqueta con el precio y **cashier** la persona que cobra en la caja.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "price tag"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra correcta para preguntar la cantidad de billetes.",
+    "content": {
+      "sentence": "How ___ banknotes do you carry in your wallet?",
+      "hint": "'banknotes' es contable plural",
+      "options": ["much", "little", "many"]
+    },
+    "answer": "many",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *cash* (*How much cash...?*), **banknotes** (billetes) sí se cuentan por unidad, por eso preguntamos **How many banknotes...?**.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "banknote"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hay muchas etiquetas de precio sobre el mostrador.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hay muchas etiquetas de precio sobre el mostrador."
+    },
+    "answer": "There are a lot of price tags on the counter.",
+    "accepted_answers": [
+      "There are lots of price tags on the counter.",
+      "There are many price tags on the counter."
+    ],
+    "explanation_md": "Con un sustantivo plural (**price tags**) usamos **There are a lot of...** (muy natural en afirmativo) y la preposición **on** (*sobre*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "price tag"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración afirmativa con el cuantificador correcto.",
+    "content": {
+      "sentence": "She spent ___ money on gifts, so she paid by credit card.",
+      "hint": "oración afirmativa con sustantivo incontable",
+      "options": ["a lot of", "many", "a few"]
+    },
+    "answer": "a lot of",
+    "accepted_answers": ["lots of"],
+    "explanation_md": "**money** es incontable, así que descartamos *many* y *a few*; en afirmativo **a lot of** (*mucho*) es la opción natural.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "credit card"
+  },
+  {
+    "lesson_slug": "a2-u5-l1",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el error al preguntar por la cantidad de monedas.",
+    "content": {
+      "incorrect_sentence": "How much coins are inside that small wallet?",
+      "hint": "'coins' está en plural contable: no uses 'How much'"
+    },
+    "answer": "How many coins are inside that small wallet?",
+    "accepted_answers": ["How many coins are inside that small wallet"],
+    "explanation_md": "En español usamos *cuánto/cuántos* casi sin pensar, pero en inglés debes distinguir **How many + plural** (*How many coins*) de **How much + incontable** (*How much money*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "coin"
+  },
 
   {
     "lesson_slug": "a2-u5-l2",
@@ -199,6 +350,164 @@
     "grammar": "a2-too-and-enough",
     "vocab": "try on"
   },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración respetando el orden de 'enough' con adjetivo.",
+    "content": {
+      "sentence": "This fitting room isn't ___ for two people with bags.",
+      "hint": "adjetivo + enough",
+      "options": ["enough big", "big enough", "too much big"]
+    },
+    "answer": "big enough",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la regla clave: con adjetivos va **adjetivo + enough** (**big enough**), al revés que en español (*suficientemente grande*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "fitting room"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar que el talle no te queda.",
+    "content": {
+      "words": ["small", "is", "too", "This", "size", "me", "for"],
+      "translation": "Este talle es demasiado pequeño para mí."
+    },
+    "answer": "This size is too small for me",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **too + adjetivo + for + persona**: *too small for me*.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "size"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la ubicación de 'enough' en la oración.",
+    "content": {
+      "incorrect_sentence": "That cotton shirt isn't enough long for my brother.",
+      "hint": "Coloca 'enough' después del adjetivo"
+    },
+    "answer": "That cotton shirt isn't long enough for my brother.",
+    "accepted_answers": [
+      "That cotton shirt is not long enough for my brother.",
+      "That cotton shirt isn't long enough for my brother",
+      "That cotton shirt is not long enough for my brother"
+    ],
+    "explanation_md": "Por influencia del español (*suficientemente larga*), muchos estudiantes ponen *enough* antes del adjetivo; en inglés va **después**: **long enough**.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "cotton"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El talle mediano es demasiado ajustado; necesito uno grande.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El talle mediano es demasiado ajustado; necesito uno grande."
+    },
+    "answer": "Medium is too tight; I need a large.",
+    "accepted_answers": [
+      "The medium size is too tight; I need a large size.",
+      "Medium size is too tight; I need a large.",
+      "The medium is too tight; I need a large.",
+      "Medium is too tight, so I need a large."
+    ],
+    "explanation_md": "**too tight** indica un exceso que impide usar la prenda cómodamente.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "medium"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre unas botas y marca la opción exacta.",
+    "content": {
+      "audio_text": "Those leather boots are very comfortable, but they're too expensive.",
+      "options": [
+        "Those cotton sneakers are cheap enough for my budget.",
+        "Those leather boots are loose enough, and they're on sale.",
+        "Those leather boots are very comfortable, but they're too expensive."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Those leather boots are very comfortable, but they're too expensive.",
+    "accepted_answers": [],
+    "explanation_md": "Nota la diferencia: **very comfortable** (positivo) vs. **too expensive** (exceso negativo: más caras de lo que puedo pagar).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "leather"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta con el orden correcto antes de un sustantivo.",
+    "content": {
+      "sentence": "Do we have ___ cotton shirts in size medium?",
+      "hint": "'enough' va delante de los sustantivos",
+      "options": ["too", "a little", "enough"]
+    },
+    "answer": "enough",
+    "accepted_answers": [],
+    "explanation_md": "Mientras que con adjetivos va después (*big enough*), delante de un sustantivo (**cotton shirts**) colocamos **enough** antes: **enough cotton shirts**.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "cotton"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El probador está demasiado lleno hoy.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El probador está demasiado lleno hoy."
+    },
+    "answer": "The fitting room is too crowded today.",
+    "accepted_answers": [
+      "The fitting room is too full today.",
+      "The fitting room is too busy today."
+    ],
+    "explanation_md": "El lugar donde nos probamos ropa se llama **fitting room**, y con adjetivos usamos **too + adjetivo** (**too crowded**).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "fitting room"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la frase para expresar un exceso.",
+    "content": {
+      "sentence": "This leather jacket is ___ heavy for summer weather.",
+      "hint": "'demasiado' delante de un adjetivo",
+      "options": ["too", "enough", "too many"]
+    },
+    "answer": "too",
+    "accepted_answers": [],
+    "explanation_md": "Con adjetivos simples (**heavy**) usamos únicamente **too** (*too heavy*), nunca *too much* ni *too many*.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "leather"
+  },
+  {
+    "lesson_slug": "a2-u5-l2",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige la posición de 'enough' frente al sustantivo 'sizes'.",
+    "content": {
+      "incorrect_sentence": "This store doesn't have sizes enough in medium.",
+      "hint": "Con un sustantivo, 'enough' va antes del sustantivo"
+    },
+    "answer": "This store doesn't have enough sizes in medium.",
+    "accepted_answers": [
+      "This store does not have enough sizes in medium.",
+      "This store doesn't have enough sizes in medium"
+    ],
+    "explanation_md": "Recuerda la regla doble de **enough**: va **después** de adjetivos (*big enough*), pero **antes** de sustantivos (**enough sizes**).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "size"
+  },
 
   {
     "lesson_slug": "a2-u5-l3",
@@ -296,5 +605,709 @@
     "explanation_md": "Cierre de vocabulario de compras y presupuesto de la Unidad 5.",
     "grammar": null,
     "vocab": "on sale"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración para indicar que no alcanza el dinero.",
+    "content": {
+      "sentence": "I don't earn ___ money to afford a new laptop right now.",
+      "hint": "'enough' delante del sustantivo incontable 'money'",
+      "options": ["too", "enough", "many"]
+    },
+    "answer": "enough",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos **don't earn enough money + to + verbo** (*afford*) para expresar que el dinero no alcanza para costear algo.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "afford"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar una limitación de presupuesto.",
+    "content": {
+      "words": ["big", "budget", "enough", "Our", "isn't"],
+      "translation": "Nuestro presupuesto no es lo suficientemente grande."
+    },
+    "answer": "Our budget isn't big enough",
+    "accepted_answers": ["Our budget is not big enough"],
+    "explanation_md": "Observa la posición: **big** (adjetivo) va antes de **enough** (*isn't big enough*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "budget"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error entre 'too much' y 'too many'.",
+    "content": {
+      "incorrect_sentence": "There are too much customers asking for a refund today.",
+      "hint": "'customers' es contable plural: cambia 'too much'"
+    },
+    "answer": "There are too many customers asking for a refund today.",
+    "accepted_answers": ["There are too many customers asking for a refund today"],
+    "explanation_md": "En español *demasiados* solo cambia de género, pero en inglés debes usar **too many** con plurales contables (**customers**) y *too much* solo con incontables.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "refund"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Compré unas pocas camisas en oferta; fueron una ganga.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Compré unas pocas camisas en oferta; fueron una ganga."
+    },
+    "answer": "I bought a few shirts on sale; they were a bargain.",
+    "accepted_answers": [
+      "I bought a few shirts on sale. They were a bargain.",
+      "I bought a few shirts on sale, and they were a bargain."
+    ],
+    "explanation_md": "Con *shirts* (plural contable) usamos **a few**, *en oferta* es **on sale** y *una ganga* es **a bargain**.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "bargain"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación de compra y marca la opción exacta.",
+    "content": {
+      "audio_text": "Good running shoes cost a little more, but they are worth the price.",
+      "options": [
+        "Cheap running shoes are never on sale in winter.",
+        "Good running shoes cost a little more, but they are worth the price.",
+        "Good running shoes cost too much for my monthly budget."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Good running shoes cost a little more, but they are worth the price.",
+    "accepted_answers": [],
+    "explanation_md": "**be worth** (*valer la pena / tener valor*) va seguido directamente del sustantivo o verbo en `-ing`: *worth the price*.",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "worth"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el cuantificador adecuado para 'time'.",
+    "content": {
+      "sentence": "I only have ___ time to plan our monthly budget tonight.",
+      "hint": "'time' es incontable ('un poco de tiempo')",
+      "options": ["a few", "many", "a little"]
+    },
+    "answer": "a little",
+    "accepted_answers": [],
+    "explanation_md": "**time** (*tiempo*) es incontable en inglés, así que decimos **a little time** (nunca *a few time*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "budget"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No tengo suficiente tiempo para pedir un reembolso hoy.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No tengo suficiente tiempo para pedir un reembolso hoy."
+    },
+    "answer": "I don't have enough time to ask for a refund today.",
+    "accepted_answers": [
+      "I do not have enough time to ask for a refund today.",
+      "I don't have enough time to get a refund today.",
+      "I don't have enough time to request a refund today."
+    ],
+    "explanation_md": "**enough** va delante del sustantivo (**enough time**), y *pedir un reembolso* se dice **ask for a refund** (sin olvidar *for*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "refund"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa el comentario sobre una oferta.",
+    "content": {
+      "sentence": "This winter coat isn't ___ expensive; actually, it's a real bargain!",
+      "hint": "'demasiado' delante de un adjetivo",
+      "options": ["too", "enough", "many"]
+    },
+    "answer": "too",
+    "accepted_answers": [],
+    "explanation_md": "Con el adjetivo **expensive** usamos **too** (*too expensive*), no *enough* delante.",
+    "grammar": "a2-too-and-enough",
+    "vocab": "bargain"
+  },
+  {
+    "lesson_slug": "a2-u5-l3",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el cuantificador delante del sustantivo incontable 'money'.",
+    "content": {
+      "incorrect_sentence": "They spend too many money on snacks and can't afford the trip.",
+      "hint": "'money' es incontable: cambia 'too many'"
+    },
+    "answer": "They spend too much money on snacks and can't afford the trip.",
+    "accepted_answers": [
+      "They spend too much money on snacks and cannot afford the trip.",
+      "They spend too much money on snacks and can't afford the trip"
+    ],
+    "explanation_md": "Aunque puedes contar monedas y billetes, el sustantivo general **money** siempre es incontable en inglés, así que lleva **too much money** (nunca *too many money*).",
+    "grammar": "a2-too-and-enough",
+    "vocab": "afford"
+  },
+
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre posesivo correcto para reemplazar 'my umbrella'.",
+    "content": {
+      "sentence": "That blue umbrella isn't yours; it's ___.",
+      "hint": "pronombre posesivo para 'yo' sin sustantivo detrás",
+      "options": ["mine", "my", "me"]
+    },
+    "answer": "mine",
+    "accepted_answers": [],
+    "explanation_md": "Cuando no repetimos el objeto (*umbrella*) usamos el pronombre posesivo **mine** (*el mío / la mía*), nunca *my* solo.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "mine"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa con el pronombre posesivo de tercera persona femenina.",
+    "content": {
+      "sentence": "I brought my warm scarf, and Sofia forgot ___.",
+      "hint": "pronombre posesivo para 'ella'",
+      "options": ["her", "hers", "she"]
+    },
+    "answer": "hers",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **her** antes de un sustantivo (*her scarf*), pero cuando va solo al final de la frase usamos el pronombre **hers** (sin apóstrofo).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "hers"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar de quién son los guantes.",
+    "content": {
+      "words": ["gloves", "Whose", "on", "these", "are", "table", "the"],
+      "translation": "¿De quién son estos guantes sobre la mesa?"
+    },
+    "answer": "Whose gloves are these on the table",
+    "accepted_answers": ["Whose gloves are these on the table?"],
+    "explanation_md": "Para preguntar por el dueño usamos **Whose + objeto + verbo** (*Whose gloves are these...?*). No confundas *Whose* con *Who's* (*Who is*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "whose"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Encontré un paraguas verde. ¿Es tuyo?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Encontré un paraguas verde. ¿Es tuyo?"
+    },
+    "answer": "I found a green umbrella. Is it yours?",
+    "accepted_answers": [
+      "I found a green umbrella; is it yours?",
+      "I found a green umbrella. Is this yours?"
+    ],
+    "explanation_md": "El pronombre posesivo para *tuyo/tuya* es **yours** (invariable en género y número, y sin artículo *the*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "yours"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha y marca la oración exacta sobre los departamentos.",
+    "content": {
+      "audio_text": "Their apartment is downtown, whereas ours is near the park.",
+      "options": [
+        "Our apartment is downtown, and theirs is near the park.",
+        "Their house is in the suburb, and ours is small.",
+        "Their apartment is downtown, whereas ours is near the park."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Their apartment is downtown, whereas ours is near the park.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste: **Their + apartment** (adjetivo posesivo + sustantivo) vs. **ours** (pronombre posesivo solo, reemplaza a *our apartment*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "ours"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre posesivo para 'ellos'.",
+    "content": {
+      "sentence": "We paid for our bags, and our friends paid for ___.",
+      "hint": "pronombre posesivo para 'ellos' sin repetir 'bags'",
+      "options": ["their", "theirs", "them"]
+    },
+    "answer": "theirs",
+    "accepted_answers": [],
+    "explanation_md": "Como no repetimos *bags*, usamos **theirs** (*los suyos / las suyas de ellos*). Recuerda que en inglés los posesivos no cambian con el plural (*theirs*, igual para 1 o varias bolsas).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "theirs"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error frecuente al traducir 'el mío' o 'la mía'.",
+    "content": {
+      "incorrect_sentence": "This red wool scarf is the mine, not hers.",
+      "hint": "Los pronombres posesivos en inglés nunca llevan 'the'"
+    },
+    "answer": "This red wool scarf is mine, not hers.",
+    "accepted_answers": ["This red wool scarf is mine, not hers"],
+    "explanation_md": "En español decimos *es la mía*, pero en inglés está prohibido poner **the** delante de un pronombre posesivo: decimos **is mine** (nunca *the mine*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "scarf"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Une cada pronombre posesivo con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "mine", "es": "mío / mía" },
+        { "en": "yours", "es": "tuyo / tuya" },
+        { "en": "hers", "es": "suyo (de ella)" },
+        { "en": "theirs", "es": "suyo (de ellos)" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Pronombres posesivos clave que reemplazan al sustantivo para no repetirlo.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "mine"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi mochila es negra; la campera gris es suya (de él).",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi mochila es negra; la campera gris es suya (de él)."
+    },
+    "answer": "My backpack is black; the gray jacket is his.",
+    "accepted_answers": [
+      "My backpack is black; the grey jacket is his.",
+      "My backpack is black, and the gray jacket is his.",
+      "My backpack is black, and the grey jacket is his."
+    ],
+    "explanation_md": "La forma **his** es igual como adjetivo (*his jacket*) y como pronombre posesivo (*is his*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "his"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta.",
+    "content": {
+      "audio_text": "Whose leather glove is lying beside the door?",
+      "audio_asset_id": null,
+      "hint": "'Whose' pregunta de quién es un objeto"
+    },
+    "answer": "Whose leather glove is lying beside the door?",
+    "accepted_answers": ["Whose leather glove is lying beside the door"],
+    "explanation_md": "**Whose** y **Who's** suenan igual (`/huːz/`), pero **Whose** siempre indica posesión (*¿De quién...?*).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "glove"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para comparar dos paraguas.",
+    "content": {
+      "words": ["umbrella", "is", "mine", "smaller", "Your", "than"],
+      "translation": "Tu paraguas es más pequeño que el mío."
+    },
+    "answer": "Your umbrella is smaller than mine",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos el comparativo **smaller than** con el pronombre posesivo **mine** para no repetir *my umbrella*.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "umbrella"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra interrogativa correcta para preguntar el dueño.",
+    "content": {
+      "sentence": "___ shopping receipt is this on the floor?",
+      "hint": "pregunta de pertenencia ('¿De quién...?')",
+      "options": ["Who's", "Who", "Whose"]
+    },
+    "answer": "Whose",
+    "accepted_answers": [],
+    "explanation_md": "**Who's** significa *Who is / Who has*, mientras que **Whose** pregunta a quién pertenece algo (**Whose shopping receipt...?**).",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "whose"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "My gloves are cotton, while hers are made of soft leather.",
+      "options": [
+        "My gloves are leather, while yours are made of cotton.",
+        "My gloves are cotton, while hers are made of soft leather.",
+        "Her gloves are cotton, while mine are too tight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My gloves are cotton, while hers are made of soft leather.",
+    "accepted_answers": [],
+    "explanation_md": "**hers** sustituye a *her gloves* en plural sin cambiar de forma ni agregar apóstrofo.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "hers"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error ortográfico en el pronombre posesivo.",
+    "content": {
+      "incorrect_sentence": "I found two tickets on the bench; are they your's?",
+      "hint": "Los pronombres posesivos nunca llevan apóstrofo"
+    },
+    "answer": "I found two tickets on the bench; are they yours?",
+    "accepted_answers": [
+      "I found two tickets on the bench. Are they yours?",
+      "I found two tickets on the bench; are they yours"
+    ],
+    "explanation_md": "Ningún pronombre posesivo inglés (**yours, hers, ours, theirs**) lleva apóstrofo antes de la `-s`: siempre se escribe **yours**, nunca *your's*.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "yours"
+  },
+  {
+    "lesson_slug": "a2-u5-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esos guantes no son nuestros; son de ellos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esos guantes no son nuestros; son de ellos."
+    },
+    "answer": "Those gloves aren't ours; they're theirs.",
+    "accepted_answers": [
+      "Those gloves are not ours; they are theirs.",
+      "Those gloves aren't ours, they're theirs.",
+      "Those gloves are not ours; they're theirs.",
+      "Those gloves aren't ours. They're theirs."
+    ],
+    "explanation_md": "Tanto **ours** como **theirs** sirven sin cambios para objetos en singular o en plural (*those gloves*), y nunca llevan artículo *the*.",
+    "grammar": "a2-possessive-pronouns",
+    "vocab": "ours"
+  },
+
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa con el pronombre indefinido correcto.",
+    "content": {
+      "sentence": "We walked around the market, but we didn't buy ___.",
+      "hint": "en oración negativa con 'didn't' usamos 'any-'",
+      "options": ["anything", "nothing", "something"]
+    },
+    "answer": "anything",
+    "accepted_answers": [],
+    "explanation_md": "Como el verbo ya está negado (**didn't buy**), debemos usar **anything** (*no compramos nada*) para evitar la doble negación (*didn't buy nothing*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "anything"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre correcto para referirte a una persona no identificada.",
+    "content": {
+      "sentence": "Wait! ___ left a blue wallet at the checkout counter.",
+      "hint": "oración afirmativa ('alguien')",
+      "options": ["Anyone", "Someone", "No one"]
+    },
+    "answer": "Someone",
+    "accepted_answers": ["Somebody"],
+    "explanation_md": "En oraciones afirmativas para hablar de una persona desconocida usamos **Someone** (o *Somebody*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "someone"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para sugerir un lugar tranquilo.",
+    "content": {
+      "words": ["quiet", "Let's", "somewhere", "sit", "talk", "to"],
+      "translation": "Sentémonos en algún lugar tranquilo para hablar."
+    },
+    "answer": "Let's sit somewhere quiet to talk",
+    "accepted_answers": ["Let us sit somewhere quiet to talk"],
+    "explanation_md": "Los adjetivos como **quiet** se ubican **después** de pronombres/adverbios indefinidos: *somewhere quiet* (*en algún lugar tranquilo*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "somewhere"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No hay nada en oferta hoy.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No hay nada en oferta hoy."
+    },
+    "answer": "There is nothing on sale today.",
+    "accepted_answers": [
+      "There's nothing on sale today.",
+      "There isn't anything on sale today.",
+      "There is not anything on sale today."
+    ],
+    "explanation_md": "Con **nothing** el verbo va en afirmativo (**There is nothing**). También es correcto **There isn't anything**, pero nunca *There isn't nothing*.",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "nothing"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Is anyone working at the customer service desk right now?",
+      "options": [
+        "Someone is waiting at the customer service desk right now.",
+        "Is anyone working at the customer service desk right now?",
+        "No one works at the customer service desk on Sundays."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Is anyone working at the customer service desk right now?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas abiertas para averiguar si hay alguien usamos **anyone** (o *anybody*) y verbo en singular (**Is anyone...?**).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "anyone"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige el sujeto que concuerda con el verbo en singular 'is'.",
+    "content": {
+      "sentence": "___ in the store is waiting for the big discount.",
+      "hint": "'todo el mundo' lleva verbo en tercera persona singular",
+      "options": ["Many people", "They", "Everyone"]
+    },
+    "answer": "Everyone",
+    "accepted_answers": ["Everybody"],
+    "explanation_md": "¡Ojo para hispanohablantes! Aunque signifique *todos*, **Everyone** (o *Everybody*) siempre lleva verbo en **singular** (**Everyone is**, nunca *Everyone are*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "everyone"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error de doble negación en la oración.",
+    "content": {
+      "incorrect_sentence": "We didn't go nowhere because we had little money.",
+      "hint": "Con 'didn't' debes usar 'anywhere' (o quitar 'didn't' y usar 'went nowhere')"
+    },
+    "answer": "We didn't go anywhere because we had little money.",
+    "accepted_answers": [
+      "We went nowhere because we had little money.",
+      "We did not go anywhere because we had little money.",
+      "We didn't go anywhere because we had little money"
+    ],
+    "explanation_md": "En español decimos *no fuimos a ningún lado*, pero en inglés no puedes juntar **didn't** y **nowhere**: usa **didn't go anywhere** o **went nowhere**.",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "nowhere"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada pronombre o adverbio indefinido con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "someone", "es": "alguien" },
+        { "en": "no one", "es": "nadie" },
+        { "en": "something", "es": "algo" },
+        { "en": "nowhere", "es": "en ningún lugar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro indefinidos fundamentales formados con *some-* y *no-*.",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "something"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nadie quería esperar en una fila tan larga.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nadie quería esperar en una fila tan larga."
+    },
+    "answer": "No one wanted to wait in such a long queue.",
+    "accepted_answers": [
+      "Nobody wanted to wait in such a long queue.",
+      "No one wanted to wait in such a long line.",
+      "Nobody wanted to wait in such a long line."
+    ],
+    "explanation_md": "Como sujeto al inicio de la oración usamos **No one** o **Nobody** (nunca *Anyone* con sentido negativo al comienzo).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "no one"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "I couldn't find leather gloves in my size anywhere.",
+      "audio_asset_id": null,
+      "hint": "Con 'couldn't' usamos 'anywhere' al final"
+    },
+    "answer": "I couldn't find leather gloves in my size anywhere.",
+    "accepted_answers": [
+      "I could not find leather gloves in my size anywhere.",
+      "I couldn't find leather gloves in my size anywhere"
+    ],
+    "explanation_md": "Recuerda que **couldn't** ya es negativo, así que al final va **anywhere** (*en ningún lugar*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "anywhere"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar qué quieres comprar.",
+    "content": {
+      "words": ["warm", "to", "wear", "want", "I", "something"],
+      "translation": "Quiero algo abrigado para usar."
+    },
+    "answer": "I want something warm to wear",
+    "accepted_answers": [],
+    "explanation_md": "Igual que *somewhere quiet*, el adjetivo **warm** se coloca después de **something**: *something warm to wear*.",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "something"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración afirmativa con significado negativo.",
+    "content": {
+      "sentence": "The cafe had too many customers, so there was ___ to sit.",
+      "hint": "verbo afirmativo ('there was') + 'en ningún lugar'",
+      "options": ["anywhere", "somewhere", "nowhere"]
+    },
+    "answer": "nowhere",
+    "accepted_answers": [],
+    "explanation_md": "Como el verbo está en afirmativo (**there was**), usamos **nowhere** (*no había ningún lugar para sentarse*).",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "nowhere"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre las ofertas y marca la frase exacta.",
+    "content": {
+      "audio_text": "There were a lot of coats on sale, but no one bought anything.",
+      "options": [
+        "There were only a few coats on sale, so everyone bought something.",
+        "There weren't many coats on sale, and no one stayed in the queue.",
+        "There were a lot of coats on sale, but no one bought anything."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "There were a lot of coats on sale, but no one bought anything.",
+    "accepted_answers": [],
+    "explanation_md": "Como **no one** ya niega la segunda cláusula, el objeto siguiente debe ser **anything** (no *nothing*).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "no one"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Todos tienen unas pocas monedas para el autobús.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Todos tienen unas pocas monedas para el autobús."
+    },
+    "answer": "Everyone has a few coins for the bus.",
+    "accepted_answers": [
+      "Everybody has a few coins for the bus.",
+      "Everyone has a few coins for the bus"
+    ],
+    "explanation_md": "Combinamos **Everyone + has** (siempre verbo singular, nunca *have*) con **a few coins** (*coins* es contable plural).",
+    "grammar": "a2-quantifiers-lot-few-little",
+    "vocab": "everyone"
+  },
+  {
+    "lesson_slug": "a2-u5-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el mensaje de Lucía sobre sus compras y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Lucia\n**To:** Tomas\n**Subject:** Weekend bargains\n\nHi Tomas,\n\nI went to the new shopping center this morning, and everyone was looking for weekend bargains! Most winter coats were on sale, and I only had a little cash in my wallet, so I paid by credit card.\n\nAt first, I couldn't find anything in my size because many sweaters were too tight. Luckily, a friendly cashier found a loose cotton jacket for me.\n\nOne funny thing happened in the food court: someone left a green scarf on a chair near our table. No one came back for it, so we gave it to the security desk before leaving. Did you buy anything nice today?\n\nBest,\nLucia",
+      "questions": [
+        {
+          "prompt": "¿Por qué pagó Lucía con tarjeta de crédito?",
+          "options": [
+            "Porque tenía poco efectivo en su billetera",
+            "Porque la tienda no aceptaba billetes ni monedas",
+            "Porque había perdido su billetera en el patio de comidas"
+          ],
+          "answer": "Porque tenía poco efectivo en su billetera"
+        },
+        {
+          "prompt": "¿Por qué le costó al principio encontrar ropa de su talle?",
+          "options": [
+            "Porque no quedaban prendas en oferta",
+            "Porque muchos suéteres le quedaban demasiado ajustados",
+            "Porque los probadores estaban cerrados"
+          ],
+          "answer": "Porque muchos suéteres le quedaban demasiado ajustados"
+        },
+        {
+          "prompt": "¿Qué hicieron con la bufanda verde que encontraron?",
+          "options": [
+            "Se la devolvieron a una amiga de Lucía",
+            "La dejaron sobre la silla por si alguien volvía",
+            "La entregaron en el mostrador de seguridad porque nadie volvió a buscarla"
+          ],
+          "answer": "La entregaron en el mostrador de seguridad porque nadie volvió a buscarla"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Lucía escribe *I only had a little cash in my wallet, so I paid by credit card*, explica que *I couldn't find anything in my size because many sweaters were too tight*, y cuenta sobre la bufanda que *No one came back for it, so we gave it to the security desk*.",
+    "grammar": "a2-indefinite-pronouns",
+    "vocab": "anything"
   }
 ]

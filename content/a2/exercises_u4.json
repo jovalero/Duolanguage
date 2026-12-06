@@ -96,6 +96,166 @@
     "grammar": "a2-present-perfect-ever-never",
     "vocab": "ever"
   },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración para indicar que la experiencia nunca ocurrió.",
+    "content": {
+      "sentence": "She has ___ traveled outside her continent.",
+      "hint": "equivale a 'nunca' con verbo afirmativo",
+      "options": ["ever", "never", "not"]
+    },
+    "answer": "never",
+    "accepted_answers": [],
+    "explanation_md": "En Present Perfect usamos **never** entre **have/has** y el participio pasado (*has never traveled*), nunca con doble negación (*hasn't never*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "never"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar sobre navegar a vela.",
+    "content": {
+      "words": ["across", "ever", "sailed", "Have", "bay", "a", "you"],
+      "translation": "¿Alguna vez has navegado a vela por una bahía?"
+    },
+    "answer": "Have you ever sailed across a bay",
+    "accepted_answers": ["Have you ever sailed across a bay?"],
+    "explanation_md": "El orden de pregunta es **Have + sujeto + ever + participio** (**sailed**). Recuerda que *sail* es regular y agrega **-ed**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "sail"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi hermano nunca ha surfeado en el océano.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi hermano nunca ha surfeado en el océano."
+    },
+    "answer": "My brother has never surfed in the ocean.",
+    "accepted_answers": [
+      "My brother's never surfed in the ocean.",
+      "My brother has never surfed in the sea.",
+      "My brother's never surfed in the sea."
+    ],
+    "explanation_md": "Con tercera persona singular (**my brother**) usamos **has never + participio** (*has never surfed*). Evita el error común del español *hasn't never*.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "surf"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar correcto para hablar de experiencias de vida.",
+    "content": {
+      "sentence": "Elena ___ visited four continents in her life.",
+      "hint": "tercera persona singular en Present Perfect",
+      "options": ["have", "did", "has"]
+    },
+    "answer": "has",
+    "accepted_answers": ["'s"],
+    "explanation_md": "Como no indicamos una fecha cerrada del pasado, usamos Present Perfect: **Elena (she) + has + visited**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "continent"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre viajes y elige la frase exacta.",
+    "content": {
+      "audio_text": "Every traveler has tried a strange local dish at least once.",
+      "options": [
+        "Every traveler tries local dishes during a long trip.",
+        "Every traveler has tried a strange local dish at least once.",
+        "No traveler has ever tried a strange local dish."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every traveler has tried a strange local dish at least once.",
+    "accepted_answers": [],
+    "explanation_md": "**Every traveler** concuerda en singular con **has tried** (*ha probado*). En español decimos *todos los viajeros*, pero en inglés *every + sustantivo singular* lleva verbo singular.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "traveler"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error frecuente al usar 'abroad'.",
+    "content": {
+      "incorrect_sentence": "Have you ever traveled to abroad with your family?",
+      "hint": "En inglés 'abroad' ya indica dirección y no lleva 'to'"
+    },
+    "answer": "Have you ever traveled abroad with your family?",
+    "accepted_answers": [
+      "Have you ever travelled abroad with your family?",
+      "Have you ever traveled abroad with your family",
+      "Have you ever travelled abroad with your family"
+    ],
+    "explanation_md": "Un error típico del español (*viajar al extranjero*) es agregar *to*: en inglés decimos **travel abroad**, **go abroad** o **live abroad** sin preposición.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "abroad"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Selecciona el auxiliar correcto para la pregunta.",
+    "content": {
+      "sentence": "___ your cousins ever surfed in cold water?",
+      "hint": "el sujeto 'your cousins' es plural",
+      "options": ["Has", "Have", "Did"]
+    },
+    "answer": "Have",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto **your cousins** equivale a *they*, así que la pregunta en Present Perfect comienza con **Have** (nunca *Did* cuando aparece *ever + surfed*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "surf"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez han navegado a vela cerca de una isla?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Alguna vez han navegado a vela cerca de una isla?"
+    },
+    "answer": "Have they ever sailed near an island?",
+    "accepted_answers": [
+      "Have you ever sailed near an island?",
+      "Have they ever sailed close to an island?",
+      "Have you ever sailed close to an island?"
+    ],
+    "explanation_md": "Para preguntar por vivencias en plural usamos **Have they / Have you + ever + sailed**. Recuerda usar **an** delante de *island* porque empieza con sonido vocálico.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "sail"
+  },
+  {
+    "lesson_slug": "a2-u4-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "I've never climbed a mountain on another continent.",
+      "audio_asset_id": null,
+      "hint": "Contracción 'I've' + 'never' + participio pasado"
+    },
+    "answer": "I've never climbed a mountain on another continent.",
+    "accepted_answers": [
+      "I have never climbed a mountain on another continent.",
+      "I've never climbed a mountain on another continent",
+      "I have never climbed a mountain on another continent"
+    ],
+    "explanation_md": "Fíjate en la `b` muda de **climbed** (`/klaɪmd/`) y en que con continentes usamos la preposición **on**: *on another continent*.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "continent"
+  },
 
   {
     "lesson_slug": "a2-u4-l2",
@@ -193,6 +353,160 @@
     "explanation_md": "Vocabulario frecuente para describir logros y aventuras.",
     "grammar": null,
     "vocab": "prize"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el participio pasado de 'enter'.",
+    "content": {
+      "sentence": "Camila has ___ a national cooking contest this year.",
+      "hint": "participio pasado de un verbo regular",
+      "options": ["enter", "entered", "entering"]
+    },
+    "answer": "entered",
+    "accepted_answers": [],
+    "explanation_md": "Después de **has** necesitamos el participio pasado (**entered**). Ojo: en inglés decimos *enter a contest* (participar en un concurso) sin la preposición *in*.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "contest"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar algo que nunca has hecho.",
+    "content": {
+      "words": ["spoken", "on", "never", "stage", "I've"],
+      "translation": "Nunca he hablado en un escenario."
+    },
+    "answer": "I've never spoken on stage",
+    "accepted_answers": ["I have never spoken on stage"],
+    "explanation_md": "El participio irregular de *speak* es **spoken** (`speak - spoke - spoken`), y *en el escenario* se dice **on stage**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "stage"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error de doble negación en la oración.",
+    "content": {
+      "incorrect_sentence": "She hasn't never won a gold medal.",
+      "hint": "No uses 'hasn't' junto con 'never'"
+    },
+    "answer": "She has never won a gold medal.",
+    "accepted_answers": [
+      "She's never won a gold medal.",
+      "She has never won a gold medal",
+      "She's never won a gold medal"
+    ],
+    "explanation_md": "En español es normal decir *no ha ganado nunca*, pero en inglés **never** ya niega toda la frase: usa **has never won** (o *hasn't ever won*), nunca *hasn't never*.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "medal"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nuestro equipo nunca ha ganado ese trofeo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nuestro equipo nunca ha ganado ese trofeo."
+    },
+    "answer": "Our team has never won that trophy.",
+    "accepted_answers": [
+      "Our team's never won that trophy.",
+      "Our team has never won that trophy"
+    ],
+    "explanation_md": "**Our team** es un sustantivo colectivo singular, por eso suele ir con **has never won**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "trophy"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el recital y marca la opción exacta.",
+    "content": {
+      "audio_text": "The audience has cheered loudly for every singer tonight.",
+      "options": [
+        "The audience cheered loudly for the band last night.",
+        "The singers haven't seen the audience tonight.",
+        "The audience has cheered loudly for every singer tonight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The audience has cheered loudly for every singer tonight.",
+    "accepted_answers": [],
+    "explanation_md": "**The audience** (*el público*) lleva el auxiliar singular **has** en Present Perfect: *has cheered*.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "audience"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige el participio pasado correcto de 'see'.",
+    "content": {
+      "sentence": "Have your friends ever ___ a championship trophy?",
+      "hint": "see - saw - seen",
+      "options": ["seen", "saw", "see"]
+    },
+    "answer": "seen",
+    "accepted_answers": [],
+    "explanation_md": "No confundas el Past Simple (**saw**) con el participio pasado (**seen**), que siempre acompaña a **have / has**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "trophy"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez has cantado frente a un gran público?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Alguna vez has cantado frente a un gran público?"
+    },
+    "answer": "Have you ever sung in front of a big audience?",
+    "accepted_answers": [
+      "Have you ever sung in front of a large audience?",
+      "Have you ever sung before a big audience?",
+      "Have you ever sung before a large audience?"
+    ],
+    "explanation_md": "El participio irregular de *sing* es **sung** (`sing - sang - sung`), y *público* en un teatro o concierto es **audience** (no *public*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "audience"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el auxiliar adecuado.",
+    "content": {
+      "sentence": "My brother ___ never won a swimming medal, but he loves competing.",
+      "hint": "auxiliar afirmativo antes de 'never'",
+      "options": ["have", "isn't", "has"]
+    },
+    "answer": "has",
+    "accepted_answers": ["'s"],
+    "explanation_md": "Usamos el auxiliar afirmativo **has** porque **never** ya aporta el sentido negativo.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "medal"
+  },
+  {
+    "lesson_slug": "a2-u4-l2",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la forma del verbo.",
+    "content": {
+      "incorrect_sentence": "Has he ever win a music contest?",
+      "hint": "Después de 'Has' el verbo va en participio pasado"
+    },
+    "answer": "Has he ever won a music contest?",
+    "accepted_answers": ["Has he ever won a music contest"],
+    "explanation_md": "En Present Perfect nunca usamos la forma base (**win**) tras *have/has*; el participio pasado irregular es **won**.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "contest"
   },
 
   {
@@ -292,5 +606,711 @@
     "explanation_md": "Cierre de vocabulario de la Unidad 4 sobre experiencias de vida.",
     "grammar": "a2-present-perfect-vs-past-simple",
     "vocab": "island"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo correcto para el detalle específico en pasado.",
+    "content": {
+      "sentence": "I've visited Iguazu Waterfalls twice. I first ___ them in 2021.",
+      "hint": "'in 2021' exige Past Simple",
+      "options": ["have seen", "saw", "seen"]
+    },
+    "answer": "saw",
+    "accepted_answers": [],
+    "explanation_md": "Abrimos la charla con Present Perfect (**I've visited**), pero cuando damos el año exacto (**in 2021**) pasamos obligatoriamente al **Past Simple** (**saw**).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "waterfall"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por una experiencia al aire libre.",
+    "content": {
+      "words": ["over", "you", "Have", "cooked", "campfire", "a", "ever"],
+      "translation": "¿Alguna vez has cocinado sobre una fogata?"
+    },
+    "answer": "Have you ever cooked over a campfire",
+    "accepted_answers": ["Have you ever cooked over a campfire?"],
+    "explanation_md": "Como no mencionamos cuándo ocurrió la acción, preguntamos con **Have you ever + participio** (*cooked*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "campfire"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal porque la oración incluye 'yesterday'.",
+    "content": {
+      "incorrect_sentence": "We have watched the sunrise on the beach yesterday.",
+      "hint": "Con 'yesterday' (momento pasado terminado) usa Past Simple"
+    },
+    "answer": "We watched the sunrise on the beach yesterday.",
+    "accepted_answers": ["We watched the sunrise on the beach yesterday"],
+    "explanation_md": "En español a veces decimos *hemos visto ayer*, pero en inglés está prohibido usar Present Perfect con tiempos cerrados como **yesterday, last summer** o **in 2020**; ahí siempre va **Past Simple** (**watched**).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "sunrise"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez has tenido una gran aventura?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Alguna vez has tenido una gran aventura?"
+    },
+    "answer": "Have you ever had a great adventure?",
+    "accepted_answers": [
+      "Have you ever had a big adventure?",
+      "Have you ever had an amazing adventure?"
+    ],
+    "explanation_md": "Usamos **Have you ever had** (*have - had - had*) para preguntar por una vivencia en cualquier momento de tu vida.",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "adventure"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el recuerdo del viaje y elige la frase exacta.",
+    "content": {
+      "audio_text": "That boat trip gave me my favorite childhood memory.",
+      "options": [
+        "That boat trip has given me many plans for next summer.",
+        "That boat trip gave me my favorite childhood memory.",
+        "That mountain hike left me with a scary memory."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "That boat trip gave me my favorite childhood memory.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando nos referimos a un viaje concreto ya terminado (*That boat trip*), usamos **Past Simple** (**gave**).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "memory"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar correcto para la pregunta con 'ever'.",
+    "content": {
+      "sentence": "___ you ever woken up early to watch the sunrise?",
+      "hint": "pregunta de experiencia de vida con 'ever + participio'",
+      "options": ["Did", "Were", "Have"]
+    },
+    "answer": "Have",
+    "accepted_answers": [],
+    "explanation_md": "**woken up** es el participio pasado de *wake up*, por lo que la pregunta lleva el auxiliar **Have** (*Have you ever woken up...?*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "sunrise"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella ha visitado esa cascada una vez. Fue el verano pasado.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella ha visitado esa cascada una vez. Fue el verano pasado."
+    },
+    "answer": "She's visited that waterfall once. She went last summer.",
+    "accepted_answers": [
+      "She has visited that waterfall once. She went last summer.",
+      "She's visited that waterfall once; she went last summer.",
+      "She has visited that waterfall once; she went last summer."
+    ],
+    "explanation_md": "Combinación ideal de A2: **She's visited... once** (Present Perfect para la experiencia) + **She went last summer** (Past Simple al precisar cuándo).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "waterfall"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa con el tiempo adecuado para 'last year'.",
+    "content": {
+      "sentence": "That mountain trip ___ my best adventure last year.",
+      "hint": "'last year' marca un tiempo cerrado",
+      "options": ["was", "has been", "were"]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "Como **last year** cerró el período en el pasado y el sujeto (*That mountain trip*) es singular, usamos **was** (no *has been*).",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "adventure"
+  },
+  {
+    "lesson_slug": "a2-u4-l3",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el participio irregular del verbo 'forget'.",
+    "content": {
+      "incorrect_sentence": "I have never forgot that memory from our island trip.",
+      "hint": "El participio pasado de 'forget' termina en -en"
+    },
+    "answer": "I have never forgotten that memory from our island trip.",
+    "accepted_answers": [
+      "I've never forgotten that memory from our island trip.",
+      "I have never forgotten that memory from our island trip",
+      "I've never forgotten that memory from our island trip"
+    ],
+    "explanation_md": "El verbo **forget** tiene tres formas distintas: `forget` (presente) - `forgot` (Past Simple) - **forgotten** (participio pasado con *have/has*).",
+    "grammar": "a2-present-perfect-ever-never",
+    "vocab": "memory"
+  },
+
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbio que significa 'acaba de' en Present Perfect.",
+    "content": {
+      "sentence": "Good news! Mateo has ___ finished his university degree.",
+      "hint": "acaba de terminar (entre 'has' y el participio)",
+      "options": ["just", "yet", "ever"]
+    },
+    "answer": "just",
+    "accepted_answers": [],
+    "explanation_md": "**just** significa *acabar de* y se ubica siempre entre **have / has** y el participio pasado (*has just finished*).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "just"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta con el adverbio que va al final.",
+    "content": {
+      "sentence": "Have you passed your driving license test ___?",
+      "hint": "equivale a '¿ya...?' al final de una pregunta",
+      "options": ["just", "yet", "already"]
+    },
+    "answer": "yet",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas y oraciones negativas del Present Perfect usamos **yet** al final de la oración (*Have you passed... yet?*).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "yet"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar que algo ya sucedió.",
+    "content": {
+      "words": ["has", "published", "already", "article", "She", "the"],
+      "translation": "Ella ya ha publicado el artículo."
+    },
+    "answer": "She has already published the article",
+    "accepted_answers": ["She's already published the article"],
+    "explanation_md": "**already** (*ya*) suele ubicarse entre el auxiliar **has** y el participio pasado **published** en oraciones afirmativas.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "already"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¡Mira! Nuestro equipo acaba de anotar un gol.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¡Mira! Nuestro equipo acaba de anotar un gol."
+    },
+    "answer": "Look! Our team has just scored a goal.",
+    "accepted_answers": [
+      "Look! Our team's just scored a goal.",
+      "Look, our team has just scored a goal."
+    ],
+    "explanation_md": "En español usamos el verbo *acabar de*, pero en inglés lo expresamos con **have / has + just + participio pasado** (*has just scored*).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "score"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje de audio y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Have you heard the great news yet? Sofia got the job!",
+      "options": [
+        "Did you read the newspaper headline yesterday morning?",
+        "Have you heard the great news yet? Sofia got the job!",
+        "Sofia hasn't heard the news about her job yet."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Have you heard the great news yet? Sofia got the job!",
+    "accepted_answers": [],
+    "explanation_md": "Observa el cambio de tiempo: **Have you heard... yet?** (noticia reciente hasta hoy) seguido de **got** (Past Simple para el hecho puntual).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "news"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa con la forma correcta de 'finish'.",
+    "content": {
+      "sentence": "I haven't ___ reading the newspaper yet.",
+      "hint": "participio pasado después de 'haven't'",
+      "options": ["finish", "finishing", "finished"]
+    },
+    "answer": "finished",
+    "accepted_answers": [],
+    "explanation_md": "Después de **haven't** usamos el participio pasado (**finished**), y **finish** va seguido de otro verbo en **-ing** (*finished reading*).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "finish"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la posición de 'already' en la oración.",
+    "content": {
+      "incorrect_sentence": "They have finished already their science project.",
+      "hint": "'already' se coloca entre 'have' y el participio pasado"
+    },
+    "answer": "They have already finished their science project.",
+    "accepted_answers": [
+      "They've already finished their science project.",
+      "They have already finished their science project",
+      "They've already finished their science project"
+    ],
+    "explanation_md": "En español podemos decir *terminaron ya su proyecto*, pero en inglés **already** no va entre el verbo y el objeto directo; va antes del participio: **have already finished**.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "already"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de novedades recientes con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "just", "es": "acabar de" },
+        { "en": "already", "es": "ya (antes de lo esperado)" },
+        { "en": "yet", "es": "todavía / ya (al final)" },
+        { "en": "headline", "es": "titular (de noticia)" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Tres adverbios clave del Present Perfect junto al vocabulario de noticias.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "just"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Todavía no he obtenido mi licencia de conducir.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Todavía no he obtenido mi licencia de conducir."
+    },
+    "answer": "I haven't got my driving license yet.",
+    "accepted_answers": [
+      "I have not got my driving license yet.",
+      "I haven't gotten my driving license yet.",
+      "I have not gotten my driving license yet.",
+      "I haven't got my driving licence yet."
+    ],
+    "explanation_md": "Para expresar *todavía no*, usamos **haven't + participio + yet** al final de la frase (nunca *yet* al principio).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "driving license"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la noticia reciente.",
+    "content": {
+      "audio_text": "Laura has just received her architecture degree.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a 'has just' + participio"
+    },
+    "answer": "Laura has just received her architecture degree.",
+    "accepted_answers": [
+      "Laura's just received her architecture degree.",
+      "Laura has just received her architecture degree",
+      "Laura's just received her architecture degree"
+    ],
+    "explanation_md": "**degree** es un título universitario (no confundir con *career*, que es la trayectoria laboral).",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "degree"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar si alguien leyó el titular.",
+    "content": {
+      "words": ["today's", "yet", "read", "headline", "you", "Have"],
+      "translation": "¿Ya has leído el titular de hoy?"
+    },
+    "answer": "Have you read today's headline yet",
+    "accepted_answers": ["Have you read today's headline yet?"],
+    "explanation_md": "El participio pasado de *read* se escribe igual (**read**) pero se pronuncia `/red/`, y **yet** cierra la pregunta.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "headline"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración afirmativa con el adverbio correcto.",
+    "content": {
+      "sentence": "The newspaper has ___ published the morning headline.",
+      "hint": "equivale a 'ya' (va entre 'has' y el participio)",
+      "options": ["yet", "already", "ever"]
+    },
+    "answer": "already",
+    "accepted_answers": [],
+    "explanation_md": "En una oración afirmativa que va en medio del verbo usamos **already** (*has already published*), nunca *yet*.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "publish"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "We haven't finished checking the final scores yet.",
+      "options": [
+        "We've already finished checking the final scores.",
+        "We just finished checking the final scores earlier.",
+        "We haven't finished checking the final scores yet."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We haven't finished checking the final scores yet.",
+    "accepted_answers": [],
+    "explanation_md": "**haven't finished ... yet** indica que la tarea sigue pendiente hasta este momento.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "finish"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error de concordancia con el sustantivo 'news'.",
+    "content": {
+      "incorrect_sentence": "The good news are already on the front page.",
+      "hint": "En inglés 'news' siempre es incontable singular"
+    },
+    "answer": "The good news is already on the front page.",
+    "accepted_answers": ["The good news is already on the front page"],
+    "explanation_md": "Aunque termina en `-s` y en español decimos *las noticias son*, **news** es incontable singular en inglés y lleva verbo en singular: **The news is...**.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "news"
+  },
+  {
+    "lesson_slug": "a2-u4-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Acabo de leer el titular de las noticias.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Acabo de leer el titular de las noticias."
+    },
+    "answer": "I've just read the news headline.",
+    "accepted_answers": [
+      "I have just read the news headline.",
+      "I've just read the headline in the news.",
+      "I have just read the headline in the news."
+    ],
+    "explanation_md": "Recuerda la fórmula fija **I've just + participio pasado** para acciones muy recientes; en español equivale a *acabo de*.",
+    "grammar": "a2-present-perfect-just-already-yet",
+    "vocab": "headline"
+  },
+
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige entre 'been' y 'gone' según si la persona regresó o no.",
+    "content": {
+      "sentence": "Lucas isn't in his office today; he has ___ to the airport.",
+      "hint": "se fue y todavía está allá o en camino",
+      "options": ["gone", "been", "went"]
+    },
+    "answer": "gone",
+    "accepted_answers": [],
+    "explanation_md": "Como Lucas **no está** aquí ahora porque se fue y sigue allá, usamos **has gone to** (si ya hubiera vuelto usaríamos *has been to*).",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "gone"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa con el participio adecuado para una experiencia de viaje.",
+    "content": {
+      "sentence": "We've ___ to Perito Moreno Glacier twice, and we loved it!",
+      "hint": "fuimos y ya regresamos (experiencia)",
+      "options": ["gone", "been", "go"]
+    },
+    "answer": "been",
+    "accepted_answers": [],
+    "explanation_md": "Cuando hablamos de lugares que visitamos y **ya regresamos**, siempre usamos **have / has been to**.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "been"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar una salida recién ocurrida.",
+    "content": {
+      "words": ["just", "flight", "has", "taken", "Our", "off"],
+      "translation": "Nuestro vuelo acaba de despegar."
+    },
+    "answer": "Our flight has just taken off",
+    "accepted_answers": ["Our flight's just taken off"],
+    "explanation_md": "El phrasal verb **take off** (*despegar*) usa el participio irregular **taken** (`take - took - taken`) en *has just taken off*.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "take off"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez has visto un volcán activo?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Alguna vez has visto un volcán activo?"
+    },
+    "answer": "Have you ever seen an active volcano?",
+    "accepted_answers": ["Have you ever seen an active volcano"],
+    "explanation_md": "Como preguntamos por una vivencia sin fecha, usamos **Have you ever seen** (participio irregular de *see*) y **an** antes de *active*.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "volcano"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Have you taken the morning ferry across the bay?",
+      "options": [
+        "Did you take the evening ferry yesterday?",
+        "Have you taken the morning ferry across the bay?",
+        "Has the ferry already left the bay?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Have you taken the morning ferry across the bay?",
+    "accepted_answers": [],
+    "explanation_md": "Presta atención al participio irregular **taken** (*take - took - taken*) y al sustantivo **ferry**.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "ferry"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta sabiendo que aún no volvieron.",
+    "content": {
+      "sentence": "The biologists ___ to the rainforest and won't return until Friday.",
+      "hint": "siguen en la selva tropical hasta el viernes",
+      "options": ["have been", "went to", "have gone"]
+    },
+    "answer": "have gone",
+    "accepted_answers": [],
+    "explanation_md": "La pista *won't return until Friday* confirma que siguen allá, por lo que debemos usar **have gone to** (y no repetir *to*).",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "rainforest"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el uso de 'gone' en una experiencia de viajes pasados.",
+    "content": {
+      "incorrect_sentence": "My sister has gone to Japan twice and has six passport stamps.",
+      "hint": "Si fue dos veces y tiene los sellos acá, ya volvió: usa 'been'"
+    },
+    "answer": "My sister has been to Japan twice and has six passport stamps.",
+    "accepted_answers": [
+      "My sister's been to Japan twice and has six passport stamps.",
+      "My sister has been to Japan twice and has six passport stamps"
+    ],
+    "explanation_md": "Un error muy común en hispanohablantes es traducir *ha ido dos veces* con *has gone*, pero en inglés con visitas completadas (*twice*) siempre decimos **has been to**.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "stamp"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Une cada lugar o transporte con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "volcano", "es": "volcán" },
+        { "en": "glacier", "es": "glaciar" },
+        { "en": "rainforest", "es": "selva tropical" },
+        { "en": "ferry", "es": "transbordador" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para relatar viajes por paisajes naturales.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "glacier"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mis abuelos fueron en un crucero el año pasado.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mis abuelos fueron en un crucero el año pasado."
+    },
+    "answer": "My grandparents went on a cruise last year.",
+    "accepted_answers": [
+      "My grandparents took a cruise last year.",
+      "My grandparents went on a cruise last year"
+    ],
+    "explanation_md": "Como aparece **last year** (fecha cerrada), usamos Past Simple (**went on a cruise**) y no Present Perfect.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "cruise"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "They have never walked through a tropical jungle.",
+      "audio_asset_id": null,
+      "hint": "Usa 'never' antes del participio 'walked'"
+    },
+    "answer": "They have never walked through a tropical jungle.",
+    "accepted_answers": [
+      "They've never walked through a tropical jungle.",
+      "They have never walked through a tropical jungle"
+    ],
+    "explanation_md": "Repasa la preposición **through** (*a través de*, vista en la Unidad 2) junto a **have never walked**.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "jungle"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hablar de tu pasaporte.",
+    "content": {
+      "words": ["four", "collected", "stamps", "I've", "already", "passport"],
+      "translation": "Ya he coleccionado cuatro sellos de pasaporte."
+    },
+    "answer": "I've already collected four passport stamps",
+    "accepted_answers": ["I have already collected four passport stamps"],
+    "explanation_md": "El modificador **passport** va delante de **stamps** (*sellos de pasaporte*), y **already** se ubica entre *I've* y *collected*.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "stamp"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa el relato con el tiempo verbal correcto para 'Last summer'.",
+    "content": {
+      "sentence": "Last summer we ___ the ferry to a quiet island.",
+      "hint": "'Last summer' indica un momento pasado cerrado",
+      "options": ["have taken", "taken", "took"]
+    },
+    "answer": "took",
+    "accepted_answers": [],
+    "explanation_md": "Aunque en la lección practicamos *have taken*, la expresión **Last summer** exige el Past Simple **took**.",
+    "grammar": "a2-present-perfect-vs-past-simple",
+    "vocab": "ferry"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y elige la opción exacta.",
+    "content": {
+      "audio_text": "Have you ever flown over a huge glacier in winter?",
+      "options": [
+        "Did you fly over the volcano last winter?",
+        "Have you ever climbed a huge glacier in winter?",
+        "Have you ever flown over a huge glacier in winter?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Have you ever flown over a huge glacier in winter?",
+    "accepted_answers": [],
+    "explanation_md": "**flown** es el participio pasado irregular de **fly** (`fly - flew - flown`).",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "glacier"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Sofía no está aquí; se ha ido al correo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sofía no está aquí; se ha ido al correo."
+    },
+    "answer": "Sofia isn't here; she's gone to the post office.",
+    "accepted_answers": [
+      "Sofia is not here; she has gone to the post office.",
+      "Sofia isn't here; she has gone to the post office.",
+      "Sofia isn't here. She's gone to the post office.",
+      "Sofia is not here. She has gone to the post office."
+    ],
+    "explanation_md": "Como Sofía todavía está en el correo o en camino, usamos **she's gone to** (nunca *she's been to* en esta situación).",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "gone"
+  },
+  {
+    "lesson_slug": "a2-u4-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el correo de viaje de Martín y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Martin\n**To:** Julia\n**Subject:** Greetings from Costa Rica!\n\nHi Julia,\n\nI'm writing from Costa Rica! I've never visited a rainforest before, and this trip has been unforgettable. Yesterday we took a small ferry across the bay and walked through the jungle with a guide. We even saw a volcano in the distance!\n\nMy sister Elena isn't with me today because she's gone to the national park museum to get some stamps for her travel notebook. We've already bought our tickets for the return cruise, and our flight takes off on Sunday morning.\n\nSee you next week!\nMartin",
+      "questions": [
+        {
+          "prompt": "¿Por qué es especial este viaje para Martín?",
+          "options": [
+            "Porque nunca antes había visitado una selva tropical",
+            "Porque es la tercera vez que va en crucero a Costa Rica",
+            "Porque trabaja como guía turístico en el parque nacional"
+          ],
+          "answer": "Porque nunca antes había visitado una selva tropical"
+        },
+        {
+          "prompt": "¿Dónde está Elena hoy?",
+          "options": [
+            "Ya regresó del museo con su cuaderno de viaje",
+            "Fue al museo del parque nacional y todavía está allá",
+            "Está navegando en el transbordador con Martín"
+          ],
+          "answer": "Fue al museo del parque nacional y todavía está allá"
+        },
+        {
+          "prompt": "¿Qué hicieron ayer Martín y su grupo?",
+          "options": [
+            "Subieron hasta la cima del volcán en avión",
+            "Compraron los pasajes de avión para el domingo",
+            "Tomaron un transbordador pequeño y caminaron por la jungla"
+          ],
+          "answer": "Tomaron un transbordador pequeño y caminaron por la jungla"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Martín dice *I've never visited a rainforest before* (experiencia nueva), usa *she's gone to the national park museum* para indicar que Elena sigue allá hoy, y cambia al Past Simple (*Yesterday we took a small ferry... and walked through the jungle*) al contar lo de ayer.",
+    "grammar": "a2-been-vs-gone",
+    "vocab": "cruise"
   }
 ]

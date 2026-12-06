@@ -97,6 +97,158 @@
     "grammar": "a2-past-continuous",
     "vocab": "shine"
   },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la descripción del clima en ese momento.",
+    "content": {
+      "sentence": "It ___ heavily when we got off the bus at the station.",
+      "hint": "con 'It' usamos was + verbo-ing",
+      "options": ["were raining", "was raining", "rain"]
+    },
+    "answer": "was raining",
+    "accepted_answers": [],
+    "explanation_md": "Para el clima con **It** en Past Continuous usamos **was + verbo-ing** (*It was raining*). Nunca uses *were* con *it*.",
+    "grammar": "a2-past-continuous",
+    "vocab": "rain"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error de concordancia en Past Continuous.",
+    "content": {
+      "incorrect_sentence": "A cold wind were blowing off the sea all afternoon.",
+      "hint": "'A cold wind' es singular; elige entre was o were"
+    },
+    "answer": "A cold wind was blowing off the sea all afternoon.",
+    "accepted_answers": [],
+    "explanation_md": "**A cold wind** es tercera persona singular (*it*), así que el auxiliar correcto es **was** (*was blowing*), no *were*.",
+    "grammar": "a2-past-continuous",
+    "vocab": "blow"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La niebla estaba cubriendo el puente a las siete.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La niebla estaba cubriendo el puente a las siete."
+    },
+    "answer": "The fog was covering the bridge at seven.",
+    "accepted_answers": [
+      "Fog was covering the bridge at seven.",
+      "The fog was covering the bridge at seven o'clock.",
+      "Fog was covering the bridge at seven o'clock.",
+      "The fog was covering the bridge at 7.",
+      "The fog was covering the bridge at 7 o'clock."
+    ],
+    "explanation_md": "**Fog** es un sustantivo incontable y concuerda en singular (**was covering**). En español decimos *a las siete*, en inglés **at seven** (sin artículo *the* delante de la hora).",
+    "grammar": "a2-past-continuous",
+    "vocab": "fog"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una pregunta en Past Continuous.",
+    "content": {
+      "words": ["thunder", "to", "loud", "Were", "listening", "the", "you"],
+      "translation": "¿Estaban escuchando el trueno fuerte?"
+    },
+    "answer": "Were you listening to the loud thunder",
+    "accepted_answers": [],
+    "explanation_md": "Con **you** preguntamos usando **Were you + verbo-ing?**, y recuerda que **listen** siempre lleva la preposición **to** delante del objeto (*listening to the loud thunder*).",
+    "grammar": "a2-past-continuous",
+    "vocab": "thunder"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la escena de la tormenta y elige la oración correcta.",
+    "content": {
+      "audio_text": "Bright lightning was lighting up the dark sky every few seconds.",
+      "options": [
+        "Thick morning fog covered the valley until ten o'clock.",
+        "A cold wind was blowing off the sea all afternoon.",
+        "Bright lightning was lighting up the dark sky every few seconds."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Bright lightning was lighting up the dark sky every few seconds.",
+    "accepted_answers": [],
+    "explanation_md": "**Lightning** (*relámpago / rayo*) también es incontable en inglés y lleva verbo singular: **was lighting up** (*estaba iluminando*).",
+    "grammar": "a2-past-continuous",
+    "vocab": "lightning"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre lo que ocurría durante el viento.",
+    "content": {
+      "sentence": "What ___ you doing while the strong wind was blowing outside?",
+      "hint": "auxiliar del Past Continuous para 'you'",
+      "options": ["was", "did", "were"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "Para **you** en Past Continuous siempre usamos **were** (*What were you doing?*). No confundas con *did*, que no se combina con *verbo-ing*.",
+    "grammar": "a2-past-continuous",
+    "vocab": "blow"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No estaba lloviendo cuando salimos del museo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No estaba lloviendo cuando salimos del museo."
+    },
+    "answer": "It wasn't raining when we left the museum.",
+    "accepted_answers": [
+      "It was not raining when we left the museum.",
+      "It wasn't raining when we went out of the museum."
+    ],
+    "explanation_md": "En inglés nunca omitas el sujeto **It** al hablar del clima (*It wasn't raining*, nunca *Wasn't raining*). El pasado irregular de *leave* es **left**.",
+    "grammar": "a2-past-continuous",
+    "vocab": "rain"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error en esta oración sobre los chicos y el relámpago.",
+    "content": {
+      "incorrect_sentence": "The children was watching the lightning from the living room window.",
+      "hint": "'children' es el plural irregular de 'child'"
+    },
+    "answer": "The children were watching the lightning from the living room window.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque **children** no termina en `-s`, es plural (*los niños / los chicos*), por lo que requiere **were watching**.",
+    "grammar": "a2-past-continuous",
+    "vocab": "lightning"
+  },
+  {
+    "lesson_slug": "a2-u7-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta para describir la niebla.",
+    "content": {
+      "sentence": "Thick fog ___ slowly across the quiet park at six o'clock.",
+      "hint": "'fog' es incontable singular en progreso",
+      "options": ["was moving", "were moving", "moving"]
+    },
+    "answer": "was moving",
+    "accepted_answers": [],
+    "explanation_md": "El Past Continuous siempre necesita el auxiliar **was / were** delante del participio en `-ing`: **was moving** (nunca *moving* solo).",
+    "grammar": "a2-past-continuous",
+    "vocab": "fog"
+  },
 
   {
     "lesson_slug": "a2-u7-l2",
@@ -199,6 +351,163 @@
     "grammar": "a2-past-continuous-when-while",
     "vocab": "while"
   },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el verbo de la acción puntual.",
+    "content": {
+      "sentence": "I ___ on the wet stairs while I was carrying the laundry.",
+      "hint": "acción corta que interrumpe: Past Simple de 'slip' (dobla la p)",
+      "options": ["was slipping", "slipped", "sliped"]
+    },
+    "answer": "slipped",
+    "accepted_answers": [],
+    "explanation_md": "La acción de fondo es *was carrying* y el resbalón puntual va en **Past Simple**: **slip -> slipped** (dobla la consonante `p`).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "slip"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal de la acción que interrumpe.",
+    "content": {
+      "incorrect_sentence": "She was washing the dishes when she was breaking her favorite mug.",
+      "hint": "Romper una taza ocurre en un instante: usa Past Simple de 'break'"
+    },
+    "answer": "She was washing the dishes when she broke her favorite mug.",
+    "accepted_answers": [
+      "She was washing the dishes when she broke her favourite mug."
+    ],
+    "explanation_md": "Un error muy común es usar Past Continuous en ambas partes. La acción breve que interrumpe después de **when** va en **Past Simple**: **broke** (*break -> broke*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "break"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Derramé té en mi cuaderno cuando sonó el teléfono.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Derramé té en mi cuaderno cuando sonó el teléfono."
+    },
+    "answer": "I spilled tea on my notebook when the phone rang.",
+    "accepted_answers": [
+      "I spilt tea on my notebook when the phone rang.",
+      "When the phone rang, I spilled tea on my notebook.",
+      "When the phone rang, I spilt tea on my notebook."
+    ],
+    "explanation_md": "El pasado de **spill** es **spilled** (o **spilt** en inglés británico), y el de **ring** es irregular: **rang**.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "spill"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un tropiezo inesperado.",
+    "content": {
+      "words": ["walking", "tripped", "was", "a", "He", "while", "cable", "over", "he"],
+      "translation": "Se tropezó con un cable mientras estaba caminando."
+    },
+    "answer": "He tripped over a cable while he was walking",
+    "accepted_answers": [],
+    "explanation_md": "El phrasal verb **trip over** significa *tropezar con* (lleva **over**, no *with*). La acción en curso tras **while** va en **was walking**.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "trip over"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el incidente y marca la oración exacta.",
+    "content": {
+      "audio_text": "Luckily, nobody was hurt when the bike crashed into the fence.",
+      "options": [
+        "He tripped over a loose cable while walking in the dark.",
+        "She spilled water on the keyboard while she was typing.",
+        "Luckily, nobody was hurt when the bike crashed into the fence."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Luckily, nobody was hurt when the bike crashed into the fence.",
+    "accepted_answers": [],
+    "explanation_md": "**crash into** significa *chocar contra* (no digas *crash with*). **nobody** concuerda siempre en singular (**was hurt**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "crash"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la anécdota completa.",
+    "content": {
+      "audio_text": "While he was running, he dropped his phone and broke the screen.",
+      "audio_asset_id": null,
+      "hint": "Acción larga con while + Past Continuous; dos acciones cortas en Past Simple"
+    },
+    "answer": "While he was running, he dropped his phone and broke the screen.",
+    "accepted_answers": [
+      "While he was running he dropped his phone and broke the screen",
+      "While he was running, he dropped his phone and broke the screen"
+    ],
+    "explanation_md": "Cuando **While** encabeza la oración, ponemos coma antes de la cláusula principal. Observa la secuencia breve: **dropped ... and broke**.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "break"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo correcto después de 'While'.",
+    "content": {
+      "sentence": "While she ___ in the dark hallway, she tripped over a backpack.",
+      "hint": "acción larga de fondo en progreso",
+      "options": ["walked", "is walking", "was walking"]
+    },
+    "answer": "was walking",
+    "accepted_answers": [],
+    "explanation_md": "Después de **while** (*mientras*) usamos **Past Continuous** (**was walking**) para describir la acción en progreso cuando ocurrió el tropiezo.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "trip over"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mientras estábamos esperando el colectivo, dos autos chocaron en la esquina.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mientras estábamos esperando el colectivo, dos autos chocaron en la esquina."
+    },
+    "answer": "While we were waiting for the bus, two cars crashed at the corner.",
+    "accepted_answers": [
+      "While we were waiting for the bus two cars crashed at the corner.",
+      "While we were waiting for the bus, two cars crashed on the corner.",
+      "Two cars crashed at the corner while we were waiting for the bus."
+    ],
+    "explanation_md": "Combina **wait for** en Past Continuous (**were waiting for**) con el choque puntual en Past Simple (**crashed**).",
+    "grammar": "a2-past-continuous",
+    "vocab": "crash"
+  },
+  {
+    "lesson_slug": "a2-u7-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la escena de fondo con el auxiliar correcto.",
+    "content": {
+      "sentence": "We ___ talking at the table when Lucas accidentally spilled his coffee.",
+      "hint": "auxiliar plural en pasado para 'We'",
+      "options": ["were", "was", "did"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "Con **we** usamos **were + verbo-ing** (**We were talking**) para describir lo que estaba pasando antes del accidente.",
+    "grammar": "a2-past-continuous",
+    "vocab": "spill"
+  },
 
   {
     "lesson_slug": "a2-u7-l3",
@@ -296,5 +605,691 @@
     "explanation_md": "Cierre de vocabulario narrativo de la Unidad 7.",
     "grammar": null,
     "vocab": "storm"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la frase con la palabra adecuada para el corte de luz.",
+    "content": {
+      "sentence": "We were watching a movie when a sudden ___ left the building dark.",
+      "hint": "significa 'corte de luz / apagón'",
+      "options": ["power outage", "flashlight", "police"]
+    },
+    "answer": "power outage",
+    "accepted_answers": [],
+    "explanation_md": "**power outage** significa *corte de luz / apagón* y se conecta con **when** como evento repentino.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "power outage"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error de concordancia con el sustantivo 'police'.",
+    "content": {
+      "incorrect_sentence": "The police was directing the traffic while the rain was falling.",
+      "hint": "En inglés, 'police' siempre concuerda en plural (were)"
+    },
+    "answer": "The police were directing the traffic while the rain was falling.",
+    "accepted_answers": [
+      "The police were directing traffic while the rain was falling."
+    ],
+    "explanation_md": "En español decimos *la policía estaba* (singular), pero en inglés **the police** es siempre plural y lleva **were** (*The police were directing...*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "police"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Usamos una linterna mientras la calle estaba oscura.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Usamos una linterna mientras la calle estaba oscura."
+    },
+    "answer": "We used a flashlight while the street was dark.",
+    "accepted_answers": [
+      "We used a torch while the street was dark."
+    ],
+    "explanation_md": "**flashlight** es *linterna* en inglés estadounidense (*torch* en británico). **while** conecta con el estado continuo en el pasado (*was dark*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "flashlight"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para narrar cómo pidieron ayuda.",
+    "content": {
+      "words": ["called", "Someone", "the", "after", "an", "accident", "ambulance"],
+      "translation": "Alguien llamó a una ambulancia después del accidente."
+    },
+    "answer": "Someone called an ambulance after the accident",
+    "accepted_answers": [],
+    "explanation_md": "¡Cuidado! En inglés **call** no lleva preposición *to* delante de la persona o servicio: decimos **called an ambulance** (nunca *called to an ambulance*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "ambulance"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha cómo terminó la excursión y elige la frase exacta.",
+    "content": {
+      "audio_text": "Fortunately, everyone reached the mountain shelter safe and sound.",
+      "options": [
+        "We lit two candles when the power outage hit our street.",
+        "Fortunately, everyone reached the mountain shelter safe and sound.",
+        "The police arrived quickly and helped direct the traffic."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Fortunately, everyone reached the mountain shelter safe and sound.",
+    "accepted_answers": [],
+    "explanation_md": "**safe and sound** (*sano y salvo*) es una frase fija muy útil para cerrar anécdotas con final feliz.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "safe and sound"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa el relato con la acción que interrumpió la escena.",
+    "content": {
+      "sentence": "While our neighbor was helping the cyclist, an ambulance ___.",
+      "hint": "suceso puntual en Past Simple",
+      "options": ["was arriving", "arrived", "arrives"]
+    },
+    "answer": "arrived",
+    "accepted_answers": [],
+    "explanation_md": "La ayuda estaba en progreso (**was helping**) y la llegada de la ambulancia es el evento puntual en **Past Simple** (**arrived**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "ambulance"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Llegamos a casa sanos y salvos después de la tormenta.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Llegamos a casa sanos y salvos después de la tormenta."
+    },
+    "answer": "We arrived home safe and sound after the storm.",
+    "accepted_answers": [
+      "We got home safe and sound after the storm.",
+      "We reached home safe and sound after the storm."
+    ],
+    "explanation_md": "Con **home** no usamos *to* después de **arrive / get / reach**: decimos **arrived home** (nunca *arrived to home*).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "safe and sound"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error en esta pregunta de sujeto en pasado.",
+    "content": {
+      "incorrect_sentence": "What did happen during the power outage last night?",
+      "hint": "Cuando 'What' es el sujeto de la pregunta, no agregues 'did'"
+    },
+    "answer": "What happened during the power outage last night?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas donde **What** o **Who** pregunta por el sujeto (*¿Qué pasó?*), el verbo va directamente en **Past Simple** (**What happened?**), sin *did*.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "power outage"
+  },
+  {
+    "lesson_slug": "a2-u7-l3",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la escena nocturna con el objeto adecuado.",
+    "content": {
+      "sentence": "I was looking for my ___ when the neighbor knocked on our door.",
+      "hint": "objeto portátil para iluminar en la oscuridad",
+      "options": ["ambulance", "storm", "flashlight"]
+    },
+    "answer": "flashlight",
+    "accepted_answers": [],
+    "explanation_md": "**look for** (*buscar*) en Past Continuous (**was looking for**) describe lo que hacías justo cuando alguien golpeó la puerta.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "flashlight"
+  },
+
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adverbio de manera correcto.",
+    "content": {
+      "sentence": "The driver turned the corner ___ because the street was wet.",
+      "hint": "adverbio de 'careful' (cuidado con la doble 'l')",
+      "options": ["carefully", "careful", "carefuly"]
+    },
+    "answer": "carefully",
+    "accepted_answers": [],
+    "explanation_md": "Para describir **cómo** dobló (*turned*), necesitamos un adverbio, no un adjetivo: *careful* + **-ly** = **carefully** (con doble `l`).",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "carefully"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los autos estaban manejando despacio durante la niebla.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los autos estaban manejando despacio durante la niebla."
+    },
+    "answer": "The cars were driving slowly during the fog.",
+    "accepted_answers": [
+      "Cars were driving slowly during the fog.",
+      "The cars drove slowly during the fog.",
+      "Cars drove slowly during the fog."
+    ],
+    "explanation_md": "El adverbio **slowly** (*despacio / lentamente*) se ubica después del verbo (**were driving slowly**).",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "slowly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir cómo cerraron la puerta.",
+    "content": {
+      "words": ["quietly", "the", "closed", "door", "while", "slept", "he", "We"],
+      "translation": "Cerramos la puerta en silencio mientras él dormía."
+    },
+    "answer": "We closed the door quietly while he slept",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el verbo tiene objeto directo (**the door**), el adverbio de manera (**quietly**) se coloca después del objeto, nunca entre el verbo y su objeto.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "quietly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota y marca la oración exacta.",
+    "content": {
+      "audio_text": "Everyone reacted calmly when the lights suddenly went out.",
+      "options": [
+        "Cars drove slowly along the icy bridge all morning.",
+        "The flight attendant spoke quietly to the passengers.",
+        "Everyone reacted calmly when the lights suddenly went out."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Everyone reacted calmly when the lights suddenly went out.",
+    "accepted_answers": [],
+    "explanation_md": "**calmly** (*con calma / serenamente*) modifica al verbo en Past Simple **reacted**.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "calmly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico entre adjetivo y adverbio irregular.",
+    "content": {
+      "incorrect_sentence": "Lucia speaks English very good and writes clearly.",
+      "hint": "'good' es adjetivo; ¿cuál es su adverbio irregular?"
+    },
+    "answer": "Lucia speaks English very well and writes clearly.",
+    "accepted_answers": [],
+    "explanation_md": "Error muy frecuente en hispanohablantes: **good** califica sustantivos (*good English*), pero para describir cómo hace algo un verbo (*speaks*) debes usar el adverbio irregular **well**.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "well"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la oración cuidando la ortografía de los adjetivos en '-y'.",
+    "content": {
+      "sentence": "With the clear map, we ___ found the trailhead in ten minutes.",
+      "hint": "adverbio de 'easy': cambia la '-y' por '-ily'",
+      "options": ["easily", "easy", "easyly"]
+    },
+    "answer": "easily",
+    "accepted_answers": [],
+    "explanation_md": "Los adjetivos terminados en consonante + `-y` (**easy**) cambian la `-y` por **-ily**: **easily** (*fácilmente*).",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "easily"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada adverbio de manera con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "slowly", "es": "lentamente / despacio" },
+        { "en": "carefully", "es": "con cuidado" },
+        { "en": "quietly", "es": "en silencio" },
+        { "en": "loudly", "es": "en voz alta / fuertemente" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro adverbios regulares en **-ly** muy frecuentes para describir cómo suceden las acciones.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "slowly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración combinando Past Continuous y adverbio.",
+    "content": {
+      "audio_text": "The fans were cheering loudly when the race ended.",
+      "audio_asset_id": null,
+      "hint": "Past Continuous (were cheering) + adverbio en -ly"
+    },
+    "answer": "The fans were cheering loudly when the race ended.",
+    "accepted_answers": ["The fans were cheering loudly when the race ended"],
+    "explanation_md": "**were cheering loudly** (*estaban alentando fuertemente*) describe la escena en curso cuando terminó la carrera (**ended**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "loudly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella trabajó duro todo el año para aprobar el examen.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella trabajó duro todo el año para aprobar el examen."
+    },
+    "answer": "She worked hard all year to pass the exam.",
+    "accepted_answers": [
+      "She worked hard all year long to pass the exam.",
+      "She worked hard the whole year to pass the exam."
+    ],
+    "explanation_md": "¡Atención! El adverbio de esfuerzo es **hard** (invariable, igual que el adjetivo). Nunca uses *hardly* aquí, porque *hardly* significa *casi nada / apenas*.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "hard"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbio irregular correcto para 'rápido'.",
+    "content": {
+      "sentence": "Don't drive so ___ on this narrow mountain road!",
+      "hint": "'fast' es un adverbio irregular sin '-ly'",
+      "options": ["fast", "fastly", "fasterly"]
+    },
+    "answer": "fast",
+    "accepted_answers": [],
+    "explanation_md": "**fast** es adjetivo y adverbio a la vez (*a fast train* / *drive fast*). La palabra *fastly* no existe en inglés.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "fast"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el motivo del retraso y selecciona la frase correcta.",
+    "content": {
+      "audio_text": "They arrived late because they were waiting for a taxi in the rain.",
+      "options": [
+        "They arrived early because they walked very fast.",
+        "They arrived late because they were waiting for a taxi in the rain.",
+        "We waited quietly until the last bus arrived."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They arrived late because they were waiting for a taxi in the rain.",
+    "accepted_answers": [],
+    "explanation_md": "**late** también funciona sin `-ly` como adverbio (*arrive late*). Recuerda que *lately* significa *últimamente*, no *tarde*.",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "late"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el adverbio inventado en esta oración.",
+    "content": {
+      "incorrect_sentence": "He ran very fastly to catch the last train.",
+      "hint": "'fast' nunca agrega -ly"
+    },
+    "answer": "He ran very fast to catch the last train.",
+    "accepted_answers": [],
+    "explanation_md": "Muchos hispanohablantes añaden `-ly` por analogía (*fastly*), pero **fast** no cambia cuando es adverbio: **ran very fast**.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "fast"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras usando el adverbio irregular correcto.",
+    "content": {
+      "words": ["played", "yesterday", "well", "team", "Our", "very", "afternoon"],
+      "translation": "Nuestro equipo jugó muy bien ayer a la tarde."
+    },
+    "answer": "Our team played very well yesterday afternoon",
+    "accepted_answers": [],
+    "explanation_md": "**well** modifica al verbo **played**, y las expresiones de tiempo (**yesterday afternoon**) van al final de la oración.",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "well"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La enfermera nos habló con calma mientras esperábamos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La enfermera nos habló con calma mientras esperábamos."
+    },
+    "answer": "The nurse spoke to us calmly while we were waiting.",
+    "accepted_answers": [
+      "The nurse talked to us calmly while we were waiting.",
+      "The nurse spoke calmly to us while we were waiting."
+    ],
+    "explanation_md": "Con **speak / talk**, incluimos **to us** (*nos habló*) seguido del adverbio **calmly** y la escena en Past Continuous (**were waiting**).",
+    "grammar": "a2-past-continuous-when-while",
+    "vocab": "calmly"
+  },
+  {
+    "lesson_slug": "a2-u7-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Distingue 'hard' de su falso amigo 'hardly'.",
+    "content": {
+      "sentence": "If you practice ___ every week, your English will improve quickly.",
+      "hint": "'con esfuerzo / intensamente', no 'apenas'",
+      "options": ["hard", "hardly", "hardily"]
+    },
+    "answer": "hard",
+    "accepted_answers": [],
+    "explanation_md": "**hard** = *con esfuerzo / mucho*; **hardly** = *apenas / casi nada* (cambia por completo el sentido).",
+    "grammar": "a2-adverbs-of-manner",
+    "vocab": "hard"
+  },
+
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el recuerdo de infancia con 'used to'.",
+    "content": {
+      "sentence": "When I was eight, I ___ ride my bike around the block every afternoon.",
+      "hint": "hábito repetido en el pasado (afirmativa)",
+      "options": ["used to", "use to", "am used to"]
+    },
+    "answer": "used to",
+    "accepted_answers": [],
+    "explanation_md": "En oraciones afirmativas para hábitos pasados que ya no existen usamos **used to + verbo base** (con la `-d` final).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "used to"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Solíamos visitar a mis abuelos cada verano.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Solíamos visitar a mis abuelos cada verano."
+    },
+    "answer": "We used to visit my grandparents every summer.",
+    "accepted_answers": [
+      "We used to visit our grandparents every summer."
+    ],
+    "explanation_md": "**used to visit** expresa una costumbre repetida en el pasado (*solíamos visitar*). Recuerda que **visit** en inglés no lleva preposición *to* delante de personas.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "grandparents"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar por un lugar donde vivía la familia.",
+    "content": {
+      "words": ["use", "in", "Did", "to", "village", "live", "family", "your", "a"],
+      "translation": "¿Tu familia solía vivir en un pueblo?"
+    },
+    "answer": "Did your family use to live in a village",
+    "accepted_answers": [],
+    "explanation_md": "¡Ojo! Al preguntar con **Did**, quitamos la `-d` final: **Did ... use to live** (nunca *Did ... used to*).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "village"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el recuerdo escolar y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "After school, children used to meet at the neighborhood playground.",
+      "options": [
+        "My cousins used to spend January on a quiet farm.",
+        "After school, children used to meet at the neighborhood playground.",
+        "Families used to play board games during power outages."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "After school, children used to meet at the neighborhood playground.",
+    "accepted_answers": [],
+    "explanation_md": "**playground** es la plaza infantil o patio de juegos, y **used to meet** indica una rutina escolar pasada.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "playground"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta en negativo con 'didn't'.",
+    "content": {
+      "sentence": "My brother didn't ___ collect coins, but now he owns eighty.",
+      "hint": "con 'didn't', 'use to' pierde la '-d'",
+      "options": ["used to", "using to", "use to"]
+    },
+    "answer": "use to",
+    "accepted_answers": [],
+    "explanation_md": "Como **didn't** ya marca el pasado, escribimos **didn't use to** (sin `-d`), igual que con cualquier otro verbo en Past Simple negativo.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "collect"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error ortográfico clásico después de 'didn't'.",
+    "content": {
+      "incorrect_sentence": "I didn't used to read comic books when I was younger.",
+      "hint": "Después de didn't, quita la '-d' de 'used'"
+    },
+    "answer": "I didn't use to read comic books when I was younger.",
+    "accepted_answers": [
+      "I did not use to read comic books when I was younger."
+    ],
+    "explanation_md": "Este es uno de los errores más frecuentes en exámenes A2: tras **didn't** siempre se escribe **use to**, sin `-d` (*didn't use to read*).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "comic book"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra de la infancia y recuerdos con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "childhood", "es": "infancia / niñez" },
+        { "en": "farm", "es": "granja / campo" },
+        { "en": "village", "es": "pueblo / aldea" },
+        { "en": "grandparents", "es": "abuelos" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario central para conversar sobre cómo era la vida años atrás.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "childhood"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la costumbre familiar del pasado.",
+    "content": {
+      "audio_text": "Our family used to play board games on rainy Sundays.",
+      "audio_asset_id": null,
+      "hint": "afirmativa: 'used to' con -d final + preposición 'on' para días"
+    },
+    "answer": "Our family used to play board games on rainy Sundays.",
+    "accepted_answers": ["Our family used to play board games on rainy Sundays"],
+    "explanation_md": "**used to play board games** (*solía jugar juegos de mesa*), y los días de la semana siempre llevan la preposición **on** (*on rainy Sundays*).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "board game"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella solía trabajar en una granja pequeña.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella solía trabajar en una granja pequeña."
+    },
+    "answer": "She used to work on a small farm.",
+    "accepted_answers": [
+      "She used to work at a small farm."
+    ],
+    "explanation_md": "En inglés decimos **work on a farm** (también se acepta *at a farm*), junto con **used to** para un empleo o hábito pasado.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "farm"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa el dato sobre hábitos musicales del pasado.",
+    "content": {
+      "sentence": "In the nineties, people ___ record favorite radio songs on cassette tapes.",
+      "hint": "oración afirmativa sobre costumbre pasada",
+      "options": ["use to", "used to", "were using"]
+    },
+    "answer": "used to",
+    "accepted_answers": [],
+    "explanation_md": "En afirmativa usamos **used to + verbo base** (**used to record**) para costumbres habituales de otra época.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "tape"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta y marca la transcripción correcta.",
+    "content": {
+      "audio_text": "Did you use to swap comic books with your classmates?",
+      "options": [
+        "Did you used to collect old comic books at school?",
+        "I didn't use to read comic books when I was ten.",
+        "Did you use to swap comic books with your classmates?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Did you use to swap comic books with your classmates?",
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en la forma correcta de pregunta: **Did you use to swap...?** (sin `-d` después de `Did`, y nunca uses *Did you used to*).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "comic book"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para hablar de recuerdos guardados.",
+    "content": {
+      "words": ["from", "photos", "keep", "I", "old", "childhood", "still", "my"],
+      "translation": "Todavía guardo fotos viejas de mi infancia."
+    },
+    "answer": "I still keep old photos from my childhood",
+    "accepted_answers": [],
+    "explanation_md": "**still** (*todavía*) va delante del verbo principal (**still keep**), y los adjetivos van antes del sustantivo (**old photos**).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "childhood"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta abierta sobre juegos del pasado.",
+    "content": {
+      "sentence": "What games ___ you use to play when there was a power outage?",
+      "hint": "auxiliar para preguntar en pasado con 'use to'",
+      "options": ["did", "were", "used"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "Las preguntas con **use to** utilizan el auxiliar **did** (*What games did you use to play?*), nunca *were* ni *used* al principio.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "board game"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi tío solía escuchar cintas en el auto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi tío solía escuchar cintas en el auto."
+    },
+    "answer": "My uncle used to listen to tapes in the car.",
+    "accepted_answers": [
+      "My uncle used to listen to cassette tapes in the car."
+    ],
+    "explanation_md": "Combina **used to** con **listen to** (recuerda siempre incluir la preposición **to** después de *listen*!).",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "tape"
+  },
+  {
+    "lesson_slug": "a2-u7-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la nota del blog de Elena sobre su infancia y responde las tres preguntas.",
+    "content": {
+      "passage_md": "**Growing Up in San Martin** — *by Elena Morales*\n\nDuring my childhood in the 1990s, life in our mountain village was very different. My grandparents lived on a small farm outside town, and my cousins and I used to stay with them every January. We didn't use to have smartphones or internet, so after helping on the farm we used to meet our friends at the village playground.\n\nOn weekends, I used to collect comic books and swap them with my neighbor Lucas. Whenever a summer storm caused a power outage, we didn't get bored: our whole family used to sit around the table and play board games by flashlight. Today San Martin is busier and has fast internet, but I still miss those quiet evenings.",
+      "questions": [
+        {
+          "prompt": "¿Qué hacían Elena y sus primos cada enero en su infancia?",
+          "options": [
+            "Se quedaban en la granja de sus abuelos y luego se reunían en el patio de juegos del pueblo",
+            "Viajaban a una ciudad grande para comprar teléfonos inteligentes",
+            "Pasaban todo el mes adentro mirando videos por internet"
+          ],
+          "answer": "Se quedaban en la granja de sus abuelos y luego se reunían en el patio de juegos del pueblo"
+        },
+        {
+          "prompt": "¿Qué coleccionaba e intercambiaba Elena con su vecino Lucas los fines de semana?",
+          "options": [
+            "Cintas de música clásica",
+            "Historietas o cómics (comic books)",
+            "Fotografías antiguas de tormentas"
+          ],
+          "answer": "Historietas o cómics (comic books)"
+        },
+        {
+          "prompt": "Según el texto, ¿qué hacía la familia cuando había un corte de luz durante una tormenta?",
+          "options": [
+            "Se aburrían enseguida y se iban a dormir temprano",
+            "Salían en auto al centro del pueblo para buscar señal",
+            "Se sentaban alrededor de la mesa a jugar juegos de mesa con linterna"
+          ],
+          "answer": "Se sentaban alrededor de la mesa a jugar juegos de mesa con linterna"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Elena relata costumbres pasadas con **used to** (*used to stay*, *used to meet*, *used to collect*, *used to play board games*) y contrasta lo que **no tenían antes** (*didn't use to have smartphones or internet*) con el presente.",
+    "grammar": "a2-used-to-past-habits",
+    "vocab": "childhood"
   }
 ]

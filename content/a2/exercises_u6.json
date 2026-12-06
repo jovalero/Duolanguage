@@ -96,6 +96,166 @@
     "grammar": "a2-will-predictions-decisions",
     "vocab": "lend"
   },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la predicción basada en una opinión.",
+    "content": {
+      "sentence": "I think the company ___ offer her the assistant role.",
+      "hint": "predicción futura después de 'I think'",
+      "options": ["is", "will", "does"]
+    },
+    "answer": "will",
+    "accepted_answers": ["'ll"],
+    "explanation_md": "Para expresar predicciones u opiniones personales sobre el futuro (especialmente con *I think, I believe, probably*) usamos **will + verbo base**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "offer"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar una decisión tomada en el momento.",
+    "content": {
+      "words": ["make", "I'll", "final", "tomorrow", "decision", "my"],
+      "translation": "Tomaré mi decisión final mañana."
+    },
+    "answer": "I'll make my final decision tomorrow",
+    "accepted_answers": ["I will make my final decision tomorrow"],
+    "explanation_md": "En inglés decimos **make a decision** (*tomar una decisión*), nunca *take a decision*.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "decision"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical después del modal 'will'.",
+    "content": {
+      "incorrect_sentence": "I'm certain he will to pass the driving test.",
+      "hint": "Los verbos modales como 'will' nunca llevan 'to' detrás"
+    },
+    "answer": "I'm certain he will pass the driving test.",
+    "accepted_answers": [
+      "I am certain he will pass the driving test.",
+      "I'm certain he'll pass the driving test.",
+      "I am certain he'll pass the driving test.",
+      "I'm certain he will pass the driving test"
+    ],
+    "explanation_md": "Después de **will** o **won't** el verbo principal va siempre en forma base **sin `to`**: decimos **will pass**, nunca *will to pass*.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "certain"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Muchos expertos predicen que el trabajo remoto crecerá.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Muchos expertos predicen que el trabajo remoto crecerá."
+    },
+    "answer": "Many experts predict that remote work will grow.",
+    "accepted_answers": [
+      "Many experts predict remote work will grow.",
+      "A lot of experts predict that remote work will grow.",
+      "A lot of experts predict remote work will grow."
+    ],
+    "explanation_md": "Después de **predict** (*predecir*) expresamos el pronóstico futuro con **will + verbo base** (**will grow**).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "predict"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el pronóstico del tiempo y elige la frase exacta.",
+    "content": {
+      "audio_text": "It's unlikely to rain today, so you won't need an umbrella.",
+      "options": [
+        "It will probably rain tonight, so bring your umbrella.",
+        "I promise I'll lend you my umbrella tomorrow morning.",
+        "It's unlikely to rain today, so you won't need an umbrella."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It's unlikely to rain today, so you won't need an umbrella.",
+    "accepted_answers": [],
+    "explanation_md": "**unlikely** significa *poco probable*, y la forma negativa **won't need** expresa lo que no hará falta.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "unlikely"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa con el auxiliar de futuro.",
+    "content": {
+      "sentence": "Don't worry, I'm certain the train ___ be late tonight.",
+      "hint": "forma negativa de 'will' para tranquilizar a alguien",
+      "options": ["don't", "isn't", "won't"]
+    },
+    "answer": "won't",
+    "accepted_answers": ["will not"],
+    "explanation_md": "Como el verbo principal es **be** en forma base (*be late*), necesitamos **won't** (*will not*), nunca *don't* ni *isn't*.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "certain"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Me ofrecerán un mejor horario? Espero que sí.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Me ofrecerán un mejor horario? Espero que sí."
+    },
+    "answer": "Will they offer me a better schedule? I hope so.",
+    "accepted_answers": [
+      "Will they offer me a better schedule? I hope they will.",
+      "Will they offer me a better schedule? I hope yes."
+    ],
+    "explanation_md": "En preguntas con **will** invertimos el sujeto: **Will they offer...?**. Y *espero que sí* en inglés natural se dice **I hope so** (nunca *I hope yes*!).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "offer"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la predicción futura.",
+    "content": {
+      "sentence": "With so much traffic, it's unlikely we ___ arrive before eight.",
+      "hint": "auxiliar de predicción futura",
+      "options": ["will", "did", "are going"]
+    },
+    "answer": "will",
+    "accepted_answers": ["'ll"],
+    "explanation_md": "Usamos **will arrive** para la predicción futura (recuerda que *are going* sin `to` sería incorrecto).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "unlikely"
+  },
+  {
+    "lesson_slug": "a2-u6-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el ofrecimiento espontáneo.",
+    "content": {
+      "audio_text": "Wait a minute! I'll help you make a decision.",
+      "audio_asset_id": null,
+      "hint": "Ofrecimiento en el momento con 'I'll'"
+    },
+    "answer": "Wait a minute! I'll help you make a decision.",
+    "accepted_answers": [
+      "Wait a minute! I will help you make a decision.",
+      "Wait a minute, I'll help you make a decision.",
+      "Wait a minute! I'll help you make a decision"
+    ],
+    "explanation_md": "Para ayudar en el acto decimos **I'll help you...**, y con *decision* usamos siempre el verbo **make**.",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "decision"
+  },
 
   {
     "lesson_slug": "a2-u6-l2",
@@ -194,6 +354,162 @@
     "grammar": null,
     "vocab": "career"
   },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la forma de futuro adecuada para un plan ya preparado.",
+    "content": {
+      "sentence": "Diego updated his CV yesterday; he ___ apply for a design job tomorrow.",
+      "hint": "plan decidido antes de hablar (sujeto 'he')",
+      "options": ["will probably", "is going to", "are going to"]
+    },
+    "answer": "is going to",
+    "accepted_answers": ["'s going to"],
+    "explanation_md": "Como Diego ya preparó su CV ayer, la postulación de mañana es una intención decidida con anticipación: **is going to apply**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "apply"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para ofrecer ayuda espontánea con un CV.",
+    "content": {
+      "words": ["help", "I'll", "resume", "your", "you", "update"],
+      "translation": "Te ayudaré a actualizar tu currículum."
+    },
+    "answer": "I'll help you update your resume",
+    "accepted_answers": ["I will help you update your resume"],
+    "explanation_md": "Para ofrecimientos inmediatos usamos **I'll + verbo**, y *currículum* en inglés estadounidense se dice **resume** (o *CV*).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "resume"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la estructura de 'going to'.",
+    "content": {
+      "incorrect_sentence": "Ana going to look for a full-time job next month.",
+      "hint": "Falta el verbo 'to be' antes de 'going to'"
+    },
+    "answer": "Ana is going to look for a full-time job next month.",
+    "accepted_answers": [
+      "Ana's going to look for a full-time job next month.",
+      "Ana is going to look for a full-time job next month"
+    ],
+    "explanation_md": "Un olvido frecuente es omitir el verbo **be**: la estructura completa es siempre **am / is / are + going to + verbo** (*Ana is going to look for...*).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "full-time"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Creo que la nueva empresa ofrecerá un buen salario.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Creo que la nueva empresa ofrecerá un buen salario."
+    },
+    "answer": "I think the new company will offer a good salary.",
+    "accepted_answers": [
+      "I think that the new company will offer a good salary.",
+      "I believe the new company will offer a good salary."
+    ],
+    "explanation_md": "Con opiniones sobre el futuro (**I think...**) usamos **will + verbo base** (**will offer**).",
+    "grammar": "a2-will-predictions-decisions",
+    "vocab": "salary"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje sobre un compromiso laboral y marca la opción exacta.",
+    "content": {
+      "audio_text": "I'm meeting two colleagues after work to discuss our project.",
+      "options": [
+        "I worked with two colleagues before leaving the office.",
+        "I'm meeting two colleagues after work to discuss our project.",
+        "I'll probably meet my colleagues next Monday morning."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'm meeting two colleagues after work to discuss our project.",
+    "accepted_answers": [],
+    "explanation_md": "Para un encuentro ya acordado con hora y participantes usamos el Present Continuous futuro: **I'm meeting**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "colleague"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para una decisión tomada en el mismo instante.",
+    "content": {
+      "sentence": "Oh, you forgot to attach your resume! Wait, I ___ send it from my laptop.",
+      "hint": "decisión espontánea al notar un problema",
+      "options": ["am going to", "go to", "'ll"]
+    },
+    "answer": "'ll",
+    "accepted_answers": ["will"],
+    "explanation_md": "Cuando decides ayudar en el momento en que surge algo inesperado (*Wait, ...*), el inglés exige **will / 'll**, no *going to*.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "resume"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Vas a postularte para ese puesto de tiempo completo?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Vas a postularte para ese puesto de tiempo completo?"
+    },
+    "answer": "Are you going to apply for that full-time position?",
+    "accepted_answers": [
+      "Are you going to apply for that full-time job?",
+      "Are you going to apply for that full-time role?"
+    ],
+    "explanation_md": "Para solicitar un puesto o beca usamos **apply for** (mientras que *apply to* se usa frente al nombre de una empresa o universidad).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "apply"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el auxiliar adecuado para 'going to'.",
+    "content": {
+      "sentence": "They ___ going to ask for a higher salary at Friday's meeting.",
+      "hint": "forma de 'be' para 'They'",
+      "options": ["are", "will", "is"]
+    },
+    "answer": "are",
+    "accepted_answers": ["'re"],
+    "explanation_md": "Con el sujeto plural **They** formamos la intención futura usando **are going to**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "salary"
+  },
+  {
+    "lesson_slug": "a2-u6-l2",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal en esta reacción espontánea.",
+    "content": {
+      "incorrect_sentence": "Is that your colleague calling? Okay, I answer the phone for you.",
+      "hint": "Para decisiones tomadas en el acto no usamos Present Simple, sino 'will'"
+    },
+    "answer": "Is that your colleague calling? Okay, I'll answer the phone for you.",
+    "accepted_answers": [
+      "Is that your colleague calling? Okay, I will answer the phone for you.",
+      "Is that your colleague calling? OK, I'll answer the phone for you.",
+      "Is that your colleague calling? OK, I will answer the phone for you."
+    ],
+    "explanation_md": "Un error típico del español (*¡Yo atiendo!*) es usar presente simple (*I answer*). En inglés las decisiones espontáneas siempre van con **I'll + verbo**: **I'll answer**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "colleague"
+  },
 
   {
     "lesson_slug": "a2-u6-l3",
@@ -291,5 +607,717 @@
     "explanation_md": "Cierre de vocabulario de la Unidad 6 sobre planes y eventos.",
     "grammar": null,
     "vocab": "guest"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar correcto para un evento familiar ya reservado.",
+    "content": {
+      "sentence": "My parents ___ celebrating their twentieth anniversary at a hotel this Saturday.",
+      "hint": "Present Continuous para una cita confirmada (sujeto plural)",
+      "options": ["will", "are", "is"]
+    },
+    "answer": "are",
+    "accepted_answers": ["'re"],
+    "explanation_md": "Como el festejo ya tiene lugar y fecha fijos (*at a hotel this Saturday*) y el sujeto es plural (**My parents**), usamos **are celebrating**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "anniversary"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para confirmar una reserva para esta noche.",
+    "content": {
+      "words": ["for", "table", "tonight", "We're", "a", "reserving", "eight"],
+      "translation": "Reservamos una mesa para ocho esta noche (ya coordinado)."
+    },
+    "answer": "We're reserving a table for eight tonight",
+    "accepted_answers": ["We are reserving a table for eight tonight"],
+    "explanation_md": "Usamos **We're reserving... tonight** (Present Continuous con valor futuro) para acciones ya puestas en marcha en nuestra agenda.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "reserve"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error de preposición con el verbo 'invite'.",
+    "content": {
+      "incorrect_sentence": "We're inviting to all our neighbors to the party.",
+      "hint": "'invite' se une directamente a las personas invitadas sin 'to'"
+    },
+    "answer": "We're inviting all our neighbors to the party.",
+    "accepted_answers": [
+      "We are inviting all our neighbors to the party.",
+      "We're inviting all our neighbours to the party.",
+      "We are inviting all our neighbours to the party.",
+      "We're inviting all our neighbors to the party"
+    ],
+    "explanation_md": "Por traducción literal del español (*invitar a los vecinos*), suele sobrar el primer *to*: el patrón correcto es **invite + persona + to + evento** (*inviting our neighbors to the party*).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "invite"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Vamos a visitar a mis abuelos este fin de semana.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Vamos a visitar a mis abuelos este fin de semana."
+    },
+    "answer": "We're visiting my grandparents this weekend.",
+    "accepted_answers": [
+      "We are visiting my grandparents this weekend.",
+      "We're going to visit my grandparents this weekend.",
+      "We are going to visit my grandparents this weekend."
+    ],
+    "explanation_md": "Para visitas familiares del fin de semana ya acordadas funcionan tanto el Present Continuous (**We're visiting**) como **We're going to visit** (¡sin *to* después de *visit*!).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "weekend"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el mensaje sobre la agenda y marca la frase exacta.",
+    "content": {
+      "audio_text": "Paula is arranging the meeting room for Friday morning.",
+      "options": [
+        "Paula already reserved the meeting room last Tuesday.",
+        "Paula won't arrange any meetings until next month.",
+        "Paula is arranging the meeting room for Friday morning."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Paula is arranging the meeting room for Friday morning.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **arrange** significa *organizar / coordinar* los detalles de una reunión o evento.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "arrange"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre un turno ya agendado en el calendario.",
+    "content": {
+      "sentence": "Check the calendar: what time ___ Dr. Gomez seeing you tomorrow?",
+      "hint": "cita ya confirmada en Present Continuous",
+      "options": ["does", "is", "will to"]
+    },
+    "answer": "is",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar por la hora de un turno ya fijado en la agenda usamos **what time is + sujeto + verbo-ing** (*is Dr. Gomez seeing you...?*).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "calendar"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Quién está organizando la cena de aniversario?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Quién está organizando la cena de aniversario?"
+    },
+    "answer": "Who is arranging the anniversary dinner?",
+    "accepted_answers": [
+      "Who's arranging the anniversary dinner?",
+      "Who is organizing the anniversary dinner?",
+      "Who's organizing the anniversary dinner?"
+    ],
+    "explanation_md": "Usamos **Who is arranging...?** en Present Continuous porque se refiere a la organización activa de un festejo próximo.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "arrange"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre un horario confirmado en el calendario.",
+    "content": {
+      "sentence": "I have our calendar open: we ___ meeting the travel agent at four.",
+      "hint": "cita agendada con Present Continuous",
+      "options": ["'re", "will be to", "going"]
+    },
+    "answer": "'re",
+    "accepted_answers": ["are"],
+    "explanation_md": "Un encuentro con hora precisa (**at four**) anotado en el calendario usa **we're meeting**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "calendar"
+  },
+  {
+    "lesson_slug": "a2-u6-l3",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el error al formar el Present Continuous futuro.",
+    "content": {
+      "incorrect_sentence": "They will having a picnic in the park this weekend.",
+      "hint": "Con verbo en '-ing' usamos 'are', no 'will'"
+    },
+    "answer": "They are having a picnic in the park this weekend.",
+    "accepted_answers": [
+      "They're having a picnic in the park this weekend.",
+      "They are having a picnic in the park this weekend",
+      "They're having a picnic in the park this weekend"
+    ],
+    "explanation_md": "No mezcles **will** con un verbo en **-ing**: el Present Continuous futuro se forma con **am / is / are + verbo-ing** (**They are having**).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "weekend"
+  },
+
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para una rutina habitual frente a una acción temporal.",
+    "content": {
+      "sentence": "Lucas normally ___ by train, though this week he is driving.",
+      "hint": "'normally' indica hábito (Present Simple en tercera persona)",
+      "options": ["commutes", "is commuting", "commute"]
+    },
+    "answer": "commutes",
+    "accepted_answers": [],
+    "explanation_md": "**normally** señala una rutina habitual, por lo que usamos Present Simple (**commutes** con `-s` para *he*), mientras que *this week* usa Present Continuous (*is driving*).",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "commute"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la frase respetando la regla de los verbos de estado.",
+    "content": {
+      "sentence": "Excuse me, I ___ this chart; could you explain it again?",
+      "hint": "'understand' es verbo mental de estado y no lleva '-ing'",
+      "options": ["am not understanding", "don't understand", "doesn't understand"]
+    },
+    "answer": "don't understand",
+    "accepted_answers": ["do not understand"],
+    "explanation_md": "Aunque ocurra en este momento, **understand** es un **verbo de estado** (mental), por lo que en inglés no lleva `-ing`: siempre decimos **I don't understand**.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "understand"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar a quién pertenece un objeto.",
+    "content": {
+      "words": ["belong", "Does", "notebook", "someone", "to", "that"],
+      "translation": "¿Ese cuaderno le pertenece a alguien?"
+    },
+    "answer": "Does that notebook belong to someone",
+    "accepted_answers": ["Does that notebook belong to someone?"],
+    "explanation_md": "**belong to** (*pertenecer a*) es un verbo de estado que siempre va en tiempo simple (**Does ... belong to**), nunca en *-ing*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "belong"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Prefiero trabajar desde casa los viernes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Prefiero trabajar desde casa los viernes."
+    },
+    "answer": "I prefer working from home on Fridays.",
+    "accepted_answers": [
+      "I prefer to work from home on Fridays.",
+      "I prefer working at home on Fridays."
+    ],
+    "explanation_md": "**prefer** es un verbo de estado (nunca *I am preferring*), y con días de la semana habituales usamos **on Fridays**.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "prefer"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste entre rutina y hoy, y marca la opción exacta.",
+    "content": {
+      "audio_text": "Our manager usually works downtown, but she's visiting the Lima office today.",
+      "options": [
+        "Our manager is working downtown today because of a deadline.",
+        "Our manager usually works downtown, but she's visiting the Lima office today.",
+        "Our manager never visits the Lima office during the week."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Our manager usually works downtown, but she's visiting the Lima office today.",
+    "accepted_answers": [],
+    "explanation_md": "Contraste clásico: **usually works** (Present Simple para hábito) vs. **she's visiting ... today** (Present Continuous para excepción temporal).",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "manager"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa con la forma correcta del verbo de estado 'seem'.",
+    "content": {
+      "sentence": "The new deadline ___ realistic for our small team.",
+      "hint": "'seem' (parecer) es verbo de estado en tercera persona singular",
+      "options": ["is seeming", "seem", "seems"]
+    },
+    "answer": "seems",
+    "accepted_answers": [],
+    "explanation_md": "**seem** expresa una percepción o estado, no una acción física, por eso no se usa en continuo (*is seeming*) y lleva **-s** con *The new deadline*: **seems**.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "seem"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error con el verbo de estado 'believe'.",
+    "content": {
+      "incorrect_sentence": "I am believing that teamwork makes projects easier.",
+      "hint": "'believe' (creer) es un verbo mental de estado y rechaza '-ing'"
+    },
+    "answer": "I believe that teamwork makes projects easier.",
+    "accepted_answers": [
+      "I believe teamwork makes projects easier.",
+      "I believe that teamwork makes projects easier",
+      "I believe teamwork makes projects easier"
+    ],
+    "explanation_md": "Aunque estés pensando eso ahora mismo, **believe** es un verbo de estado y siempre va en **Present Simple** (**I believe**), nunca *I am believing*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "believe"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "commute", "es": "viajar al trabajo / estudio" },
+        { "en": "believe", "es": "creer" },
+        { "en": "belong", "es": "pertenecer" },
+        { "en": "mean", "es": "significar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos clave de rutina laboral y estados mentales o de pertenencia.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "mean"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Recuerdas la fecha límite de este informe?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Recuerdas la fecha límite de este informe?"
+    },
+    "answer": "Do you remember the deadline for this report?",
+    "accepted_answers": [
+      "Do you remember the deadline of this report?",
+      "Do you remember this report's deadline?"
+    ],
+    "explanation_md": "**remember** es un verbo mental de estado, así que preguntamos con **Do you remember...?**, nunca *Are you remembering...?*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "remember"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta.",
+    "content": {
+      "audio_text": "What does this English word mean in Spanish?",
+      "audio_asset_id": null,
+      "hint": "Usa el auxiliar 'does' con el verbo de estado 'mean'"
+    },
+    "answer": "What does this English word mean in Spanish?",
+    "accepted_answers": ["What does this English word mean in Spanish"],
+    "explanation_md": "**mean** (*significar*) nunca va en `-ing` para preguntar definiciones: siempre preguntamos **What does ... mean?**.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "mean"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar qué están haciendo ahora.",
+    "content": {
+      "words": ["before", "finishing", "the", "We're", "report", "Friday's", "deadline"],
+      "translation": "Estamos terminando el informe antes de la fecha límite del viernes."
+    },
+    "answer": "We're finishing the report before Friday's deadline",
+    "accepted_answers": ["We are finishing the report before Friday's deadline"],
+    "explanation_md": "**finish** sí describe una acción en progreso, por eso usamos **We're finishing** para hablar de una tarea actual antes de *Friday's deadline*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "deadline"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta aunque la frase diga 'now'.",
+    "content": {
+      "sentence": "Wait a second — I ___ your manager's email address now!",
+      "hint": "'remember' es verbo de estado aunque aparezca 'now'",
+      "options": ["am remembering", "remember", "remembers"]
+    },
+    "answer": "remember",
+    "accepted_answers": [],
+    "explanation_md": "¡Trampa clásica de examen! Aunque aparezca **now**, el verbo **remember** es de estado y va en Present Simple (**I remember**), no en *-ing*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "remember"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario en la oficina y marca la opción exacta.",
+    "content": {
+      "audio_text": "This blue folder belongs to the manager, not to me.",
+      "options": [
+        "The manager is looking for her blue folder right now.",
+        "This notebook doesn't belong to anyone in our office.",
+        "This blue folder belongs to the manager, not to me."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This blue folder belongs to the manager, not to me.",
+    "accepted_answers": [],
+    "explanation_md": "**belong** siempre va seguido de **to**: *belongs to the manager*.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "belong"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar el verbo de estado 'prefer'.",
+    "content": {
+      "incorrect_sentence": "Right now I am preferring tea because coffee is too strong.",
+      "hint": "'prefer' expresa preferencia (estado) y no se usa con '-ing'"
+    },
+    "answer": "Right now I prefer tea because coffee is too strong.",
+    "accepted_answers": ["Right now I prefer tea because coffee is too strong"],
+    "explanation_md": "Incluso con **Right now**, los verbos de gusto y preferencia (**prefer, like, love, hate, want**) se conjugan en **Present Simple**: **I prefer**.",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "prefer"
+  },
+  {
+    "lesson_slug": "a2-u6-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella cree que nuestro gerente está hablando con un cliente ahora.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella cree que nuestro gerente está hablando con un cliente ahora."
+    },
+    "answer": "She believes our manager is talking to a client right now.",
+    "accepted_answers": [
+      "She believes that our manager is talking to a client right now.",
+      "She believes our manager is speaking to a client right now.",
+      "She believes that our manager is speaking with a client right now.",
+      "She believes our manager is talking to a customer right now."
+    ],
+    "explanation_md": "Combina ambos mundos en una sola frase: **She believes** (verbo de estado -> Present Simple) y **is talking ... right now** (acción en curso -> Present Continuous).",
+    "grammar": "a2-present-simple-vs-continuous-stative",
+    "vocab": "believe"
+  },
+
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige entre 'do' y 'make' para hablar de deberes escolares.",
+    "content": {
+      "sentence": "You have to ___ your homework before watching TV.",
+      "hint": "tareas escolares y deberes usan 'do'",
+      "options": ["do", "make", "take"]
+    },
+    "answer": "do",
+    "accepted_answers": [],
+    "explanation_md": "Aunque en español decimos *hacer la tarea*, en inglés las tareas y deberes siempre van con **do**: **do your homework** (y *homework* es incontable, sin `-s`).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "homework"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la colocación correcta con 'mistakes'.",
+    "content": {
+      "sentence": "Don't worry if you ___ a few mistakes while practicing.",
+      "hint": "cometer errores en inglés usa 'make'",
+      "options": ["do", "make", "take"]
+    },
+    "answer": "make",
+    "accepted_answers": [],
+    "explanation_md": "Con *errores* usamos siempre **make a mistake / make mistakes**, nunca *do mistakes*.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "mistake"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para pedir un favor con cortesía.",
+    "content": {
+      "words": ["me", "Could", "do", "favor", "you", "a"],
+      "translation": "¿Podrías hacerme un favor?"
+    },
+    "answer": "Could you do me a favor",
+    "accepted_answers": ["Could you do me a favor?", "Could you do me a favour?"],
+    "explanation_md": "Colocación fija indispensable: **do someone a favor** (*hacerle un favor a alguien*), nunca *make a favor*.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "favor"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Voy a hacer un curso de inglés el próximo mes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Voy a hacer un curso de inglés el próximo mes."
+    },
+    "answer": "I'm going to do an English course next month.",
+    "accepted_answers": [
+      "I am going to do an English course next month.",
+      "I'm going to take an English course next month.",
+      "I am going to take an English course next month."
+    ],
+    "explanation_md": "Para cursos y estudios usamos **do a course** (o *take a course*), nunca *make a course*; y como es un plan pensado de antemano, usamos **going to**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "course"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la propuesta de equipo y marca la frase exacta.",
+    "content": {
+      "audio_text": "Let's make clear plans before booking the conference room.",
+      "options": [
+        "We already did clear plans for the conference hall.",
+        "Let's make clear plans before booking the conference room.",
+        "They're going to cancel their plans for the conference."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Let's make clear plans before booking the conference room.",
+    "accepted_answers": [],
+    "explanation_md": "Con *planes* usamos siempre **make plans** (*make a plan / make plans*), igual que *make a decision*.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "plan"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige entre 'do' y 'make' para hablar de un proyecto grupal.",
+    "content": {
+      "sentence": "Next week our team is going to ___ a science project.",
+      "hint": "proyectos y trabajos escolares usan 'do'",
+      "options": ["make", "doing", "do"]
+    },
+    "answer": "do",
+    "accepted_answers": [],
+    "explanation_md": "Las actividades de estudio y trabajo como **do a project, do an exercise, do homework** van con **do** (en forma base después de *is going to*).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "project"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'do' y 'make'.",
+    "content": {
+      "incorrect_sentence": "I did a small mistake on my history exam yesterday.",
+      "hint": "En inglés los errores usan 'make' (en pasado: 'made')"
+    },
+    "answer": "I made a small mistake on my history exam yesterday.",
+    "accepted_answers": [
+      "I made a small mistake in my history exam yesterday.",
+      "I made a small mistake on my history exam yesterday"
+    ],
+    "explanation_md": "Un error muy habitual en hispanohablantes es decir *do a mistake* por traducir *hacer*: la expresión correcta en pasado es **made a mistake**.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "mistake"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Une cada término académico con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "homework", "es": "tarea escolar" },
+        { "en": "subject", "es": "materia escolar" },
+        { "en": "grade", "es": "calificación / nota" },
+        { "en": "scholarship", "es": "beca" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Palabras frecuentes para hablar de estudios, notas y becas.",
+    "grammar": "a2-do-vs-make",
+    "vocab": "subject"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Espero que ganes esa beca universitaria.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Espero que ganes esa beca universitaria."
+    },
+    "answer": "I hope you'll win that university scholarship.",
+    "accepted_answers": [
+      "I hope you will win that university scholarship.",
+      "I hope you win that university scholarship.",
+      "I hope you'll get that university scholarship.",
+      "I hope you will get that university scholarship."
+    ],
+    "explanation_md": "Con **I hope** expresamos deseos futuros usando **will / 'll** (o presente simple con sentido futuro).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "scholarship"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "She got an excellent grade in her favorite subject.",
+      "audio_asset_id": null,
+      "hint": "Fíjate en 'grade' (nota) y 'subject' (materia)"
+    },
+    "answer": "She got an excellent grade in her favorite subject.",
+    "accepted_answers": [
+      "She got an excellent grade in her favourite subject.",
+      "She got an excellent grade in her favorite subject"
+    ],
+    "explanation_md": "**grade** significa *calificación/nota* y **subject** significa *materia/asignatura* (falso amigo: no significa 'sujeto' aquí).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "grade"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar confianza en una meta de estudio.",
+    "content": {
+      "words": ["pass", "going", "the", "We're", "exam", "to"],
+      "translation": "Vamos a aprobar el examen."
+    },
+    "answer": "We're going to pass the exam",
+    "accepted_answers": ["We are going to pass the exam"],
+    "explanation_md": "Aprobar un examen se dice **pass an exam** (nunca *approve an exam*!), y con **going to** expresamos seguridad o intención.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "exam"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa este ofrecimiento espontáneo con 'will' o 'going to'.",
+    "content": {
+      "sentence": "Oh, you left your folder upstairs! Don't get up — I ___ do you a favor and get it.",
+      "hint": "decisión espontánea tomada en el acto",
+      "options": ["will", "am going to", "make"]
+    },
+    "answer": "will",
+    "accepted_answers": ["'ll"],
+    "explanation_md": "Como decides ayudar en ese preciso segundo (*Don't get up...*), usamos **will** (y la colocación fija **do you a favor**).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "favor"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta sobre el próximo semestre y marca la opción exacta.",
+    "content": {
+      "audio_text": "Are you going to study a new subject next semester?",
+      "options": [
+        "Did you study a difficult subject last semester?",
+        "Will you probably finish your course next week?",
+        "Are you going to study a new subject next semester?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Are you going to study a new subject next semester?",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar por intenciones académicas ya pensadas usamos **Are you going to + verbo base**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "subject"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Vamos a hacer planes para el proyecto mañana.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Vamos a hacer planes para el proyecto mañana."
+    },
+    "answer": "We're going to make plans for the project tomorrow.",
+    "accepted_answers": [
+      "We are going to make plans for the project tomorrow.",
+      "We're going to make a plan for the project tomorrow.",
+      "We are going to make a plan for the project tomorrow."
+    ],
+    "explanation_md": "Con *planes* usamos **make plans** (y recuerda *going to* delante de *make* para una intención futura).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "plan"
+  },
+  {
+    "lesson_slug": "a2-u6-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el correo de Mateo a su compañera Clara y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Mateo\n**To:** Clara\n**Subject:** Next semester and tomorrow's study session\n\nHi Clara,\n\nI have exciting plans for next semester! I'm going to do an evening business course because I want to apply for an international scholarship in October. Right now, I'm finishing my last history project and studying hard for Friday's exam.\n\nYesterday I made a small mistake in my biology homework, so my teacher asked me to review that unit again. I prefer studying in the morning, and I think my final grades will be high enough for the scholarship.\n\nWait — are we still meeting at the library at four tomorrow? Could you do me a favor and bring your notes from last week?\n\nBest,\nMateo",
+      "questions": [
+        {
+          "prompt": "¿Por qué va a hacer Mateo un curso nocturno de negocios?",
+          "options": [
+            "Porque quiere postularse a una beca internacional en octubre",
+            "Porque reprobó su proyecto final de historia",
+            "Porque prefiere estudiar por la noche en lugar de la mañana"
+          ],
+          "answer": "Porque quiere postularse a una beca internacional en octubre"
+        },
+        {
+          "prompt": "¿Qué problema tuvo Mateo ayer con su tarea de biología?",
+          "options": [
+            "Olvidó entregar la tarea antes de la fecha límite",
+            "Cometió un pequeño error y su docente le pidió repasar esa unidad",
+            "Perdió los apuntes de biología en la biblioteca"
+          ],
+          "answer": "Cometió un pequeño error y su docente le pidió repasar esa unidad"
+        },
+        {
+          "prompt": "¿Qué favor le pide Mateo a Clara para mañana?",
+          "options": [
+            "Que le preste dinero para pagar el curso nocturno",
+            "Que haga su proyecto de historia por él",
+            "Que lleve sus apuntes de la semana pasada a la biblioteca"
+          ],
+          "answer": "Que lleve sus apuntes de la semana pasada a la biblioteca"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Mateo combina **going to do a course** (plan previo), **made a small mistake in my biology homework** (colocación correcta con *make* y *homework* singular), **I prefer studying** (verbo de estado sin `-ing`), **will be high enough** (predicción) y **are we still meeting... tomorrow?** (cita acordada).",
+    "grammar": "a2-do-vs-make",
+    "vocab": "scholarship"
   }
 ]

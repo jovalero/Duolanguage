@@ -1,0 +1,1347 @@
+[
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Interpreta este cartel de museo y elige la palabra correcta.",
+    "content": {
+      "sentence": "Notice: Taking photos with flash is strictly ___. You mustn't use a flash here.",
+      "hint": "equivale a 'prohibido'",
+      "options": ["prohibited", "allowed", "available"]
+    },
+    "answer": "prohibited",
+    "accepted_answers": [],
+    "explanation_md": "En carteles públicos estilo A2 Key, **prohibited** y **not allowed** equivalen a una prohibición con **mustn't**.",
+    "grammar": "a2-have-to-must",
+    "vocab": "prohibited"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Interpreta el aviso 'FREE ENTRY ON SUNDAYS' eligiendo el modal adecuado.",
+    "content": {
+      "sentence": "Notice: 'FREE ENTRY ON SUNDAYS'. That means you ___ pay for a ticket on Sunday.",
+      "hint": "no es necesario pagar (pero puedes entrar)",
+      "options": ["don't have to", "mustn't", "has to"]
+    },
+    "answer": "don't have to",
+    "accepted_answers": [],
+    "explanation_md": "**Free entry** significa que **no hace falta pagar** (**don't have to pay**), nunca *mustn't* (que significaría *está prohibido pagar*).",
+    "grammar": "a2-have-to-must",
+    "vocab": "free entry"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa el cartel de mantenimiento con el tiempo verbal correcto para 'since Monday'.",
+    "content": {
+      "sentence": "Sorry! The main museum entrance ___ since Monday for repairs.",
+      "hint": "'since' indica un estado que empezó el lunes y sigue hoy",
+      "options": ["has been closed", "was closing", "closes"]
+    },
+    "answer": "has been closed",
+    "accepted_answers": [],
+    "explanation_md": "Con la pista temporal **since + punto del pasado** (*since Monday*) usamos **Present Perfect**: **has been closed**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "closed"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar que acompaña a 'already' en Present Perfect.",
+    "content": {
+      "sentence": "We ___ already checked the website, and seats for tonight's concert are still available.",
+      "hint": "auxiliar del Present Perfect con 'we'",
+      "options": ["have", "did", "are"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "Con **already + participio pasado** (*checked*) el auxiliar para *we* es **have** (*We have already checked*).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "available"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El horario de atención del banco cambió el mes pasado.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El horario de atención del banco cambió el mes pasado."
+    },
+    "answer": "The bank's opening hours changed last month.",
+    "accepted_answers": [
+      "The opening hours of the bank changed last month."
+    ],
+    "explanation_md": "**Last month** marca un momento pasado terminado, por lo que usamos **Past Simple (changed)** y **opening hours** en plural.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "opening hours"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No está permitido comer ni beber dentro de la biblioteca.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No está permitido comer ni beber dentro de la biblioteca."
+    },
+    "answer": "Eating and drinking are not allowed inside the library.",
+    "accepted_answers": [
+      "Eating or drinking is not allowed inside the library.",
+      "Eating and drinking aren't allowed inside the library.",
+      "You are not allowed to eat or drink inside the library.",
+      "Food and drinks are not allowed inside the library."
+    ],
+    "explanation_md": "**Not allowed** es la forma más frecuente en carteles públicos para expresar prohibición junto con **mustn't**.",
+    "grammar": "a2-have-to-must",
+    "vocab": "allowed"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Debemos mantener despejada la salida de emergencia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Debemos mantener despejada la salida de emergencia."
+    },
+    "answer": "We have to keep the emergency exit clear.",
+    "accepted_answers": [
+      "We must keep the emergency exit clear."
+    ],
+    "explanation_md": "**Have to** o **must** expresan obligación de seguridad, y **emergency exit** se traduce como *salida de emergencia*.",
+    "grammar": "a2-have-to-must",
+    "vocab": "exit"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras del cartel de la boletería.",
+    "content": {
+      "words": ["buy", "queue", "tickets", "to", "here", "Please"],
+      "translation": "Por favor haga fila aquí para comprar entradas."
+    },
+    "answer": "Please queue here to buy tickets",
+    "accepted_answers": [],
+    "explanation_md": "Observa la combinación de imperativo cortés (**Please queue here**) + infinitivo de propósito (**to buy tickets**).",
+    "grammar": "a2-have-to-must",
+    "vocab": "queue here"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras en Present Perfect con 'already'.",
+    "content": {
+      "words": ["entrance", "used", "side", "have", "the", "already", "We"],
+      "translation": "Ya hemos usado la entrada lateral."
+    },
+    "answer": "We have already used the side entrance",
+    "accepted_answers": [],
+    "explanation_md": "**Already** se coloca entre **have** y el participio pasado (**used**).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "entrance"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso por altavoz y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Warning: The floor is wet after cleaning, so passengers mustn't run near the exit.",
+      "options": [
+        "Warning: The floor is wet after cleaning, so passengers mustn't run near the exit.",
+        "Notice: Free entry is available for students from nine until five.",
+        "Reminder: The ticket office is closed on public holidays."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Warning: The floor is wet after cleaning, so passengers mustn't run near the exit.",
+    "accepted_answers": [],
+    "explanation_md": "**Warning** anticipa un peligro, y **mustn't run** prohíbe correr cerca de la salida.",
+    "grammar": "a2-have-to-must",
+    "vocab": "warning"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el anuncio sobre horarios y marca la frase exacta.",
+    "content": {
+      "audio_text": "Summer opening hours start tomorrow; the pool will stay open until eight.",
+      "options": [
+        "Summer opening hours start tomorrow; the pool will stay open until eight.",
+        "The swimming pool has been closed since last Tuesday morning.",
+        "Swimming lessons are prohibited for children under six without an adult."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Summer opening hours start tomorrow; the pool will stay open until eight.",
+    "accepted_answers": [],
+    "explanation_md": "El **Present Simple** (*start tomorrow*) se usa habitualmente para horarios oficiales fijos.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "opening hours"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta.",
+    "content": {
+      "audio_text": "Are student discounts still available at the ticket office?",
+      "audio_asset_id": null,
+      "hint": "revisa la doble 'l' o 'b' en 'available'"
+    },
+    "answer": "Are student discounts still available at the ticket office?",
+    "accepted_answers": [],
+    "explanation_md": "**Available** (*disponible*) se escribe `a-v-a-i-l-a-b-l-e` y concuerda con *discounts* en plural (**Are...**).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "available"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error modal grave al expresar una prohibición.",
+    "content": {
+      "incorrect_sentence": "Pets don't have to enter the supermarket; look at the sign.",
+      "hint": "un cartel de prohibición usa 'not allowed' o 'mustn't', nunca 'don't have to'"
+    },
+    "answer": "Pets are not allowed to enter the supermarket; look at the sign.",
+    "accepted_answers": [
+      "Pets aren't allowed to enter the supermarket; look at the sign.",
+      "Pets mustn't enter the supermarket; look at the sign.",
+      "Pets must not enter the supermarket; look at the sign.",
+      "Pets are not allowed to enter the supermarket, look at the sign."
+    ],
+    "explanation_md": "¡Error muy frecuente en exámenes A2! **Don't have to** significa *no es obligatorio* (pero sí opcional); para prohibiciones usamos **aren't allowed to** o **mustn't**.",
+    "grammar": "a2-have-to-must",
+    "vocab": "allowed"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal según la pista 'yesterday'.",
+    "content": {
+      "incorrect_sentence": "The library is closed yesterday because of a power outage.",
+      "hint": "'yesterday' exige verbo en pasado"
+    },
+    "answer": "The library was closed yesterday because of a power outage.",
+    "accepted_answers": [],
+    "explanation_md": "Con una referencia pasada terminada como **yesterday**, el verbo *to be* debe ir en **Past Simple**: **was closed**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "closed"
+  },
+  {
+    "lesson_slug": "a2-u12-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término de carteles urbanos con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "entrance", "es": "entrada (acceso)" },
+        { "en": "exit", "es": "salida" },
+        { "en": "free entry", "es": "entrada gratuita" },
+        { "en": "warning", "es": "advertencia / aviso" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario básico para interpretar avisos en museos, aeropuertos y estaciones.",
+    "grammar": null,
+    "vocab": "entrance"
+  },
+
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma de futuro adecuada para una decisión en el momento.",
+    "content": {
+      "sentence": "Wait a second — I ___ check my calendar and confirm my seat right now.",
+      "hint": "decisión espontánea tomada en el instante",
+      "options": ["will", "am going to", "confirmed"]
+    },
+    "answer": "will",
+    "accepted_answers": [],
+    "explanation_md": "Para decisiones inmediatas u ofrecimientos en el momento de hablar (*Wait a second...*), usamos **will**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "confirm"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la predicción basada en una señal visible.",
+    "content": {
+      "sentence": "Look at those dark clouds! They ___ cancel the outdoor music event.",
+      "hint": "evidencia visible ahora mismo -> be going to",
+      "options": ["are going to", "will be", "canceled"]
+    },
+    "answer": "are going to",
+    "accepted_answers": [],
+    "explanation_md": "Cuando hay evidencia clara en el presente (*Look at those dark clouds!*), usamos **be going to** (**are going to cancel**).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "event"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta en Present Perfect con el adverbio final correcto.",
+    "content": {
+      "sentence": "Have you replied to Carla's birthday invitation ___?",
+      "hint": "va al final en preguntas de Present Perfect ('¿ya?')",
+      "options": ["yet", "already", "ago"]
+    },
+    "answer": "yet",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas y negaciones de Present Perfect colocamos **yet** al final de la oración (*Have you replied... yet?*).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "invitation"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa este comienzo típico de correo de disculpa.",
+    "content": {
+      "sentence": "I'm writing to ___ for missing yesterday's study meeting.",
+      "hint": "después de 'to' va el verbo en forma base",
+      "options": ["apologize", "apologizing", "apologized"]
+    },
+    "answer": "apologize",
+    "accepted_answers": [],
+    "explanation_md": "Fórmula clave para correos A2: **I'm writing to apologize for + -ing** (*para disculparme por...*).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "apologize"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Te reenviaré el correo con los horarios ahora mismo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Te reenviaré el correo con los horarios ahora mismo."
+    },
+    "answer": "I will forward you the email with the schedule right now.",
+    "accepted_answers": [
+      "I'll forward you the email with the schedule right now.",
+      "I'll forward the email with the schedule to you right now.",
+      "I will forward the email with the schedule to you right now.",
+      "I'll forward you the email with the timetable right now.",
+      "I will forward you the email with the timetable right now."
+    ],
+    "explanation_md": "Como te ofreces a hacer algo en este instante (*ahora mismo*), usamos **will ('ll) + forward**.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "forward"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ya hemos cancelado la reserva del hotel.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ya hemos cancelado la reserva del hotel."
+    },
+    "answer": "We have already canceled the hotel reservation.",
+    "accepted_answers": [
+      "We've already canceled the hotel reservation.",
+      "We have already cancelled the hotel reservation.",
+      "We've already cancelled the hotel reservation.",
+      "We have already canceled the hotel booking.",
+      "We've already canceled the hotel booking."
+    ],
+    "explanation_md": "En Present Perfect afirmativo, **already** va entre **have** y el participio (**canceled / cancelled**).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "cancel"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar dónde dejó el recado.",
+    "content": {
+      "words": ["short", "on", "note", "fridge", "a", "She", "the", "left"],
+      "translation": "Ella dejó una nota corta en la heladera."
+    },
+    "answer": "She left a short note on the fridge",
+    "accepted_answers": [],
+    "explanation_md": "Pasado irregular de *leave* (**left**) + **on the fridge** (*pegada sobre la superficie de la heladera*).",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "note"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar si va a firmar el formulario.",
+    "content": {
+      "words": ["bottom", "going", "add", "signature", "Are", "the", "to", "you", "at", "your"],
+      "translation": "¿Vas a agregar tu firma al pie?"
+    },
+    "answer": "Are you going to add your signature at the bottom",
+    "accepted_answers": [],
+    "explanation_md": "Pregunta con **be going to** para planes: **Are you going to add...?**, y **at the bottom** (*al pie*).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "signature"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha este correo breve y marca la opción exacta.",
+    "content": {
+      "audio_text": "Dear Mateo, thank you for your invitation. I'm coming to the dinner at eight on Saturday.",
+      "options": [
+        "Dear Mateo, thank you for your invitation. I'm coming to the dinner at eight on Saturday.",
+        "Best regards, Mateo. Please forward your signature before Monday afternoon.",
+        "Hi Mateo, I apologize because we canceled the concert two days ago."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Dear Mateo, thank you for your invitation. I'm coming to the dinner at eight on Saturday.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **Present Continuous** (**I'm coming... on Saturday**) para confirmar una cita ya organizada con fecha y hora.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "dear"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el cierre del correo y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "I'll confirm our meeting tomorrow morning. Best regards, Sofia.",
+      "options": [
+        "I'll confirm our meeting tomorrow morning. Best regards, Sofia.",
+        "I've left a phone note on your desk. See you next week, Sofia.",
+        "We're going to invite twenty guests to our event in May."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'll confirm our meeting tomorrow morning. Best regards, Sofia.",
+    "accepted_answers": [],
+    "explanation_md": "**Best regards** es el cierre amable estándar para correos semiformal y formal en inglés A2.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "regards"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el mensaje sobre la novedad.",
+    "content": {
+      "audio_text": "We have just received the wedding invitation.",
+      "audio_asset_id": null,
+      "hint": "'just' va entre 'have' y el participio pasado"
+    },
+    "answer": "We have just received the wedding invitation.",
+    "accepted_answers": [
+      "We've just received the wedding invitation."
+    ],
+    "explanation_md": "Para noticias recién ocurridas (*acabamos de recibir*) usamos **have just + participio pasado**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "invitation"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe esta disculpa breve.",
+    "content": {
+      "audio_text": "I apologize, but I'll have to cancel our lunch.",
+      "audio_asset_id": null,
+      "hint": "incluye la contracción 'I'll'"
+    },
+    "answer": "I apologize, but I'll have to cancel our lunch.",
+    "accepted_answers": [
+      "I apologize, but I will have to cancel our lunch.",
+      "I apologize but I'll have to cancel our lunch.",
+      "I apologize but I will have to cancel our lunch.",
+      "I apologise, but I'll have to cancel our lunch.",
+      "I apologise, but I will have to cancel our lunch."
+    ],
+    "explanation_md": "**I'll have to + verbo** (*tendré que...*) expresa una obligación futura.",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "apologize"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para que concuerde con 'yet'.",
+    "content": {
+      "incorrect_sentence": "Did you forward the message yet? I need it today.",
+      "hint": "'yet' pide Present Perfect en inglés estándar de examen"
+    },
+    "answer": "Have you forwarded the message yet? I need it today.",
+    "accepted_answers": [],
+    "explanation_md": "En exámenes de nivel A2, **yet** se combina con **Present Perfect** (**Have you forwarded... yet?**), no con *Did*.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "forward"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la mezcla de 'will' con 'going to'.",
+    "content": {
+      "incorrect_sentence": "We will going to organize a charity event next Friday.",
+      "hint": "con 'going to' se usa el verbo 'to be', nunca 'will'"
+    },
+    "answer": "We are going to organize a charity event next Friday.",
+    "accepted_answers": [
+      "We're going to organize a charity event next Friday.",
+      "We are going to organise a charity event next Friday.",
+      "We're going to organise a charity event next Friday."
+    ],
+    "explanation_md": "¡Error típico! **Going to** siempre va precedido por **am / is / are**, jamás por *will* (**We are going to organize**).",
+    "grammar": "a2-will-vs-going-to",
+    "vocab": "event"
+  },
+  {
+    "lesson_slug": "a2-u12-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra clave de correos electrónicos con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "dear", "es": "estimado / querido" },
+        { "en": "regards", "es": "saludos cordiales" },
+        { "en": "confirm", "es": "confirmar" },
+        { "en": "signature", "es": "firma" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario indispensable para abrir, confirmar y cerrar notas o correos electrónicos.",
+    "grammar": null,
+    "vocab": "dear"
+  },
+
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el conector de contraste que introduce una cláusula completa.",
+    "content": {
+      "sentence": "___ the museum was crowded, we really enjoyed the exhibition.",
+      "hint": "conector seguido de sujeto + verbo ('aunque')",
+      "options": ["Although", "However", "Despite"]
+    },
+    "answer": "Although",
+    "accepted_answers": [],
+    "explanation_md": "**Although** (*aunque*) siempre va seguido de **sujeto + verbo** (*the museum was crowded*); *despite* va seguido de sustantivo o `-ing` y *however* empieza oración nueva con coma.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "although"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa el contraste usando el conector que va antes de una coma.",
+    "content": {
+      "sentence": "The train was delayed; ___, we arrived on time for the play.",
+      "hint": "conector seguido de coma ('sin embargo')",
+      "options": ["however", "although", "because"]
+    },
+    "answer": "however",
+    "accepted_answers": [],
+    "explanation_md": "**However** (*sin embargo*) enlaza dos ideas completas después de punto o punto y coma y siempre lleva **coma** detrás.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "however"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición correcta delante del sustantivo 'the heavy rain'.",
+    "content": {
+      "sentence": "___ the heavy rain, the outdoor concert wasn't canceled.",
+      "hint": "va seguido de frase nominal ('a pesar de')",
+      "options": ["Despite", "Although", "However"]
+    },
+    "answer": "Despite",
+    "accepted_answers": [],
+    "explanation_md": "**Despite** (*a pesar de*) es una preposición y va seguida directamente de un **sustantivo** o **verbo-ing** (*Despite the heavy rain*), sin *of*.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "despite"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la oración para indicar la alternativa elegida.",
+    "content": {
+      "sentence": "We didn't have enough cash, so we paid by card ___.",
+      "hint": "equivale a 'en su lugar / en cambio' al final de la frase",
+      "options": ["instead", "besides", "therefore"]
+    },
+    "answer": "instead",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **instead** va al final de la oración significa *en su lugar / en cambio* (sin *of*).",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "instead"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nos quedamos en casa porque empezó una tormenta fuerte.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nos quedamos en casa porque empezó una tormenta fuerte."
+    },
+    "answer": "We stayed at home because a heavy storm started.",
+    "accepted_answers": [
+      "We stayed home because a heavy storm started.",
+      "We stayed at home because a strong storm started.",
+      "We stayed home because a strong storm started."
+    ],
+    "explanation_md": "**Because** introduce la causa o motivo; además recuerda que *stay at home* (o *stay home*) no lleva *in*.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "because"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cuál fue la razón principal de tu decisión?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Cuál fue la razón principal de tu decisión?"
+    },
+    "answer": "What was the main reason for your decision?",
+    "accepted_answers": [
+      "What was the main reason behind your decision?"
+    ],
+    "explanation_md": "¡Preposición clave! En español decimos *razón de*, pero en inglés siempre decimos **reason for** (*the reason for your decision*).",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "reason"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella habla inglés con fluidez y también entiende portugués.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella habla inglés con fluidez y también entiende portugués."
+    },
+    "answer": "She speaks fluent English and also understands Portuguese.",
+    "accepted_answers": [
+      "She speaks English fluently and also understands Portuguese.",
+      "She speaks fluent English and she also understands Portuguese.",
+      "She speaks English fluently and she also understands Portuguese."
+    ],
+    "explanation_md": "**Also** se ubica justo **delante** del verbo principal (**also understands**), a diferencia de *too*, que va al final.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "also"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar causa con 'because'.",
+    "content": {
+      "words": ["an", "it", "raining", "took", "was", "because", "umbrella", "I"],
+      "translation": "Llevé un paraguas porque estaba lloviendo."
+    },
+    "answer": "I took an umbrella because it was raining",
+    "accepted_answers": [],
+    "explanation_md": "Combina una acción en Past Simple (**took**) con una razón en Past Continuous encabezada por **because**.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "because"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras usando 'instead of' + gerundio.",
+    "content": {
+      "words": ["taking", "bus", "of", "We", "the", "instead", "walked"],
+      "translation": "Caminamos en lugar de tomar el colectivo."
+    },
+    "answer": "We walked instead of taking the bus",
+    "accepted_answers": [],
+    "explanation_md": "Después de **instead of** (preposición **of**), el verbo va siempre en **-ing**: **instead of taking**.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "instead"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso de tránsito y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The bridge was under repair; therefore, drivers had to take another route.",
+      "options": [
+        "The bridge was under repair; therefore, drivers had to take another route.",
+        "The bridge was under repair; however, traffic moved very fast all morning.",
+        "Despite the bridge repairs, all buses arrived ten minutes early."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The bridge was under repair; therefore, drivers had to take another route.",
+    "accepted_answers": [],
+    "explanation_md": "**Therefore,** (*por lo tanto*) introduce la consecuencia lógica del hecho anterior.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "therefore"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el argumento y elige la frase exacta.",
+    "content": {
+      "audio_text": "Cycling saves money; moreover, it keeps you fit and reduces pollution.",
+      "options": [
+        "Cycling saves money; moreover, it keeps you fit and reduces pollution.",
+        "Although cycling is healthy, I sold my old mountain bike last summer.",
+        "I prefer taking the subway instead of driving during rush hour."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Cycling saves money; moreover, it keeps you fit and reduces pollution.",
+    "accepted_answers": [],
+    "explanation_md": "**Moreover,** (*además / es más*) suma un argumento adicional que refuerza la idea anterior.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "moreover"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'besides'.",
+    "content": {
+      "audio_text": "I am too tired to go out; besides, it is getting late.",
+      "audio_asset_id": null,
+      "hint": "'besides' agrega una razón extra al argumento"
+    },
+    "answer": "I am too tired to go out; besides, it is getting late.",
+    "accepted_answers": [
+      "I'm too tired to go out; besides, it's getting late.",
+      "I am too tired to go out, besides, it is getting late.",
+      "I'm too tired to go out, besides, it's getting late.",
+      "I am too tired to go out besides it is getting late."
+    ],
+    "explanation_md": "**Besides,** añade una excusa o motivo adicional (*además, ya se está haciendo tarde*).",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "besides"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico de duplicar 'although' con 'but'.",
+    "content": {
+      "incorrect_sentence": "Although the tickets were expensive, but we bought two.",
+      "hint": "en inglés nunca van juntos 'although' y 'but' en la misma oración"
+    },
+    "answer": "Although the tickets were expensive, we bought two.",
+    "accepted_answers": [
+      "Although the tickets were expensive we bought two."
+    ],
+    "explanation_md": "¡Error típico! En inglés **although** ya expresa contraste por sí solo, así que **nunca** agregamos *but* en la segunda cláusula.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "although"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición sobrante después de 'Despite'.",
+    "content": {
+      "incorrect_sentence": "Despite of the noisy street, I slept very well.",
+      "hint": "'despite' nunca lleva 'of' (a diferencia de 'in spite of')"
+    },
+    "answer": "Despite the noisy street, I slept very well.",
+    "accepted_answers": [
+      "In spite of the noisy street, I slept very well.",
+      "Despite the noisy street I slept very well."
+    ],
+    "explanation_md": "Decimos **despite + sustantivo** o **in spite of + sustantivo**, pero **jamás `despite of`**.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "despite"
+  },
+  {
+    "lesson_slug": "a2-u12-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Conecta cada conector lógico con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "although", "es": "aunque" },
+        { "en": "however", "es": "sin embargo" },
+        { "en": "despite", "es": "a pesar de" },
+        { "en": "therefore", "es": "por lo tanto" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro conectores clave que elevan la cohesión de tus mensajes y textos escritos.",
+    "grammar": null,
+    "vocab": "reason"
+  },
+
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige entre 'told' y 'said' cuando aparece la persona ('me') justo después.",
+    "content": {
+      "sentence": "The receptionist ___ me that our room was already clean.",
+      "hint": "si mencionas directamente a la persona ('me'), usa...",
+      "options": ["told", "said", "spoke"]
+    },
+    "answer": "told",
+    "accepted_answers": [],
+    "explanation_md": "Regla de oro: **tell + persona** (**told me**). *Say* nunca va seguido directamente por un pronombre de persona sin *to*.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "tell"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el verbo correcto cuando NO se menciona a quién le hablaron.",
+    "content": {
+      "sentence": "Mateo ___ that the subway line was delayed.",
+      "hint": "no hay persona objeto después del verbo -> ...",
+      "options": ["said", "told", "asked"]
+    },
+    "answer": "said",
+    "accepted_answers": [],
+    "explanation_md": "Cuando no nombramos a la persona oyente antes de *that*, usamos **say** (**Mateo said that...**), nunca *Mateo told that*.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "say"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa el pedido indirecto después de 'asked us'.",
+    "content": {
+      "sentence": "The librarian asked us ___ quietly inside the reading room.",
+      "hint": "ask + persona + to + verbo base",
+      "options": ["to speak", "speak", "speaking"]
+    },
+    "answer": "to speak",
+    "accepted_answers": [],
+    "explanation_md": "Para reportar pedidos u órdenes en inglés usamos **ask / tell + persona + to + infinitivo** (**asked us to speak**), nunca subjuntivo como en español (*nos pidió que habláramos*).",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "ask"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia negativa en estilo indirecto.",
+    "content": {
+      "sentence": "The lifeguard warned swimmers ___ too far from the beach.",
+      "hint": "'not' siempre va ANTES de 'to + verbo'",
+      "options": ["not to swim", "to not swimming", "don't swim"]
+    },
+    "answer": "not to swim",
+    "accepted_answers": [],
+    "explanation_md": "Las órdenes o advertencias negativas reportadas colocan **not** delante de *to*: **warned swimmers not to swim**.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "warn"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Recuérdale a tu hermana que lleve su pasaporte.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Recuérdale a tu hermana que lleve su pasaporte."
+    },
+    "answer": "Remind your sister to take her passport.",
+    "accepted_answers": [
+      "Remind your sister to bring her passport."
+    ],
+    "explanation_md": "**Remind** significa *hacerle recordar a alguien* y sigue la estructura **remind + persona + to + verbo** (*never* uses *remember* here!).",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "remind"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El médico me aconsejó que descansara dos días.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El médico me aconsejó que descansara dos días."
+    },
+    "answer": "The doctor advised me to rest for two days.",
+    "accepted_answers": [
+      "The doctor advised me to rest two days."
+    ],
+    "explanation_md": "El verbo **advise** (*aconsejar*, con *s*) también lleva **persona + to + verbo**: **advised me to rest**.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "advise"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hubo una queja, pero el gerente ofreció una solución rápida.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hubo una queja, pero el gerente ofreció una solución rápida."
+    },
+    "answer": "There was a complaint, but the manager offered a quick solution.",
+    "accepted_answers": [
+      "There was a complaint, however, the manager offered a quick solution.",
+      "There was a complaint; however, the manager offered a quick solution.",
+      "There was a complaint but the manager offered a quick solution.",
+      "There was a complaint, but the manager offered a fast solution."
+    ],
+    "explanation_md": "Para *hubo* en singular usamos **There was** (*There was a complaint*), conectado con el contraste **but / however**.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "solution"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar lo que acordó el grupo.",
+    "content": {
+      "words": ["early", "to", "agreed", "outside", "Everyone", "meet"],
+      "translation": "Todos acordaron reunirse afuera temprano."
+    },
+    "answer": "Everyone agreed to meet outside early",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **agree** va seguido de **to + infinitivo**: **agreed to meet** (*acordaron reunirse*).",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "agree"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar el motivo del reclamo.",
+    "content": {
+      "words": ["late", "parcel", "because", "complaint", "her", "wrote", "arrived", "She", "a"],
+      "translation": "Ella escribió una queja porque su paquete llegó tarde."
+    },
+    "answer": "She wrote a complaint because her parcel arrived late",
+    "accepted_answers": [],
+    "explanation_md": "En inglés decimos **write / make a complaint** (*hacer un reclamo*) seguido del conector causal **because**.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "complaint"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el recado de la recepcionista y elige la oración exacta.",
+    "content": {
+      "audio_text": "The receptionist told the guests not to forget their room keys at breakfast.",
+      "options": [
+        "The receptionist told the guests not to forget their room keys at breakfast.",
+        "The receptionist said the guests to leave their suitcases near the exit.",
+        "The hotel manager warned visitors although the elevator was working again."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The receptionist told the guests not to forget their room keys at breakfast.",
+    "accepted_answers": [],
+    "explanation_md": "Estructura completa del pedido negativo: **told the guests not to forget...**",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "receptionist"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el resumen del caso y marca la opción exacta.",
+    "content": {
+      "audio_text": "Although the delivery was delayed, the company offered a fair solution right away.",
+      "options": [
+        "Although the delivery was delayed, the company offered a fair solution right away.",
+        "Despite the company offered a solution, the customer wrote a long letter.",
+        "However the hotel was noisy, the receptionist gave us a better room."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Although the delivery was delayed, the company offered a fair solution right away.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el uso impecable de **Although + cláusula** seguido de la solución principal.",
+    "grammar": "a2-linking-words-contrast-reason",
+    "vocab": "solution"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el recado en estilo indirecto.",
+    "content": {
+      "audio_text": "She told me to confirm the booking before noon.",
+      "audio_asset_id": null,
+      "hint": "tell + persona + to + verbo"
+    },
+    "answer": "She told me to confirm the booking before noon.",
+    "accepted_answers": [],
+    "explanation_md": "**Told me to confirm** reporta una indicación concreta dada por otra persona.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "tell"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico entre 'said' y 'told'.",
+    "content": {
+      "incorrect_sentence": "Carlos said me that the museum entrance was on the left.",
+      "hint": "'said' no puede ir directo antes de 'me'"
+    },
+    "answer": "Carlos told me that the museum entrance was on the left.",
+    "accepted_answers": [
+      "Carlos told me the museum entrance was on the left.",
+      "Carlos said to me that the museum entrance was on the left.",
+      "Carlos said that the museum entrance was on the left."
+    ],
+    "explanation_md": "¡Error #1 de hispanohablantes! Decimos **told me** (*me dijo*), nunca *said me* (o bien *said to me*).",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "say"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Reescribe este pedido negativo con la estructura correcta del inglés.",
+    "content": {
+      "incorrect_sentence": "Our teacher asked us that we don't arrive late.",
+      "hint": "en inglés no usamos 'that we don't', sino '(not) to + verbo'"
+    },
+    "answer": "Our teacher asked us not to arrive late.",
+    "accepted_answers": [],
+    "explanation_md": "En español traducimos *nos pidió que no llegáramos*, pero en inglés siempre usamos infinitivo: **asked us not to arrive late**.",
+    "grammar": "a2-reported-requests-say-tell",
+    "vocab": "ask"
+  },
+  {
+    "lesson_slug": "a2-u12-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada verbo de reporte o trámite con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "remind", "es": "recordarle a alguien" },
+        { "en": "advise", "es": "aconsejar" },
+        { "en": "warn", "es": "advertir" },
+        { "en": "complaint", "es": "queja / reclamo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro palabras frecuentes al transmitir mensajes o gestionar un reclamo.",
+    "grammar": null,
+    "vocab": "advise"
+  },
+
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en First Conditional sobre tu meta final.",
+    "content": {
+      "sentence": "If you pass the final A2 exam, you ___ earn your official certificate.",
+      "hint": "resultado probable en futuro (First Conditional)",
+      "options": ["will", "won't", "did"]
+    },
+    "answer": "will",
+    "accepted_answers": [],
+    "explanation_md": "En el **First Conditional**, la cláusula con *if* va en Present Simple (**If you pass**) y el resultado lleva **will + verbo base** (**will earn**).",
+    "grammar": "a2-first-conditional",
+    "vocab": "certificate"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar que completa el Present Perfect con 'already'.",
+    "content": {
+      "sentence": "We ___ already finished the grammar review for Units 1 to 12.",
+      "hint": "auxiliar del Present Perfect para 'we'",
+      "options": ["have", "were", "did"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "**Have already finished** indica una acción completada antes de lo esperado con relevancia en el presente.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "review"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el pronombre relativo para 'small details'.",
+    "content": {
+      "sentence": "Pay attention to small details ___ help you choose the right verb tense.",
+      "hint": "pronombre relativo para cosas ('que / los cuales')",
+      "options": ["which", "who", "where"]
+    },
+    "answer": "which",
+    "accepted_answers": [],
+    "explanation_md": "*Details* son elementos o cosas, así que conectamos con **which** (o *that*), nunca *who*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "detail"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Elige el determinante correcto antes de 'advice' (sustantivo incontable).",
+    "content": {
+      "sentence": "Our teacher gave us ___ practical advice before the practice test.",
+      "hint": "'advice' es incontable en inglés (nunca lleva 'a' ni 'many')",
+      "options": ["some", "a", "many"]
+    },
+    "answer": "some",
+    "accepted_answers": [],
+    "explanation_md": "¡Ojo! A diferencia del español (*un consejo / muchos consejos*), **advice** es incontable en inglés: usamos **some advice** (o *a piece of advice*), nunca *an advice* ni *many advices*.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "advice"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si practicas un poco todos los días, alcanzarás tu objetivo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si practicas un poco todos los días, alcanzarás tu objetivo."
+    },
+    "answer": "If you practice a little every day, you will reach your goal.",
+    "accepted_answers": [
+      "If you practice a little every day, you'll reach your goal.",
+      "If you practise a little every day, you will reach your goal.",
+      "If you practise a little every day, you'll reach your goal.",
+      "If you practice a little every day you will reach your goal.",
+      "If you practice a little every day you'll reach your goal."
+    ],
+    "explanation_md": "Repaso de **First Conditional** (**If you practice..., you will reach...**) junto al cuantificador **a little**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "goal"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: En mi opinión, esa es la mejor opción para el examen.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En mi opinión, esa es la mejor opción para el examen."
+    },
+    "answer": "In my opinion, that is the best choice for the exam.",
+    "accepted_answers": [
+      "In my opinion, that's the best choice for the exam.",
+      "In my opinion that is the best choice for the exam.",
+      "In my opinion, that is the best option for the exam.",
+      "In my opinion, that's the best option for the exam."
+    ],
+    "explanation_md": "Recuerda la frase hecha **In my opinion** (con **in**, no *on*) y el superlativo irregular **the best**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "opinion"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras en Present Perfect.",
+    "content": {
+      "words": ["paragraph", "already", "have", "the", "I", "second", "read"],
+      "translation": "Ya he leído el segundo párrafo."
+    },
+    "answer": "I have already read the second paragraph",
+    "accepted_answers": [],
+    "explanation_md": "El participio pasado de *read* se escribe igual (**read**), aunque se pronuncia como el color *red*, y sigue a **have already**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "paragraph"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar un First Conditional de estudio.",
+    "content": {
+      "words": ["good", "you", "summary", "read", "will", "If", "a", "carefully", "write", "you"],
+      "translation": "Si lees con cuidado escribirás un buen resumen."
+    },
+    "answer": "If you read carefully you will write a good summary",
+    "accepted_answers": [],
+    "explanation_md": "Integra el adverbio de manera **carefully** con el **First Conditional** (*If you read..., you will write...*).",
+    "grammar": "a2-first-conditional",
+    "vocab": "summary"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo para el examen y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Read every question twice before choosing the correct answer, because small time words matter.",
+      "options": [
+        "Read every question twice before choosing the correct answer, because small time words matter.",
+        "Write a short paragraph explaining your favorite hobby before closing the app.",
+        "Ask your teammate where the certificate ceremony is taking place next week."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Read every question twice before choosing the correct answer, because small time words matter.",
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en **before choosing** (`before + -ing`) y el contraste causal con **because**.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "correct"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el estudio y marca la opción exacta.",
+    "content": {
+      "audio_text": "The study advice that our coach gave us made the reading section much easier.",
+      "options": [
+        "The study advice that our coach gave us made the reading section much easier.",
+        "The summary that the author published had several surprising details.",
+        "The weekly review that we did on Monday helped us remember irregular verbs."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The study advice that our coach gave us made the reading section much easier.",
+    "accepted_answers": [],
+    "explanation_md": "Cláusula relativa con **that** (*the study advice that our coach gave us*) combinada con comparativo (**much easier**).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "advice"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la reflexión en pasado.",
+    "content": {
+      "audio_text": "Taking the morning exam was the right choice for me.",
+      "audio_asset_id": null,
+      "hint": "sujeto en -ing ('Taking...') + verbo en singular ('was')"
+    },
+    "answer": "Taking the morning exam was the right choice for me.",
+    "accepted_answers": [],
+    "explanation_md": "**Choice** (*elección*) es el sustantivo correspondiente al verbo *choose*.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "choice"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico del First Conditional en la cláusula con 'If'.",
+    "content": {
+      "incorrect_sentence": "If she will read the whole paragraph, she'll write a clearer summary.",
+      "hint": "después de 'If' va Present Simple, nunca 'will'"
+    },
+    "answer": "If she reads the whole paragraph, she'll write a clearer summary.",
+    "accepted_answers": [
+      "If she reads the whole paragraph, she will write a clearer summary.",
+      "If she reads the whole paragraph she'll write a clearer summary.",
+      "If she reads the whole paragraph she will write a clearer summary."
+    ],
+    "explanation_md": "¡Regla clave antes del examen! Nunca pongas **will** en la parte de **If**: usamos **If she reads** (con `-s` de tercera persona).",
+    "grammar": "a2-first-conditional",
+    "vocab": "summary"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 13,
+    "type": "match_pairs",
+    "prompt": "Une cada término de evaluación y lectura con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "paragraph", "es": "párrafo" },
+        { "en": "summary", "es": "resumen" },
+        { "en": "advice", "es": "consejo" },
+        { "en": "certificate", "es": "certificado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario final para abordar con seguridad el Examen de Certificación A2.",
+    "grammar": null,
+    "vocab": "review"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 14,
+    "type": "rephrase",
+    "prompt": "Reescribe el consejo usando la palabra clave para formar un First Conditional.",
+    "content": {
+      "original_sentence": "Practice speaking every day and you will reach your English goal.",
+      "keyword": "if"
+    },
+    "answer": "You will reach your English goal if you practice speaking every day.",
+    "accepted_answers": [
+      "If you practice speaking every day, you will reach your English goal.",
+      "You'll reach your English goal if you practice speaking every day.",
+      "If you practice speaking every day, you'll reach your English goal.",
+      "You will reach your English goal if you practise speaking every day.",
+      "If you practise speaking every day, you will reach your English goal."
+    ],
+    "explanation_md": "Al transformar un imperativo + *and* en condicional con **if**, la condición va en Present Simple (**if you practice**) y el resultado con **will**.",
+    "grammar": "a2-first-conditional",
+    "vocab": "goal"
+  },
+  {
+    "lesson_slug": "a2-u12-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee este mensaje de preparación estilo Cambridge A2 Key y responde las preguntas.",
+    "content": {
+      "passage_md": "**From:** Academic Coordinator\n**Subject:** Final A2 Practice & Exam Tips\n\nDear students,\n\nCongratulations on reaching Unit 12! Over the past months, you **have learned** how to talk about travel, health, feelings, inventions, and everyday rules. Before you take the final exam, read this quick **review** carefully:\n\n1. **Read every detail:** In the reading section, check the second **paragraph** or notice carefully before choosing your answer.\n2. **Watch time clues:** Use *Past Simple* for finished moments (*yesterday, two years ago*) and *Present Perfect* for life experiences (*ever, never, already, yet*).\n3. **Remember our advice:** **If** you check your spelling and apostrophes, you **will** avoid silly mistakes!\n\nOur **goal** is simple: everyone **who** scores 80% or higher **will receive** an official **A2 certificate**. Good luck!",
+      "questions": [
+        {
+          "prompt": "What score do students need to earn the A2 certificate?",
+          "options": [
+            "80% or higher",
+            "70% or higher",
+            "100% only"
+          ],
+          "answer": "80% or higher"
+        },
+        {
+          "prompt": "Which tense should students use with expressions like 'yesterday' or 'two years ago'?",
+          "options": [
+            "Past Simple",
+            "Present Perfect",
+            "Present Continuous"
+          ],
+          "answer": "Past Simple"
+        },
+        {
+          "prompt": "According to the email, how can students avoid silly mistakes?",
+          "options": [
+            "By checking their spelling and apostrophes",
+            "By skipping the second paragraph",
+            "By writing only short summaries"
+          ],
+          "answer": "By checking their spelling and apostrophes"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Todo listo para el examen final A2! Repasaste lectura comprensiva, tiempos verbales, condicionales, cláusulas relativas y consejos de precisión.",
+    "grammar": "a2-tense-review-present-past-perfect",
+    "vocab": "certificate"
+  }
+]

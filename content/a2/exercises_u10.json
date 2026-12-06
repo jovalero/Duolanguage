@@ -1,0 +1,1323 @@
+[
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adjetivo correcto para describir cómo se sintió la persona.",
+    "content": {
+      "sentence": "I felt ___ during the three-hour lecture because nothing interesting happened.",
+      "hint": "estado de ánimo de la persona (-ed)",
+      "options": ["bored", "boring", "bore"]
+    },
+    "answer": "bored",
+    "accepted_answers": [],
+    "explanation_md": "Usamos la terminación **-ed** (**bored**) para describir cómo **se siente** una persona (*estuve aburrido*), nunca *boring* (que significa *aburrido como rasgo o cosa*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "bored"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para calificar el documental.",
+    "content": {
+      "sentence": "Nobody finished watching that documentary; it was really ___.",
+      "hint": "rasgo de la cosa que provoca aburrimiento (-ing)",
+      "options": ["boring", "bored", "bores"]
+    },
+    "answer": "boring",
+    "accepted_answers": [],
+    "explanation_md": "Cuando describimos la **película, clase o cosa** que causa la emoción usamos **-ing** (**boring** = *fue aburrido*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "boring"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa cómo estaban los excursionistas después de caminar.",
+    "content": {
+      "sentence": "After walking twelve kilometers uphill, the hikers were completely ___.",
+      "hint": "cómo se sentían ellos ('agotados')",
+      "options": ["exhausted", "exhausting", "exhaust"]
+    },
+    "answer": "exhausted",
+    "accepted_answers": [],
+    "explanation_md": "**The hikers were exhausted** expresa el cansancio físico que **sintieron** las personas después de la caminata.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "exhausted"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre los intereses de su hermana.",
+    "content": {
+      "sentence": "Is your sister ___ in joining our photography club this semester?",
+      "hint": "adjetivo en -ed seguido de 'in'",
+      "options": ["interested", "interesting", "interest"]
+    },
+    "answer": "interested",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar interés personal decimos **be interested in + sustantivo / -ing** (*¿está interesada en...?*). Si dijeras *Is your sister interesting?* preguntarías si ella es una persona entretenida.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "interested"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Subir esa montaña fue agotador.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Subir esa montaña fue agotador."
+    },
+    "answer": "Climbing that mountain was exhausting.",
+    "accepted_answers": [
+      "Climbing up that mountain was exhausting.",
+      "Going up that mountain was exhausting."
+    ],
+    "explanation_md": "La actividad (*subir la montaña*) es lo que **provoca** el cansancio, por eso usamos **-ing**: **exhausting**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "exhausting"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los chicos están muy entusiasmados con el viaje escolar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los chicos están muy entusiasmados con el viaje escolar."
+    },
+    "answer": "The kids are very excited about the school trip.",
+    "accepted_answers": [
+      "The children are very excited about the school trip.",
+      "The kids are really excited about the school trip.",
+      "The children are really excited about the school trip."
+    ],
+    "explanation_md": "Recuerda la preposición correcta en inglés: **excited about** (*entusiasmados con / por*, no *excited with*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "excited"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El final de la novela fue muy sorprendente.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El final de la novela fue muy sorprendente."
+    },
+    "answer": "The ending of the novel was very surprising.",
+    "accepted_answers": [
+      "The end of the novel was very surprising.",
+      "The ending of the novel was really surprising.",
+      "The end of the novel was really surprising."
+    ],
+    "explanation_md": "Como *el final* provoca sorpresa en los lectores, usamos **surprising** (terminado en **-ing**).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "surprising"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para exclamar lo emocionante que fue el partido.",
+    "content": {
+      "words": ["exciting", "was", "match", "an", "that", "What"],
+      "translation": "¡Qué partido tan emocionante fue ese!"
+    },
+    "answer": "What an exciting match that was",
+    "accepted_answers": [],
+    "explanation_md": "El partido produce emoción en el público, por eso es **an exciting match** (y lleva **an** antes de sonido vocal).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "exciting"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contar qué leíste.",
+    "content": {
+      "words": ["article", "interesting", "jazz", "read", "an", "I", "about"],
+      "translation": "Leí un artículo interesante sobre jazz."
+    },
+    "answer": "I read an interesting article about jazz",
+    "accepted_answers": [],
+    "explanation_md": "El artículo despierta interés, así que usamos **an interesting article** (con **an** delante de vocal).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "interesting"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y elige la oración exacta.",
+    "content": {
+      "audio_text": "Ana was surprised when everyone sang happy birthday at the office.",
+      "options": [
+        "Ana was surprised when everyone sang happy birthday at the office.",
+        "Ana was surprising because nobody remembered her birthday.",
+        "Ana felt bored when everyone arrived at the office."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Ana was surprised when everyone sang happy birthday at the office.",
+    "accepted_answers": [],
+    "explanation_md": "**Ana was surprised** describe la reacción de Ana al escuchar la canción.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "surprised"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato y selecciona lo que realmente ocurrió.",
+    "content": {
+      "audio_text": "We saw an exciting play at the downtown theater last night.",
+      "options": [
+        "We saw an exciting play at the downtown theater last night.",
+        "We felt excited during the boring film at home.",
+        "They saw an exhausted actor outside the theater yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We saw an exciting play at the downtown theater last night.",
+    "accepted_answers": [],
+    "explanation_md": "**An exciting play** califica la obra de teatro (*una obra emocionante*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "exciting"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe exactamente la pregunta.",
+    "content": {
+      "audio_text": "Why do you look so bored today?",
+      "audio_asset_id": null,
+      "hint": "'bored' describe cómo luce o se siente la persona"
+    },
+    "answer": "Why do you look so bored today?",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos de apariencia como **look** o **feel** usamos el adjetivo en **-ed** (**look bored**) para la emoción de la persona.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "bored"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico al decir que estás aburrido.",
+    "content": {
+      "incorrect_sentence": "I am very boring because there is nothing good on TV.",
+      "hint": "'I am boring' significa que tú eres una persona aburrida"
+    },
+    "answer": "I am very bored because there is nothing good on TV.",
+    "accepted_answers": [
+      "I'm very bored because there is nothing good on TV.",
+      "I'm very bored because there's nothing good on TV.",
+      "I am very bored because there's nothing good on TV."
+    ],
+    "explanation_md": "¡Error clásico del español! En español cambiamos *ser* por *estar*, pero en inglés el estado de ánimo usa **-ed**: **I am bored** (*estoy aburrido*), nunca *I am boring*.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "boring"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la terminación del adjetivo en esta oración.",
+    "content": {
+      "incorrect_sentence": "He is very interesting in modern history and museums.",
+      "hint": "el sentimiento de la persona lleva -ed"
+    },
+    "answer": "He is very interested in modern history and museums.",
+    "accepted_answers": [
+      "He's very interested in modern history and museums."
+    ],
+    "explanation_md": "La persona siente interés, así que corresponde **interested in**, no *interesting in*.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "interested"
+  },
+  {
+    "lesson_slug": "a2-u10-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Une cada adjetivo con el significado que le corresponde.",
+    "content": {
+      "pairs": [
+        { "en": "bored", "es": "aburrido (emoción)" },
+        { "en": "boring", "es": "aburrido (que aburre)" },
+        { "en": "exhausted", "es": "agotado" },
+        { "en": "exhausting", "es": "agotador" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Distingue siempre **-ed** (sentimiento humano) de **-ing** (lo que provoca ese sentimiento).",
+    "grammar": null,
+    "vocab": "excited"
+  },
+
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la reacción de los turistas en el parque nacional.",
+    "content": {
+      "sentence": "Tourists were ___ by the huge waterfalls in the national park.",
+      "hint": "emoción de los turistas (-ed)",
+      "options": ["amazed", "amazing", "amaze"]
+    },
+    "answer": "amazed",
+    "accepted_answers": [],
+    "explanation_md": "Los turistas **quedaron asombrados**, por eso va **amazed** (y suele acompañarse con **by** o **at**).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "amazed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la forma adecuada para calificar esa situación molesta.",
+    "content": {
+      "sentence": "It is really ___ when people talk loudly during a movie.",
+      "hint": "la situación causa molestia (-ing)",
+      "options": ["annoying", "annoyed", "annoy"]
+    },
+    "answer": "annoying",
+    "accepted_answers": [],
+    "explanation_md": "Con estructuras impersonales como **It is + adjetivo** referidas a un hecho, siempre usamos **-ing**: **really annoying**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "annoying"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa cómo se sintió Marco ante la cancelación.",
+    "content": {
+      "sentence": "Marco felt ___ when his favorite band canceled the concert.",
+      "hint": "sentimiento de decepción (-ed)",
+      "options": ["disappointed", "disappointing", "disappoint"]
+    },
+    "answer": "disappointed",
+    "accepted_answers": [],
+    "explanation_md": "**Felt disappointed** describe el estado emocional de Marco al enterarse de la noticia.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "disappointed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la frase describiendo el efecto de escuchar música suave.",
+    "content": {
+      "sentence": "Listening to quiet piano music after work is very ___.",
+      "hint": "la actividad genera calma (-ing)",
+      "options": ["relaxing", "relaxed", "relax"]
+    },
+    "answer": "relaxing",
+    "accepted_answers": [],
+    "explanation_md": "La actividad (*escuchar piano*) produce tranquilidad en quien la hace, por eso es **very relaxing**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "relaxing"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La vista desde la cima de la torre es asombrosa.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La vista desde la cima de la torre es asombrosa."
+    },
+    "answer": "The view from the top of the tower is amazing.",
+    "accepted_answers": [
+      "The view from the top of the tower is incredible."
+    ],
+    "explanation_md": "**Amazing** (*asombrosa*) califica al sustantivo *the view* porque la vista provoca asombro.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "amazing"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nuestro perro siempre está asustado cuando hay truenos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nuestro perro siempre está asustado cuando hay truenos."
+    },
+    "answer": "Our dog is always frightened when there is thunder.",
+    "accepted_answers": [
+      "Our dog is always frightened when there's thunder.",
+      "Our dog always gets frightened when there is thunder.",
+      "Our dog is always scared when there is thunder."
+    ],
+    "explanation_md": "Los animales y las personas experimentan miedo (**frightened**), mientras que los truenos son **frightening**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "frightened"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar cómo reaccionó Clara.",
+    "content": {
+      "words": ["the", "missed", "Clara", "when", "annoyed", "bus", "was", "she"],
+      "translation": "Clara estaba molesta cuando perdió el colectivo."
+    },
+    "answer": "Clara was annoyed when she missed the bus",
+    "accepted_answers": [],
+    "explanation_md": "**Annoyed** refleja la molestia de Clara; además recordamos que los medios de transporte perdidos usan **miss**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "annoyed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar cómo se sintieron después de caminar.",
+    "content": {
+      "words": ["walk", "relaxed", "the", "We", "more", "after", "felt", "much"],
+      "translation": "Nos sentimos mucho más relajados después de la caminata."
+    },
+    "answer": "We felt much more relaxed after the walk",
+    "accepted_answers": [],
+    "explanation_md": "Los adjetivos largos con **-ed** forman el comparativo con **more**: **much more relaxed**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "relaxed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha la reseña y elige la oración exacta.",
+    "content": {
+      "audio_text": "The restaurant's service was disappointing, even though the menu looked great.",
+      "options": [
+        "The restaurant's service was disappointing, even though the menu looked great.",
+        "The customers felt relaxed because the waiter was very patient.",
+        "The dessert was amazing, although the bill arrived late."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The restaurant's service was disappointing, even though the menu looked great.",
+    "accepted_answers": [],
+    "explanation_md": "El servicio decepciona al cliente, por eso va **disappointing** (*decepcionante*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "disappointing"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el recuerdo y marca la frase exacta.",
+    "content": {
+      "audio_text": "Walking through the dark forest without a flashlight was a frightening experience.",
+      "options": [
+        "Walking through the dark forest without a flashlight was a frightening experience.",
+        "Walking through the sunny park in the afternoon was a relaxing experience.",
+        "Camping in the desert without water was an annoying problem."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Walking through the dark forest without a flashlight was a frightening experience.",
+    "accepted_answers": [],
+    "explanation_md": "Una experiencia que da miedo se describe con **-ing**: **a frightening experience**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "frightening"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración en inglés.",
+    "content": {
+      "audio_text": "We were amazed by the ancient paintings in the gallery.",
+      "audio_asset_id": null,
+      "hint": "adjetivo en -ed seguido de 'by'"
+    },
+    "answer": "We were amazed by the ancient paintings in the gallery.",
+    "accepted_answers": [],
+    "explanation_md": "**Were amazed by** (*quedamos asombrados por*) combina plural en pasado con el adjetivo emocional **-ed**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "amazed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe esta opinión cotidiana.",
+    "content": {
+      "audio_text": "Drinking herbal tea on the balcony feels so relaxing.",
+      "audio_asset_id": null,
+      "hint": "sujeto en -ing ('Drinking...') + verbo singular ('feels')"
+    },
+    "answer": "Drinking herbal tea on the balcony feels so relaxing.",
+    "accepted_answers": [],
+    "explanation_md": "La acción de tomar té transmite calma, por eso termina en **-ing**: **so relaxing**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "relaxing"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el adjetivo equivocado para describir a los hinchas.",
+    "content": {
+      "incorrect_sentence": "The fans were very disappointing because their team lost the final.",
+      "hint": "los hinchas sintieron decepción, no la causaron"
+    },
+    "answer": "The fans were very disappointed because their team lost the final.",
+    "accepted_answers": [],
+    "explanation_md": "Decir *The fans were disappointing* significa que los hinchas fueron decepcionantes; para su emoción usamos **disappointed**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "disappointed"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el adjetivo que describe a la tormenta.",
+    "content": {
+      "incorrect_sentence": "It was a frightened storm with loud thunder and lightning.",
+      "hint": "la tormenta no siente miedo, ¡lo provoca!"
+    },
+    "answer": "It was a frightening storm with loud thunder and lightning.",
+    "accepted_answers": [],
+    "explanation_md": "Una tormenta no puede estar asustada (*frightened*), sino que provoca miedo: **a frightening storm**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "frightening"
+  },
+  {
+    "lesson_slug": "a2-u10-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada emoción en -ed con su significado exacto.",
+    "content": {
+      "pairs": [
+        { "en": "amazed", "es": "asombrado" },
+        { "en": "annoyed", "es": "molesto (persona)" },
+        { "en": "disappointed", "es": "decepcionado" },
+        { "en": "frightened", "es": "asustado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro adjetivos en **-ed** muy frecuentes en relatos de viajes y reseñas A2.",
+    "grammar": null,
+    "vocab": "annoyed"
+  },
+
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el adjetivo de personalidad que completa la definición.",
+    "content": {
+      "sentence": "A ___ friend is someone who happily shares time and help.",
+      "hint": "persona que da sin egoísmo",
+      "options": ["generous", "shy", "bored"]
+    },
+    "answer": "generous",
+    "accepted_answers": [],
+    "explanation_md": "**Generous** (*generoso*) define a alguien dispuesto a compartir su tiempo o recursos; además observa la cláusula con **who**.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "generous"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Selecciona el pronombre relativo adecuado para referirse a una persona.",
+    "content": {
+      "sentence": "The receptionist ___ welcomed us was extremely polite and helpful.",
+      "hint": "pronombre relativo exclusivo para personas",
+      "options": ["who", "which", "where"]
+    },
+    "answer": "who",
+    "accepted_answers": [],
+    "explanation_md": "Para personas usamos **who** (o **that**), nunca *which*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "polite"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre relativo correcto para definir a los docentes.",
+    "content": {
+      "sentence": "I admire teachers ___ stay patient when students ask many questions.",
+      "hint": "pronombre válido para personas ('que')",
+      "options": ["that", "which", "what"]
+    },
+    "answer": "that",
+    "accepted_answers": [],
+    "explanation_md": "En cláusulas especificativas podemos usar **who** o **that** para personas, pero nunca *what* ni *which*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "patient"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta identificando al joven de los anteojos.",
+    "content": {
+      "sentence": "Do you know the young man ___ is wearing round glasses?",
+      "hint": "sujeto relativo de 'is wearing'",
+      "options": ["who", "where", "whose"]
+    },
+    "answer": "who",
+    "accepted_answers": [],
+    "explanation_md": "**Glasses** (*anteojos*) siempre va en plural en inglés (*round glasses*), y **who** conecta al joven con la acción de llevarlos puestos.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "glasses"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Busco un mecánico que sea honesto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Busco un mecánico que sea honesto."
+    },
+    "answer": "I am looking for a mechanic who is honest.",
+    "accepted_answers": [
+      "I'm looking for a mechanic who is honest.",
+      "I'm looking for a mechanic that is honest.",
+      "I am looking for a mechanic that is honest."
+    ],
+    "explanation_md": "Recuerda que la `h` inicial de **honest** es muda (*an honest mechanic*), y conectamos con **who** o **that** en presente simple.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "honest"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El hombre que tiene barba corta es nuestro entrenador.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El hombre que tiene barba corta es nuestro entrenador."
+    },
+    "answer": "The man who has a short beard is our coach.",
+    "accepted_answers": [
+      "The man that has a short beard is our coach.",
+      "The man with a short beard is our coach."
+    ],
+    "explanation_md": "En inglés decimos **a short beard** (con artículo indefinido **a** porque *beard* es contable singular).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "beard"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella es una compañera de equipo alegre que siempre sonríe.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella es una compañera de equipo alegre que siempre sonríe."
+    },
+    "answer": "She is a cheerful teammate who always smiles.",
+    "accepted_answers": [
+      "She's a cheerful teammate who always smiles.",
+      "She is a cheerful teammate that always smiles.",
+      "She's a cheerful teammate that always smiles."
+    ],
+    "explanation_md": "La cláusula relativa **who always smiles** define al sustantivo *a cheerful teammate*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "cheerful"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para identificar a la cantante.",
+    "content": {
+      "words": ["is", "curly", "singer", "who", "The", "famous", "has", "hair"],
+      "translation": "La cantante que tiene pelo rizado es famosa."
+    },
+    "answer": "The singer who has curly hair is famous",
+    "accepted_answers": [],
+    "explanation_md": "**Hair** es incontable en inglés cuando se refiere al cabello en general (*curly hair*, sin *a* ni *-s*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "curly"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir a la oradora.",
+    "content": {
+      "words": ["who", "confident", "is", "explains", "a", "speaker", "She", "clearly"],
+      "translation": "Ella es una oradora segura de sí misma que explica con claridad."
+    },
+    "answer": "She is a confident speaker who explains clearly",
+    "accepted_answers": [],
+    "explanation_md": "**Confident** significa *seguro de sí mismo*, no *confidente* (falso amigo frecuente en español).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "confident"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre Pablo y elige la opción exacta.",
+    "content": {
+      "audio_text": "Pablo used to be shy, but he is the classmate who now leads every group discussion.",
+      "options": [
+        "Pablo used to be shy, but he is the classmate who now leads every group discussion.",
+        "Pablo is the polite customer who left a small tip at the cafe.",
+        "Pablo is the waiter who wears round glasses and has a long beard."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Pablo used to be shy, but he is the classmate who now leads every group discussion.",
+    "accepted_answers": [],
+    "explanation_md": "Integra **used to** (*solía ser tímido*) con la cláusula relativa **the classmate who...**.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "shy"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The woman who sits next to the window wears green glasses and always brings fresh fruit.",
+      "options": [
+        "The woman who sits next to the window wears green glasses and always brings fresh fruit.",
+        "The woman who works at the bank has curly hair and a blue scarf.",
+        "The man who teaches Spanish is very patient with new learners."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The woman who sits next to the window wears green glasses and always brings fresh fruit.",
+    "accepted_answers": [],
+    "explanation_md": "Observa que **who sits** va en tercera persona singular porque se refiere a *the woman*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "glasses"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración.",
+    "content": {
+      "audio_text": "Our neighbor is a polite nurse who works at the local clinic.",
+      "audio_asset_id": null,
+      "hint": "cláusula con 'who' en presente simple"
+    },
+    "answer": "Our neighbor is a polite nurse who works at the local clinic.",
+    "accepted_answers": [
+      "Our neighbour is a polite nurse who works at the local clinic."
+    ],
+    "explanation_md": "Las profesiones singulares llevan artículo en inglés (**a polite nurse**), y el verbo después de **who** concuerda en singular (**works**).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "polite"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo equivocado para una persona.",
+    "content": {
+      "incorrect_sentence": "The actor which has a black beard won the best prize.",
+      "hint": "'which' no se usa para personas"
+    },
+    "answer": "The actor who has a black beard won the best prize.",
+    "accepted_answers": [
+      "The actor that has a black beard won the best prize."
+    ],
+    "explanation_md": "¡Cuidado! En español *que* sirve para todo, pero en inglés **which** es solo para objetos o animales; para personas usamos **who** o **that**.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "beard"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Elimina el pronombre repetido después de 'who'.",
+    "content": {
+      "incorrect_sentence": "That is the patient doctor who she helped my grandmother.",
+      "hint": "'who' ya reemplaza al sujeto ('she')"
+    },
+    "answer": "That is the patient doctor who helped my grandmother.",
+    "accepted_answers": [
+      "That's the patient doctor who helped my grandmother.",
+      "That is the patient doctor that helped my grandmother.",
+      "That's the patient doctor that helped my grandmother."
+    ],
+    "explanation_md": "Cuando **who** actúa como sujeto de la cláusula relativa, **nunca** repetimos *he* o *she* después (*who helped*, no *who she helped*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "patient"
+  },
+  {
+    "lesson_slug": "a2-u10-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Conecta cada rasgo de personalidad con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "generous", "es": "generoso" },
+        { "en": "honest", "es": "honesto / sincero" },
+        { "en": "shy", "es": "tímido" },
+        { "en": "cheerful", "es": "alegre" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Adjetivos esenciales para describir el carácter de amigos, compañeros y personajes.",
+    "grammar": null,
+    "vocab": "shy"
+  },
+
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre relativo adecuado para un lugar.",
+    "content": {
+      "sentence": "That is the modern stadium ___ our team won the championship.",
+      "hint": "indica lugar ('donde')",
+      "options": ["where", "which", "who"]
+    },
+    "answer": "where",
+    "accepted_answers": [],
+    "explanation_md": "Cuando indicamos que una acción ocurrió **en ese lugar** (*in the stadium*), usamos **where** (*el estadio donde ganamos*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "stadium"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el pronombre relativo para objetos o libros.",
+    "content": {
+      "sentence": "She lent me a mystery novel ___ was written in Scotland.",
+      "hint": "para cosas o libros ('que / la cual')",
+      "options": ["which", "who", "where"]
+    },
+    "answer": "which",
+    "accepted_answers": [],
+    "explanation_md": "Para libros, películas y objetos usamos **which** o **that**, nunca *who*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "novel"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige el adjetivo correcto para calificar el documental.",
+    "content": {
+      "sentence": "We watched an ___ documentary about whales that kept us awake.",
+      "hint": "el documental despierta interés (-ing)",
+      "options": ["interesting", "interested", "bored"]
+    },
+    "answer": "interesting",
+    "accepted_answers": [],
+    "explanation_md": "El documental genera interés en quien lo mira, por eso es **an interesting documentary**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "documentary"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa cómo te sentiste viendo el último capítulo.",
+    "content": {
+      "sentence": "I felt ___ because the last episode of the series was too slow.",
+      "hint": "emoción del espectador (-ed)",
+      "options": ["bored", "boring", "exciting"]
+    },
+    "answer": "bored",
+    "accepted_answers": [],
+    "explanation_md": "**Felt bored** indica la sensación de la persona, mientras que el capítulo era lento (*boring*).",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "episode"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Vimos una comedia que nos hizo reír mucho.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Vimos una comedia que nos hizo reír mucho."
+    },
+    "answer": "We watched a comedy which made us laugh a lot.",
+    "accepted_answers": [
+      "We watched a comedy that made us laugh a lot.",
+      "We saw a comedy that made us laugh a lot.",
+      "We saw a comedy which made us laugh a lot."
+    ],
+    "explanation_md": "Para una comedia o película podemos usar tanto **which** como **that**, seguido de **made us laugh** (sin *to*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "comedy"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El club donde tenemos entrenamiento los martes queda cerca del río.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El club donde tenemos entrenamiento los martes queda cerca del río."
+    },
+    "answer": "The club where we have practice on Tuesdays is near the river.",
+    "accepted_answers": [
+      "The club where we have practice on Tuesdays is close to the river."
+    ],
+    "explanation_md": "**Where** introduce el lugar donde ocurre el entrenamiento (**practice**), y recuerda usar **on** con días de la semana (*on Tuesdays*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "practice"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para recomendar una serie.",
+    "content": {
+      "words": ["which", "is", "enjoys", "series", "a", "This", "everyone"],
+      "translation": "Esta es una serie que todo el mundo disfruta."
+    },
+    "answer": "This is a series which everyone enjoys",
+    "accepted_answers": [],
+    "explanation_md": "La palabra **series** termina en `-s` incluso en singular: **a series**, y **everyone** concuerda con **enjoys**.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "series"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir el rol del entrenador.",
+    "content": {
+      "words": ["every", "the", "teammate", "who", "coach", "encourages", "is", "He"],
+      "translation": "Él es el entrenador que anima a cada compañero de equipo."
+    },
+    "answer": "He is the coach who encourages every teammate",
+    "accepted_answers": [],
+    "explanation_md": "Definimos al entrenador con **who** y usamos **every + sustantivo singular** (*every teammate*).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "coach"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Winning the national championship was the most exciting moment of her sports career.",
+      "options": [
+        "Winning the national championship was the most exciting moment of her sports career.",
+        "Missing the morning practice was an annoying mistake before the final.",
+        "Watching the boring episode at home made the teammates feel exhausted."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Winning the national championship was the most exciting moment of her sports career.",
+    "accepted_answers": [],
+    "explanation_md": "Superlativo con adjetivo en **-ing**: **the most exciting moment**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "championship"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha y marca la información exacta sobre Sofía.",
+    "content": {
+      "audio_text": "Sofia is the teammate who scored twice in the stadium where we train.",
+      "options": [
+        "Sofia is the teammate who scored twice in the stadium where we train.",
+        "Sofia is the coach who bought a travel novel near the library.",
+        "Sofia is the reporter who filmed a short comedy inside the gym."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Sofia is the teammate who scored twice in the stadium where we train.",
+    "accepted_answers": [],
+    "explanation_md": "Dos cláusulas relativas en una misma oración: **who** para Sofía (persona) y **where** para el estadio (lugar).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "teammate"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración.",
+    "content": {
+      "audio_text": "I love watching documentaries that explain how oceans work.",
+      "audio_asset_id": null,
+      "hint": "'documentaries' termina en -ies en plural"
+    },
+    "answer": "I love watching documentaries that explain how oceans work.",
+    "accepted_answers": [],
+    "explanation_md": "El plural de *documentary* cambia `-y` por **-ies** (**documentaries**), y la cláusula relativa va con **that explain** (plural).",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "documentary"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el público.",
+    "content": {
+      "audio_text": "The fans were excited before the championship started.",
+      "audio_asset_id": null,
+      "hint": "emoción de los hinchas (-ed)"
+    },
+    "answer": "The fans were excited before the championship started.",
+    "accepted_answers": [],
+    "explanation_md": "**The fans were excited** describe la emoción previa de las personas antes del campeonato.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "championship"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo usado para el estadio.",
+    "content": {
+      "incorrect_sentence": "This is the stadium which we watched the final match.",
+      "hint": "falta indicar 'donde' (en el estadio)"
+    },
+    "answer": "This is the stadium where we watched the final match.",
+    "accepted_answers": [
+      "This is the stadium in which we watched the final match.",
+      "This is the stadium where we saw the final match."
+    ],
+    "explanation_md": "Como *watched the final match* ocurre **dentro del estadio** (no es que hayamos mirado el edificio), debemos usar **where**, no *which* solo.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "stadium"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el adjetivo en esta crítica de televisión.",
+    "content": {
+      "incorrect_sentence": "The new episode was really disappointed because nothing surprised us.",
+      "hint": "el episodio causó decepción (-ing)"
+    },
+    "answer": "The new episode was really disappointing because nothing surprised us.",
+    "accepted_answers": [],
+    "explanation_md": "Un episodio de una serie no puede sentirse decepcionado; como provoca decepción en el público, es **disappointing**.",
+    "grammar": "a2-ed-vs-ing-adjectives",
+    "vocab": "episode"
+  },
+  {
+    "lesson_slug": "a2-u10-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de cultura y deportes con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "novel", "es": "novela" },
+        { "en": "comedy", "es": "comedia" },
+        { "en": "stadium", "es": "estadio" },
+        { "en": "teammate", "es": "compañero de equipo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos muy habituales para hablar de tus libros, series y deportes favoritos.",
+    "grammar": null,
+    "vocab": "novel"
+  },
+
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la combinación con el orden natural de adjetivos en inglés.",
+    "content": {
+      "sentence": "She is wearing a ___ silk scarf to the theater tonight.",
+      "hint": "Opinión -> Tamaño -> Color (+ Material)",
+      "options": ["lovely long blue", "blue long lovely", "long lovely blue"]
+    },
+    "answer": "lovely long blue",
+    "accepted_answers": [],
+    "explanation_md": "En inglés los adjetivos siguen el orden **Opinión (lovely) -> Tamaño (long) -> Color (blue) -> Material (silk)**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "silk"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Selecciona el orden correcto de opinión, edad y color.",
+    "content": {
+      "sentence": "They found an ___ wooden table at the antique market.",
+      "hint": "Opinión -> Edad -> Color (+ Material)",
+      "options": ["interesting old brown", "brown old interesting", "old brown interesting"]
+    },
+    "answer": "interesting old brown",
+    "accepted_answers": [],
+    "explanation_md": "El adjetivo de **opinión** (*interesting*) va siempre primero, luego **edad** (*old*), **color** (*brown*) y al final **material** (*wooden*).",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "wooden"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Coincide con esta opinión negativa usando la estructura corta correcta.",
+    "content": {
+      "sentence": "I don't enjoy noisy horror films. — ___!",
+      "hint": "coincidir con una oración negativa en Present Simple",
+      "options": ["Neither do I", "So do I", "Neither am I"]
+    },
+    "answer": "Neither do I",
+    "accepted_answers": [],
+    "explanation_md": "Para decir *a mí tampoco* ante una frase negativa en Present Simple con verbo principal (*don't enjoy*), invertimos **Neither + do + I**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "neither"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con un modificador de intensidad equivalente a 'bastante'.",
+    "content": {
+      "sentence": "Tickets for the Sunday match are ___ cheap if you buy early.",
+      "hint": "modificador positivo/neutro ('bastante')",
+      "options": ["fairly", "neither", "too much"]
+    },
+    "answer": "fairly",
+    "accepted_answers": [],
+    "explanation_md": "**Fairly** (*bastante / razonablemente*) suaviza o modera un adjetivo positivo como *cheap* o *easy*.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "fairly"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Compré un suéter grueso de lana gris.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Compré un suéter grueso de lana gris."
+    },
+    "answer": "I bought a thick gray wool sweater.",
+    "accepted_answers": [
+      "I bought a thick grey wool sweater.",
+      "I bought a warm gray wool sweater.",
+      "I bought a warm grey wool sweater."
+    ],
+    "explanation_md": "En español decimos *de lana gris* después del sustantivo, pero en inglés el color y el material van **antes** y en orden **color + material**: **gray wool sweater**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "wool"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella lleva un bonito anillo antiguo de oro.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella lleva un bonito anillo antiguo de oro."
+    },
+    "answer": "She is wearing a pretty old gold ring.",
+    "accepted_answers": [
+      "She's wearing a pretty old gold ring.",
+      "She wears a pretty old gold ring.",
+      "She is wearing a nice old gold ring.",
+      "She wears a nice old gold ring."
+    ],
+    "explanation_md": "Observa la secuencia natural **opinión (pretty) -> edad (old) -> material (gold) + sustantivo (ring)**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "gold"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras respetando el orden natural de los adjetivos.",
+    "content": {
+      "words": ["small", "silver", "gave", "a", "He", "modern", "watch", "me"],
+      "translation": "Él me dio un reloj plateado moderno y pequeño."
+    },
+    "answer": "He gave me a small modern silver watch",
+    "accepted_answers": [],
+    "explanation_md": "Orden correcto: **tamaño (small) -> edad/estilo (modern) -> color/material (silver) + objeto (watch)**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "silver"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras combinando cláusula relativa y modificador.",
+    "content": {
+      "words": ["that", "musical", "watched", "good", "pretty", "The", "we", "was"],
+      "translation": "El musical que vimos estuvo bastante bueno."
+    },
+    "answer": "The musical that we watched was pretty good",
+    "accepted_answers": [],
+    "explanation_md": "Aquí **pretty** funciona como adverbio (*bastante bueno*), distinto del adjetivo *bonito*.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "musical"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el breve diálogo y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "I'm really excited about tonight's football match! — So am I!",
+      "options": [
+        "I'm really excited about tonight's football match! — So am I!",
+        "I didn't enjoy the football match yesterday. — So did I!",
+        "He bought a wooden red chair at the fair. — Neither have I!"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'm really excited about tonight's football match! — So am I!",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la primera oración usa el verbo **to be** (*I'm excited*), coincidimos repitiendo **to be**: **So am I!** (nunca *So do I*).",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "match"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la opinión sobre el concierto y elige la opción exacta.",
+    "content": {
+      "audio_text": "The acoustic concert was pretty relaxing, and the tickets were fairly affordable.",
+      "options": [
+        "The acoustic concert was pretty relaxing, and the tickets were fairly affordable.",
+        "The loud concert was exhausting, and the stadium was too crowded.",
+        "The silver bracelet was fairly expensive, so we bought wool gloves instead."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The acoustic concert was pretty relaxing, and the tickets were fairly affordable.",
+    "accepted_answers": [],
+    "explanation_md": "Combina dos modificadores muy naturales de A2 (**pretty** y **fairly**) con un adjetivo en **-ing** (**relaxing**).",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "pretty"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "We have never seen that musical, and neither has Leo.",
+      "audio_asset_id": null,
+      "hint": "con 'have never seen', el auxiliar para coincidir es 'has'"
+    },
+    "answer": "We have never seen that musical, and neither has Leo.",
+    "accepted_answers": [
+      "We've never seen that musical, and neither has Leo.",
+      "We have never seen that musical and neither has Leo.",
+      "We've never seen that musical and neither has Leo."
+    ],
+    "explanation_md": "Como la frase usa **have never seen** (Present Perfect, ya negativo por *never*), coincidimos con **neither + has + Leo**.",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "neither"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Reordena los adjetivos antes del sustantivo para que suene natural.",
+    "content": {
+      "incorrect_sentence": "My aunt keeps letters inside a wooden small nice box.",
+      "hint": "opinión -> tamaño -> material"
+    },
+    "answer": "My aunt keeps letters inside a nice small wooden box.",
+    "accepted_answers": [],
+    "explanation_md": "En inglés el material (**wooden**) va pegado al sustantivo (**box**), precedido por tamaño (**small**) y opinión (**nice**).",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "wooden"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 13,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada material con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "silk", "es": "seda" },
+        { "en": "wool", "es": "lana" },
+        { "en": "gold", "es": "oro / dorado" },
+        { "en": "silver", "es": "plata / plateado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Materiales clave que siempre se colocan justo antes del sustantivo principal.",
+    "grammar": null,
+    "vocab": "silk"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 14,
+    "type": "rephrase",
+    "prompt": "Reescribe la segunda parte usando la palabra clave para coincidir.",
+    "content": {
+      "original_sentence": "I don't like buying expensive wool coats, and my sister doesn't like it either.",
+      "keyword": "neither"
+    },
+    "answer": "I don't like buying expensive wool coats, and neither does my sister.",
+    "accepted_answers": [
+      "I do not like buying expensive wool coats, and neither does my sister.",
+      "I don't like buying expensive wool coats and neither does my sister."
+    ],
+    "explanation_md": "Para evitar repetir *doesn't like it either*, en inglés natural decimos **neither + does + sujeto** (**neither does my sister**, sin verbo negativo).",
+    "grammar": "a2-adjective-order-modifiers",
+    "vocab": "neither"
+  },
+  {
+    "lesson_slug": "a2-u10-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee esta reseña cultural estilo Cambridge A2 Key y responde las preguntas.",
+    "content": {
+      "passage_md": "**Weekend Arts Review — By Lucia Gomez**\n\nLast Saturday, my friend Tomas and I went to the Central Theater, **which** opened in 1925, to watch a new **musical** called *City Lights*. It was **fairly** long, yet the costumes were **amazing**: the lead actress wore a **gorgeous long red silk** dress and **silver** shoes. After the show, we met the pianist, **who** was very polite and patient with fans. Tomas said, 'I wasn't **bored** for a single second!' and I replied, '**Neither** was I!' Next Sunday, we are going to the stadium **where** the local women's football **match** takes place.",
+      "questions": [
+        {
+          "prompt": "What did Lucia say about the musical City Lights?",
+          "options": [
+            "It was quite long, but neither she nor Tomas got bored.",
+            "It was boring because the costumes looked old.",
+            "It took place inside a modern sports stadium."
+          ],
+          "answer": "It was quite long, but neither she nor Tomas got bored."
+        },
+        {
+          "prompt": "Who did Lucia and Tomas meet after the show?",
+          "options": [
+            "A polite and patient pianist",
+            "The actress in a thick wool coat",
+            "A football coach from the local club"
+          ],
+          "answer": "A polite and patient pianist"
+        },
+        {
+          "prompt": "What are Lucia and Tomas doing next Sunday?",
+          "options": [
+            "Going to a stadium to watch a football match",
+            "Returning to the Central Theater to watch City Lights again",
+            "Buying gold and wooden souvenirs at an antique market"
+          ],
+          "answer": "Going to a stadium to watch a football match"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Excelente integración de la Unidad 10: cláusulas con **which / who / where**, orden de adjetivos (**gorgeous long red silk**), contraste **-ed / -ing** (**bored / amazing**) y acuerdo **Neither was I**.",
+    "grammar": "a2-relative-clauses-basic",
+    "vocab": "musical"
+  }
+]
