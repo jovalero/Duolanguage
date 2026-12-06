@@ -21,7 +21,11 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { readGuestState } from '@/lib/guest-progress';
+import { flushPendingAttemptsInBackground } from '@/lib/attempt-queue';
+import {
+  readGuestState,
+  syncGuestProgressToAccount,
+} from '@/lib/guest-progress';
 import {
   clearUserLocalData,
   getDisplayInitials,
@@ -164,11 +168,32 @@ export function AppNavigation({
 
   useEffect(() => {
     if (!userEmail || typeof window === 'undefined') return;
-    const pendingRef = window.localStorage.getItem(PENDING_REFERRAL_STORAGE_KEY);
-    if (!pendingRef) return;
-    window.localStorage.removeItem(PENDING_REFERRAL_STORAGE_KEY);
     const supabase = createClient();
-    void supabase.rpc('claim_referral', { p_code: pendingRef });
+
+    void (async () => {
+      const { data } = await supabase.auth.getUser().catch(() => ({
+        data: { user: null },
+      }));
+      if (data.user?.id) {
+        await syncGuestProgressToAccount(supabase, data.user.id);
+      }
+      await flushPendingAttemptsInBackground();
+    })();
+
+    const handleOnline = () => {
+      void flushPendingAttemptsInBackground();
+    };
+    window.addEventListener('online', handleOnline);
+
+    const pendingRef = window.localStorage.getItem(PENDING_REFERRAL_STORAGE_KEY);
+    if (pendingRef) {
+      window.localStorage.removeItem(PENDING_REFERRAL_STORAGE_KEY);
+      void supabase.rpc('claim_referral', { p_code: pendingRef });
+    }
+
+    return () => {
+      window.removeEventListener('online', handleOnline);
+    };
   }, [userEmail]);
 
   const effectiveCompleted = guestHydrated
@@ -585,8 +610,8 @@ export function AppNavigation({
                   aria-hidden="true"
                   className="hidden h-3.5 w-3.5 shrink-0 lg:inline"
                 />
-                <span className="min-[420px]:hidden">Guardar</span>
-                <span className="hidden min-[420px]:inline">
+                <span className="lg:hidden">Guardar</span>
+                <span className="hidden lg:inline">
                   {es.header.saveProgress}
                 </span>
               </Link>

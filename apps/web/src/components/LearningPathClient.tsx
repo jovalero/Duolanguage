@@ -10,7 +10,6 @@ import {
   ChevronRight,
   Lock,
   Play,
-  Volume2,
   X,
 } from 'lucide-react';
 import type { GrammarExampleJson } from '@duolanguage/shared';
@@ -19,10 +18,9 @@ import {
   readGuestState,
   syncGuestProgressToAccount,
 } from '@/lib/guest-progress';
-import { playEnglishAudio } from '@/lib/audio';
 import { computeDailyGoalProgress } from '@/lib/navigation';
 import { AppNavigation } from './AppNavigation';
-import { RichText } from './RichText';
+import { GrammarExplanationCard } from './GrammarExplanationCard';
 import { PwaInstallBanner } from './PwaInstallBanner';
 
 export interface PathLessonItem {
@@ -473,39 +471,12 @@ export function LearningPathClient({
 
             <div className="space-y-5 overflow-y-auto p-5 pb-safe">
               {activeGrammarUnit.grammarPoints.map((gp) => (
-                <article
+                <GrammarExplanationCard
                   key={gp.id}
-                  className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"
-                >
-                  <h4 className="text-sm font-bold text-slate-900">{gp.title}</h4>
-                  <RichText markdown={gp.explanation_md} className="mt-2" />
-
-                  {gp.examples.length > 0 ? (
-                    <div className="mt-3 space-y-2 border-t border-slate-200/80 pt-3">
-                      {gp.examples.map((ex, idx) => (
-                        <div
-                          key={idx}
-                          className="flex items-center justify-between gap-3 rounded-xl bg-white px-3 py-2.5 shadow-2xs"
-                        >
-                          <div>
-                            <p className="text-sm font-semibold text-slate-900">
-                              {ex.en}
-                            </p>
-                            <p className="text-xs text-slate-500">{ex.es}</p>
-                          </div>
-                          <button
-                            type="button"
-                            onClick={() => playEnglishAudio({ text: ex.en })}
-                            aria-label={`Escuchar: ${ex.en}`}
-                            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 transition hover:bg-emerald-100 active:scale-95"
-                          >
-                            <Volume2 className="h-4 w-4" />
-                          </button>
-                        </div>
-                      ))}
-                    </div>
-                  ) : null}
-                </article>
+                  title={gp.title}
+                  explanationMd={gp.explanation_md}
+                  examples={gp.examples}
+                />
               ))}
             </div>
           </div>

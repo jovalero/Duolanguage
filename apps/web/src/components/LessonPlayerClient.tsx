@@ -39,7 +39,14 @@ import {
   stopAudio,
   warmUpSpeechVoices,
 } from '@/lib/audio';
-import { recordGuestLessonCompletion } from '@/lib/guest-progress';
+import {
+  recordLocalExerciseOutcome,
+  submitAttemptNonBlocking,
+} from '@/lib/attempt-queue';
+import {
+  recordGuestGrammarAttempt,
+  recordGuestLessonCompletion,
+} from '@/lib/guest-progress';
 import { computeNextStreak, getLocalIsoDate } from '@/lib/streak';
 import { RichText } from './RichText';
 import { ThemeToggleButton } from './ThemeToggleButton';
@@ -53,6 +60,27 @@ export interface PlayableExercise {
   answer: string | null;
   accepted_answers: string[];
   explanation_md: string;
+  grammarPointId?: string | null;
+  grammarSlug?: string | null;
+}
+
+export interface PracticeSessionSummary {
+  correctAttempts: number;
+  incorrectAttempts: number;
+  totalAttempts: number;
+  firstPassCorrect: number;
+  firstPassTotal: number;
+}
+
+export interface PracticeModeConfig {
+  badgeLabel: string;
+  pointTitle: string;
+  onExit: () => void;
+  onSessionFinish?: (summary: PracticeSessionSummary) => void;
+  renderCompletion?: (
+    summary: PracticeSessionSummary,
+    onPracticeAgain: () => void
+  ) => React.ReactNode;
 }
 
 interface LessonPlayerProps {
@@ -80,6 +108,12 @@ interface LessonPlayerProps {
     lastActivityDate: string | null;
     timezone: string;
   } | null;
+  practiceMode?: PracticeModeConfig;
+}
+
+interface QueuedSessionItem {
+  exercise: PlayableExercise;
+  isRepeat: boolean;
 }
 
 interface WordToken {
@@ -110,10 +144,21 @@ export function LessonPlayerClient({
   exercises,
   nextLesson,
   userContext,
+  practiceMode,
 }: LessonPlayerProps) {
   const router = useRouter();
+  const initialQueue = useMemo<QueuedSessionItem[]>(
+    () => exercises.map((exercise) => ({ exercise, isRepeat: false })),
+    [exercises]
+  );
+  const [sessionQueue, setSessionQueue] =
+    useState<QueuedSessionItem[]>(initialQueue);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
+  const [sessionStats, setSessionStats] = useState<{
+    correctAttempts: number;
+    incorrectAttempts: number;
+  }>({ correctAttempts: 0, incorrectAttempts: 0 });
   const [status, setStatus] = useState<'answering' | 'correct' | 'wrong'>(
     'answering'
   );
@@ -124,6 +169,17 @@ export function LessonPlayerClient({
   const [newStreak, setNewStreak] = useState<number | null>(null);
   const resolvedUserIdRef = useRef<string | null>(userContext?.userId ?? null);
   const autoPlayedIndexRef = useRef<number | null>(null);
+  const exerciseStartMsRef = useRef<number>(Date.now());
+
+  useEffect(() => {
+    setSessionQueue(initialQueue);
+    setCurrentIndex(0);
+    setCorrectCount(0);
+    setSessionStats({ correctAttempts: 0, incorrectAttempts: 0 });
+    setFinished(false);
+    setStatus('answering');
+    exerciseStartMsRef.current = Date.now();
+  }, [initialQueue]);
 
   // Per-exercise input states
   const [textInput, setTextInput] = useState('');
@@ -143,8 +199,11 @@ export function LessonPlayerClient({
   } | null>(null);
   const [pairMistakes, setPairMistakes] = useState(0);
 
-  const currentExercise = exercises[currentIndex];
-  const totalExercises = exercises.length;
+  const currentItem = sessionQueue[currentIndex];
+  const currentExercise = currentItem?.exercise;
+  const isCurrentRepeat = currentItem?.isRepeat ?? false;
+  const firstPassTotal = exercises.length;
+  const totalExercises = sessionQueue.length;
 
   // Warm up Web Speech voices and resolve client user fallback on mount
   useEffect(() => {
@@ -172,6 +231,7 @@ export function LessonPlayerClient({
     setPairMistakes(0);
     setAudioNotice(null);
     setStatus('answering');
+    exerciseStartMsRef.current = Date.now();
   }, [currentIndex]);
 
   useEffect(() => {
@@ -253,24 +313,64 @@ export function LessonPlayerClient({
   }, [currentExercise]);
 
   const recordExerciseAttempt = useCallback(
-    async (exerciseId: string, givenAnswer: string, isCorrect: boolean) => {
-      const supabase = createClient();
-      let activeUserId = resolvedUserIdRef.current;
-      if (!activeUserId) {
+    (
+      exercise: PlayableExercise,
+      givenAnswer: string,
+      isCorrect: boolean,
+      durationOverrideMs?: number
+    ) => {
+      const durationMs =
+        durationOverrideMs !== undefined
+          ? Math.max(0, Math.round(durationOverrideMs))
+          : Math.max(0, Date.now() - exerciseStartMsRef.current);
+
+      setSessionStats((prev) => ({
+        correctAttempts: prev.correctAttempts + (isCorrect ? 1 : 0),
+        incorrectAttempts: prev.incorrectAttempts + (isCorrect ? 0 : 1),
+      }));
+
+      recordLocalExerciseOutcome(exercise.id, isCorrect);
+
+      const activeUserId = userContext?.userId ?? resolvedUserIdRef.current;
+      if (activeUserId) {
+        submitAttemptNonBlocking({
+          exerciseId: exercise.id,
+          answer: givenAnswer,
+          isCorrect,
+          durationMs,
+        });
+        return;
+      }
+
+      // Guest mode or uncached session: check session asynchronously without ever blocking UI
+      void (async () => {
+        const supabase = createClient();
         const { data } = await supabase.auth.getUser().catch(() => ({
           data: { user: null },
         }));
         if (data.user?.id) {
-          activeUserId = data.user.id;
-          resolvedUserIdRef.current = activeUserId;
+          resolvedUserIdRef.current = data.user.id;
+          submitAttemptNonBlocking({
+            exerciseId: exercise.id,
+            answer: givenAnswer,
+            isCorrect,
+            durationMs,
+          });
+          return;
         }
-      }
-      if (!activeUserId) return;
-      void supabase.rpc('register_attempt', {
-        p_exercise_id: exerciseId,
-        p_answer: givenAnswer,
-        p_is_correct: isCorrect,
-      });
+
+        if (exercise.grammarSlug) {
+          recordGuestGrammarAttempt(exercise.grammarSlug, isCorrect);
+        }
+      })();
+    },
+    [userContext?.userId]
+  );
+
+  const enqueueFailedForRepeat = useCallback(
+    (exercise: PlayableExercise, alreadyRepeat: boolean) => {
+      if (alreadyRepeat) return;
+      setSessionQueue((prev) => [...prev, { exercise, isRepeat: true }]);
     },
     []
   );
@@ -288,15 +388,18 @@ export function LessonPlayerClient({
         setPickedEs(null);
 
         if (nextSet.size === matchColumns.enList.length) {
-          const cleanRun = pairMistakes <= 1;
+          const cleanRun = pairMistakes === 0;
           if (cleanRun) {
-            setCorrectCount((prev) => prev + 1);
+            if (!isCurrentRepeat) {
+              setCorrectCount((prev) => prev + 1);
+            }
             setStatus('correct');
           } else {
             setStatus('wrong');
+            enqueueFailedForRepeat(currentExercise, isCurrentRepeat);
           }
-          void recordExerciseAttempt(
-            currentExercise.id,
+          recordExerciseAttempt(
+            currentExercise,
             `pairs_mistakes:${pairMistakes}`,
             cleanRun
           );
@@ -311,7 +414,15 @@ export function LessonPlayerClient({
         }, 500);
       }
     },
-    [currentExercise, matchColumns, matchedEn, pairMistakes, recordExerciseAttempt]
+    [
+      currentExercise,
+      enqueueFailedForRepeat,
+      isCurrentRepeat,
+      matchColumns,
+      matchedEn,
+      pairMistakes,
+      recordExerciseAttempt,
+    ]
   );
 
   const canCheck = useMemo(() => {
@@ -364,32 +475,55 @@ export function LessonPlayerClient({
   const handleCheck = () => {
     if (!currentExercise || status !== 'answering') return;
 
+    const totalElapsedMs = Math.max(0, Date.now() - exerciseStartMsRef.current);
+
     if (currentExercise.type === 'reading_comprehension') {
       const c =
         currentExercise.content as unknown as ReadingComprehensionContent;
-      const allOk = (c.questions ?? []).every(
-        (q, idx) =>
-          normalizeAnswer(readingAnswers[idx] ?? '') ===
-          normalizeAnswer(q.answer)
-      );
+      const questions = c.questions ?? [];
+      const perQuestionDuration =
+        questions.length > 0
+          ? Math.round(totalElapsedMs / questions.length)
+          : totalElapsedMs;
+
+      let allOk = questions.length > 0;
+      questions.forEach((q, idx) => {
+        const qAnswer = readingAnswers[idx] ?? '';
+        const qOk = normalizeAnswer(qAnswer) === normalizeAnswer(q.answer);
+        if (!qOk) {
+          allOk = false;
+        }
+        recordExerciseAttempt(
+          currentExercise,
+          qAnswer,
+          qOk,
+          perQuestionDuration
+        );
+      });
+
       if (allOk) {
-        setCorrectCount((prev) => prev + 1);
+        if (!isCurrentRepeat) {
+          setCorrectCount((prev) => prev + 1);
+        }
         setStatus('correct');
       } else {
         setStatus('wrong');
+        enqueueFailedForRepeat(currentExercise, isCurrentRepeat);
       }
-      recordExerciseAttempt(
-        currentExercise.id,
-        JSON.stringify(readingAnswers),
-        allOk
-      );
       return;
     }
 
     if (currentExercise.type === 'writing_prompt') {
-      setCorrectCount((prev) => prev + 1);
+      if (!isCurrentRepeat) {
+        setCorrectCount((prev) => prev + 1);
+      }
       setStatus('correct');
-      recordExerciseAttempt(currentExercise.id, textInput, true);
+      recordExerciseAttempt(
+        currentExercise,
+        textInput,
+        true,
+        totalElapsedMs
+      );
       return;
     }
 
@@ -415,12 +549,15 @@ export function LessonPlayerClient({
 
     const ok = checkAnswer(candidate, currentExercise);
     if (ok) {
-      setCorrectCount((prev) => prev + 1);
+      if (!isCurrentRepeat) {
+        setCorrectCount((prev) => prev + 1);
+      }
       setStatus('correct');
     } else {
       setStatus('wrong');
+      enqueueFailedForRepeat(currentExercise, isCurrentRepeat);
     }
-    recordExerciseAttempt(currentExercise.id, candidate, ok);
+    recordExerciseAttempt(currentExercise, candidate, ok, totalElapsedMs);
   };
 
   const persistCompletion = useCallback(
@@ -604,7 +741,7 @@ export function LessonPlayerClient({
   const handleContinue = async () => {
     const nextIdx = currentIndex + 1;
     if (nextIdx < totalExercises) {
-      const nextEx = exercises[nextIdx];
+      const nextEx = sessionQueue[nextIdx]?.exercise;
       // Play audio synchronously inside user click gesture so mobile browsers allow TTS playback
       if (
         nextEx &&
@@ -632,11 +769,25 @@ export function LessonPlayerClient({
     }
 
     stopAudio();
-    const finalScore =
-      totalExercises > 0
-        ? Math.round((correctCount / totalExercises) * 100)
-        : 100;
+    const summary: PracticeSessionSummary = {
+      correctAttempts: sessionStats.correctAttempts,
+      incorrectAttempts: sessionStats.incorrectAttempts,
+      totalAttempts:
+        sessionStats.correctAttempts + sessionStats.incorrectAttempts,
+      firstPassCorrect: correctCount,
+      firstPassTotal,
+    };
+
     setFinished(true);
+    if (practiceMode) {
+      practiceMode.onSessionFinish?.(summary);
+      return;
+    }
+
+    const finalScore =
+      firstPassTotal > 0
+        ? Math.round((correctCount / firstPassTotal) * 100)
+        : 100;
     await persistCompletion(finalScore);
   };
 
@@ -644,20 +795,35 @@ export function LessonPlayerClient({
     autoPlayedIndexRef.current = null;
     setSaveError(null);
     setAudioNotice(null);
+    setSessionQueue(initialQueue);
     setCurrentIndex(0);
     setCorrectCount(0);
+    setSessionStats({ correctAttempts: 0, incorrectAttempts: 0 });
     setFinished(false);
     setNewStreak(null);
     setStatus('answering');
+    exerciseStartMsRef.current = Date.now();
   };
 
   // =========================================================================
   // Completion Celebration View
   // =========================================================================
   if (finished) {
+    if (practiceMode?.renderCompletion) {
+      const summary: PracticeSessionSummary = {
+        correctAttempts: sessionStats.correctAttempts,
+        incorrectAttempts: sessionStats.incorrectAttempts,
+        totalAttempts:
+          sessionStats.correctAttempts + sessionStats.incorrectAttempts,
+        firstPassCorrect: correctCount,
+        firstPassTotal,
+      };
+      return <>{practiceMode.renderCompletion(summary, handleRetry)}</>;
+    }
+
     const finalScore =
-      totalExercises > 0
-        ? Math.round((correctCount / totalExercises) * 100)
+      firstPassTotal > 0
+        ? Math.round((correctCount / firstPassTotal) * 100)
         : 100;
     const passed = finalScore >= passingScore;
 
@@ -700,7 +866,7 @@ export function LessonPlayerClient({
                 {finalScore}%
               </p>
               <p className="text-[11px] text-slate-500">
-                {correctCount} de {totalExercises} correctas
+                {correctCount} de {firstPassTotal} correctas
               </p>
             </div>
 
@@ -829,14 +995,28 @@ export function LessonPlayerClient({
       {/* Top Progress Header */}
       <header className="sticky top-0 z-20 border-b border-slate-200/80 bg-white/95 pt-safe backdrop-blur-md">
         <div className="mx-auto flex max-w-xl items-center gap-3 px-4 py-3">
-          <Link
-            href="/"
-            onClick={() => stopAudio()}
-            aria-label="Salir de la lección"
-            className="rounded-xl p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
-          >
-            <X className="h-5 w-5" />
-          </Link>
+          {practiceMode ? (
+            <button
+              type="button"
+              onClick={() => {
+                stopAudio();
+                practiceMode.onExit();
+              }}
+              aria-label="Salir de la práctica"
+              className="flex h-11 w-11 items-center justify-center rounded-xl text-slate-500 transition hover:bg-slate-100 hover:text-slate-700 focus-visible:outline-2 focus-visible:outline-emerald-600"
+            >
+              <X className="h-5 w-5" />
+            </button>
+          ) : (
+            <Link
+              href="/"
+              onClick={() => stopAudio()}
+              aria-label="Salir de la lección"
+              className="flex h-11 w-11 items-center justify-center rounded-xl text-slate-500 transition hover:bg-slate-100 hover:text-slate-700 focus-visible:outline-2 focus-visible:outline-emerald-600"
+            >
+              <X className="h-5 w-5" />
+            </Link>
+          )}
 
           <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200">
             <div
@@ -855,14 +1035,22 @@ export function LessonPlayerClient({
 
       {/* Exercise Body */}
       <main className="mx-auto w-full max-w-xl flex-1 px-4 py-6">
-        <div className="mb-1 flex items-center gap-2">
+        <div className="mb-1 flex flex-wrap items-center gap-2">
           <span className="rounded-md bg-emerald-100 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-emerald-800">
-            {lesson.is_level_exam
-              ? `Examen Final ${levelCode}`
-              : `Lección ${lesson.unitPosition}.${lesson.lessonPosition}`}
+            {practiceMode
+              ? practiceMode.badgeLabel
+              : lesson.is_level_exam
+                ? `Examen Final ${levelCode}`
+                : `Lección ${lesson.unitPosition}.${lesson.lessonPosition}`}
           </span>
+          {isCurrentRepeat ? (
+            <span className="inline-flex items-center gap-1 rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
+              <RotateCcw className="h-3 w-3" aria-hidden="true" />
+              Repaso de error
+            </span>
+          ) : null}
           <span className="truncate text-xs font-medium text-slate-500">
-            {lesson.title}
+            {practiceMode ? practiceMode.pointTitle : lesson.title}
           </span>
         </div>
 
@@ -1071,7 +1259,7 @@ export function LessonPlayerClient({
                     onClick={() =>
                       playEnglishAudio({ text: currentExercise.answer! })
                     }
-                    className="inline-flex items-center gap-1 rounded-xl bg-white/80 px-2.5 py-1.5 text-xs font-semibold text-slate-700 shadow-2xs hover:bg-white"
+                    className="inline-flex min-h-11 items-center gap-1 rounded-xl bg-white/80 px-3 py-2 text-xs font-semibold text-slate-700 shadow-2xs hover:bg-white focus-visible:outline-2 focus-visible:outline-emerald-600"
                   >
                     <Volume2 className="h-3.5 w-3.5 text-emerald-600" />
                     Escuchar

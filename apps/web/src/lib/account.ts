@@ -2,6 +2,7 @@ import { getUserInitials } from './navigation';
 import { getLocalIsoDate } from './streak';
 
 export const PENDING_REVIEWS_STORAGE_KEY = 'duolanguage:pending-reviews:v1';
+export const PENDING_ATTEMPTS_KEY_FOR_SUMMARY = 'duolanguage:pending-attempts:v1';
 export const PENDING_REFERRAL_STORAGE_KEY = 'duolanguage:pending-ref:v1';
 
 export type AvatarKey =
@@ -288,6 +289,18 @@ export function inspectUnsyncedLocalData(storage?: Pick<Storage, 'getItem'> | nu
     }
   } catch {
     unsyncedReviewsCount = 0;
+  }
+
+  try {
+    const rawAttempts = target.getItem(PENDING_ATTEMPTS_KEY_FOR_SUMMARY);
+    if (rawAttempts) {
+      const parsed = JSON.parse(rawAttempts) as unknown;
+      if (Array.isArray(parsed)) {
+        unsyncedReviewsCount += parsed.length;
+      }
+    }
+  } catch {
+    // Ignore
   }
 
   try {

@@ -64,19 +64,30 @@ export default async function LessonPage({
     ? (level?.passing_score ?? 80)
     : 70;
 
-  // Fetch exercises (dynamic RPC for level exam, ordered query for standard lessons)
-  const exercisesRaw = lesson.is_level_exam
-    ? await supabase.rpc('get_level_exam', {
-        p_level_code: levelCode,
-        p_limit: 24,
-      })
-    : await supabase
-        .from('exercises')
-        .select(
-          'id, position, type, prompt, content, answer, accepted_answers, explanation_md'
-        )
-        .eq('lesson_id', lesson.id)
-        .order('position', { ascending: true });
+  // Fetch exercises (dynamic RPC for level exam, ordered query for standard lessons) and grammar slugs
+  const [exercisesRaw, grammarPointsRes] = await Promise.all([
+    lesson.is_level_exam
+      ? supabase.rpc('get_level_exam', {
+          p_level_code: levelCode,
+          p_limit: 24,
+        })
+      : supabase
+          .from('exercises')
+          .select(
+            'id, position, type, prompt, content, answer, accepted_answers, explanation_md, grammar_point_id'
+          )
+          .eq('lesson_id', lesson.id)
+          .order('position', { ascending: true }),
+    supabase
+      .from('grammar_points')
+      .select('id, slug')
+      .eq('level_id', unit.level_id),
+  ]);
+
+  const grammarSlugById = new Map<string, string>();
+  for (const gp of grammarPointsRes.data ?? []) {
+    grammarSlugById.set(gp.id, gp.slug);
+  }
 
   const playableExercises: PlayableExercise[] = (exercisesRaw.data ?? []).map(
     (ex, index) => ({
@@ -91,6 +102,10 @@ export default async function LessonPage({
       answer: ex.answer,
       accepted_answers: ex.accepted_answers ?? [],
       explanation_md: ex.explanation_md,
+      grammarPointId: ex.grammar_point_id ?? null,
+      grammarSlug: ex.grammar_point_id
+        ? (grammarSlugById.get(ex.grammar_point_id) ?? null)
+        : null,
     })
   );
 
