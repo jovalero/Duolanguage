@@ -1,9 +1,10 @@
 'use client';
 
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
+  AlertTriangle,
   ArrowRight,
   Award,
   CheckCircle2,
@@ -32,7 +33,12 @@ import {
   type WritingPromptContent,
 } from '@duolanguage/shared';
 import { createClient } from '@/lib/supabase/client';
-import { playEnglishAudio, stopAudio } from '@/lib/audio';
+import {
+  isIosDevice,
+  playEnglishAudio,
+  stopAudio,
+  warmUpSpeechVoices,
+} from '@/lib/audio';
 import { recordGuestLessonCompletion } from '@/lib/guest-progress';
 import { computeNextStreak, getLocalIsoDate } from '@/lib/streak';
 import { RichText } from './RichText';
@@ -112,7 +118,11 @@ export function LessonPlayerClient({
   );
   const [finished, setFinished] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
+  const [audioNotice, setAudioNotice] = useState<string | null>(null);
   const [newStreak, setNewStreak] = useState<number | null>(null);
+  const resolvedUserIdRef = useRef<string | null>(userContext?.userId ?? null);
+  const autoPlayedIndexRef = useRef<number | null>(null);
 
   // Per-exercise input states
   const [textInput, setTextInput] = useState('');
@@ -135,6 +145,19 @@ export function LessonPlayerClient({
   const currentExercise = exercises[currentIndex];
   const totalExercises = exercises.length;
 
+  // Warm up Web Speech voices and resolve client user fallback on mount
+  useEffect(() => {
+    warmUpSpeechVoices();
+    if (!resolvedUserIdRef.current) {
+      const supabase = createClient();
+      void supabase.auth.getUser().then(({ data }) => {
+        if (data.user?.id) {
+          resolvedUserIdRef.current = data.user.id;
+        }
+      });
+    }
+  }, []);
+
   // Reset per-exercise state whenever currentIndex changes
   useEffect(() => {
     setTextInput('');
@@ -146,16 +169,21 @@ export function LessonPlayerClient({
     setPickedEs(null);
     setMismatchPair(null);
     setPairMistakes(0);
+    setAudioNotice(null);
     setStatus('answering');
+  }, [currentIndex]);
 
+  useEffect(() => {
     return () => {
       stopAudio();
     };
-  }, [currentIndex]);
+  }, []);
 
-  // Auto-play audio on listen_choose and dictation after the user has started interacting
+  // Fallback auto-play when user navigates directly onto an audio exercise (skip if handleContinue already triggered synchronously, or on iOS where WebKit blocks non-gesture timers)
   useEffect(() => {
     if (!currentExercise || currentIndex === 0) return;
+    if (autoPlayedIndexRef.current === currentIndex) return;
+    if (isIosDevice()) return;
     if (
       currentExercise.type === 'listen_choose' ||
       currentExercise.type === 'dictation'
@@ -164,12 +192,15 @@ export function LessonPlayerClient({
         | ListenChooseContent
         | DictationContent;
       if (c.audio_text) {
+        autoPlayedIndexRef.current = currentIndex;
         const timer = window.setTimeout(() => {
           playEnglishAudio({
             text: c.audio_text,
             audioAssetId: c.audio_asset_id,
+            onStart: () => setAudioNotice(null),
+            onError: (msg) => setAudioNotice(msg),
           });
-        }, 220);
+        }, 120);
         return () => window.clearTimeout(timer);
       }
     }
@@ -220,9 +251,33 @@ export function LessonPlayerClient({
     };
   }, [currentExercise]);
 
+  const recordExerciseAttempt = useCallback(
+    async (exerciseId: string, givenAnswer: string, isCorrect: boolean) => {
+      const supabase = createClient();
+      let activeUserId = resolvedUserIdRef.current;
+      if (!activeUserId) {
+        const { data } = await supabase.auth.getUser().catch(() => ({
+          data: { user: null },
+        }));
+        if (data.user?.id) {
+          activeUserId = data.user.id;
+          resolvedUserIdRef.current = activeUserId;
+        }
+      }
+      if (!activeUserId) return;
+      void supabase.rpc('register_attempt', {
+        p_exercise_id: exerciseId,
+        p_answer: givenAnswer,
+        p_is_correct: isCorrect,
+      });
+    },
+    []
+  );
+
   // Handle pair matching click logic
   const tryMatchPair = useCallback(
     (enVal: string, esVal: string) => {
+      if (!currentExercise) return;
       const expectedEs = matchColumns.mapEnToEs.get(enVal);
       if (expectedEs === esVal) {
         const nextSet = new Set(matchedEn);
@@ -239,14 +294,11 @@ export function LessonPlayerClient({
           } else {
             setStatus('wrong');
           }
-          if (userContext) {
-            const supabase = createClient();
-            void supabase.rpc('register_attempt', {
-              p_exercise_id: currentExercise.id,
-              p_answer: `pairs_mistakes:${pairMistakes}`,
-              p_is_correct: cleanRun,
-            });
-          }
+          void recordExerciseAttempt(
+            currentExercise.id,
+            `pairs_mistakes:${pairMistakes}`,
+            cleanRun
+          );
         }
       } else {
         setPairMistakes((m) => m + 1);
@@ -258,7 +310,7 @@ export function LessonPlayerClient({
         }, 500);
       }
     },
-    [matchColumns, matchedEn, pairMistakes]
+    [currentExercise, matchColumns, matchedEn, pairMistakes, recordExerciseAttempt]
   );
 
   const canCheck = useMemo(() => {
@@ -307,19 +359,6 @@ export function LessonPlayerClient({
     selectedTokens,
     readingAnswers,
   ]);
-
-  const recordExerciseAttempt = useCallback(
-    (exerciseId: string, givenAnswer: string, isCorrect: boolean) => {
-      if (!userContext) return;
-      const supabase = createClient();
-      void supabase.rpc('register_attempt', {
-        p_exercise_id: exerciseId,
-        p_answer: givenAnswer,
-        p_is_correct: isCorrect,
-      });
-    },
-    [userContext]
-  );
 
   const handleCheck = () => {
     if (!currentExercise || status !== 'answering') return;
@@ -387,9 +426,23 @@ export function LessonPlayerClient({
     async (finalScore: number) => {
       const passed = finalScore >= passingScore;
       setSaving(true);
+      setSaveError(null);
 
       try {
-        if (!userContext) {
+        const supabase = createClient();
+        let activeUserId = userContext?.userId ?? resolvedUserIdRef.current;
+
+        if (!activeUserId) {
+          const { data } = await supabase.auth.getUser().catch(() => ({
+            data: { user: null },
+          }));
+          if (data.user?.id) {
+            activeUserId = data.user.id;
+            resolvedUserIdRef.current = activeUserId;
+          }
+        }
+
+        if (!activeUserId) {
           if (passed) {
             const updatedGuest = recordGuestLessonCompletion(
               lesson.id,
@@ -401,13 +454,16 @@ export function LessonPlayerClient({
           return;
         }
 
-        const supabase = createClient();
-        const { data: existing } = await supabase
+        const { data: existing, error: fetchError } = await supabase
           .from('user_lesson_progress')
-          .select('status, score')
-          .eq('user_id', userContext.userId)
+          .select('status, score, completed_at')
+          .eq('user_id', activeUserId)
           .eq('lesson_id', lesson.id)
           .maybeSingle();
+
+        if (fetchError) {
+          throw fetchError;
+        }
 
         const bestScore =
           existing?.score !== null && existing?.score !== undefined
@@ -417,53 +473,106 @@ export function LessonPlayerClient({
         const nextStatus =
           passed || existing?.status === 'completed' ? 'completed' : 'unlocked';
 
-        await supabase.from('user_lesson_progress').upsert(
-          {
-            user_id: userContext.userId,
-            lesson_id: lesson.id,
-            status: nextStatus,
-            score: bestScore,
-            completed_at:
-              nextStatus === 'completed' ? new Date().toISOString() : null,
-          },
-          { onConflict: 'user_id,lesson_id' }
-        );
+        const { error: upsertError } = await supabase
+          .from('user_lesson_progress')
+          .upsert(
+            {
+              user_id: activeUserId,
+              lesson_id: lesson.id,
+              status: nextStatus,
+              score: bestScore,
+              completed_at:
+                nextStatus === 'completed'
+                  ? (existing?.completed_at ?? new Date().toISOString())
+                  : null,
+            },
+            { onConflict: 'user_id,lesson_id' }
+          );
+
+        if (upsertError) {
+          throw upsertError;
+        }
 
         if (passed && nextLesson) {
           const { data: nextExisting } = await supabase
             .from('user_lesson_progress')
             .select('status')
-            .eq('user_id', userContext.userId)
+            .eq('user_id', activeUserId)
             .eq('lesson_id', nextLesson.id)
             .maybeSingle();
 
           if (!nextExisting) {
-            await supabase.from('user_lesson_progress').insert({
-              user_id: userContext.userId,
-              lesson_id: nextLesson.id,
-              status: 'unlocked',
-            });
+            const { error: unlockError } = await supabase
+              .from('user_lesson_progress')
+              .upsert(
+                {
+                  user_id: activeUserId,
+                  lesson_id: nextLesson.id,
+                  status: 'unlocked',
+                },
+                { onConflict: 'user_id,lesson_id', ignoreDuplicates: true }
+              );
+            if (unlockError) {
+              throw unlockError;
+            }
           }
         }
 
         if (passed) {
-          const todayIso = getLocalIsoDate(userContext.timezone);
-          const computed = computeNextStreak(
-            userContext.streakCount,
-            userContext.lastActivityDate,
-            todayIso
-          );
-          await supabase.from('user_profiles').upsert(
-            {
-              user_id: userContext.userId,
-              streak_count: computed.streakCount,
-              longest_streak: Math.max(userContext.longestStreak, computed.streakCount),
-              last_activity_date: computed.lastActivityDate,
-            },
-            { onConflict: 'user_id' }
-          );
+          const profileRes = userContext
+            ? null
+            : await supabase
+                .from('user_profiles')
+                .select('streak_count, longest_streak, last_activity_date, timezone')
+                .eq('user_id', activeUserId)
+                .maybeSingle();
+
+          const baseStreak =
+            userContext?.streakCount ?? profileRes?.data?.streak_count ?? 0;
+          const baseLongest =
+            userContext?.longestStreak ??
+            profileRes?.data?.longest_streak ??
+            baseStreak;
+          const baseLastDate =
+            userContext?.lastActivityDate ??
+            profileRes?.data?.last_activity_date ??
+            null;
+          const tz =
+            userContext?.timezone ??
+            profileRes?.data?.timezone ??
+            'America/Argentina/Buenos_Aires';
+
+          const todayIso = getLocalIsoDate(tz);
+          const computed = computeNextStreak(baseStreak, baseLastDate, todayIso);
+          const { error: profileError } = await supabase
+            .from('user_profiles')
+            .upsert(
+              {
+                user_id: activeUserId,
+                streak_count: computed.streakCount,
+                longest_streak: Math.max(baseLongest, computed.streakCount),
+                last_activity_date: computed.lastActivityDate,
+              },
+              { onConflict: 'user_id' }
+            );
+          if (profileError) {
+            throw profileError;
+          }
           setNewStreak(computed.streakCount);
         }
+      } catch {
+        // Fallback locally if cloud write failed so progress is never silently lost
+        if (passed) {
+          const updatedGuest = recordGuestLessonCompletion(
+            lesson.id,
+            lesson.slug,
+            finalScore
+          );
+          setNewStreak(updatedGuest.streakCount);
+        }
+        setSaveError(
+          'No pudimos confirmar el guardado en la nube. Tu avance quedó respaldado localmente; toca Reintentar.'
+        );
       } finally {
         setSaving(false);
       }
@@ -472,12 +581,36 @@ export function LessonPlayerClient({
   );
 
   const handleContinue = async () => {
-    stopAudio();
-    if (currentIndex + 1 < totalExercises) {
-      setCurrentIndex((i) => i + 1);
+    const nextIdx = currentIndex + 1;
+    if (nextIdx < totalExercises) {
+      const nextEx = exercises[nextIdx];
+      // Play audio synchronously inside user click gesture so mobile browsers allow TTS playback
+      if (
+        nextEx &&
+        (nextEx.type === 'listen_choose' || nextEx.type === 'dictation')
+      ) {
+        const c = nextEx.content as unknown as
+          | ListenChooseContent
+          | DictationContent;
+        if (c.audio_text) {
+          autoPlayedIndexRef.current = nextIdx;
+          playEnglishAudio({
+            text: c.audio_text,
+            audioAssetId: c.audio_asset_id,
+            onStart: () => setAudioNotice(null),
+            onError: (msg) => setAudioNotice(msg),
+          });
+        } else {
+          stopAudio();
+        }
+      } else {
+        stopAudio();
+      }
+      setCurrentIndex(nextIdx);
       return;
     }
 
+    stopAudio();
     const finalScore =
       totalExercises > 0
         ? Math.round((correctCount / totalExercises) * 100)
@@ -487,6 +620,9 @@ export function LessonPlayerClient({
   };
 
   const handleRetry = () => {
+    autoPlayedIndexRef.current = null;
+    setSaveError(null);
+    setAudioNotice(null);
     setCurrentIndex(0);
     setCorrectCount(0);
     setFinished(false);
@@ -522,12 +658,12 @@ export function LessonPlayerClient({
               ? lesson.is_level_exam
                 ? `¡Nivel ${levelCode} Certificado!`
                 : '¡Lección Completada!'
-              : '¡Buen intento!'}
+              : 'No alcanzaste el mínimo'}
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
             {passed
               ? `Superaste el mínimo de ${passingScore}% con excelente precisión.`
-              : `Necesitás al menos ${passingScore}% para desbloquear la siguiente lección.`}
+              : `Obtuviste ${finalScore}%, pero necesitas al menos ${passingScore}% para completar esta lección y desbloquear la siguiente.`}
           </p>
 
           <div className="mt-6 grid grid-cols-2 gap-3">
@@ -559,7 +695,55 @@ export function LessonPlayerClient({
             </div>
           </div>
 
-          {!userContext && passed ? (
+          {saveError ? (
+            <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-left text-xs text-amber-950">
+              <div className="flex items-start gap-2">
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                <div className="space-y-2">
+                  <p className="font-semibold">{saveError}</p>
+                  <button
+                    type="button"
+                    disabled={saving}
+                    onClick={() => void persistCompletion(finalScore)}
+                    className="inline-flex min-h-9 items-center rounded-xl bg-amber-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-amber-700 disabled:opacity-60"
+                  >
+                    {saving ? 'Guardando...' : 'Reintentar guardar'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          ) : null}
+
+          {!passed ? (
+            <div
+              role="status"
+              className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 p-3.5 text-left text-xs text-amber-950"
+            >
+              <div className="flex items-start gap-2">
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                <div className="space-y-1">
+                  <p className="font-bold">
+                    No alcanzaste el mínimo ({passingScore}%): esta lección no se guardó como completada.
+                  </p>
+                  <p className="text-amber-900">
+                    {resolvedUserIdRef.current || userContext ? (
+                      'Vuelve a intentarlo para aprobarla y avanzar en tu ruta. Tu intento quedó registrado.'
+                    ) : (
+                      <>
+                        Vuelve a intentarlo para aprobarla y avanzar en tu ruta, o{' '}
+                        <Link href="/login" className="font-bold underline">
+                          iniciá sesión
+                        </Link>{' '}
+                        para guardar todos tus intentos.
+                      </>
+                    )}
+                  </p>
+                </div>
+              </div>
+            </div>
+          ) : null}
+
+          {!resolvedUserIdRef.current && !userContext && passed ? (
             <div className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-3.5 text-left text-xs text-emerald-900">
               <strong>Modo Invitado:</strong> tu progreso quedó guardado en este dispositivo.{' '}
               <Link href="/login" className="font-bold underline">
@@ -587,7 +771,7 @@ export function LessonPlayerClient({
                 className="flex w-full items-center justify-center gap-2 rounded-2xl bg-emerald-600 py-3.5 text-base font-bold text-white shadow-xs transition hover:bg-emerald-700"
               >
                 <RotateCcw className="h-4 w-4" />
-                Intentar de nuevo
+                Volver a intentarlo
               </button>
             ) : null}
 
@@ -598,9 +782,9 @@ export function LessonPlayerClient({
                 router.push('/');
                 router.refresh();
               }}
-              className="w-full rounded-2xl border border-slate-200 bg-white py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
+              className="w-full rounded-2xl border border-slate-200 bg-white py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 disabled:opacity-60"
             >
-              Volver a la ruta de aprendizaje
+              {saving ? 'Guardando tu avance...' : 'Volver a la ruta de aprendizaje'}
             </button>
           </div>
         </div>
@@ -723,6 +907,9 @@ export function LessonPlayerClient({
               }
               selectedOption={selectedOption}
               disabled={status !== 'answering'}
+              audioNotice={audioNotice}
+              onAudioError={setAudioNotice}
+              onAudioStart={() => setAudioNotice(null)}
               onSelectOption={(opt) => {
                 setSelectedOption(opt);
               }}
@@ -735,6 +922,9 @@ export function LessonPlayerClient({
               content={currentExercise.content as unknown as DictationContent}
               value={textInput}
               disabled={status !== 'answering'}
+              audioNotice={audioNotice}
+              onAudioError={setAudioNotice}
+              onAudioStart={() => setAudioNotice(null)}
               onChange={setTextInput}
               onSubmit={handleCheck}
             />
@@ -1146,32 +1336,65 @@ function WordOrderRenderer({
 function AudioPromptControls({
   audioText,
   audioAssetId,
+  audioNotice,
+  onAudioStart,
+  onAudioError,
 }: {
   audioText: string;
   audioAssetId?: string | null;
+  audioNotice?: string | null;
+  onAudioStart?: () => void;
+  onAudioError?: (msg: string) => void;
 }) {
-  return (
-    <div className="flex items-center justify-center gap-3 rounded-3xl border border-slate-200 bg-white p-5 shadow-2xs">
-      <button
-        type="button"
-        onClick={() => playEnglishAudio({ text: audioText, audioAssetId })}
-        className="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-sm transition hover:bg-emerald-700 active:scale-95"
-        aria-label="Reproducir audio a velocidad normal"
-      >
-        <Volume2 className="h-8 w-8" />
-      </button>
+  const [playing, setPlaying] = useState(false);
 
-      <button
-        type="button"
-        onClick={() =>
-          playEnglishAudio({ text: audioText, audioAssetId, slow: true })
-        }
-        className="flex h-16 flex-col items-center justify-center rounded-2xl border-2 border-slate-200 bg-slate-50 px-4 text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 active:scale-95"
-        aria-label="Reproducir audio lento"
-      >
-        <Turtle className="h-5 w-5 text-emerald-700" />
-        <span className="mt-0.5 text-[11px] font-bold">Lento</span>
-      </button>
+  const play = (slow = false) => {
+    setPlaying(true);
+    playEnglishAudio({
+      text: audioText,
+      audioAssetId,
+      slow,
+      onStart: () => {
+        setPlaying(true);
+        onAudioStart?.();
+      },
+      onEnd: () => setPlaying(false),
+      onError: (msg) => {
+        setPlaying(false);
+        onAudioError?.(msg);
+      },
+    });
+  };
+
+  return (
+    <div className="space-y-2">
+      <div className="flex items-center justify-center gap-3 rounded-3xl border border-slate-200 bg-white p-5 shadow-2xs">
+        <button
+          type="button"
+          onClick={() => play(false)}
+          className={`flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-sm transition hover:bg-emerald-700 active:scale-95 ${
+            playing ? 'ring-4 ring-emerald-200' : ''
+          }`}
+          aria-label="Reproducir audio a velocidad normal"
+        >
+          <Volume2 className="h-8 w-8" />
+        </button>
+
+        <button
+          type="button"
+          onClick={() => play(true)}
+          className="flex h-16 flex-col items-center justify-center rounded-2xl border-2 border-slate-200 bg-slate-50 px-4 text-slate-700 transition hover:border-emerald-300 hover:bg-emerald-50 active:scale-95"
+          aria-label="Reproducir audio lento"
+        >
+          <Turtle className="h-5 w-5 text-emerald-700" />
+          <span className="mt-0.5 text-[11px] font-bold">Lento</span>
+        </button>
+      </div>
+      {audioNotice ? (
+        <p className="rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-xs font-medium text-amber-900">
+          {audioNotice}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -1180,11 +1403,17 @@ function ListenChooseRenderer({
   content,
   selectedOption,
   disabled,
+  audioNotice,
+  onAudioStart,
+  onAudioError,
   onSelectOption,
 }: {
   content: ListenChooseContent;
   selectedOption: string | null;
   disabled: boolean;
+  audioNotice?: string | null;
+  onAudioStart?: () => void;
+  onAudioError?: (msg: string) => void;
   onSelectOption: (opt: string) => void;
 }) {
   return (
@@ -1192,6 +1421,9 @@ function ListenChooseRenderer({
       <AudioPromptControls
         audioText={content.audio_text}
         audioAssetId={content.audio_asset_id}
+        audioNotice={audioNotice}
+        onAudioStart={onAudioStart}
+        onAudioError={onAudioError}
       />
 
       <div className="space-y-2.5">
@@ -1222,12 +1454,18 @@ function DictationRenderer({
   content,
   value,
   disabled,
+  audioNotice,
+  onAudioStart,
+  onAudioError,
   onChange,
   onSubmit,
 }: {
   content: DictationContent;
   value: string;
   disabled: boolean;
+  audioNotice?: string | null;
+  onAudioStart?: () => void;
+  onAudioError?: (msg: string) => void;
   onChange: (val: string) => void;
   onSubmit: () => void;
 }) {
@@ -1236,6 +1474,9 @@ function DictationRenderer({
       <AudioPromptControls
         audioText={content.audio_text}
         audioAssetId={content.audio_asset_id}
+        audioNotice={audioNotice}
+        onAudioStart={onAudioStart}
+        onAudioError={onAudioError}
       />
 
       {content.hint ? (

@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import {
   Award,
   BookOpen,
@@ -13,7 +14,11 @@ import {
   X,
 } from 'lucide-react';
 import type { GrammarExampleJson } from '@duolanguage/shared';
-import { readGuestState } from '@/lib/guest-progress';
+import { createClient } from '@/lib/supabase/client';
+import {
+  readGuestState,
+  syncGuestProgressToAccount,
+} from '@/lib/guest-progress';
 import { playEnglishAudio } from '@/lib/audio';
 import { computeDailyGoalProgress } from '@/lib/navigation';
 import { AppNavigation } from './AppNavigation';
@@ -63,6 +68,7 @@ interface Props {
   passingScore: number;
   canDo: string[];
   units: PathUnitItem[];
+  userId?: string | null;
   userEmail: string | null;
   displayName?: string | null;
   avatarKey?: string | null;
@@ -83,6 +89,7 @@ export function LearningPathClient({
   passingScore,
   canDo,
   units,
+  userId = null,
   userEmail,
   displayName = null,
   avatarKey = null,
@@ -92,6 +99,7 @@ export function LearningPathClient({
   timeZone = 'America/Argentina/Buenos_Aires',
   initialProgress,
 }: Props) {
+  const router = useRouter();
   const [guestLoaded, setGuestLoaded] = useState(Boolean(userEmail));
   const [guestStreak, setGuestStreak] = useState(0);
   const [guestCompletedToday, setGuestCompletedToday] = useState(0);
@@ -100,8 +108,23 @@ export function LearningPathClient({
     useState<PathUnitItem | null>(null);
 
   useEffect(() => {
-    if (userEmail) return;
     const guest = readGuestState();
+    const guestRecords = Object.values(guest.completedLessons);
+
+    if (userEmail && userId) {
+      if (guestRecords.length > 0) {
+        const supabase = createClient();
+        void syncGuestProgressToAccount(supabase, userId).then((synced) => {
+          if (synced) {
+            router.refresh();
+          }
+        });
+      }
+      return;
+    }
+
+    if (userEmail) return;
+
     const mapped: InitialProgressMap = {};
     for (const [lessonId, rec] of Object.entries(guest.completedLessons)) {
       mapped[lessonId] = {
@@ -110,18 +133,16 @@ export function LearningPathClient({
       };
     }
     const goal = computeDailyGoalProgress({
-      completedTimestamps: Object.values(guest.completedLessons).map(
-        (r) => r.completedAt
-      ),
+      completedTimestamps: guestRecords.map((r) => r.completedAt),
       lastActivityDate: guest.lastActivityDate,
       timeZone,
-      dailyTarget: 1,
+      dailyTarget,
     });
     setGuestStreak(guest.streakCount);
     setGuestCompletedToday(goal.completedToday);
     setGuestProgress(mapped);
     setGuestLoaded(true);
-  }, [userEmail, timeZone]);
+  }, [userId, userEmail, timeZone, dailyTarget, router]);
 
   const effectiveProgress = userEmail ? initialProgress : guestProgress;
   const effectiveStreak = userEmail

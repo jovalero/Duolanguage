@@ -85,31 +85,57 @@ export function recordGuestLessonCompletion(
 export async function syncGuestProgressToAccount(
   supabase: SupabaseClient<Database>,
   userId: string
-): Promise<void> {
+): Promise<boolean> {
   const guest = readGuestState();
   const records = Object.values(guest.completedLessons);
-  if (records.length === 0) return;
+  if (records.length === 0) return false;
 
-  await supabase.from('user_lesson_progress').upsert(
-    records.map((r) => ({
-      user_id: userId,
-      lesson_id: r.lessonId,
-      status: 'completed',
-      score: r.score,
-      completed_at: r.completedAt,
-    })),
-    { onConflict: 'user_id,lesson_id' }
-  );
+  const { error: progressError } = await supabase
+    .from('user_lesson_progress')
+    .upsert(
+      records.map((r) => ({
+        user_id: userId,
+        lesson_id: r.lessonId,
+        status: 'completed',
+        score: r.score,
+        completed_at: r.completedAt,
+      })),
+      { onConflict: 'user_id,lesson_id' }
+    );
+
+  if (progressError) {
+    return false;
+  }
 
   if (guest.streakCount > 0 && guest.lastActivityDate) {
-    await supabase.from('user_profiles').upsert(
+    const { data: existingProfile } = await supabase
+      .from('user_profiles')
+      .select('streak_count, longest_streak')
+      .eq('user_id', userId)
+      .maybeSingle();
+
+    const nextStreak = Math.max(
+      existingProfile?.streak_count ?? 0,
+      guest.streakCount
+    );
+    const nextLongest = Math.max(
+      existingProfile?.longest_streak ?? 0,
+      nextStreak
+    );
+
+    const { error: profileError } = await supabase.from('user_profiles').upsert(
       {
         user_id: userId,
-        streak_count: guest.streakCount,
+        streak_count: nextStreak,
+        longest_streak: nextLongest,
         last_activity_date: guest.lastActivityDate,
       },
       { onConflict: 'user_id' }
     );
+
+    if (profileError) {
+      return false;
+    }
   }
 
   try {
@@ -117,4 +143,6 @@ export async function syncGuestProgressToAccount(
   } catch {
     // Ignore
   }
+
+  return true;
 }

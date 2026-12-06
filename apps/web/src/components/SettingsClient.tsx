@@ -390,10 +390,18 @@ export function SettingsClient(props: SettingsClientProps) {
   };
 
   const handleTestVoice = () => {
+    setStatusMsg(null);
     setTestingVoice(true);
-    testEnglishVoice(accountEs.settings.audio.testPhrase, preferredVoice, () => {
-      setTestingVoice(false);
-    });
+    testEnglishVoice(
+      accountEs.settings.audio.testPhrase,
+      preferredVoice,
+      () => {
+        setTestingVoice(false);
+      },
+      (msg) => {
+        setStatusMsg({ type: 'err', text: msg });
+      }
+    );
   };
 
   const handleAccessibilityChange = async (

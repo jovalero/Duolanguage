@@ -13,6 +13,8 @@ import {
 import { computeDailyGoalProgress } from '@/lib/navigation';
 import { normalizeDailyGoalLessons } from '@/lib/preferences';
 
+export const dynamic = 'force-dynamic';
+
 export default async function HomePage({
   searchParams,
 }: {
@@ -224,6 +226,7 @@ export default async function HomePage({
       passingScore={level?.passing_score ?? 70}
       canDo={canDo}
       units={units}
+      userId={userId}
       userEmail={userEmail}
       displayName={displayName}
       avatarKey={avatarKey}

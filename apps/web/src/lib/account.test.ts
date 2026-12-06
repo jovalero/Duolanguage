@@ -18,6 +18,7 @@ import {
   normalizeTextSize,
   parseLocalPreferences,
 } from './preferences';
+import { isIosDevice, selectVoiceFromList } from './audio';
 import { HELP_FAQS } from '../i18n/account-es';
 
 describe('account pure helpers', () => {
@@ -119,5 +120,28 @@ describe('preferences helpers', () => {
       textSize: 'large',
       dailyGoalLessons: 3,
     });
+  });
+
+  it('prefers local offline English voices and respects underscore locale tags', () => {
+    const voices = [
+      { name: 'Google US English', lang: 'en-US', localService: false },
+      { name: 'Google UK English Female', lang: 'en-GB', localService: false },
+      { name: 'Microsoft Zira - English (United States)', lang: 'en_US', localService: true },
+      { name: 'Daniel', lang: 'en_GB', localService: true },
+    ];
+
+    assert.equal(selectVoiceFromList(voices, 'en-US')?.name, 'Microsoft Zira - English (United States)');
+    assert.equal(selectVoiceFromList(voices, 'en-GB')?.name, 'Daniel');
+    assert.equal(selectVoiceFromList([], 'en-US'), null);
+  });
+
+  it('detects iPhone, iPad, and iPadOS desktop-mode user agents accurately', () => {
+    assert.equal(
+      isIosDevice('Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15'),
+      true
+    );
+    assert.equal(isIosDevice('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', 'MacIntel', 5), true);
+    assert.equal(isIosDevice('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', 'MacIntel', 0), false);
+    assert.equal(isIosDevice('Mozilla/5.0 (Linux; Android 14; Pixel 8)', 'Linux armv81', 5), false);
   });
 });

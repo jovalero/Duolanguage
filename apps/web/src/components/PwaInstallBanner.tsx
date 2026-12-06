@@ -21,9 +21,14 @@ export function PwaInstallBanner() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
-    // Register Service Worker for standalone PWA & offline shell
+    // Register Service Worker for standalone PWA & offline shell (bypass HTTP cache on sw.js)
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/sw.js').catch(() => undefined);
+      navigator.serviceWorker
+        .register('/sw.js', { updateViaCache: 'none' })
+        .then((reg) => {
+          void reg.update().catch(() => undefined);
+        })
+        .catch(() => undefined);
     }
 
     const standalone =

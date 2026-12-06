@@ -1,5 +1,5 @@
 // Duolanguage Progressive Web App Service Worker
-const CACHE_NAME = 'duolanguage-pwa-v1';
+const CACHE_NAME = 'duolanguage-pwa-v2';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -25,28 +25,57 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
+function isDynamicNextRequest(request, url) {
+  if (url.searchParams.has('_rsc')) return true;
+  if (request.headers.has('RSC')) return true;
+  if (request.headers.has('Next-Router-Prefetch')) return true;
+  if (request.headers.has('Next-Router-State-Tree')) return true;
+  return false;
+}
+
+function isCacheableStaticAsset(url) {
+  return (
+    url.pathname.startsWith('/_next/static/') ||
+    url.pathname.startsWith('/icons/') ||
+    url.pathname === '/manifest.webmanifest'
+  );
+}
+
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
-  // Skip cross-origin requests (e.g. live Supabase auth/REST calls)
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/auth/')) return;
 
-  // Network-first for HTML navigation, stale-while-revalidate for static assets
+  // Never serve stale cached RSC payloads or Next router prefetches
+  if (isDynamicNextRequest(request, url)) return;
+
+  // Network-first for full HTML document navigations
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          if (response.ok) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
           return response;
         })
         .catch(() => caches.match(request).then((cached) => cached || caches.match('/')))
     );
     return;
   }
+
+  // Stale-while-revalidate ONLY for static immutable assets
+  if (!isCacheableStaticAsset(url)) return;
 
   event.respondWith(
     caches.match(request).then((cached) => {
@@ -64,7 +93,7 @@ self.addEventListener('fetch', (event) => {
   );
 });
 
-// Ready for Phase 5 Web Push notifications
+// Web Push notifications
 self.addEventListener('push', (event) => {
   if (!event.data) return;
   let payload = { title: 'Duolanguage', body: '¡Es hora de practicar tu inglés hoy!', url: '/' };
