@@ -16,7 +16,7 @@
     "lint:content": "tsx scripts/lint-content.ts",
     "seed": "tsx scripts/seed.ts",
     "seed:dry-run": "tsx scripts/seed.ts --dry-run",
-    "test": "tsx --tsconfig apps/web/tsconfig.json --test packages/shared/src/answer.test.ts packages/shared/src/grammar.test.ts apps/web/src/lib/navigation.test.ts apps/web/src/lib/account.test.ts apps/web/src/lib/flashcards.test.ts apps/web/src/lib/grammar.test.tsx",
+    "test": "tsx --tsconfig apps/web/tsconfig.json --test packages/shared/src/answer.test.ts packages/shared/src/grammar.test.ts apps/web/src/lib/navigation.test.ts apps/web/src/lib/account.test.ts apps/web/src/lib/flashcards.test.ts apps/web/src/lib/flashcards-ui.test.tsx apps/web/src/lib/grammar.test.tsx",
     "typecheck": "tsc --noEmit && npm run typecheck --workspace=@duolanguage/web"
   },
   "engines": {

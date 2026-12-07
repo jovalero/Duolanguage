@@ -1,0 +1,141 @@
+import type { FsrsRating, StudyHowMode } from '@/lib/flashcards';
+
+export const fichasEs = {
+  pageTitle: 'Fichas',
+  studyPageTitle: 'Estudiar fichas',
+  settingsButtonAria: 'Abrir ajustes de estudio',
+  counters: {
+    new: 'Nuevas',
+    learning: 'Aprendiendo',
+    review: 'Por repasar',
+  },
+  summary: {
+    studyNowButton: (total: number) => `Estudiar ahora (${total})`,
+    readyTitle: '¡Listo por hoy!',
+    readyNextDue: (when: string) => `Próximo repaso ${when}`,
+    readyNoPending: 'No tienes repasos pendientes por ahora.',
+    extraStudyButton: 'Estudio extra',
+    statsLine: (doneToday: number, deckTotal: number) =>
+      `Repasadas hoy: ${doneToday} · En tu mazo: ${deckTotal}`,
+    starterOnceNotice:
+      'Desbloqueamos las palabras de tu primera lección para empezar hoy.',
+    dismissStarterAria: 'Cerrar aviso inicial',
+    guestCompactNote: 'Modo invitado activo.',
+    guestSaveLink: 'Guardar progreso',
+    emptyTitle: 'Completa tu primera lección para crear tus primeras fichas',
+    emptyCta: 'Ir a Aprender',
+    decksHeading: 'Mazos',
+    allWordsDeck: 'Todas mis palabras',
+    unitDeckTitle: (position: number, title: string) =>
+      `Unidad ${position}: ${title}`,
+    studyDeckAria: (name: string, total: number) =>
+      `Estudiar ${name} (${total} fichas pendientes)`,
+  },
+  study: {
+    exitAria: 'Salir del modo estudio',
+    progressAria: (done: number, total: number) =>
+      `Progreso de la sesión: ${done} de ${total} fichas`,
+    moreActionsAria: 'Más acciones de la ficha',
+    menu: {
+      undo: 'Deshacer',
+      bury: 'Dejar para mañana',
+      suspend: 'Suspender',
+      mark: 'Marcar',
+      unmark: 'Quitar marca',
+      viewLesson: 'Ver lección',
+      studySettings: 'Ajustes de estudio',
+    },
+    markedBadge: 'Marcada',
+    listenWordAria: 'Escuchar palabra en inglés',
+    listenExampleAria: 'Escuchar oración de ejemplo en inglés',
+    flip: {
+      showAnswerButton: 'Mostrar respuesta',
+      tapToFlipAria: 'Mostrar respuesta de la ficha',
+    },
+    write: {
+      promptLabel: 'Escribe en inglés',
+      multiWordHint: (count: number) => `Expresión de ${count} palabras`,
+      inputPlaceholder: 'Tu respuesta...',
+      checkButton: 'Comprobar',
+      dontKnowButton: 'No lo sé',
+      hintButton: 'Pista',
+      hintAppliedNote: (hintText: string) =>
+        `Pista: ${hintText} (nota máxima: Difícil)`,
+      correctTitle: 'Correcto',
+      nearTitle: (answer: string) => `Casi: la respuesta es «${answer}»`,
+      wrongTitle: 'Incorrecto',
+      youWroteLabel: 'Escribiste',
+      correctAnswerLabel: 'Respuesta correcta',
+      autoRateLabel: (ratingName: string) => `Se calificará como ${ratingName}`,
+      changeGradeButton: 'Cambiar nota',
+      continueButton: 'Continuar',
+      almostRightLink: 'Estaba casi bien',
+    },
+    ratings: {
+      1: 'Otra vez',
+      2: 'Difícil',
+      3: 'Bien',
+      4: 'Fácil',
+    } satisfies Record<FsrsRating, string>,
+    undoToast: (ratingLabel: string) => `${ratingLabel} ·`,
+    undoAction: 'Deshacer',
+    soonDue: {
+      title: (mins: number) => `Próxima ficha en ${mins} min`,
+      subtitle:
+        'Tienes fichas en aprendizaje que vencen en unos minutos.',
+      waitButton: 'Esperar',
+      studyAnywayButton: 'Estudiar ahora igual',
+    },
+    finished: {
+      title: '¡Terminaste las fichas de hoy!',
+      cardsReviewedLabel: 'Repasadas',
+      elapsedLabel: 'Tiempo',
+      accuracyLabel: 'Aciertos',
+      nextDueLine: (when: string) => `Próxima ficha ${when}`,
+      noNextDueLine: 'Todas tus fichas están al día.',
+      backToSummaryButton: 'Volver a Fichas',
+      extraStudyButton: 'Estudio extra',
+    },
+  },
+  settingsSheet: {
+    title: 'Ajustes de estudio',
+    closeAria: 'Cerrar ajustes de estudio',
+    howLabel: 'Cómo estudiar',
+    howOptions: {
+      flip: {
+        label: 'Voltear',
+        hint: 'Rápido (inglés → español)',
+      },
+      write: {
+        label: 'Escribir',
+        hint: 'Más exigente (español → inglés)',
+      },
+      mixed: {
+        label: 'Mixto',
+        hint: 'Nuevas y aprendiendo: voltear · Repaso: escribir',
+      },
+    } satisfies Record<StudyHowMode, { label: string; hint: string }>,
+    autoplayLabel: 'Audio automático',
+    autoplayDesc: 'Reproduce la pronunciación al mostrar o comprobar.',
+    exampleFrontLabel: 'Oración de contexto en el frente',
+    exampleFrontDesc: 'Muestra la frase de ejemplo antes de responder.',
+    autoGradeLabel: 'Calificar automáticamente al acertar',
+    autoGradeDesc:
+      'En modo escribir, avanza como Bien tras 1,5 s al responder bien.',
+    newPerDayLabel: (n: number) => `Fichas nuevas por día: ${n}`,
+    doneButton: 'Listo',
+  },
+  posLabels: {
+    noun: 'Sustantivo',
+    verb: 'Verbo',
+    adjective: 'Adjetivo',
+    adverb: 'Adverbio',
+    pronoun: 'Pronombre',
+    preposition: 'Preposición',
+    conjunction: 'Conjunción',
+    interjection: 'Interjección',
+    determiner: 'Determinante',
+    phrase: 'Expresión',
+    number: 'Número',
+  } as Record<string, string>,
+} as const;

@@ -247,8 +247,11 @@ export interface FsrsScheduleOutcome {
 
 export function formatIntervalEs(minutesTotal: number, scheduledDays: number): string {
   if (scheduledDays <= 0) {
-    const mins = Math.max(1, Math.round(minutesTotal));
-    return `${mins} min`;
+    const mins = Math.max(0, Math.round(minutesTotal));
+    if (mins <= 1) return '<1 min';
+    if (mins < 60) return `${mins} min`;
+    const hours = Math.round(mins / 60);
+    return `${hours} h`;
   }
   if (scheduledDays < 30) {
     return `${scheduledDays} d`;
@@ -447,4 +450,357 @@ export function buildDailyStudyQueue<T>(
     }
   }
   return mixed;
+}
+
+// =============================================================================
+// Study Mode UX Helpers (Summary Buckets, Mixed Mode, Auto-Rating, Diff, Undo)
+// =============================================================================
+
+export type StudyHowMode = 'flip' | 'write' | 'mixed';
+export type ActiveCardInteractionMode = 'flip' | 'write';
+export type AnkiCounterBucket = 'new' | 'learning' | 'review';
+
+export function normalizeStudyHowMode(raw: unknown): StudyHowMode {
+  if (raw === 'flip' || raw === 'write' || raw === 'mixed') {
+    return raw;
+  }
+  return 'mixed';
+}
+
+/**
+ * Regla de "Cómo estudiar":
+ * - 'flip': siempre Voltear (inglés -> español).
+ * - 'write': siempre Escribir (español -> inglés).
+ * - 'mixed' (por defecto): Nuevas (0), Aprendizaje (1) y Reaprendizaje (3) en Voltear;
+ *   Repaso (2) en Escribir.
+ */
+export function resolveCardStudyMode(
+  howMode: StudyHowMode,
+  cardState: FsrsState
+): ActiveCardInteractionMode {
+  if (howMode === 'flip') return 'flip';
+  if (howMode === 'write') return 'write';
+  return cardState === 2 ? 'write' : 'flip';
+}
+
+/**
+ * Devuelve qué contador en miniatura debe subrayarse según el estado de la ficha actual:
+ * - 0 -> 'new' (Nuevas)
+ * - 1 o 3 -> 'learning' (Aprendiendo / Reaprendiendo)
+ * - 2 -> 'review' (Por repasar)
+ */
+export function getActiveCounterBucket(
+  cardState: FsrsState
+): AnkiCounterBucket {
+  if (cardState === 0) return 'new';
+  if (cardState === 1 || cardState === 3) return 'learning';
+  return 'review';
+}
+
+export interface AnkiBucketCounts {
+  newCount: number;
+  learningCount: number;
+  reviewCount: number;
+  totalToday: number;
+}
+
+/**
+ * Desglosa la cola diaria generada por `buildDailyStudyQueue` en los tres contadores de Anki:
+ * Nuevas (state 0), Aprendiendo (state 1 o 3) y Por repasar (state 2).
+ * `totalToday` es siempre exactamente `newCount + learningCount + reviewCount === queue.length`.
+ */
+export function computeAnkiBucketCounts<T>(
+  queue: ReadonlyArray<Pick<StudyQueueItem<T>, 'state'>>
+): AnkiBucketCounts {
+  let newCount = 0;
+  let learningCount = 0;
+  let reviewCount = 0;
+
+  for (const item of queue) {
+    const bucket = getActiveCounterBucket(item.state);
+    if (bucket === 'new') newCount += 1;
+    else if (bucket === 'learning') learningCount += 1;
+    else reviewCount += 1;
+  }
+
+  return {
+    newCount,
+    learningCount,
+    reviewCount,
+    totalToday: newCount + learningCount + reviewCount,
+  };
+}
+
+/**
+ * Calcula la nota automática en Modo Escribir:
+ * - Error ('wrong') o "No lo sé" (dontKnow = true) -> 1 (Otra vez).
+ * - Acierto ('perfect') o Casi ('near'):
+ *   - Si se usó pista (`usedHint === true`), nota máxima limitada a 2 (Difícil).
+ *   - Sin pista -> 3 (Bien).
+ */
+export function computeAutoWriteRating(params: {
+  status: FlashcardGradeResult['status'];
+  usedHint: boolean;
+  dontKnow?: boolean;
+}): FsrsRating {
+  if (params.dontKnow || params.status === 'wrong') {
+    return 1;
+  }
+  if (params.usedHint) {
+    return 2;
+  }
+  return 3;
+}
+
+/**
+ * Limita cualquier calificación manual cuando se usó una pista (máximo 2 = Difícil).
+ */
+export function clampRatingWithHint(
+  rating: FsrsRating,
+  usedHint: boolean
+): FsrsRating {
+  if (usedHint && rating > 2) {
+    return 2;
+  }
+  return rating;
+}
+
+/**
+ * Cuenta cuántas palabras tiene una expresión en inglés para avisar al usuario si tiene 2 o más.
+ */
+export function countEnglishWords(lemma: string): number {
+  return lemma
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+}
+
+/**
+ * Genera el texto de pista con la primera letra visible de la respuesta esperada
+ * (por ejemplo "excuse me" -> "e_____ __", "luggage" -> "l______").
+ */
+export function buildFirstLetterHint(lemma: string): string {
+  const trimmed = lemma.trim();
+  if (!trimmed) return '';
+  let revealedFirst = false;
+  return Array.from(trimmed)
+    .map((ch) => {
+      if (!revealedFirst && /\p{L}|\p{N}/u.test(ch)) {
+        revealedFirst = true;
+        return ch;
+      }
+      if (/\s/.test(ch)) return ' ';
+      if (/['’\-!?.,;:]/.test(ch)) return ch;
+      return '_';
+    })
+    .join('');
+}
+
+export interface DiffCharSegment {
+  text: string;
+  changed: boolean;
+}
+
+/**
+ * Alinea carácter por carácter (LCS) lo escrito frente a la respuesta esperada
+ * para resaltar exactamente las diferencias en Modo Escribir ("Casi" y "Error").
+ */
+export function computeHighlightDiff(
+  givenRaw: string,
+  expectedRaw: string
+): {
+  givenSegments: DiffCharSegment[];
+  expectedSegments: DiffCharSegment[];
+} {
+  const a = Array.from(givenRaw.trim());
+  const b = Array.from(expectedRaw.trim());
+  const n = a.length;
+  const m = b.length;
+
+  const dp: number[][] = Array.from({ length: n + 1 }, () =>
+    new Array<number>(m + 1).fill(0)
+  );
+
+  for (let i = n - 1; i >= 0; i -= 1) {
+    for (let j = m - 1; j >= 0; j -= 1) {
+      if (a[i]!.toLowerCase() === b[j]!.toLowerCase()) {
+        dp[i]![j] = 1 + dp[i + 1]![j + 1]!;
+      } else {
+        dp[i]![j] = Math.max(dp[i + 1]![j]!, dp[i]![j + 1]!);
+      }
+    }
+  }
+
+  const givenFlags: Array<{ ch: string; changed: boolean }> = [];
+  const expectedFlags: Array<{ ch: string; changed: boolean }> = [];
+
+  let i = 0;
+  let j = 0;
+  while (i < n && j < m) {
+    if (a[i]!.toLowerCase() === b[j]!.toLowerCase()) {
+      givenFlags.push({ ch: a[i]!, changed: false });
+      expectedFlags.push({ ch: b[j]!, changed: false });
+      i += 1;
+      j += 1;
+    } else if (dp[i + 1]![j]! >= dp[i]![j + 1]!) {
+      givenFlags.push({ ch: a[i]!, changed: true });
+      i += 1;
+    } else {
+      expectedFlags.push({ ch: b[j]!, changed: true });
+      j += 1;
+    }
+  }
+  while (i < n) {
+    givenFlags.push({ ch: a[i]!, changed: true });
+    i += 1;
+  }
+  while (j < m) {
+    expectedFlags.push({ ch: b[j]!, changed: true });
+    j += 1;
+  }
+
+  const compact = (
+    flags: ReadonlyArray<{ ch: string; changed: boolean }>
+  ): DiffCharSegment[] => {
+    const out: DiffCharSegment[] = [];
+    for (const item of flags) {
+      const last = out[out.length - 1];
+      if (last && last.changed === item.changed) {
+        last.text += item.ch;
+      } else {
+        out.push({ text: item.ch, changed: item.changed });
+      }
+    }
+    return out;
+  };
+
+  return {
+    givenSegments: compact(givenFlags),
+    expectedSegments: compact(expectedFlags),
+  };
+}
+
+export interface UndoReviewSnapshot<TRecord> {
+  vocabId: string;
+  hadPreviousRecord: boolean;
+  previousRecord: TRecord | null;
+  wasNewCard: boolean;
+  rating: FsrsRating;
+  reviewLogId: number | null;
+  reviewedAtIso: string;
+}
+
+/**
+ * Restaura de forma pura el mapa SRS y los contadores diarios al ejecutar Deshacer.
+ */
+export function applyUndoReviewSnapshot<TRecord>(params: {
+  srsMap: Record<string, TRecord>;
+  newStudiedToday: number;
+  reviewsDoneToday: number;
+  snapshot: UndoReviewSnapshot<TRecord>;
+}): {
+  srsMap: Record<string, TRecord>;
+  newStudiedToday: number;
+  reviewsDoneToday: number;
+} {
+  const nextMap = { ...params.srsMap };
+  if (params.snapshot.hadPreviousRecord && params.snapshot.previousRecord) {
+    nextMap[params.snapshot.vocabId] = params.snapshot.previousRecord;
+  } else {
+    delete nextMap[params.snapshot.vocabId];
+  }
+
+  return {
+    srsMap: nextMap,
+    newStudiedToday: params.snapshot.wasNewCard
+      ? Math.max(0, params.newStudiedToday - 1)
+      : params.newStudiedToday,
+    reviewsDoneToday: params.snapshot.wasNewCard
+      ? params.reviewsDoneToday
+      : Math.max(0, params.reviewsDoneToday - 1),
+  };
+}
+
+/**
+ * Busca la próxima ficha en aprendizaje/reaprendizaje que vence en menos de `windowMinutes` (10 min por defecto),
+ * así como el próximo vencimiento general del mazo para mostrar en "¡Listo por hoy!" o al terminar la sesión.
+ */
+export function findUpcomingDueInfo<T>(
+  items: ReadonlyArray<StudyQueueItem<T>>,
+  now: Date = new Date(),
+  windowMinutes = 10
+): {
+  soonLearningItem: StudyQueueItem<T> | null;
+  soonMinutes: number | null;
+  nextDueIso: string | null;
+} {
+  const nowMs = now.getTime();
+  const windowMs = windowMinutes * 60_000;
+
+  let earliestFutureMs = Infinity;
+  let earliestFutureIso: string | null = null;
+
+  let soonItem: StudyQueueItem<T> | null = null;
+  let soonMs = Infinity;
+
+  for (const item of items) {
+    if (item.suspended) continue;
+    if (item.state === 0) continue;
+
+    const effectiveDueIso =
+      item.buried_until &&
+      new Date(item.buried_until).getTime() > new Date(item.due).getTime()
+        ? item.buried_until
+        : item.due;
+
+    const dueMs = new Date(effectiveDueIso).getTime();
+    if (!Number.isFinite(dueMs)) continue;
+
+    if (dueMs > nowMs && dueMs < earliestFutureMs) {
+      earliestFutureMs = dueMs;
+      earliestFutureIso = effectiveDueIso;
+    }
+
+    if (
+      (item.state === 1 || item.state === 3) &&
+      (!item.buried_until || new Date(item.buried_until).getTime() <= nowMs) &&
+      dueMs > nowMs &&
+      dueMs - nowMs <= windowMs &&
+      dueMs < soonMs
+    ) {
+      soonMs = dueMs;
+      soonItem = item;
+    }
+  }
+
+  return {
+    soonLearningItem: soonItem,
+    soonMinutes:
+      soonItem !== null
+        ? Math.max(1, Math.ceil((soonMs - nowMs) / 60_000))
+        : null,
+    nextDueIso: earliestFutureIso,
+  };
+}
+
+export function formatNextDueRelativeEs(
+  dueIso: string | null,
+  now: Date = new Date()
+): string | null {
+  if (!dueIso) return null;
+  const dueMs = new Date(dueIso).getTime();
+  if (!Number.isFinite(dueMs)) return null;
+
+  const diffMs = dueMs - now.getTime();
+  if (diffMs <= 60_000) return 'en menos de 1 min';
+
+  const mins = Math.ceil(diffMs / 60_000);
+  if (mins < 60) return `en ${mins} min`;
+
+  const hours = Math.round(diffMs / 3_600_000);
+  if (hours < 24) return hours === 1 ? 'en 1 hora' : `en ${hours} horas`;
+
+  const days = Math.round(diffMs / 86_400_000);
+  if (days === 1) return 'mañana';
+  return `en ${days} días`;
 }
