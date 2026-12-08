@@ -818,6 +818,52 @@ export type Database = {
           },
         ]
       }
+      user_word_notes: {
+        Row: {
+          created_at: string
+          example: string | null
+          id: string
+          last_practiced_at: string | null
+          streak_correct: number
+          times_correct: number
+          times_wrong: number
+          translation: string
+          updated_at: string
+          user_id: string
+          word: string
+          word_norm: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          example?: string | null
+          id?: string
+          last_practiced_at?: string | null
+          streak_correct?: number
+          times_correct?: number
+          times_wrong?: number
+          translation: string
+          updated_at?: string
+          user_id: string
+          word: string
+          word_norm?: never
+        }
+        Update: {
+          created_at?: string
+          example?: string | null
+          id?: string
+          last_practiced_at?: string | null
+          streak_correct?: number
+          times_correct?: number
+          times_wrong?: number
+          translation?: string
+          updated_at?: string
+          user_id?: string
+          word?: string
+          word_norm?: never
+        }
+        Relationships: []
+      }
       user_writing_submissions: {
         Row: {
           ai_feedback: NonNullable<Json>
@@ -965,6 +1011,7 @@ export type Database = {
         Returns: string
       }
       get_referral_stats: { Args: Record<PropertyKey, never>; Returns: number }
+      record_note_results: { Args: { p_results: Json }; Returns: undefined }
       redeem_coupon: { Args: { p_code: string }; Returns: Json }
       register_attempt: {
         Args: {

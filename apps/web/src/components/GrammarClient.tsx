@@ -608,6 +608,14 @@ function GrammarPointDetailContent({
   onCloseMobile,
   onStartPractice,
 }: GrammarPointDetailPanelProps) {
+  const scrollBodyRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (scrollBodyRef.current) {
+      scrollBodyRef.current.scrollTop = 0;
+    }
+  }, [point?.grammar_point_id]);
+
   if (!point) {
     return (
       <div className="rounded-3xl border border-slate-200 bg-white p-6 text-center shadow-xs">
@@ -625,8 +633,8 @@ function GrammarPointDetailContent({
   }
 
   return (
-    <div className="flex flex-col rounded-t-3xl border border-slate-200 bg-white shadow-xs lg:rounded-3xl">
-      <div className="flex items-start justify-between gap-3 border-b border-slate-100 p-5">
+    <div className="flex flex-col rounded-t-3xl border border-slate-200 bg-white shadow-xs lg:max-h-[calc(100dvh-6.5rem)] lg:overflow-hidden lg:rounded-3xl">
+      <div className="flex shrink-0 items-start justify-between gap-3 border-b border-slate-100 p-5">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <MasteryStatusBadge state={point.state} size="md" />
@@ -651,7 +659,10 @@ function GrammarPointDetailContent({
         ) : null}
       </div>
 
-      <div className="space-y-4 p-5">
+      <div
+        ref={scrollBodyRef}
+        className="space-y-4 p-5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:overscroll-contain"
+      >
         {/* Stats grid */}
         <div className="grid grid-cols-3 gap-2 text-center">
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3">
@@ -1419,7 +1430,7 @@ export function GrammarClient({
   // Main /gramatica Screen
   // =========================================================================
   return (
-    <div className="min-h-dvh overflow-x-clip bg-slate-50">
+    <div className="min-h-dvh bg-slate-50">
       <AppNavigation
         levelCode={effectiveLevel}
         completedCount={navData.completedCount}

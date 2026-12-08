@@ -8,6 +8,7 @@ export const es = {
     tabs: {
       learn: 'Aprender',
       cards: 'Fichas',
+      notes: 'Notas',
       grammar: 'Gramática',
       games: 'Juegos',
     },

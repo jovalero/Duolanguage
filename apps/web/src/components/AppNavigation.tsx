@@ -14,6 +14,7 @@ import {
   HelpCircle,
   Layers,
   LogOut,
+  NotebookPen,
   Settings,
   Ticket,
   User,
@@ -49,6 +50,7 @@ import { ThemeToggleButton } from './ThemeToggleButton';
 const TAB_ICONS: Record<NavTabId, LucideIcon> = {
   learn: BookOpen,
   cards: Layers,
+  notes: NotebookPen,
   grammar: BookMarked,
   games: Gamepad2,
 };
@@ -339,7 +341,11 @@ export function AppNavigation({
                       active ? 'text-emerald-700' : 'text-slate-500'
                     }`}
                   />
-                  <span>{label}</span>
+                  <span>
+                    <span className={active ? 'inline' : 'hidden lg:inline'}>
+                      {label}
+                    </span>
+                  </span>
                 </Link>
               );
             })}
@@ -625,7 +631,7 @@ export function AppNavigation({
         aria-label={es.nav.mobileAriaLabel}
         className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        <div className="grid grid-cols-4 gap-1 px-2 py-1.5">
+        <div className="grid grid-cols-5 gap-0.5 px-1.5 py-1.5">
           {NAV_ITEMS.map((item) => {
             const Icon = TAB_ICONS[item.id];
             const active = isNavRouteActive(pathname, item.href);

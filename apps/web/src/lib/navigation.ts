@@ -1,15 +1,16 @@
 import { getLocalIsoDate } from './streak';
 
-export type NavTabId = 'learn' | 'cards' | 'grammar' | 'games';
+export type NavTabId = 'learn' | 'cards' | 'notes' | 'grammar' | 'games';
 
 export interface NavItemConfig {
   id: NavTabId;
-  href: '/' | '/fichas' | '/gramatica' | '/juegos';
+  href: '/' | '/fichas' | '/notas' | '/gramatica' | '/juegos';
 }
 
 export const NAV_ITEMS: readonly NavItemConfig[] = [
   { id: 'learn', href: '/' },
   { id: 'cards', href: '/fichas' },
+  { id: 'notes', href: '/notas' },
   { id: 'grammar', href: '/gramatica' },
   { id: 'games', href: '/juegos' },
 ] as const;
