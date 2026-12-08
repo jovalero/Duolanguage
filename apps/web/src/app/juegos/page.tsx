@@ -1,13 +1,31 @@
 import type { Metadata } from 'next';
-import { ComingSoonSection } from '@/components/ComingSoonSection';
-import { loadNavHeaderData } from '@/lib/nav-server';
-import { es } from '@/i18n/es';
+import { AppNavigation } from '@/components/AppNavigation';
+import { GamesHubClient } from '@/components/GamesHubClient';
+import { loadGamesContext } from '@/lib/games-server';
+import { juegosEs } from '@/i18n/juegos-es';
 
 export const metadata: Metadata = {
-  title: es.comingSoon.sections.games.title,
+  title: `${juegosEs.pageTitle} — Duolanguage`,
 };
 
-export default async function JuegosPage() {
-  const navData = await loadNavHeaderData();
-  return <ComingSoonSection sectionKey="games" navData={navData} />;
+export const dynamic = 'force-dynamic';
+
+export default async function JuegosPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ nivel?: string }>;
+}) {
+  const resolvedParams = await searchParams;
+  const ctx = await loadGamesContext(resolvedParams?.nivel);
+
+  return (
+    <div className="min-h-dvh bg-slate-50">
+      <AppNavigation {...ctx.navData} />
+      <GamesHubClient
+        profileLevelCode={ctx.profileLevelCode}
+        activeLevelCode={ctx.activeLevelCode}
+        cloudHistory={ctx.cloudHistory}
+      />
+    </div>
+  );
 }
