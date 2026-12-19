@@ -3,7 +3,7 @@
     "lesson_slug": "b1-u1-l1",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Completa la oración con el adverbio adecuado para una pregunta en Present Perfect.",
+    "prompt": "Completa la pregunta con el adverbio adecuado del Present Perfect.",
     "content": {
       "sentence": "Have you received a reply from the university ___?",
       "hint": "Va al final en preguntas y significa '¿ya?'",
@@ -11,7 +11,7 @@
     },
     "answer": "yet",
     "accepted_answers": [],
-    "explanation_md": "Usamos **yet** al final de preguntas (*¿ya?*) y oraciones negativas (*todavía*) en Present Perfect.",
+    "explanation_md": "Usamos **yet** al final de preguntas (*¿ya?*) y oraciones negativas (*todavía*) con el **Present Perfect**.",
     "grammar": "b1-present-perfect-just-already-yet",
     "vocab": "yet"
   },
@@ -21,14 +21,14 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para expresar algo que acaba de ocurrir.",
     "content": {
-      "words": ["achieved", "She", "just", "has", "her", "first", "goal"],
-      "translation": "Ella acaba de alcanzar su primera meta."
+      "words": ["achieved", "She", "just", "has", "an", "important", "milestone"],
+      "translation": "Ella acaba de alcanzar un hito importante."
     },
-    "answer": "She has just achieved her first goal",
-    "accepted_answers": ["She's just achieved her first goal"],
-    "explanation_md": "Tanto **just** como **already** se ubican entre el auxiliar **have / has** y el participio pasado (**achieved**).",
+    "answer": "She has just achieved an important milestone",
+    "accepted_answers": ["She's just achieved an important milestone"],
+    "explanation_md": "Tanto **just** (*acabar de*) como **already** (*ya*) se ubican entre el auxiliar **have / has** y el participio pasado (**achieved**).",
     "grammar": "b1-present-perfect-just-already-yet",
-    "vocab": "achieve"
+    "vocab": "milestone"
   },
   {
     "lesson_slug": "b1-u1-l1",
@@ -44,28 +44,13 @@
       "We've already shared our experience with the group.",
       "We have shared our experience with the group already."
     ],
-    "explanation_md": "Con **we** usamos **have ('ve) + already + participio** (*shared*) para indicar que algo ya sucedió.",
+    "explanation_md": "Con **we** usamos **have ('ve) + already + participio** (*shared*) para indicar que algo ya sucedió antes de ahora.",
     "grammar": "b1-present-perfect-just-already-yet",
     "vocab": "experience"
   },
   {
     "lesson_slug": "b1-u1-l1",
     "position": 4,
-    "type": "error_correction",
-    "prompt": "Corrige el error típico en el uso de 'yet' y 'already'.",
-    "content": {
-      "incorrect_sentence": "I haven't already finished the application form.",
-      "hint": "En oraciones negativas usamos otro adverbio al final de la frase."
-    },
-    "answer": "I haven't finished the application form yet.",
-    "accepted_answers": ["I have not finished the application form yet."],
-    "explanation_md": "**Already** se emplea en oraciones afirmativas; para expresar *todavía no* usamos **haven't / hasn't ... yet** al final.",
-    "grammar": "b1-present-perfect-just-already-yet",
-    "vocab": "already"
-  },
-  {
-    "lesson_slug": "b1-u1-l1",
-    "position": 5,
     "type": "listen_choose",
     "prompt": "Escucha el mensaje y selecciona la transcripción exacta.",
     "content": {
@@ -79,178 +64,530 @@
     },
     "answer": "Have you spoken to any former students recently?",
     "accepted_answers": [],
-    "explanation_md": "**Recently** (*hace poco / recientemente*) combina de forma muy natural con el **Present Perfect** (*Have you spoken...*).",
+    "explanation_md": "**Recently** (*hace poco / recientemente*) conecta el pasado cercano con el presente, por lo que combina muy bien con el **Present Perfect** (*Have you spoken...*).",
     "grammar": "b1-present-perfect-just-already-yet",
     "vocab": "recently"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre una inscripción reciente.",
+    "content": {
+      "sentence": "Clara has ___ enrolled in an online design course.",
+      "hint": "Expresa que lo acaba de hacer hace muy poco",
+      "options": ["just", "yet", "ever"]
+    },
+    "answer": "just",
+    "accepted_answers": [],
+    "explanation_md": "En inglés nunca traducimos *acabar de* como *finish to*; usamos **have / has + just + participio** (**has just enrolled**).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "enroll"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada verbo o sustantivo de la lección con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "enroll", "es": "inscribirse" },
+        { "en": "unpack", "es": "desarmar la valija" },
+        { "en": "update", "es": "actualizar" },
+        { "en": "milestone", "es": "hito / logro clave" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estos cuatro términos aparecen constantemente al hablar de mudanzas, estudios y metas recientes.",
+    "grammar": null,
+    "vocab": "unpack"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico en el uso de 'already' en oraciones negativas.",
+    "content": {
+      "incorrect_sentence": "I haven't already unpacked my suitcases.",
+      "hint": "En oraciones negativas usamos otro adverbio al final de la frase"
+    },
+    "answer": "I haven't unpacked my suitcases yet.",
+    "accepted_answers": [
+      "I have not unpacked my suitcases yet."
+    ],
+    "explanation_md": "**Already** se emplea en oraciones afirmativas; para expresar *todavía no* usamos **haven't / hasn't ... yet** al final de la oración.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "already"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta completa en inglés.",
+    "content": {
+      "audio_text": "Have you updated your contact details yet?",
+      "audio_asset_id": null,
+      "hint": "Pregunta en Present Perfect con 'update' y 'yet' al final"
+    },
+    "answer": "Have you updated your contact details yet?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de Present Perfect, el orden es **Have/Has + sujeto + participio** (*updated*) y **yet** cierra la pregunta.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "update"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para indicar que algo ocurrió antes de lo esperado.",
+    "content": {
+      "sentence": "Don't worry about the tickets; I've ___ bought them online.",
+      "hint": "Significa 'ya' en oraciones afirmativas",
+      "options": ["already", "yet", "since"]
+    },
+    "answer": "already",
+    "accepted_answers": [],
+    "explanation_md": "**Already** (*ya*) va entre **'ve (have)** y el participio **bought** para confirmar que una tarea ya está resuelta.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "already"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para decir que todavía no han desarmado las valijas.",
+    "content": {
+      "words": ["yet", "bags", "haven't", "our", "We", "unpacked"],
+      "translation": "Todavía no hemos desarmado nuestras valijas."
+    },
+    "answer": "We haven't unpacked our bags yet",
+    "accepted_answers": ["We have not unpacked our bags yet"],
+    "explanation_md": "En negativas con **Present Perfect**, colocamos **haven't + participio** (*unpacked*) y dejamos **yet** al final.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "unpack"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Acabo de actualizar la aplicación en mi teléfono.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Acabo de actualizar la aplicación en mi teléfono."
+    },
+    "answer": "I have just updated the app on my phone.",
+    "accepted_answers": [
+      "I've just updated the app on my phone.",
+      "I have just updated the application on my phone.",
+      "I've just updated the application on my phone."
+    ],
+    "explanation_md": "Traducimos *Acabo de actualizar* con **I have ('ve) just updated**, y recuerda que con dispositivos electrónicos usamos la preposición **on** (*on my phone*).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "just"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y marca la opción que coincide exactamente.",
+    "content": {
+      "audio_text": "With daily practice, Leo has already achieved great results.",
+      "options": [
+        "With daily practice, Leo has already achieved great results.",
+        "Without daily practice, Leo hasn't achieved good results yet.",
+        "With daily practice, Leo just achieved a new milestone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "With daily practice, Leo has already achieved great results.",
+    "accepted_answers": [],
+    "explanation_md": "Con tercera persona singular (*Leo*) usamos **has + already + achieved** (*ya ha logrado*).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "achieve"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el calco del español al expresar 'acabar de llegar'.",
+    "content": {
+      "incorrect_sentence": "They have finished to arrive at the hotel.",
+      "hint": "En inglés usamos Present Perfect + 'just' + participio de 'arrive'"
+    },
+    "answer": "They have just arrived at the hotel.",
+    "accepted_answers": [
+      "They've just arrived at the hotel."
+    ],
+    "explanation_md": "¡Evita el calco *finish to*! En inglés *acabar de hacer algo* se expresa con **have / has + just + participio pasado** (**have just arrived**).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "just"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración en inglés.",
+    "content": {
+      "audio_text": "We have just enrolled in an intermediate English course.",
+      "audio_asset_id": null,
+      "hint": "Usa 'enrolled in' para decir 'nos inscribimos en'"
+    },
+    "answer": "We have just enrolled in an intermediate English course.",
+    "accepted_answers": [
+      "We've just enrolled in an intermediate English course."
+    ],
+    "explanation_md": "El verbo **enroll** se construye con la preposición **in** (*enroll in a course* = inscribirse en un curso).",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "enroll"
+  },
+  {
+    "lesson_slug": "b1-u1-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Has logrado algún hito nuevo recientemente?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Has logrado algún hito nuevo recientemente?"
+    },
+    "answer": "Have you achieved any new milestone recently?",
+    "accepted_answers": [
+      "Have you achieved any new milestones recently?",
+      "Have you achieved a new milestone recently?"
+    ],
+    "explanation_md": "Combinamos la estructura interrogativa **Have you achieved...?** con **recently** al final para preguntar por logros cercanos al presente.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "achieve"
   },
 
   {
     "lesson_slug": "b1-u1-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Elige la preposición correcta para indicar el punto de inicio.",
+    "prompt": "Elige la palabra correcta para indicar el punto exacto de inicio.",
     "content": {
       "sentence": "Tomas has worked abroad ___ he graduated from university.",
-      "hint": "Introduce el momento exacto en que comenzó la acción",
+      "hint": "Introduce el momento o evento pasado en que empezó la acción",
       "options": ["since", "for", "ago"]
     },
     "answer": "since",
     "accepted_answers": [],
-    "explanation_md": "Usamos **since** delante de un punto de inicio o cláusula en pasado (*since 2021, since he graduated*), y **for** delante de una duración.",
+    "explanation_md": "Usamos **since** delante de un punto de inicio o una cláusula en Past Simple (*since 2021, since he graduated*), y **for** delante de una cantidad de tiempo.",
     "grammar": "b1-present-perfect-for-since-vs-past",
-    "vocab": "since"
+    "vocab": "graduate"
   },
   {
     "lesson_slug": "b1-u1-l2",
     "position": 2,
-    "type": "rephrase",
-    "prompt": "Reescribe la oración manteniendo el significado y usando la palabra clave.",
+    "type": "fill_blank",
+    "prompt": "Completa la oración con la preposición adecuada para una duración.",
     "content": {
-      "original_sentence": "Elena moved to Toronto three years ago, and she still lives there.",
-      "keyword": "for"
+      "sentence": "Our school has offered exchange scholarships ___ over a decade.",
+      "hint": "'over a decade' expresa cuánto tiempo lleva ocurriendo",
+      "options": ["for", "since", "during"]
     },
-    "answer": "Elena has lived in Toronto for three years.",
-    "accepted_answers": [
-      "Elena's lived in Toronto for three years.",
-      "Elena has been living in Toronto for three years."
-    ],
-    "explanation_md": "Si la acción comenzó hace tres años y **continúa hoy**, pasamos de Past Simple + *ago* a **Present Perfect + for**.",
+    "answer": "for",
+    "accepted_answers": [],
+    "explanation_md": "Con períodos de duración (*for ten years, for over a decade, for a long time*) usamos **for** + **Present Perfect**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "decade"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre estudiar en el extranjero.",
+    "content": {
+      "words": ["lived", "She", "abroad", "has", "2021", "since"],
+      "translation": "Ella vive en el extranjero desde 2021."
+    },
+    "answer": "She has lived abroad since 2021",
+    "accepted_answers": ["She's lived abroad since 2021"],
+    "explanation_md": "En español usamos presente (*Ella vive... desde 2021*), pero en inglés es obligatorio el **Present Perfect**: **She has lived abroad since 2021**.",
     "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "abroad"
   },
   {
     "lesson_slug": "b1-u1-l2",
-    "position": 3,
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés (evitando el presente simple del español): Mi fluidez ha mejorado mucho desde marzo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi fluidez ha mejorado mucho desde marzo."
+    },
+    "answer": "My fluency has improved a lot since March.",
+    "accepted_answers": [
+      "My fluency's improved a lot since March.",
+      "My fluency has improved very much since March."
+    ],
+    "explanation_md": "Recuerda que los meses en inglés van siempre con mayúscula (**March**) y que el progreso desde una fecha hasta hoy usa **has improved ... since**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "fluency"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Winning that scholarship gave Mateo a great opportunity.",
+      "options": [
+        "Winning that scholarship gave Mateo a great opportunity.",
+        "Winning that championship has given Mateo a new job.",
+        "Applying for a scholarship gives Mateo a good opportunity."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Winning that scholarship gave Mateo a great opportunity.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando nos referimos al momento puntual en que ganó la beca usamos **Past Simple** (**gave**).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "scholarship"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada palabra de nivel B1 con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "scholarship", "es": "beca de estudios" },
+        { "en": "fluency", "es": "fluidez" },
+        { "en": "accent", "es": "acento" },
+        { "en": "settle", "es": "establecerse / instalarse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario fundamental para hablar de experiencias académicas y vida en otro país.",
+    "grammar": null,
+    "vocab": "accent"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado y usando la palabra clave.",
+    "content": {
+      "original_sentence": "My cousins settled in Dublin five years ago, and they still live there.",
+      "keyword": "for"
+    },
+    "answer": "My cousins have lived in Dublin for five years.",
+    "accepted_answers": [
+      "My cousins've lived in Dublin for five years.",
+      "My cousins have been settled in Dublin for five years."
+    ],
+    "explanation_md": "Si se instalaron hace cinco años y **siguen viviendo allí**, transformamos Past Simple + *ago* en **Present Perfect + for five years**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "settle"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico de usar Present Simple con 'since'.",
+    "content": {
+      "incorrect_sentence": "I understand the local accent easily because I live here since 2019.",
+      "hint": "En inglés una acción que empezó en 2019 y continúa hoy exige Present Perfect"
+    },
+    "answer": "I understand the local accent easily because I have lived here since 2019.",
+    "accepted_answers": [
+      "I understand the local accent easily because I've lived here since 2019."
+    ],
+    "explanation_md": "¡Error número uno de hispanohablantes! Nunca digas *I live here since...*; en inglés siempre es **I have lived here since 2019**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "accent"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 9,
     "type": "dictation",
     "prompt": "Escucha y escribe la oración completa en inglés.",
     "content": {
-      "audio_text": "My English has improved a lot since January.",
+      "audio_text": "My pronunciation has improved a lot since January.",
       "audio_asset_id": null,
-      "hint": "Present Perfect con 'improve' + punto de inicio"
+      "hint": "Present Perfect con 'improve' + 'since January'"
     },
-    "answer": "My English has improved a lot since January.",
-    "accepted_answers": ["My English's improved a lot since January."],
-    "explanation_md": "Para describir un progreso acumulado desde un mes hasta hoy usamos **has improved ... since January**.",
+    "answer": "My pronunciation has improved a lot since January.",
+    "accepted_answers": [
+      "My pronunciation's improved a lot since January."
+    ],
+    "explanation_md": "**Has improved** conecta el cambio acumulado desde enero (**since January**) con tu pronunciación actual.",
     "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "improve"
   },
   {
     "lesson_slug": "b1-u1-l2",
-    "position": 4,
-    "type": "match_pairs",
-    "prompt": "Conecta cada término de nivel B1 con su equivalente en español.",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo verbal correcto para un hecho ocurrido en un año terminado.",
     "content": {
-      "pairs": [
-        { "en": "abroad", "es": "en el extranjero" },
-        { "en": "opportunity", "es": "oportunidad" },
-        { "en": "improve", "es": "mejorar" },
-        { "en": "since", "es": "desde" }
-      ]
+      "sentence": "Elena ___ in Montreal in 2020 and has worked there ever since.",
+      "hint": "'in 2020' es una fecha cerrada en el pasado",
+      "options": ["settled", "has settled", "settles"]
     },
-    "answer": null,
+    "answer": "settled",
     "accepted_answers": [],
-    "explanation_md": "Vocabulario frecuente para describir estudios, viajes e hitos personales.",
-    "grammar": null,
+    "explanation_md": "La primera parte tiene fecha cerrada (*in 2020*) y exige **Past Simple** (**settled**); la segunda continúa hasta hoy y usa **has worked**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "settle"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contrastar el año de graduación.",
+    "content": {
+      "words": ["from", "in", "college", "2022", "Carla", "graduated"],
+      "translation": "Carla se graduó de la universidad en 2022."
+    },
+    "answer": "Carla graduated from college in 2022",
+    "accepted_answers": [],
+    "explanation_md": "Con años terminados como **in 2022** usamos **Past Simple** (**graduated**), y nota la preposición **graduate from** (no *graduate of*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "graduate"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha con atención y elige la frase que oyes.",
+    "content": {
+      "audio_text": "This exchange program has been a unique opportunity for students.",
+      "options": [
+        "This exchange program has been a unique opportunity for students.",
+        "This exchange program was the only opportunity for teachers.",
+        "That language school has offered scholarships for a decade."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This exchange program has been a unique opportunity for students.",
+    "accepted_answers": [],
+    "explanation_md": "Ojo con el artículo: aunque **unique** empieza con la letra *u*, su sonido inicial es consonántico `/juː/`, por lo que lleva **a unique opportunity**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "opportunity"
   },
   {
     "lesson_slug": "b1-u1-l2",
-    "position": 5,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés (evitando el presente simple del español): Conozco a Clara desde hace diez años.",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición equivocada delante de una cantidad de años.",
     "content": {
-      "direction": "es-en",
-      "source_text": "Conozco a Clara desde hace diez años."
+      "incorrect_sentence": "We have known our neighbors since more than a decade.",
+      "hint": "'more than a decade' es una duración, no un punto de inicio"
     },
-    "answer": "I have known Clara for ten years.",
-    "accepted_answers": ["I've known Clara for ten years."],
-    "explanation_md": "¡Falso paralelo clave! En español decimos *Conozco desde hace...*, pero en inglés es obligatorio **I have known ... for**.",
+    "answer": "We have known our neighbors for more than a decade.",
+    "accepted_answers": [
+      "We've known our neighbors for more than a decade."
+    ],
+    "explanation_md": "En español a veces decimos *desde hace más de una década*, pero en inglés con duraciones siempre usamos **for** (**for more than a decade**), nunca *since*.",
     "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "since"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Alguna vez has trabajado en el extranjero?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Alguna vez has trabajado en el extranjero?"
+    },
+    "answer": "Have you ever worked abroad?",
+    "accepted_answers": [],
+    "explanation_md": "**Abroad** ya incluye la idea de *en el / al extranjero*, así que va directo después del verbo sin preposición (nunca *in abroad* ni *to abroad*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "abroad"
+  },
+  {
+    "lesson_slug": "b1-u1-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre duración hasta el presente.",
+    "content": {
+      "sentence": "How long ___ you had that scholarship?",
+      "hint": "Pregunta en Present Perfect con sujeto 'you'",
+      "options": ["have", "do", "did"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar *¿Desde hace cuánto tiempo tienes...?* usamos **How long have you had...?** (nunca *How long do you have*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "scholarship"
   },
 
   {
     "lesson_slug": "b1-u1-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee el testimonio de Mateo y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta según la referencia temporal 'last month'.",
     "content": {
-      "passage_md": "Three years ago, I accepted a scholarship in Cork, Ireland. At first, understanding fast conversations was a huge **challenge**, and I often felt nervous in seminars. However, I joined a local hiking club in my second month, and I've made wonderful friends there **since** then. We've explored dozens of coastal trails together, and last summer we climbed Carrauntoohil, which was a truly **memorable** day. I haven't finished my master's thesis **yet**, but I've become much more **confident** in both academic and everyday English.",
-      "questions": [
-        {
-          "prompt": "When did Mateo start his scholarship in Cork?",
-          "options": [
-            "Three years ago",
-            "Last summer",
-            "Two months ago"
-          ],
-          "answer": "Three years ago"
-        },
-        {
-          "prompt": "Why is Present Perfect used in 'I've made wonderful friends there since then'?",
-          "options": [
-            "Because he joined the club in the past and still has those friendships today",
-            "Because he already left Ireland three years ago",
-            "Because it refers only to one specific day last summer"
-          ],
-          "answer": "Because he joined the club in the past and still has those friendships today"
-        },
-        {
-          "prompt": "What does Mateo still need to complete?",
-          "options": [
-            "His master's thesis",
-            "His hiking club registration",
-            "His climb up Carrauntoohil"
-          ],
-          "answer": "His master's thesis"
-        }
-      ]
+      "sentence": "Lucas ___ his driving test on the second attempt last month.",
+      "hint": "'last month' indica un tiempo completamente terminado",
+      "options": ["passed", "has passed", "passes"]
     },
-    "answer": null,
+    "answer": "passed",
     "accepted_answers": [],
-    "explanation_md": "Observa cómo el texto usa **Past Simple** con fechas cerradas (*Three years ago, last summer*) y **Present Perfect** para procesos vigentes (*I've made, I haven't finished... yet*).",
+    "explanation_md": "Con expresiones cerradas como **last month**, **yesterday** o **in 2022** usamos **Past Simple** (**passed**), no Present Perfect.",
     "grammar": "b1-present-perfect-for-since-vs-past",
-    "vocab": "memorable"
+    "vocab": "attempt"
   },
   {
     "lesson_slug": "b1-u1-l3",
     "position": 2,
-    "type": "error_correction",
-    "prompt": "Corrige el tiempo verbal según el marcador de tiempo cerrado.",
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre una tarea pendiente hoy.",
     "content": {
-      "incorrect_sentence": "We have had a memorable trip to Peru in 2021.",
-      "hint": "'in 2021' es un período terminado; no puede ir con Present Perfect."
+      "sentence": "Have you downloaded your digital language certificate ___?",
+      "hint": "Adverbio final para preguntar '¿ya?'",
+      "options": ["yet", "just", "ago"]
     },
-    "answer": "We had a memorable trip to Peru in 2021.",
+    "answer": "yet",
     "accepted_answers": [],
-    "explanation_md": "Cuando mencionamos cuándo ocurrió algo en un tiempo finalizado (**in 2021**), usamos **Past Simple** (**had**), nunca *have had*.",
-    "grammar": "b1-present-perfect-for-since-vs-past",
-    "vocab": "memorable"
+    "explanation_md": "**Have you downloaded ... yet?** pregunta si la acción ya se concretó en algún momento antes de ahora.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "certificate"
   },
   {
     "lesson_slug": "b1-u1-l3",
     "position": 3,
-    "type": "rephrase",
-    "prompt": "Reescribe usando la palabra clave sin cambiar el sentido.",
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un obstáculo superado.",
     "content": {
-      "original_sentence": "I finished reading your report two minutes ago.",
-      "keyword": "just"
+      "words": ["overcome", "finally", "her", "fear", "has", "She"],
+      "translation": "Ella finalmente ha superado su miedo."
     },
-    "answer": "I have just finished reading your report.",
-    "accepted_answers": [
-      "I've just finished reading your report.",
-      "I have just read your report.",
-      "I've just read your report."
-    ],
-    "explanation_md": "Una acción ocurrida hace instantes (*two minutes ago*) se reformula con **have/has + just + participio** (sin *ago*).",
+    "answer": "She has finally overcome her fear",
+    "accepted_answers": ["She's finally overcome her fear"],
+    "explanation_md": "Atención al verbo irregular **overcome – overcame – overcome**: su participio pasado es idéntico al infinitivo (**has finally overcome**).",
     "grammar": "b1-present-perfect-just-already-yet",
-    "vocab": "goal"
+    "vocab": "overcome"
   },
   {
     "lesson_slug": "b1-u1-l3",
     "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estamos muy orgullosos de lo que hemos logrado este año.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Estamos muy orgullosos de lo que hemos logrado este año."
+    },
+    "answer": "We are very proud of what we have achieved this year.",
+    "accepted_answers": [
+      "We're very proud of what we've achieved this year.",
+      "We are really proud of what we have achieved this year.",
+      "We're really proud of what we've achieved this year."
+    ],
+    "explanation_md": "**This year** es un período que aún no terminó, por lo que usamos **Present Perfect** (**have achieved**). Además, recuerda la colocación **proud of**.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "proud"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 5,
     "type": "listen_choose",
-    "prompt": "Escucha la oración y elige la opción que oyes.",
+    "prompt": "Escucha la oración y elige la opción exacta.",
     "content": {
       "audio_text": "Overcoming that challenge has made her much more confident.",
       "options": [
@@ -262,31 +599,724 @@
     },
     "answer": "Overcoming that challenge has made her much more confident.",
     "accepted_answers": [],
-    "explanation_md": "El resultado visible en el presente (*más segura hoy*) justifica el uso de **has made**.",
+    "explanation_md": "Usamos **has made** porque el resultado del desafío superado se percibe claramente en el presente (*hoy se siente más segura*).",
     "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "confident"
   },
   {
     "lesson_slug": "b1-u1-l3",
-    "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un párrafo breve (50–90 palabras) sobre una meta personal o habilidad en la que hayas trabajado recientemente. Menciona cuándo empezaste (Past Simple), cuánto tiempo llevas practicando (Present Perfect con 'for' o 'since') y algo que aún no hayas hecho ('yet').",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de superación personal con su significado.",
     "content": {
-      "rubric_focus": [
-        "Contraste correcto entre Past Simple (inicio fechado) y Present Perfect",
-        "Uso preciso de 'for' o 'since' para duración/origen",
-        "Inclusión de 'already', 'just' o 'yet' en la posición adecuada",
-        "Vocabulario de logros y aprendizaje (goal, improve, challenge, confident)"
-      ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "Two years ago, I decided to learn photography because I wanted a creative hobby. I have practiced every weekend since then, and my skills have already improved a lot. At first, adjusting the manual settings was a real challenge, but now I feel much more confident. I have taken portraits for several friends recently. However, I haven't exhibited my photos in a local gallery yet, which is my main goal for next year."
+      "pairs": [
+        { "en": "overcome", "es": "superar (un obstáculo)" },
+        { "en": "succeed", "es": "tener éxito / lograrlo" },
+        { "en": "inspiring", "es": "inspirador" },
+        { "en": "attempt", "es": "intento" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Un buen texto B1 alterna **Past Simple** para el origen puntual (*Two years ago, I decided...*) con **Present Perfect** para el recorrido hasta hoy (*I have practiced... since then*).",
+    "explanation_md": "Términos de nivel B1 muy útiles para relatar retos académicos, laborales y deportivos.",
+    "grammar": null,
+    "vocab": "succeed"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la palabra clave sin cambiar el sentido.",
+    "content": {
+      "original_sentence": "I reached my main goal for the semester two minutes ago.",
+      "keyword": "just"
+    },
+    "answer": "I have just reached my main goal for the semester.",
+    "accepted_answers": [
+      "I've just reached my main goal for the semester."
+    ],
+    "explanation_md": "Una acción ocurrida hace apenas instantes (*two minutes ago*) se reformula con **have/has + just + participio** eliminando *ago*.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "goal"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal incompatible con 'in 2021'.",
+    "content": {
+      "incorrect_sentence": "We have had a memorable trip to Patagonia in 2021.",
+      "hint": "'in 2021' es un año terminado; no admite Present Perfect"
+    },
+    "answer": "We had a memorable trip to Patagonia in 2021.",
+    "accepted_answers": [],
+    "explanation_md": "En cuanto especificamos una fecha cerrada (**in 2021**), es obligatorio el **Past Simple** (**We had**), nunca *We have had*.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "memorable"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración completa.",
+    "content": {
+      "audio_text": "We attended an inspiring talk by a writer last Thursday.",
+      "audio_asset_id": null,
+      "hint": "Past Simple con 'last Thursday' (recuerda la mayúscula en el día)"
+    },
+    "answer": "We attended an inspiring talk by a writer last Thursday.",
+    "accepted_answers": [],
+    "explanation_md": "**Last Thursday** sitúa la charla en un día cerrado del pasado, por lo que usamos **attended** (y nota que *asistir a* es **attend** directo, sin *to*).",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "inspiring"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa el contraste entre experiencia general y detalle puntual.",
+    "content": {
+      "sentence": "I've visited Peru twice; the first time I ___ there was in 2019.",
+      "hint": "La segunda cláusula especifica el año exacto ('in 2019')",
+      "options": ["went", "have gone", "have been"]
+    },
+    "answer": "went",
+    "accepted_answers": [],
+    "explanation_md": "Abrimos el tema con **Present Perfect** (*I've visited Peru twice* = experiencia en mi vida) y pasamos a **Past Simple** (**went**) al dar la fecha exacta.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "memorable"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre alcanzar una meta.",
+    "content": {
+      "words": ["already", "main", "has", "Mateo", "goal", "his", "reached"],
+      "translation": "Mateo ya ha alcanzado su meta principal."
+    },
+    "answer": "Mateo has already reached his main goal",
+    "accepted_answers": ["Mateo's already reached his main goal"],
+    "explanation_md": "**Already** se coloca entre el auxiliar **has** y el participio **reached**.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "goal"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona lo que realmente se dice.",
+    "content": {
+      "audio_text": "They finally succeeded in winning the regional tournament.",
+      "options": [
+        "They finally succeeded in winning the regional tournament.",
+        "They haven't succeeded in reaching the final round yet.",
+        "They easily succeeded on their very first attempt."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They finally succeeded in winning the regional tournament.",
+    "accepted_answers": [],
+    "explanation_md": "Estructura clave de B1: **succeed in + verbo-ing** (*succeeded in winning* = lograron ganar), nunca *succeed to win*.",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "succeed"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal en una pregunta con 'When'.",
+    "content": {
+      "incorrect_sentence": "When have you received your B1 certificate?",
+      "hint": "Las preguntas con 'When...?' piden un momento pasado puntual y llevan Past Simple"
+    },
+    "answer": "When did you receive your B1 certificate?",
+    "accepted_answers": [],
+    "explanation_md": "¡Regla de oro! Nunca usamos **Present Perfect** después de **When...?** porque *when* pregunta por un momento cerrado del pasado: siempre **When did you receive...?**",
+    "grammar": "b1-present-perfect-for-since-vs-past",
+    "vocab": "certificate"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hablar en público fue un gran desafío al principio.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hablar en público fue un gran desafío al principio."
+    },
+    "answer": "Speaking in public was a big challenge at first.",
+    "accepted_answers": [
+      "Speaking in public was a great challenge at first.",
+      "Speaking in public was a huge challenge at first."
+    ],
+    "explanation_md": "Cuando un verbo funciona como sujeto de la oración en inglés usamos la forma **-ing** (**Speaking in public**), y *al principio* es **at first**.",
     "grammar": "b1-present-perfect-for-since-vs-past",
     "vocab": "challenge"
+  },
+  {
+    "lesson_slug": "b1-u1-l3",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para expresar una experiencia de vida hasta hoy.",
+    "content": {
+      "sentence": "That hiking expedition is the toughest challenge I ___ ever faced.",
+      "hint": "Superlativo + experiencia acumulada en la vida ('ever')",
+      "options": ["have", "did", "was"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "Después de un superlativo (*the toughest challenge...*) usamos **Present Perfect + ever** (**I have ever faced**) para abarcar toda nuestra vida hasta hoy.",
+    "grammar": "b1-present-perfect-just-already-yet",
+    "vocab": "challenge"
+  },
+
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el Present Perfect Continuous.",
+    "content": {
+      "sentence": "Lucas ___ training for his first marathon since January.",
+      "hint": "Tercera persona singular: has + been + verbo-ing",
+      "options": ["has been", "have been", "is"]
+    },
+    "answer": "has been",
+    "accepted_answers": [],
+    "explanation_md": "El **Present Perfect Continuous** se forma con **have / has + been + verbo-ing** (**has been training**) para destacar la duración de una actividad activa.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "marathon"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal que explica el efecto visible en el presente.",
+    "content": {
+      "sentence": "You're sweating a lot! Have you ___ tennis?",
+      "hint": "Pregunta por la actividad reciente que causó el sudor",
+      "options": ["been playing", "playing", "be playing"]
+    },
+    "answer": "been playing",
+    "accepted_answers": [],
+    "explanation_md": "Cuando vemos una consecuencia física ahora (*You're sweating a lot!*), preguntamos por la actividad reciente con **Have you been + -ing?**",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "sweat"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un ensayo continuo.",
+    "content": {
+      "words": ["rehearsing", "been", "The", "band", "hours", "for", "has", "three"],
+      "translation": "La banda lleva tres horas ensayando."
+    },
+    "answer": "The band has been rehearsing for three hours",
+    "accepted_answers": ["The band's been rehearsing for three hours"],
+    "explanation_md": "En español decimos *lleva tres horas ensayando*; en inglés usamos **has been rehearsing for three hours**.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "rehearse"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Qué libros interesantes has estado leyendo últimamente?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Qué libros interesantes has estado leyendo últimamente?"
+    },
+    "answer": "What interesting books have you been reading lately?",
+    "accepted_answers": [
+      "Which interesting books have you been reading lately?"
+    ],
+    "explanation_md": "**Lately** (*últimamente*) es uno de los marcadores favoritos del **Present Perfect Continuous** (**have you been reading**).",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "lately"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario del tutor y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "You've been making steady progress over the last few months.",
+      "options": [
+        "You've been making steady progress over the last few months.",
+        "You made slow progress during the first few weeks.",
+        "You've been doing steady exercises over the last few days."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "You've been making steady progress over the last few months.",
+    "accepted_answers": [],
+    "explanation_md": "¡Colocación esencial! En inglés decimos **make progress** (*avanzar / progresar*, nunca *do progress*), y *progreso constante* es **steady progress**.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "progress"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra sobre entrenamiento y constancia con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "rehearse", "es": "ensayar" },
+        { "en": "concentrate", "es": "concentrarse" },
+        { "en": "effort", "es": "esfuerzo" },
+        { "en": "steady", "es": "constante / firme" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para describir hábitos de estudio, música y entrenamiento.",
+    "grammar": null,
+    "vocab": "steady"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando la actividad ininterrumpida con la palabra clave.",
+    "content": {
+      "original_sentence": "I started practicing with English podcasts at nine, and I am still listening now.",
+      "keyword": "been"
+    },
+    "answer": "I have been practicing with English podcasts since nine.",
+    "accepted_answers": [
+      "I've been practicing with English podcasts since nine.",
+      "I have been practicing with English podcasts since nine o'clock.",
+      "I've been practicing with English podcasts since nine o'clock."
+    ],
+    "explanation_md": "Para unir el inicio en el pasado (*at nine*) con la acción que sigue en curso ahora usamos **have been practicing ... since nine**.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "practice"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar un verbo de estado ('know') en forma continua.",
+    "content": {
+      "incorrect_sentence": "We have been knowing our running coach for five years.",
+      "hint": "'know' es un stative verb y nunca puede ir con -ing"
+    },
+    "answer": "We have known our running coach for five years.",
+    "accepted_answers": [
+      "We've known our running coach for five years."
+    ],
+    "explanation_md": "¡Atención! Los **stative verbs** (*know, own, belong, believe, like*) no admiten **Present Perfect Continuous**; usan siempre el Simple (**have known**).",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "marathon"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "She has been putting a lot of effort into her pronunciation.",
+      "audio_asset_id": null,
+      "hint": "Present Perfect Continuous con 'put effort into'"
+    },
+    "answer": "She has been putting a lot of effort into her pronunciation.",
+    "accepted_answers": [
+      "She's been putting a lot of effort into her pronunciation."
+    ],
+    "explanation_md": "Observa la duplicación de consonante en **putting** y la colocación natural **put effort into something** (*poner esfuerzo en algo*).",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "effort"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre concentración y fatiga mental.",
+    "content": {
+      "sentence": "I find it hard to concentrate because I ___ working on screen all day.",
+      "hint": "Primera persona singular: 've been / have been",
+      "options": ["have been", "am", "was"]
+    },
+    "answer": "have been",
+    "accepted_answers": [],
+    "explanation_md": "**I have been working on screen all day** explica la causa directa del cansancio actual que dificulta concentrarse.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "concentrate"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre duración en Present Perfect Continuous.",
+    "content": {
+      "words": ["practicing", "How", "guitar", "been", "long", "you", "have", "the"],
+      "translation": "¿Cuánto tiempo llevas practicando la guitarra?"
+    },
+    "answer": "How long have you been practicing the guitar",
+    "accepted_answers": [],
+    "explanation_md": "Estructura interrogativa con **How long**: **How long + have/has + sujeto + been + verbo-ing?**",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "practice"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "Seeing weekly improvements has kept the whole team motivated.",
+      "options": [
+        "Seeing weekly improvements has kept the whole team motivated.",
+        "Setting monthly deadlines kept only the coach motivated.",
+        "Seeing daily problems has made the team lose motivation."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Seeing weekly improvements has kept the whole team motivated.",
+    "accepted_answers": [],
+    "explanation_md": "**Keep somebody motivated** (*mantener motivado a alguien*) es una estructura muy natural de verbo + objeto + adjetivo.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "motivated"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error al traducir 'Llevo veinte minutos esperando'.",
+    "content": {
+      "incorrect_sentence": "I am waiting for the bus since twenty minutes.",
+      "hint": "Cambia el presente continuo por Present Perfect Continuous y corrige 'since'"
+    },
+    "answer": "I have been waiting for the bus for twenty minutes.",
+    "accepted_answers": [
+      "I've been waiting for the bus for twenty minutes."
+    ],
+    "explanation_md": "Doble trampa para hispanohablantes: *Llevo X tiempo haciendo* requiere **have been + -ing** (no *I am waiting*) y **for** delante de la duración (*for twenty minutes*).",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "lately"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Él lleva ensayando su discurso toda la tarde.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Él lleva ensayando su discurso toda la tarde."
+    },
+    "answer": "He has been rehearsing his speech all afternoon.",
+    "accepted_answers": [
+      "He's been rehearsing his speech all afternoon."
+    ],
+    "explanation_md": "Expresiones como **all morning**, **all afternoon** o **all week** combinan de maravilla con **has been rehearsing** para enfatizar dedicación continua.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "rehearse"
+  },
+  {
+    "lesson_slug": "b1-u1-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para completar la pregunta.",
+    "content": {
+      "sentence": "Why are your hands dirty? What have you ___ doing in the garden?",
+      "hint": "Auxiliar fijo entre 'have you' y el verbo con -ing",
+      "options": ["been", "be", "being"]
+    },
+    "answer": "been",
+    "accepted_answers": [],
+    "explanation_md": "En el **Present Perfect Continuous** siempre aparece el participio invariable **been** antes del verbo en `-ing`: **What have you been doing?**",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "sweat"
+  },
+
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige entre Simple o Continuous cuando mencionamos una cantidad exacta.",
+    "content": {
+      "sentence": "I ___ four chapters of this novel so far this week.",
+      "hint": "Cuando decimos 'cuántos' (four chapters), destacamos el resultado completado",
+      "options": ["have read", "have been reading", "am reading"]
+    },
+    "answer": "have read",
+    "accepted_answers": [],
+    "explanation_md": "¡Regla clave! Con cantidades exactas (**four chapters**, *three emails*, *twice*) usamos **Present Perfect Simple** (**have read**), nunca la forma continua.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "chapter"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa priorizando la actividad continua durante toda la tarde.",
+    "content": {
+      "sentence": "Sofia ___ vocabulary flashcards all afternoon, so she needs a short break.",
+      "hint": "Foco en el proceso prolongado ('all afternoon') y el cansancio actual",
+      "options": ["has been revising", "has revised", "revised"]
+    },
+    "answer": "has been revising",
+    "accepted_answers": [],
+    "explanation_md": "Con **all afternoon** y un efecto presente (*she needs a short break*), el foco está en el proceso ininterrumpido: **has been revising**.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "revise"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre la cantidad de talleres completados.",
+    "content": {
+      "words": ["attended", "workshops", "We", "three", "have", "writing"],
+      "translation": "Hemos asistido a tres talleres de escritura."
+    },
+    "answer": "We have attended three writing workshops",
+    "accepted_answers": ["We've attended three writing workshops"],
+    "explanation_md": "Al responder a **How many?** (*three writing workshops*), elegimos **Present Perfect Simple** (**We have attended**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "workshop"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¡Mira cuánto hemos logrado este mes!",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¡Mira cuánto hemos logrado este mes!"
+    },
+    "answer": "Look at how much we have accomplished this month!",
+    "accepted_answers": [
+      "Look at how much we've accomplished this month!",
+      "Look how much we have accomplished this month!",
+      "Look how much we've accomplished this month!"
+    ],
+    "explanation_md": "Con **how much** enfocado en logros concretados usamos **Present Perfect Simple** (**have accomplished**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "accomplish"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo del profesor y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Mastering irregular verbs takes dedication and plenty of patience.",
+      "options": [
+        "Mastering irregular verbs takes dedication and plenty of patience.",
+        "Memorizing regular verbs takes little dedication or patience.",
+        "Mastering intermediate grammar requires a weekend workshop."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Mastering irregular verbs takes dedication and plenty of patience.",
+    "accepted_answers": [],
+    "explanation_md": "**Master** como verbo significa *llegar a dominar por completo* una habilidad o tema.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "patience"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de aprendizaje con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "beginner", "es": "principiante" },
+        { "en": "intermediate", "es": "intermedio" },
+        { "en": "feedback", "es": "comentarios constructivos" },
+        { "en": "dedication", "es": "dedicación" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Palabras esenciales para evaluar tu propio avance desde principiante hasta nivel intermedio.",
+    "grammar": null,
+    "vocab": "beginner"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 7,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo sobre el club de idiomas de Martín y responde las tres preguntas.",
+    "content": {
+      "passage_md": "When Martin joined our community center two years ago, he was a complete **beginner** in English. Since then, he **has been attending** conversation clubs every Wednesday evening without missing a single week. Thanks to his **dedication** and **patience**, he **has already mastered** everyday travel situations and moved up to the **intermediate** group. This term, he **has completed** five speaking **workshops** and **has been helping** new members feel welcome. His tutor recently gave him glowing **feedback**, noting how much he **has accomplished** through steady practice.",
+      "questions": [
+        {
+          "prompt": "What was Martin's English level two years ago?",
+          "options": [
+            "He was a complete beginner",
+            "He was already in the intermediate group",
+            "He was a conversation tutor"
+          ],
+          "answer": "He was a complete beginner"
+        },
+        {
+          "prompt": "How many speaking workshops has he completed this term?",
+          "options": [
+            "Five workshops",
+            "Two workshops",
+            "Every Wednesday workshop for ten years"
+          ],
+          "answer": "Five workshops"
+        },
+        {
+          "prompt": "Why does the text use 'has been helping new members' in the continuous form?",
+          "options": [
+            "Because it describes an ongoing supportive activity he is still doing this term",
+            "Because he stopped helping new members two years ago",
+            "Because 'help' can never be used in the simple form"
+          ],
+          "answer": "Because it describes an ongoing supportive activity he is still doing this term"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje contrasta procesos sostenidos (**has been attending**, **has been helping**) con resultados y cantidades cerradas (**has already mastered**, **has completed five speaking workshops**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "dedication"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 8,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando Present Perfect Continuous y la palabra clave.",
+    "content": {
+      "original_sentence": "The tutor started writing feedback at two o'clock, and she is still writing it.",
+      "keyword": "been"
+    },
+    "answer": "The tutor has been writing feedback since two o'clock.",
+    "accepted_answers": [
+      "The tutor's been writing feedback since two o'clock.",
+      "The tutor has been writing feedback since 2 o'clock."
+    ],
+    "explanation_md": "Como sigue escribiendo los comentarios ahora mismo, expresamos el proceso continuo con **has been writing feedback since two o'clock**.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "feedback"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el uso indebido del continuo con una cantidad numérica exacta.",
+    "content": {
+      "incorrect_sentence": "She has been mastering three intermediate topics this month.",
+      "hint": "Con una cantidad específica ('three intermediate topics') usamos Present Perfect Simple"
+    },
+    "answer": "She has mastered three intermediate topics this month.",
+    "accepted_answers": [
+      "She's mastered three intermediate topics this month."
+    ],
+    "explanation_md": "Decir *cuántos temas* ha dominado apunta al **resultado completado**: **She has mastered three intermediate topics**.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "intermediate"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "The tutor has given me very helpful feedback today.",
+      "audio_asset_id": null,
+      "hint": "Recuerda que 'feedback' es incontable (nunca lleva 'a' ni plural)"
+    },
+    "answer": "The tutor has given me very helpful feedback today.",
+    "accepted_answers": [
+      "The tutor's given me very helpful feedback today."
+    ],
+    "explanation_md": "¡Dato clave de B1! **Feedback** es un sustantivo **incontable** en inglés: decimos *helpful feedback* o *some feedback*, nunca *a feedback* ni *feedbacks*.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "feedback"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la pregunta adecuada cuando quieres saber la cantidad de capítulos.",
+    "content": {
+      "sentence": "How many chapters ___ so far?",
+      "hint": "'How many' pide resultado cuantificable -> Present Perfect Simple",
+      "options": ["have you revised", "have you been revising", "are you revising"]
+    },
+    "answer": "have you revised",
+    "accepted_answers": [],
+    "explanation_md": "**How many...?** pregunta por logros contables acumulados (**have you revised**), mientras que **How long...?** suele pedir el continuo (*have you been revising*).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "revise"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el progreso en una habilidad difícil.",
+    "content": {
+      "words": ["mastered", "pronunciation", "hasn't", "yet", "English", "He"],
+      "translation": "Él todavía no ha llegado a dominar la pronunciación inglesa."
+    },
+    "answer": "He hasn't mastered English pronunciation yet",
+    "accepted_answers": ["He has not mastered English pronunciation yet"],
+    "explanation_md": "Para un resultado global que aún no se completó usamos **Present Perfect Simple negativo + yet** (**hasn't mastered ... yet**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "master"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha con atención y marca la oración exacta.",
+    "content": {
+      "audio_text": "We have been preparing a free coding workshop for beginners.",
+      "options": [
+        "We have been preparing a free coding workshop for beginners.",
+        "We have already finished three coding workshops for beginners.",
+        "We prepared an expensive painting workshop for intermediate students."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We have been preparing a free coding workshop for beginners.",
+    "accepted_answers": [],
+    "explanation_md": "**Have been preparing** indica que el equipo sigue trabajando en la preparación del taller (el proceso continúa abierto).",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "beginner"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error de contabilidad en el sustantivo 'feedback'.",
+    "content": {
+      "incorrect_sentence": "Our teacher has given us many useful feedbacks this week.",
+      "hint": "'feedback' es incontable en inglés: no tiene plural y usa 'much / a lot of'"
+    },
+    "answer": "Our teacher has given us a lot of useful feedback this week.",
+    "accepted_answers": [
+      "Our teacher's given us a lot of useful feedback this week.",
+      "Our teacher has given us lots of useful feedback this week.",
+      "Our teacher has given us some very useful feedback this week."
+    ],
+    "explanation_md": "Como **feedback** es incontable, jamás lleva `-s` ni *many*: usamos **a lot of useful feedback** o **plenty of useful feedback**.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "feedback"
+  },
+  {
+    "lesson_slug": "b1-u1-l5",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella ha estado enseñando a estudiantes de nivel intermedio durante años.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella ha estado enseñando a estudiantes de nivel intermedio durante años."
+    },
+    "answer": "She has been teaching intermediate students for years.",
+    "accepted_answers": [
+      "She's been teaching intermediate students for years.",
+      "She has been teaching intermediate-level students for years."
+    ],
+    "explanation_md": "**Teach** no lleva la preposición *to* delante de los alumnos (*teaching intermediate students*), y la duración se introduce con **for years**.",
+    "grammar": "b1-present-perfect-continuous",
+    "vocab": "intermediate"
   }
 ]

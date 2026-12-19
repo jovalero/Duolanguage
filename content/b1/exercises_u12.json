@@ -1,0 +1,1305 @@
+[
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con la 'question tag' correcta.",
+    "content": {
+      "sentence": "Making small talk before a meeting helps everyone relax, ___?",
+      "hint": "La oración principal es afirmativa en Present Simple ('helps' -> tercera persona singular), así que la tag va en negativo",
+      "options": ["doesn't it", "isn't it", "don't they"]
+    },
+    "answer": "doesn't it",
+    "accepted_answers": [],
+    "explanation_md": "Como el sujeto es **Making small talk** (equivale a *it*) y el verbo está en Present Simple afirmativo (**helps**), la question tag opuesta usa el auxiliar **doesn't it?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "small talk"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Selecciona la excepción clásica de 'question tag' para 'I am'.",
+    "content": {
+      "sentence": "I'm pronouncing this rising intonation right, ___?",
+      "hint": "La question tag negativa de 'I am' es una excepción fija muy frecuente",
+      "options": ["aren't I", "amn't I", "don't I"]
+    },
+    "answer": "aren't I",
+    "accepted_answers": [],
+    "explanation_md": "¡Excepción imprescindible de B1! Aunque la oración empieza con **I'm** (*I am*), la question tag negativa en inglés estándar es siempre **aren't I?** (nunca *amn't I*).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "intonation"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la respuesta correcta para coincidir con una oración negativa ('Yo tampoco').",
+    "content": {
+      "sentence": "\"I never interrupt people while they're explaining an idea.\" — \"___\"",
+      "hint": "Como 'never' hace negativa la oración en Present Simple, coincidimos con 'Neither + auxiliar + sujeto'",
+      "options": ["Neither do I.", "So do I.", "Neither am I."]
+    },
+    "answer": "Neither do I.",
+    "accepted_answers": [],
+    "explanation_md": "La palabra **never** vuelve negativa la idea en **Present Simple** (*interrupt*), por lo que respondemos *Yo tampoco* repitiendo el auxiliar de presente: **Neither do I**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "interrupt"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa el acuerdo con auxiliar para una oración afirmativa ('Yo también').",
+    "content": {
+      "sentence": "\"I've always admired her dry sense of humor.\" — \"___\"",
+      "hint": "La oración está en Present Perfect afirmativo ('I have admired')",
+      "options": ["So have I.", "So do I.", "Neither have I."]
+    },
+    "answer": "So have I.",
+    "accepted_answers": [],
+    "explanation_md": "En acuerdos con **So + auxiliar + sujeto**, debemos reflejar el mismo auxiliar de la frase original: *I've (have) admired* -> **So have I**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "sense of humor"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración con question tag sobre tener intereses en común.",
+    "content": {
+      "words": ["have", "You", "and", "Leo", "plenty", "in", "common,", "don't", "you?"],
+      "translation": "Tú y Leo tienen muchísimo en común, ¿verdad?"
+    },
+    "answer": "You and Leo have plenty in common, don't you?",
+    "accepted_answers": [],
+    "explanation_md": "Aquí *have* es verbo principal de posesión en Present Simple (no auxiliar), por eso la question tag utiliza **don't you?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "in common"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre los anfitriones que nos saludaron en la entrada.",
+    "content": {
+      "words": ["hosts", "Our", "greeted", "us", "warmly", "at", "the", "door,", "didn't", "they?"],
+      "translation": "Nuestros anfitriones nos recibieron cálidamente en la puerta, ¿no?"
+    },
+    "answer": "Our hosts greeted us warmly at the door, didn't they?",
+    "accepted_answers": [],
+    "explanation_md": "Con un verbo en **Past Simple afirmativo** (**greeted**) y sujeto plural (*Our hosts*), formamos la tag con **didn't they?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "greet"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No fue un silencio incómodo, ¿verdad?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No fue un silencio incómodo, ¿verdad?"
+    },
+    "answer": "It wasn't an awkward silence, was it?",
+    "accepted_answers": [
+      "It was not an awkward silence, was it?",
+      "That wasn't an awkward silence, was it?"
+    ],
+    "explanation_md": "Cuando la oración principal es **negativa** (**It wasn't...**), la question tag pasa a ser **afirmativa** con el mismo verbo *to be*: **was it?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "awkward"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella me hizo un hermoso cumplido por mi pronunciación, ¿no?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella me hizo un hermoso cumplido por mi pronunciación, ¿no?"
+    },
+    "answer": "She paid me a lovely compliment on my pronunciation, didn't she?",
+    "accepted_answers": [
+      "She gave me a lovely compliment on my pronunciation, didn't she?",
+      "She paid me a nice compliment on my pronunciation, didn't she?"
+    ],
+    "explanation_md": "En inglés idiomático decimos **pay (or give) someone a compliment on something**, y como *paid/gave* está en pasado afirmativo cerramos con **didn't she?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "compliment"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mantener el contacto visual genera confianza, ¿no es así?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mantener el contacto visual genera confianza, ¿no es así?"
+    },
+    "answer": "Maintaining eye contact builds trust, doesn't it?",
+    "accepted_answers": [
+      "Keeping eye contact builds trust, doesn't it?"
+    ],
+    "explanation_md": "En español usamos comodines fijos (*¿no?, ¿verdad?, ¿no es así?*), pero en inglés siempre adaptamos el auxiliar al verbo principal (*builds* -> **doesn't it?**).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "eye contact"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar equivocado en la 'question tag'.",
+    "content": {
+      "incorrect_sentence": "Polite hand gestures vary across cultures, aren't they?",
+      "hint": "'vary' es un verbo en Present Simple (no lleva 'are'); usa el auxiliar correspondiente a 'they'"
+    },
+    "answer": "Polite hand gestures vary across cultures, don't they?",
+    "accepted_answers": [],
+    "explanation_md": "¡Error típico! No traduzcas *¿no es cierto?* siempre con *isn't it / aren't they*. Como el verbo es **vary** (Present Simple plural), el auxiliar es **don't they?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "gesture"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el acuerdo corto frente a una frase negativa.",
+    "content": {
+      "incorrect_sentence": "\"I didn't notice his hand gesture.\" — \"So did I.\"",
+      "hint": "Para decir 'Yo tampoco' ante una oración negativa en pasado ('didn't'), usa 'Neither'"
+    },
+    "answer": "\"I didn't notice his hand gesture.\" — \"Neither did I.\"",
+    "accepted_answers": [
+      "I didn't notice his hand gesture. — Neither did I."
+    ],
+    "explanation_md": "*So did I* solo responde a oraciones afirmativas (*Yo también*). Frente a una negativa (*I didn't notice*), usamos **Neither did I** (*Yo tampoco*).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "gesture"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el intercambio conversacional y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "You haven't met our new neighbors yet, have you?",
+      "options": [
+        "You haven't met our new neighbors yet, have you?",
+        "You didn't greet our new neighbors yesterday, did you?",
+        "They don't enjoy awkward small talk at parties, do they?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "You haven't met our new neighbors yet, have you?",
+    "accepted_answers": [],
+    "explanation_md": "La oración negativa en Present Perfect (**haven't met**) exige una question tag afirmativa con el mismo auxiliar: **have you?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "greet"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la sugerencia con 'Let's' y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "Let's greet the guest speakers before the panel starts, shall we?",
+      "options": [
+        "Let's greet the guest speakers before the panel starts, shall we?",
+        "Let's not interrupt the guest speakers during the debate, will you?",
+        "She has a wonderful sense of humor, doesn't she?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Let's greet the guest speakers before the panel starts, shall we?",
+    "accepted_answers": [],
+    "explanation_md": "Otra regla especial de oro en B1: después de invitaciones con **Let's...**, la question tag es siempre **shall we?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "greet"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa con su question tag.",
+    "content": {
+      "audio_text": "Rising intonation shows curiosity, doesn't it?",
+      "audio_asset_id": null,
+      "hint": "Recuerda la coma antes de 'doesn't it?'"
+    },
+    "answer": "Rising intonation shows curiosity, doesn't it?",
+    "accepted_answers": [],
+    "explanation_md": "**Rising intonation** (singular incontable -> *it*) + **shows** (Present Simple afirmativo) -> **doesn't it?**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "intonation"
+  },
+  {
+    "lesson_slug": "b1-u12-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona las expresiones de comunicación social con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "small talk", "es": "charla informal / casual" },
+        { "en": "awkward", "es": "incómodo / tenso" },
+        { "en": "compliment", "es": "cumplido / elogio" },
+        { "en": "eye contact", "es": "contacto visual" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Ojo con el falso amigo ortográfico! **Compliment** con *i* es *cumplido/elogio*, mientras que *complement* con *e* significa *complemento*.",
+    "grammar": null,
+    "vocab": "compliment"
+  },
+
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta indirecta cortés manteniendo el orden afirmativo.",
+    "content": {
+      "sentence": "Excuse me, could you tell me ___?",
+      "hint": "En preguntas indirectas con 'Could you tell me...', el verbo 'is' va al final (sujeto + verbo)",
+      "options": [
+        "what today's official exchange rate is",
+        "what is today's official exchange rate",
+        "what does today's official exchange rate"
+      ]
+    },
+    "answer": "what today's official exchange rate is",
+    "accepted_answers": [],
+    "explanation_md": "Después de **Could you tell me... / Do you know...**, la segunda parte **no invierte** el verbo: va en orden afirmativo (**what today's official exchange rate is**).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "exchange rate"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el conector adecuado para introducir una pregunta indirecta cerrada (Sí/No).",
+    "content": {
+      "sentence": "Do you know ___ counter number four is open for passport renewals?",
+      "hint": "En preguntas cerradas sin 'what/where/when', usamos 'whether' o 'if'",
+      "options": ["whether", "that", "what"]
+    },
+    "answer": "whether",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la pregunta original no tiene palabra *WH-* (*Is counter number four open?*), la unimos con **if** o **whether** (*si* condicional/dubitativo).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "counter"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la terminación correcta sin auxiliar 'does'.",
+    "content": {
+      "sentence": "Could you check how much ___ to send this parcel to Chile?",
+      "hint": "Elimina 'does' y conjuga el verbo directamente en tercera persona ('it costs')",
+      "options": ["it costs", "does it cost", "costs it"]
+    },
+    "answer": "it costs",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas indirectas desaparecen los auxiliares interrogativos *do / does / did* y el verbo se conjuga normalmente: **how much it costs**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "parcel"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la consulta cortés sobre la vigencia de un cupón de viaje.",
+    "content": {
+      "words": ["tell", "Could", "you", "me", "whether", "this", "travel", "voucher", "is", "still", "valid?"],
+      "translation": "¿Podría decirme si este cupón de viaje todavía es válido?"
+    },
+    "answer": "Could you tell me whether this travel voucher is still valid?",
+    "accepted_answers": [],
+    "explanation_md": "La pregunta real está en **Could you tell me...?**, por eso lleva signo `?`, mientras el resto mantiene orden afirmativo (**whether this travel voucher is still valid**).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "voucher"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta indirecta sobre recargos al pagar con tarjeta.",
+    "content": {
+      "words": ["know", "Do", "you", "if", "there", "is", "a", "surcharge", "for", "credit", "cards?"],
+      "translation": "¿Sabe si hay un recargo para tarjetas de crédito?"
+    },
+    "answer": "Do you know if there is a surcharge for credit cards?",
+    "accepted_answers": [],
+    "explanation_md": "Observa que *Is there a surcharge?* invierte a orden afirmativo tras **if**: **if there is a surcharge** (nunca *if is there*).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "surcharge"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Podría decirme qué mostrador atiende las consultas sobre pasaportes?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Podría decirme qué mostrador atiende las consultas sobre pasaportes?"
+    },
+    "answer": "Could you tell me which counter handles passport inquiries?",
+    "accepted_answers": [
+      "Could you tell me which desk handles passport inquiries?",
+      "Can you tell me which counter handles passport inquiries?"
+    ],
+    "explanation_md": "Aquí **which counter** ya es el sujeto de **handles**, por lo que mantiene el mismo orden directo y educado.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "inquiry"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Disculpe, ¿sabe si esta es la fila para retiros rápidos?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Disculpe, ¿sabe si esta es la fila para retiros rápidos?"
+    },
+    "answer": "Excuse me, do you know if this is the queue for express pickups?",
+    "accepted_answers": [
+      "Excuse me, do you know whether this is the queue for express pickups?",
+      "Excuse me, do you know if this is the line for express pickups?"
+    ],
+    "explanation_md": "Después de **do you know if / whether**, colocamos sujeto (**this**) antes del verbo (**is**): **if this is the queue**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "queue"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el orden invertido y el auxiliar indebido en la pregunta indirecta.",
+    "content": {
+      "incorrect_sentence": "Could you tell me what time does the bank teller close the window?",
+      "hint": "Quita 'does' y agrega '-s' al verbo principal ('closes') después del sujeto"
+    },
+    "answer": "Could you tell me what time the bank teller closes the window?",
+    "accepted_answers": [],
+    "explanation_md": "¡Error número uno en trámites! Nunca pongas *does* después de *Could you tell me what time...*; escribe **what time the bank teller closes**.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "teller"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la inversión incorrecta después de 'whether'.",
+    "content": {
+      "incorrect_sentence": "May I ask whether are two forms of identification required?",
+      "hint": "Ubica el verbo 'are' después del sujeto completo ('two forms of identification')"
+    },
+    "answer": "May I ask whether two forms of identification are required?",
+    "accepted_answers": [],
+    "explanation_md": "Con aperturas muy corteses como **May I ask whether...**, el verbo (*are*) va después del sujeto (**two forms of identification are required**).",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "identification"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Transforma la pregunta directa en una consulta cortés usando la palabra clave ('confirm').",
+    "content": {
+      "original_sentence": "How long does this student pass remain valid?",
+      "keyword": "confirm"
+    },
+    "answer": "Could you confirm how long this student pass remains valid?",
+    "accepted_answers": [
+      "Can you confirm how long this student pass remains valid?",
+      "Would you mind confirming how long this student pass remains valid?"
+    ],
+    "explanation_md": "Al introducir **Could you confirm...**, quitamos *does* y conjugamos **remains** en tercera persona singular.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "valid"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la consulta en el banco y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Could you tell me which teller handles foreign currency exchanges?",
+      "options": [
+        "Could you tell me which teller handles foreign currency exchanges?",
+        "Do you know why the queue outside the post office is so long?",
+        "Could you check whether my identification card has expired?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Could you tell me which teller handles foreign currency exchanges?",
+    "accepted_answers": [],
+    "explanation_md": "**Teller** designa específicamente al cajero o cajera de ventanilla en un banco.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "teller"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta en la oficina de correos y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "I was wondering how long it takes for a parcel to reach Dublin.",
+      "options": [
+        "I was wondering how long it takes for a parcel to reach Dublin.",
+        "I have no idea why they charged an extra surcharge yesterday.",
+        "Could you tell me where I can redeem this gift voucher?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I was wondering how long it takes for a parcel to reach Dublin.",
+    "accepted_answers": [],
+    "explanation_md": "**I was wondering...** (*Me preguntaba...*) es una pregunta indirecta enunciativa: mantiene orden **it takes** y termina con **punto**, sin signo `?`.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "parcel"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la consulta cortés completa.",
+    "content": {
+      "audio_text": "Do you know whether identification is required to collect a parcel?",
+      "audio_asset_id": null,
+      "hint": "Incluye 'whether identification is required'"
+    },
+    "answer": "Do you know whether identification is required to collect a parcel?",
+    "accepted_answers": [],
+    "explanation_md": "Integra pregunta indirecta (**Do you know whether...**) y voz pasiva (**identification is required**) en una consulta real de oficina postal.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "identification"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta sobre la ventanilla.",
+    "content": {
+      "audio_text": "Could you tell me what time the inquiry counter opens?",
+      "audio_asset_id": null,
+      "hint": "Fíjate en el orden final 'the inquiry counter opens?'"
+    },
+    "answer": "Could you tell me what time the inquiry counter opens?",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto **the inquiry counter** precede al verbo conjugado **opens** sin auxiliar *does*.",
+    "grammar": "b1-question-tags-indirect-agreements",
+    "vocab": "inquiry"
+  },
+  {
+    "lesson_slug": "b1-u12-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja el vocabulario de trámites y atención al público con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "surcharge", "es": "recargo / cargo adicional" },
+        { "en": "voucher", "es": "cupón / comprobante de canje" },
+        { "en": "queue", "es": "fila / cola" },
+        { "en": "exchange rate", "es": "tipo de cambio" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Nota de pronunciación clave: **queue** (*fila*, muy común en Reino Unido; *line* en EE. UU.) se pronuncia exactamente igual que la letra **Q** (`/kjuː/`).",
+    "grammar": null,
+    "vocab": "surcharge"
+  },
+
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal que enfatiza el proceso continuo durante todo el semestre.",
+    "content": {
+      "sentence": "This semester I ___ daily listening practice to prepare for the exam.",
+      "hint": "Acción repetida y en progreso desde el inicio del semestre hasta hoy",
+      "options": ["have been prioritizing", "prioritized", "had prioritized"]
+    },
+    "answer": "have been prioritizing",
+    "accepted_answers": [],
+    "explanation_md": "Con un período no terminado (*This semester*) y foco en el esfuerzo continuo, usamos **Present Perfect Continuous** (**have been prioritizing**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "prioritize"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa con la preposición temporal adecuada delante de un grupo nominal.",
+    "content": {
+      "sentence": "Emergency crews worked around the clock ___ the aftermath of the storm.",
+      "hint": "Delante de un sustantivo ('the aftermath') para indicar cuándo ocurrió algo, usa 'during'",
+      "options": ["during", "while", "for"]
+    },
+    "answer": "during",
+    "accepted_answers": [],
+    "explanation_md": "Distinción esencial B1: usamos **during + sustantivo** (**during the aftermath**), **for + cantidad de tiempo** (*for three days*) y **while + sujeto + verbo**.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "aftermath"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el conector temporal seguido de una acción en progreso (Past Continuous).",
+    "content": {
+      "sentence": "Organizers had to postpone the outdoor concert ___ the thunderstorm was passing.",
+      "hint": "Va seguido de una cláusula completa con sujeto y verbo continuo ('the thunderstorm was passing')",
+      "options": ["while", "during", "by"]
+    },
+    "answer": "while",
+    "accepted_answers": [],
+    "explanation_md": "Cuando sigue **sujeto + Past Continuous** (*the thunderstorm was passing*), conectamos con **while** (*mientras*), nunca con *during*.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "postpone"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la oración en Present Perfect Simple destacando el resultado logrado.",
+    "content": {
+      "words": ["made", "We", "have", "real", "headway", "on", "our", "long-term", "goals."],
+      "translation": "Hemos logrado un avance real en nuestras metas a largo plazo."
+    },
+    "answer": "We have made real headway on our long-term goals.",
+    "accepted_answers": [
+      "We've made real headway on our long-term goals."
+    ],
+    "explanation_md": "Para enfatizar el **logro o resultado visible ahora** (*make headway* = avanzar), elegimos **Present Perfect Simple** (**have made**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "headway"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración con 'by the time' y Past Perfect sobre superar un contratiempo.",
+    "content": {
+      "words": ["autumn,", "By", "they", "had", "overcome", "every", "early", "setback."],
+      "translation": "Para el otoño, habían superado cada contratiempo inicial."
+    },
+    "answer": "By autumn, they had overcome every early setback.",
+    "accepted_answers": [],
+    "explanation_md": "Con **By + referencia pasada** (*para el otoño*), expresamos anterioridad completada mediante **Past Perfect** (**had overcome**).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "setback"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hemos estado enfrentando un problema técnico a la vez durante tres semanas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hemos estado enfrentando un problema técnico a la vez durante tres semanas."
+    },
+    "answer": "We have been tackling one technical problem at a time for three weeks.",
+    "accepted_answers": [
+      "We've been tackling one technical problem at a time for three weeks.",
+      "We have been tackling one technical issue at a time for three weeks."
+    ],
+    "explanation_md": "Combinamos **Present Perfect Continuous** (**have been tackling**) para el proceso sostenido y **for + duración** (**for three weeks**, nunca *during three weeks*).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "tackle"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mudarse a Edimburgo resultó ser un verdadero punto de inflexión para ella.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mudarse a Edimburgo resultó ser un verdadero punto de inflexión para ella."
+    },
+    "answer": "Moving to Edinburgh turned out to be a real turning point for her.",
+    "accepted_answers": [
+      "Moving to Edinburgh proved to be a real turning point for her."
+    ],
+    "explanation_md": "Al narrar un evento concluido en el pasado usamos **Past Simple** (*turned out / proved to be*), con sujeto en gerundio (**Moving to Edinburgh**).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "turning point"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'during' y 'for' delante de una cantidad de tiempo.",
+    "content": {
+      "incorrect_sentence": "The flight was delayed during four hours due to unforeseen fog.",
+      "hint": "Delante de una duración medida ('four hours'), nunca uses 'during'; usa 'for'"
+    },
+    "answer": "The flight was delayed for four hours due to unforeseen fog.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *durante cuatro horas*, pero en inglés delante de períodos cuantificados (*four hours, ten years*) es obligatorio **for**, jamás *during*.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "unforeseen"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el uso de forma continua al mencionar una cantidad exacta completada.",
+    "content": {
+      "incorrect_sentence": "Our engineering team has been solving three unforeseen bugs today.",
+      "hint": "Cuando indicamos cuántos resultados exactos se completaron ('three bugs'), usamos Present Perfect Simple"
+    },
+    "answer": "Our engineering team has solved three unforeseen bugs today.",
+    "accepted_answers": [],
+    "explanation_md": "¡Contraste clave B1! Con cantidades cerradas (**three unforeseen bugs**) usamos **Present Perfect Simple** (**has solved**), reservando el continuo para duración (*all morning*).",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "unforeseen"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración reemplazando la cláusula con 'while' por una frase nominal con la palabra clave ('during').",
+    "content": {
+      "original_sentence": "She discovered her passion for architecture while she was staying in Lisbon.",
+      "keyword": "during"
+    },
+    "answer": "She discovered her passion for architecture during her stay in Lisbon.",
+    "accepted_answers": [],
+    "explanation_md": "Transformamos la cláusula verbal (*while she was staying*) en un grupo nominal después de **during** (**during her stay**).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "turning point"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión profesional y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Passing her intermediate exam marked a real watershed in her career.",
+      "options": [
+        "Passing her intermediate exam marked a real watershed in her career.",
+        "Postponing her intermediate exam caused a serious long-term setback.",
+        "She has been prioritizing grammar drills during the whole summer."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Passing her intermediate exam marked a real watershed in her career.",
+    "accepted_answers": [],
+    "explanation_md": "**A watershed** (*un hito / un antes y un después decisivo*) enriquece relatos biográficos y entrevistas laborales.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "watershed"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre hábitos de estudio y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Consistent daily reading brings remarkable long-term benefits.",
+      "options": [
+        "Consistent daily reading brings remarkable long-term benefits.",
+        "Unforeseen delays forced the team to postpone the launch.",
+        "We made little headway while the server was offline."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Consistent daily reading brings remarkable long-term benefits.",
+    "accepted_answers": [],
+    "explanation_md": "**Long-term** (*a largo plazo*, con guion antes del sustantivo: *long-term benefits*) contrasta con *short-term*.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "long-term"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "By the time help arrived, neighbors had already tackled the flood.",
+      "audio_asset_id": null,
+      "hint": "Combina 'By the time + Past Simple' con 'had already tackled'"
+    },
+    "answer": "By the time help arrived, neighbors had already tackled the flood.",
+    "accepted_answers": [],
+    "explanation_md": "**By the time + Past Simple, Past Perfect** es la estructura narrativa por excelencia para ordenar dos eventos pasados.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "tackle"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el avance del equipo.",
+    "content": {
+      "audio_text": "Despite an early setback, we have made steady headway this month.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'early setback' y 'steady headway'"
+    },
+    "answer": "Despite an early setback, we have made steady headway this month.",
+    "accepted_answers": [],
+    "explanation_md": "Como *this month* aún continúa, conectamos el resultado acumulado hasta hoy con **have made steady headway**.",
+    "grammar": "b1-present-perfect-simple-vs-continuous",
+    "vocab": "setback"
+  },
+  {
+    "lesson_slug": "b1-u12-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona estos términos de proyectos y experiencias con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "watershed", "es": "hito / antes y después" },
+        { "en": "setback", "es": "contratiempo / revés" },
+        { "en": "aftermath", "es": "secuelas / consecuencias" },
+        { "en": "unforeseen", "es": "imprevisto / inesperado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estas cuatro palabras elevan de inmediato tus relatos y ensayos de cierre de nivel B1.",
+    "grammar": null,
+    "vocab": "watershed"
+  },
+
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura de consejo urgente con advertencia implícita.",
+    "content": {
+      "sentence": "You ___ verify the departure gate on the screen, or we might miss boarding.",
+      "hint": "Significa 'más vale que...' y va seguido de verbo base sin 'to'",
+      "options": ["had better", "would rather to", "ought"]
+    },
+    "answer": "had better",
+    "accepted_answers": [],
+    "explanation_md": "**Had better ('d better) + verbo base** expresa un consejo urgente en una situación concreta donde no hacerlo tendrá una mala consecuencia.",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "verify"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Selecciona el conector condicional estricto equivalente a 'siempre y cuando'.",
+    "content": {
+      "sentence": "Visitors may enter the laboratory ___ they follow every safety guideline.",
+      "hint": "Impone una condición obligatoria para autorizar el ingreso",
+      "options": ["provided that", "even if", "unless"]
+    },
+    "answer": "provided that",
+    "accepted_answers": [],
+    "explanation_md": "**Provided (that)** y **as long as** significan *siempre y cuando / con tal de que* y van seguidos de **Present Simple** con valor futuro.",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "guideline"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la preferencia específica con la forma verbal correcta tras 'would rather'.",
+    "content": {
+      "sentence": "I'd rather ___ all the risks carefully than make a rushed assumption.",
+      "hint": "Después de 'would rather' usamos siempre el verbo base SIN 'to'",
+      "options": ["assess", "to assess", "assessing"]
+    },
+    "answer": "assess",
+    "accepted_answers": [],
+    "explanation_md": "En **would rather A than B** (*preferiría hacer A antes que B*), ambos verbos van en **forma base sin `to`** (**assess ... than make**).",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "assess"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la advertencia en negativo con 'had better not'.",
+    "content": {
+      "words": ["better", "We'd", "not", "make", "any", "assumptions", "before", "checking", "the", "facts."],
+      "translation": "Más vale que no hagamos ninguna suposición antes de revisar los hechos."
+    },
+    "answer": "We'd better not make any assumptions before checking the facts.",
+    "accepted_answers": [
+      "We had better not make any assumptions before checking the facts."
+    ],
+    "explanation_md": "¡Atención a la negación! Decimos **had better not + verbo base** (**We'd better not make**), nunca *hadn't better* ni *don't had better*.",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "assumption"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena el acuerdo condicional con 'as long as' sobre medidas de resguardo.",
+    "content": {
+      "words": ["safe", "The", "system", "is", "as", "long", "as", "these", "safeguards", "remain", "active."],
+      "translation": "El sistema es seguro siempre y cuando estas medidas de resguardo sigan activas."
+    },
+    "answer": "The system is safe as long as these safeguards remain active.",
+    "accepted_answers": [],
+    "explanation_md": "**As long as** conecta el resultado con la condición indispensable (**these safeguards remain active**).",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "safeguard"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Incluso si la probabilidad es baja, más vale que agreguemos una medida de resguardo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Incluso si la probabilidad es baja, más vale que agreguemos una medida de resguardo."
+    },
+    "answer": "Even if the likelihood is low, we'd better add a safeguard.",
+    "accepted_answers": [
+      "Even if the likelihood is low, we had better add a safeguard."
+    ],
+    "explanation_md": "**Even if** (*incluso si*) indica que tomaremos la precaución (**we'd better add a safeguard**) sin importar que el riesgo parezca pequeño.",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "likelihood"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Preferiría vivir más lejos antes que aceptar esa desventaja bajo estas circunstancias.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Preferiría vivir más lejos antes que aceptar esa desventaja bajo estas circunstancias."
+    },
+    "answer": "I'd rather live farther away than accept that drawback under these circumstances.",
+    "accepted_answers": [
+      "I would rather live farther away than accept that drawback under these circumstances.",
+      "I'd rather live further away than accept that drawback under these circumstances.",
+      "I would rather live further away than accept that drawback under these circumstances."
+    ],
+    "explanation_md": "**I'd rather live ... than accept** mantiene ambos verbos en infinitivo sin *to*, acompañado de la colocación **under these circumstances**.",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "drawback"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'to' después de 'had better'.",
+    "content": {
+      "incorrect_sentence": "When facing an ethical quandary, you had better to consult your supervisor.",
+      "hint": "Elimina 'to': 'had better' funciona como modal y va seguido directamente del verbo base"
+    },
+    "answer": "When facing an ethical quandary, you had better consult your supervisor.",
+    "accepted_answers": [
+      "When facing an ethical quandary, you'd better consult your supervisor."
+    ],
+    "explanation_md": "Igual que *should* o *must*, **had better** va seguido de **verbo base sin `to`**: **had better consult**.",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "quandary"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal indebido después del conector condicional 'as long as'.",
+    "content": {
+      "incorrect_sentence": "You are under no obligation to pay as long as you will cancel before Friday.",
+      "hint": "Igual que con 'if', después de 'as long as' usamos Present Simple para referirnos al futuro"
+    },
+    "answer": "You are under no obligation to pay as long as you cancel before Friday.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca usamos *will* dentro de la cláusula introducida por **as long as / provided that / even if**: decimos **as long as you cancel**.",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "obligation"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la preferencia manteniendo el significado exacto con la palabra clave ('rather').",
+    "content": {
+      "original_sentence": "I prefer to verify the figures myself instead of guessing.",
+      "keyword": "rather"
+    },
+    "answer": "I'd rather verify the figures myself than guess.",
+    "accepted_answers": [
+      "I would rather verify the figures myself than guess."
+    ],
+    "explanation_md": "Transformamos *prefer to X instead of Y-ing* al patrón B1 **would rather + verbo base + than + verbo base** (**verify ... than guess**).",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "verify"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso de reglamento y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Provided that every safety guideline is followed, the workshop will open tomorrow.",
+      "options": [
+        "Provided that every safety guideline is followed, the workshop will open tomorrow.",
+        "Even if the safety guidelines are ignored, visitors have no obligation.",
+        "You'd better not assess the damage under these circumstances."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Provided that every safety guideline is followed, the workshop will open tomorrow.",
+    "accepted_answers": [],
+    "explanation_md": "Integra **Provided that** + **Present Simple Passive** (**is followed**) para expresar una condición institucional clara.",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "guideline"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el diálogo laboral y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "Under these circumstances, we'd better assess the main drawbacks first.",
+      "options": [
+        "Under these circumstances, we'd better assess the main drawbacks first.",
+        "There is a low likelihood that buyers will face any obligation.",
+        "She'd rather solve this quandary alone than ask for guidelines."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Under these circumstances, we'd better assess the main drawbacks first.",
+    "accepted_answers": [],
+    "explanation_md": "**We'd better assess** recomienda con firmeza el primer paso prudente ante una situación delicada (**Under these circumstances**).",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "circumstance"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Buyers have no obligation to renew as long as they notify us.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'no obligation' y 'as long as they notify us'"
+    },
+    "answer": "Buyers have no obligation to renew as long as they notify us.",
+    "accepted_answers": [],
+    "explanation_md": "**As long as they notify us** establece la única condición necesaria en Present Simple.",
+    "grammar": "b1-conditional-linkers-provided-as-long-as",
+    "vocab": "obligation"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el consejo con 'had better'.",
+    "content": {
+      "audio_text": "You'd better not ignore that drawback when signing the contract.",
+      "audio_asset_id": null,
+      "hint": "Recuerda la forma negativa 'You'd better not ignore'"
+    },
+    "answer": "You'd better not ignore that drawback when signing the contract.",
+    "accepted_answers": [],
+    "explanation_md": "**You'd better not ignore** ilustra la negación directa sin auxiliar *do*.",
+    "grammar": "b1-had-better-would-rather",
+    "vocab": "drawback"
+  },
+  {
+    "lesson_slug": "b1-u12-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja el vocabulario formal de toma de decisiones con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "quandary", "es": "encrucijada / dilema práctico" },
+        { "en": "likelihood", "es": "probabilidad" },
+        { "en": "drawback", "es": "desventaja / inconveniente" },
+        { "en": "assess", "es": "evaluar / valorar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "**Drawback** (*desventaja*) y **assess** (*evaluar*) son sinónimos B1 muy valorados para reemplazar *bad thing* y *check* en redacciones.",
+    "grammar": null,
+    "vocab": "quandary"
+  },
+
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica de preparación para el examen de certificación B1 y responde las tres preguntas.",
+    "content": {
+      "passage_md": "**At first**, Mateo **thought** that memorizing word lists was enough to reach B1 **proficiency**. **However**, while he **was thinking** about registering for the test, a peer offered a constructive **critique** of his essays. **Shortly afterwards**, he joined a debate club to **brush up on** connectors and **interpret** opposing **viewpoints** fairly. **Fortunately**, practicing aloud strengthened his **command** of spoken English and broadened his **perspective**. **In the end**, he learned to **emphasize** clear examples and **summarize** arguments in a **convincing** way.",
+      "questions": [
+        {
+          "prompt": "What did Mateo think at first about reaching B1 proficiency?",
+          "options": [
+            "He thought memorizing word lists alone was enough",
+            "He believed joining a debate club was a waste of time",
+            "He thought essays did not require any examples"
+          ],
+          "answer": "He thought memorizing word lists alone was enough"
+        },
+        {
+          "prompt": "Why did Mateo join a debate club shortly afterwards?",
+          "options": [
+            "To brush up on connectors and interpret opposing viewpoints",
+            "Because he already had native-level proficiency",
+            "To avoid receiving any critique from his peers"
+          ],
+          "answer": "To brush up on connectors and interpret opposing viewpoints"
+        },
+        {
+          "prompt": "What had Mateo learned to do in the end?",
+          "options": [
+            "Emphasize clear examples and summarize arguments convincingly",
+            "Speak without listening to anyone else's perspective",
+            "Replace all essays with vocabulary flashcards"
+          ],
+          "answer": "Emphasize clear examples and summarize arguments convincingly"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto contrasta **thought** (opinión estática -> Past Simple) frente a **was thinking about** (considerar/planear -> Past Continuous), hilados con marcadores secuenciales (**At first, Shortly afterwards, Fortunately, In the end**).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "proficiency"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el marcador narrativo correcto para cerrar un proceso largo ('Al final...').",
+    "content": {
+      "sentence": "At first, speaking in public felt intimidating, but ___ I gained a strong command of English.",
+      "hint": "Cuando no sigue 'of + sustantivo', usamos la expresión que significa 'finalmente / a fin de cuentas'",
+      "options": ["in the end", "at the end", "meanwhile"]
+    },
+    "answer": "in the end",
+    "accepted_answers": [],
+    "explanation_md": "¡Distinción clave antes del examen! **In the end** significa *finalmente / al cabo de un proceso* (va solo), mientras que **at the end** exige **of + sustantivo** (*at the end of the debate*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "command"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la forma verbal correcta según si 'think' expresa opinión o proceso mental.",
+    "content": {
+      "sentence": "I ___ your viewpoint is very convincing, so I agree with your proposal.",
+      "hint": "Cuando 'think' significa 'opinar / creer', es un verbo de estado y NO admite '-ing'",
+      "options": ["think", "am thinking", "have been thinking of"]
+    },
+    "answer": "think",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **think** equivale a *opinar / creer*, es **stative** y solo va en forma simple (**I think your viewpoint is...**, nunca *I'm thinking your viewpoint is*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "viewpoint"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con un verbo en uso dinámico ('considerar / evaluar hacer algo').",
+    "content": {
+      "sentence": "Sofia ___ taking a weekend workshop to brush up on academic writing.",
+      "hint": "'think of / about' en el sentido de evaluar un plan es dinámico y admite Present Continuous",
+      "options": ["is thinking of", "thinks to", "is knowing about"]
+    },
+    "answer": "is thinking of",
+    "accepted_answers": [],
+    "explanation_md": "Con *of* o *about*, **think** describe una actividad mental en curso (*estar pensando en / evaluando*) y sí usa continuo: **is thinking of taking**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "brush up on"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el valor de recibir una devolución constructiva.",
+    "content": {
+      "words": ["critique", "Fortunately,", "detailed", "helped", "me", "summarize", "my", "main", "points."],
+      "translation": "Por suerte, una devolución detallada me ayudó a resumir mis ideas principales."
+    },
+    "answer": "Fortunately, detailed critique helped me summarize my main points.",
+    "accepted_answers": [],
+    "explanation_md": "Adverbios de actitud como **Fortunately, / Luckily, / Unfortunately,** van al inicio seguidos de coma para guiar al lector.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "critique"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre cómo interpretar la conclusión del artículo.",
+    "content": {
+      "words": ["interpret", "How", "do", "you", "the", "author's", "perspective", "in", "this", "article?"],
+      "translation": "¿Cómo interpretas la perspectiva del autor en este artículo?"
+    },
+    "answer": "How do you interpret the author's perspective in this article?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas directas sobre comprensión o opinión general usamos **Present Simple** (**How do you interpret...?**).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "interpret"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Al principio su argumento parecía débil, pero finalmente presentó datos convincentes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Al principio su argumento parecía débil, pero finalmente presentó datos convincentes."
+    },
+    "answer": "At first her argument seemed weak, but eventually she presented convincing data.",
+    "accepted_answers": [
+      "At first, her argument seemed weak, but eventually she presented convincing data.",
+      "At first his argument seemed weak, but eventually he presented convincing data.",
+      "At first, her argument seemed weak, but in the end she presented convincing data."
+    ],
+    "explanation_md": "**Seem** (*parecer*) es un verbo de estado (**seemed weak**), y el par narrativo **At first ... but eventually / in the end** ordena el cambio de situación.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "convincing"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Veo tu punto de vista, aunque enfatizo los beneficios a largo plazo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Veo tu punto de vista, aunque enfatizo los beneficios a largo plazo."
+    },
+    "answer": "I see your viewpoint, although I emphasize the long-term benefits.",
+    "accepted_answers": [
+      "I see your point of view, although I emphasize the long-term benefits."
+    ],
+    "explanation_md": "Cuando **see** significa *entender / comprender* (*I see your viewpoint*), es estrictamente **stative** (jamás *I'm seeing your viewpoint*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "emphasize"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el uso continuo indebido de 'see' con significado de 'entender'.",
+    "content": {
+      "incorrect_sentence": "Now I am seeing why the speaker emphasized lifelong learning.",
+      "hint": "Cuando 'see' significa 'comprender', es un verbo de estado: usa Present Simple"
+    },
+    "answer": "Now I see why the speaker emphasized lifelong learning.",
+    "accepted_answers": [],
+    "explanation_md": "*See* solo admite *-ing* cuando significa *tener una cita o salir con alguien* (*I'm seeing the dentist*). Para *entender*, siempre es **Now I see**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "emphasize"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'in the end' y 'at the end of'.",
+    "content": {
+      "incorrect_sentence": "In the end of the presentation, she summarized all three perspectives.",
+      "hint": "Delante de 'of + sustantivo' ('of the presentation'), debemos usar 'At the end'"
+    },
+    "answer": "At the end of the presentation, she summarized all three perspectives.",
+    "accepted_answers": [],
+    "explanation_md": "Siempre que siga **of + el evento/lugar** (*of the presentation, of the book*), la forma obligatoria es **At the end of...** (nunca *In the end of*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "summarize"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando el conector secuencial con la palabra clave ('eventually').",
+    "content": {
+      "original_sentence": "After months of practice, he finally achieved B1 English proficiency.",
+      "keyword": "eventually"
+    },
+    "answer": "After months of practice, he eventually achieved B1 English proficiency.",
+    "accepted_answers": [
+      "Eventually, after months of practice, he achieved B1 English proficiency."
+    ],
+    "explanation_md": "¡Falso amigo clave! **Eventually** NO significa *eventualmente/quizás*, sino **finalmente / con el tiempo** tras un proceso largo.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "proficiency"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el cierre del debate y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "To summarize, considering more than one perspective leads to fairer solutions.",
+      "options": [
+        "To summarize, considering more than one perspective leads to fairer solutions.",
+        "All of a sudden, the microphone failed at the end of the critique.",
+        "Meanwhile, she was brushing up on irregular verbs in the library."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "To summarize, considering more than one perspective leads to fairer solutions.",
+    "accepted_answers": [],
+    "explanation_md": "**To summarize,** (*Para resumir,*) es un excelente conector de conclusión tanto en ensayos como en exposiciones orales B1.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "perspective"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota del examen oral y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "At first I felt nervous, but shortly afterwards my command of English flowed naturally.",
+      "options": [
+        "At first I felt nervous, but shortly afterwards my command of English flowed naturally.",
+        "Unfortunately, I misunderstood the examiner's viewpoint at the end.",
+        "I am thinking that grammar proficiency matters more than listening."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "At first I felt nervous, but shortly afterwards my command of English flowed naturally.",
+    "accepted_answers": [],
+    "explanation_md": "**At first ... shortly afterwards** narra con fluidez la transición desde los nervios iniciales hacia la confianza.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "command"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "You'd better brush up on connectors before taking the B1 exam.",
+      "audio_asset_id": null,
+      "hint": "Incluye el phrasal verb 'brush up on'"
+    },
+    "answer": "You'd better brush up on connectors before taking the B1 exam.",
+    "accepted_answers": [
+      "You had better brush up on connectors before taking the B1 exam."
+    ],
+    "explanation_md": "**Brush up on** (*repasar / refrescar conocimientos*) es un phrasal verb inseparable de tres palabras ideal para cerrar el curso.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "brush up on"
+  },
+  {
+    "lesson_slug": "b1-u12-l5",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona el vocabulario de debate y certificación lingüística con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "proficiency", "es": "competencia / dominio lingüístico" },
+        { "en": "viewpoint", "es": "punto de vista" },
+        { "en": "convincing", "es": "convincente" },
+        { "en": "brush up on", "es": "repasar / refrescar conocimientos" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Todo listo para el Examen Final de Certificación B1! Ya dominas el vocabulario y las estructuras clave del nivel intermedio.",
+    "grammar": null,
+    "vocab": "viewpoint"
+  }
+]

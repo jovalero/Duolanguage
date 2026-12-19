@@ -11,7 +11,7 @@
     },
     "answer": "was invented",
     "accepted_answers": [],
-    "explanation_md": "Como el sujeto (*The World Wide Web*) recibe la acción en 1989, usamos **Past Simple Passive**: **was invented** (+ **by** para el autor).",
+    "explanation_md": "Como el sujeto (*The World Wide Web*) recibe la acción en una fecha cerrada (1989), usamos **Past Simple Passive**: **was invented** (+ **by** para mencionar al creador).",
     "grammar": "b1-passive-present-and-past",
     "vocab": "invent"
   },
@@ -26,7 +26,7 @@
     },
     "answer": "These medical devices are manufactured in Germany",
     "accepted_answers": [],
-    "explanation_md": "En español solemos usar pasiva refleja (*se fabrican*), que en inglés corresponde a **are manufactured**.",
+    "explanation_md": "En español solemos usar pasiva refleja (*se fabrican*), que en inglés corresponde a **are + participio pasado** (**are manufactured**).",
     "grammar": "b1-passive-present-and-past",
     "vocab": "manufacture"
   },
@@ -43,9 +43,11 @@
     "accepted_answers": [
       "Her songs are listened to worldwide.",
       "His songs are played worldwide.",
-      "His songs are listened to worldwide."
+      "His songs are listened to worldwide.",
+      "Their songs are played worldwide.",
+      "Their songs are listened to worldwide."
     ],
-    "explanation_md": "Para plural en presente pasivo usamos **are + participio**, acompañado del adverbio **worldwide** (*en todo el mundo*).",
+    "explanation_md": "Para un sujeto plural en presente pasivo usamos **are + participio**, acompañado del adverbio **worldwide** (*en todo el mundo*).",
     "grammar": "b1-passive-present-and-past",
     "vocab": "worldwide"
   },
@@ -60,7 +62,7 @@
     },
     "answer": "Two ancient temples were discovered in the jungle last month.",
     "accepted_answers": [],
-    "explanation_md": "Sin **were**, *discovered* parecería voz activa. La pasiva siempre exige **to be + participio**: **were discovered**.",
+    "explanation_md": "Sin **were**, *discovered* parecería voz activa. La voz pasiva siempre exige **to be + participio**: **were discovered**.",
     "grammar": "b1-passive-present-and-past",
     "vocab": "discover"
   },
@@ -83,6 +85,172 @@
     "explanation_md": "**Every + sustantivo singular** concuerda siempre con verbo en singular (**is tested**).",
     "grammar": "b1-passive-present-and-past",
     "vocab": "device"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada término de diseño e industria con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "patent", "es": "patente" },
+        { "en": "prototype", "es": "prototipo" },
+        { "en": "blueprint", "es": "plano de diseño" },
+        { "en": "assemble", "es": "ensamblar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave para describir cómo nace, se diseña y se fabrica un producto industrial.",
+    "grammar": null,
+    "vocab": "blueprint"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre comercio exterior en Present Simple Passive.",
+    "content": {
+      "sentence": "Thousands of tons of coffee ___ from Colombia every year.",
+      "hint": "Sujeto plural ('Thousands of tons') en presente pasivo",
+      "options": ["are exported", "is exported", "export"]
+    },
+    "answer": "are exported",
+    "accepted_answers": [],
+    "explanation_md": "El núcleo del sujeto es plural (*Thousands of tons*), por lo que usamos **are exported** (*se exportan*).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "export"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La patente fue registrada en 1995.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La patente fue registrada en 1995."
+    },
+    "answer": "The patent was registered in 1995.",
+    "accepted_answers": [
+      "The patent was filed in 1995."
+    ],
+    "explanation_md": "Para un hecho puntual del pasado con sujeto singular (*The patent*) usamos **was + participio** (**was registered**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "patent"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el proceso de ensamblaje.",
+    "content": {
+      "words": ["by", "assembled", "All", "are", "the", "engines", "robots"],
+      "translation": "Todos los motores son ensamblados por robots."
+    },
+    "answer": "All the engines are assembled by robots",
+    "accepted_answers": [],
+    "explanation_md": "Cuando queremos destacar quién realiza la acción en voz pasiva, añadimos **by + agente** (**by robots**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "assemble"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasiva adecuada para hablar del primer prototipo.",
+    "content": {
+      "sentence": "The first working prototype ___ in a small garage in 2012.",
+      "hint": "Pasado simple pasivo singular ('was + participio')",
+      "options": ["was built", "were built", "built"]
+    },
+    "answer": "was built",
+    "accepted_answers": [],
+    "explanation_md": "*Build* es irregular (*build - built - built*); en singular pasado pasivo queda **was built**.",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "prototype"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el plano original.",
+    "content": {
+      "audio_text": "The original blueprint was drawn by a young engineer.",
+      "audio_asset_id": null,
+      "hint": "Participio irregular de 'draw': 'drawn'"
+    },
+    "answer": "The original blueprint was drawn by a young engineer.",
+    "accepted_answers": [],
+    "explanation_md": "El participio pasado de *draw* es **drawn**, acompañado de **by** para introducir al autor del plano (**blueprint**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "blueprint"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición equivocada para introducir al agente en voz pasiva.",
+    "content": {
+      "incorrect_sentence": "The electric battery was invented for Alessandro Volta in 1800.",
+      "hint": "En español a veces dudamos entre 'por' y 'para'; en la pasiva inglesa el agente lleva 'by'."
+    },
+    "answer": "The electric battery was invented by Alessandro Volta in 1800.",
+    "accepted_answers": [],
+    "explanation_md": "¡Cuidado con traducir *por* como *for*! En voz pasiva, el autor o agente siempre se introduce con **by** (**was invented by**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "invent"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la explicación industrial y elige la oración correcta.",
+    "content": {
+      "audio_text": "Most solar panels are assembled in automated plants nowadays.",
+      "options": [
+        "Most solar panels are assembled in automated plants nowadays.",
+        "Most solar panels were destroyed in automated plants yesterday.",
+        "Few solar batteries are exported to automated plants nowadays."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Most solar panels are assembled in automated plants nowadays.",
+    "accepted_answers": [],
+    "explanation_md": "El marcador *nowadays* (*hoy en día*) pide **Present Simple Passive** (**are assembled**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "assemble"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta en Past Simple Passive.",
+    "content": {
+      "sentence": "Where ___ those ceramic pieces discovered?",
+      "hint": "Pregunta en pasado pasivo con sujeto plural ('those ceramic pieces')",
+      "options": ["were", "was", "did"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas pasivas nunca usamos *did*; invertimos el verbo **to be** plural: **Where were those ceramic pieces discovered?**",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "discover"
+  },
+  {
+    "lesson_slug": "b1-u7-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe el dato sobre exportación.",
+    "content": {
+      "audio_text": "These wine bottles are exported worldwide every autumn.",
+      "audio_asset_id": null,
+      "hint": "'are exported' + 'worldwide'"
+    },
+    "answer": "These wine bottles are exported worldwide every autumn.",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos **Present Simple Passive** (**are exported**) con frecuencia habitual (*every autumn*).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "export"
   },
 
   {
@@ -116,7 +284,7 @@
     ],
     "explanation_md": "Con verbos modales (*can, must, should, will*), la pasiva se forma con **modal + be + participio** (**can be watched**).",
     "grammar": "b1-passive-present-perfect-modals",
-    "vocab": "broadcast"
+    "vocab": "coverage"
   },
   {
     "lesson_slug": "b1-u7-l2",
@@ -124,34 +292,36 @@
     "type": "dictation",
     "prompt": "Escucha y escribe la oración periodística.",
     "content": {
-      "audio_text": "The opening ceremony was broadcast live in forty countries.",
+      "audio_text": "The final match will be broadcast live in forty countries.",
       "audio_asset_id": null,
-      "hint": "El participio de 'broadcast' es invariable: 'broadcast'"
+      "hint": "Futuro pasivo: 'will be broadcast' (participio invariable)"
     },
-    "answer": "The opening ceremony was broadcast live in forty countries.",
-    "accepted_answers": [],
-    "explanation_md": "Nota que **broadcast** es irregular e invariable (*broadcast – broadcast – broadcast*).",
-    "grammar": "b1-passive-present-and-past",
+    "answer": "The final match will be broadcast live in forty countries.",
+    "accepted_answers": [
+      "The final match will be broadcast live in 40 countries."
+    ],
+    "explanation_md": "Nota que **broadcast** es irregular e invariable (*broadcast - broadcast - broadcast*) y en futuro pasivo usamos **will be broadcast**.",
+    "grammar": "b1-passive-present-perfect-modals",
     "vocab": "broadcast"
   },
   {
     "lesson_slug": "b1-u7-l2",
     "position": 4,
     "type": "match_pairs",
-    "prompt": "Une cada término de medios y comunicación con su significado.",
+    "prompt": "Une cada término de prensa y medios con su significado.",
     "content": {
       "pairs": [
         { "en": "headline", "es": "titular" },
-        { "en": "article", "es": "artículo" },
-        { "en": "publish", "es": "publicar" },
-        { "en": "broadcast", "es": "transmitir" }
+        { "en": "correspondent", "es": "corresponsal" },
+        { "en": "subscriber", "es": "suscriptor" },
+        { "en": "censorship", "es": "censura" }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Vocabulario esencial para leer prensa y noticias internacionales en inglés.",
+    "explanation_md": "Vocabulario esencial para comprender noticias, crónicas internacionales y debates sobre libertad de prensa.",
     "grammar": null,
-    "vocab": "headline"
+    "vocab": "censorship"
   },
   {
     "lesson_slug": "b1-u7-l2",
@@ -163,8 +333,177 @@
       "source_text": "Ese artículo ha sido compartido por miles de lectores."
     },
     "answer": "That article has been shared by thousands of readers.",
-    "accepted_answers": [],
+    "accepted_answers": [
+      "This article has been shared by thousands of readers."
+    ],
     "explanation_md": "**Ha sido compartido por...** corresponde palabra por palabra a **has been shared by...**",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "article"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con pasiva modal ('must be + participio').",
+    "content": {
+      "sentence": "Every front-page headline ___ carefully before printing.",
+      "hint": "Obligación pasiva: 'must be' + participio",
+      "options": ["must be checked", "must check", "must been checked"]
+    },
+    "answer": "must be checked",
+    "accepted_answers": [],
+    "explanation_md": "Después de un modal como **must**, el auxiliar pasivo va siempre en infinitivo sin *to*: **must be checked** (nunca *must been*).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "headline"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el artículo de opinión (editorial).",
+    "content": {
+      "words": ["written", "Sunday's", "has", "editorial", "already", "been"],
+      "translation": "El editorial del domingo ya ha sido escrito."
+    },
+    "answer": "Sunday's editorial has already been written",
+    "accepted_answers": [],
+    "explanation_md": "En **Present Perfect Passive**, el adverbio **already** se coloca entre **has/have** y **been**: **has already been written**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "editorial"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error al omitir 'been' en el Present Perfect Passive.",
+    "content": {
+      "incorrect_sentence": "Our foreign correspondent has sent to Berlin to cover the summit.",
+      "hint": "La corresponsal no envió algo; ella ha sido enviada ('has been sent')."
+    },
+    "answer": "Our foreign correspondent has been sent to Berlin to cover the summit.",
+    "accepted_answers": [],
+    "explanation_md": "Sin **been**, *has sent* es voz activa (*ha enviado*). Para decir *ha sido enviada* necesitamos **has been sent**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "correspondent"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el anuncio de la redacción y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Strict censorship should never be accepted in independent media.",
+      "options": [
+        "Strict censorship should never be accepted in independent media.",
+        "Strict censorship has always been praised by independent reporters.",
+        "Local advertising will soon be banned on public television."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Strict censorship should never be accepted in independent media.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la posición de **never** entre el modal **should** y **be accepted**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "censorship"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre la cobertura del festival.",
+    "content": {
+      "sentence": "Live coverage of the election ___ on our digital platform tonight.",
+      "hint": "Futuro en voz pasiva: 'will be + participio'",
+      "options": ["will be offered", "will offer", "has offered"]
+    },
+    "answer": "will be offered",
+    "accepted_answers": [],
+    "explanation_md": "Para anuncios futuros en voz pasiva usamos **will be + participio pasado** (**will be offered**).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "coverage"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cada suscriptor ha sido notificado por correo electrónico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cada suscriptor ha sido notificado por correo electrónico."
+    },
+    "answer": "Every subscriber has been notified by email.",
+    "accepted_answers": [
+      "Each subscriber has been notified by email.",
+      "Every subscriber has been informed by email.",
+      "Each subscriber has been informed by email."
+    ],
+    "explanation_md": "Tanto **every** como **each** van seguidos de sustantivo singular y verbo singular (**has been notified**).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "subscriber"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el boletín informativo.",
+    "content": {
+      "words": ["bulletin", "A", "news", "might", "be", "special", "issued", "soon"],
+      "translation": "Un boletín informativo especial podría ser emitido pronto."
+    },
+    "answer": "A special news bulletin might be issued soon",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar posibilidad en voz pasiva combinamos **might + be + participio** (**might be issued**).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "bulletin"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal después de 'can be' en voz pasiva.",
+    "content": {
+      "incorrect_sentence": "The morning bulletin can be download for free by any subscriber.",
+      "hint": "Después de 'can be' el verbo principal debe ir en participio pasado (-ed)."
+    },
+    "answer": "The morning bulletin can be downloaded for free by any subscriber.",
+    "accepted_answers": [],
+    "explanation_md": "En la pasiva modal (**can be + V3**), nunca olvides la terminación **-ed** en verbos regulares: **can be downloaded**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "bulletin"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la novedad del diario digital y elige la opción exacta.",
+    "content": {
+      "audio_text": "Over ten thousand new subscribers have been added since January.",
+      "options": [
+        "Over ten thousand new subscribers have been added since January.",
+        "Only a hundred old subscribers were lost last January.",
+        "Over ten thousand printed articles will be sold next January."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Over ten thousand new subscribers have been added since January.",
+    "accepted_answers": [],
+    "explanation_md": "Con **since January** y un sujeto plural (*subscribers*), corresponde **have been added**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "subscriber"
+  },
+  {
+    "lesson_slug": "b1-u7-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta en Present Perfect Passive.",
+    "content": {
+      "sentence": "Has the correspondent's latest article ___ yet?",
+      "hint": "En preguntas de Present Perfect Passive falta 'been + participio'",
+      "options": ["been translated", "translated", "be translated"]
+    },
+    "answer": "been translated",
+    "accepted_answers": [],
+    "explanation_md": "La estructura interrogativa es **Has/Have + sujeto + been + participio + yet?**: **Has ... article been translated yet?**",
     "grammar": "b1-passive-present-perfect-modals",
     "vocab": "article"
   },
@@ -172,45 +511,18 @@
   {
     "lesson_slug": "b1-u7-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee la nota de divulgación científica y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Completa la oración científica recordando que 'research' es incontable.",
     "content": {
-      "passage_md": "A promising **breakthrough** in clean energy **has just been announced** by engineers in Chile. Over the past three years, extensive **research** has been carried out in the Atacama Desert, where some of the highest solar radiation levels on Earth **are recorded**. During a six-month **experiment**, new ultra-thin panels **were tested** in extreme wind and dust. According to the journal where the study was published, these panels **can be manufactured** at a lower cost and provide **reliable** power even on cloudy afternoons.",
-      "questions": [
-        {
-          "prompt": "Where was the clean-energy research carried out?",
-          "options": [
-            "In the Atacama Desert in Chile",
-            "In a European mountain tunnel",
-            "On an offshore platform in the Atlantic"
-          ],
-          "answer": "In the Atacama Desert in Chile"
-        },
-        {
-          "prompt": "How long did the field experiment with the ultra-thin panels last?",
-          "options": [
-            "Six months",
-            "Three weeks",
-            "Ten years"
-          ],
-          "answer": "Six months"
-        },
-        {
-          "prompt": "What are two advantages of the new solar panels?",
-          "options": [
-            "They can be manufactured at a lower cost and work reliably on cloudy afternoons",
-            "They never need sunlight and are made of wood",
-            "They were invented a century ago and require no testing"
-          ],
-          "answer": "They can be manufactured at a lower cost and work reliably on cloudy afternoons"
-        }
-      ]
+      "sentence": "Extensive medical research ___ out in this university every year.",
+      "hint": "'research' es singular incontable en inglés -> 'is / are'",
+      "options": ["is carried", "are carried", "carries"]
     },
-    "answer": null,
+    "answer": "is carried",
     "accepted_answers": [],
-    "explanation_md": "En textos científicos la voz pasiva (*has just been announced, are recorded, were tested, can be manufactured*) mantiene un tono objetivo centrado en los hallazgos.",
-    "grammar": "b1-passive-present-perfect-modals",
-    "vocab": "breakthrough"
+    "explanation_md": "A diferencia del español (*investigaciones*), **research** es incontable y siempre concuerda en singular: **is carried out** (*se lleva a cabo*).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "research"
   },
   {
     "lesson_slug": "b1-u7-l3",
@@ -233,20 +545,20 @@
     "type": "rephrase",
     "prompt": "Transforma la oración activa en pasiva incluyendo el agente con la palabra clave.",
     "content": {
-      "original_sentence": "Dr. Morales led the medical research.",
+      "original_sentence": "Dr. Morales led the vaccine research.",
       "keyword": "by"
     },
-    "answer": "The medical research was led by Dr. Morales.",
+    "answer": "The vaccine research was led by Dr. Morales.",
     "accepted_answers": [],
-    "explanation_md": "*Led* está en Past Simple activo, por lo que pasa a **was led by...** (recuerda que *research* es incontable singular).",
+    "explanation_md": "*Led* está en Past Simple activo, por lo que pasa a **was led by...** manteniendo *research* en singular.",
     "grammar": "b1-passive-present-and-past",
-    "vocab": "research"
+    "vocab": "vaccine"
   },
   {
     "lesson_slug": "b1-u7-l3",
     "position": 4,
     "type": "listen_choose",
-    "prompt": "Escucha el consejo sobre noticias digitales y selecciona la oración exacta.",
+    "prompt": "Escucha el consejo sobre divulgación científica y selecciona la oración exacta.",
     "content": {
       "audio_text": "Facts should always be verified with reliable sources before sharing.",
       "options": [
@@ -258,31 +570,729 @@
     },
     "answer": "Facts should always be verified with reliable sources before sharing.",
     "accepted_answers": [],
-    "explanation_md": "**Should always be verified** ilustra dónde va el adverbio de frecuencia dentro de una pasiva modal.",
+    "explanation_md": "**Should always be verified** muestra dónde va el adverbio de frecuencia dentro de una pasiva modal.",
     "grammar": "b1-passive-present-perfect-modals",
     "vocab": "reliable"
   },
   {
     "lesson_slug": "b1-u7-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un texto breve (50–90 palabras) sobre un invento, una aplicación o un producto típico de tu país. Usa al menos tres verbos en voz pasiva (por ejemplo, cuándo fue inventado/creado, dónde se produce y cómo puede usarse hoy).",
+    "type": "match_pairs",
+    "prompt": "Une cada instrumento o concepto científico con su equivalente en español.",
     "content": {
-      "rubric_focus": [
-        "Uso correcto de Past Simple Passive ('was/were + participio')",
-        "Uso correcto de Present Simple Passive o Modal Passive ('is/are used', 'can be found')",
-        "Elección pertinente de cuándo incluir u omitir 'by'",
-        "Claridad informativa y vocabulario adecuado (invent, manufacture, worldwide, device)"
-      ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "The ballpoint pen, known in Argentina as the 'birome', was developed by Ladislao Biro in the late 1930s and patented in Buenos Aires in 1943. Before that, fountain pens were used everywhere, but their ink dried slowly and often stained paper. Biro's invention was quickly adopted by pilots and students. Today, billions of ballpoint pens are manufactured worldwide every year, and they can be found in almost every backpack and office."
+      "pairs": [
+        { "en": "microscope", "es": "microscopio" },
+        { "en": "telescope", "es": "telescopio" },
+        { "en": "hypothesis", "es": "hipótesis" },
+        { "en": "specimen", "es": "espécimen / muestra" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Describir inventos o productos regionales es el terreno ideal para brillar con la voz pasiva en inglés.",
+    "explanation_md": "Vocabulario fundamental de laboratorio y astronomía frecuente en artículos B1.",
+    "grammar": null,
+    "vocab": "specimen"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena el anuncio sobre un hallazgo científico.",
+    "content": {
+      "words": ["major", "announced", "A", "breakthrough", "has", "been", "just"],
+      "translation": "Un avance decisivo acaba de ser anunciado."
+    },
+    "answer": "A major breakthrough has just been announced",
+    "accepted_answers": [],
+    "explanation_md": "Con **just** en Present Perfect Passive el orden fijo es **has/have + just + been + participio**.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "breakthrough"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La nueva vacuna fue desarrollada en este laboratorio.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La nueva vacuna fue desarrollada en este laboratorio."
+    },
+    "answer": "The new vaccine was developed in this laboratory.",
+    "accepted_answers": [
+      "The new vaccine was developed at this laboratory.",
+      "The new vaccine was developed in this lab."
+    ],
+    "explanation_md": "Usamos **Past Simple Passive** (**was developed**) para contar el origen de un avance médico.",
     "grammar": "b1-passive-present-and-past",
-    "vocab": "invent"
+    "vocab": "laboratory"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre cómo se comprueba una hipótesis.",
+    "content": {
+      "sentence": "Every scientific hypothesis ___ through repeated experiments.",
+      "hint": "Pasiva modal con 'must': obligación científica",
+      "options": ["must be tested", "must test", "was testing"]
+    },
+    "answer": "must be tested",
+    "accepted_answers": [],
+    "explanation_md": "Una hipótesis no prueba nada por sí sola; *debe ser puesta a prueba* (**must be tested**).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "hypothesis"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el uso del microscopio.",
+    "content": {
+      "audio_text": "Tiny bacteria can only be seen under a powerful microscope.",
+      "audio_asset_id": null,
+      "hint": "'can only be seen' + 'under a powerful microscope'"
+    },
+    "answer": "Tiny bacteria can only be seen under a powerful microscope.",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos de percepción como *see*, la pasiva modal **can only be seen** (*solo pueden verse*) es muy natural en ciencia.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "microscope"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el descubrimiento astronómico.",
+    "content": {
+      "words": ["with", "comet", "spotted", "The", "was", "a", "giant", "telescope"],
+      "translation": "El cometa fue avistado con un telescopio gigante."
+    },
+    "answer": "The comet was spotted with a giant telescope",
+    "accepted_answers": [],
+    "explanation_md": "¡Distinción importante! Usamos **by** para la persona o agente, pero **with** para el instrumento o herramienta (**with a giant telescope**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "telescope"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasiva correcta para describir las muestras biológicas.",
+    "content": {
+      "sentence": "Each specimen ___ at minus twenty degrees in the laboratory.",
+      "hint": "'Each specimen' es singular y describe un procedimiento habitual",
+      "options": ["is stored", "are stored", "has storing"]
+    },
+    "answer": "is stored",
+    "accepted_answers": [],
+    "explanation_md": "**Each + sustantivo singular** lleva siempre verbo singular en presente pasivo (**is stored**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "specimen"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal con el sustantivo incontable 'research'.",
+    "content": {
+      "incorrect_sentence": "Important research on clean energy have been funded by the state.",
+      "hint": "'research' es incontable singular, por lo que no puede llevar 'have'."
+    },
+    "answer": "Important research on clean energy has been funded by the state.",
+    "accepted_answers": [],
+    "explanation_md": "Como **research** es incontable, en Present Perfect Passive exige **has been funded** (nunca *have been*).",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "research"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cuándo fue instalada la lente del telescopio?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Cuándo fue instalada la lente del telescopio?"
+    },
+    "answer": "When was the telescope lens installed?",
+    "accepted_answers": [
+      "When was the lens of the telescope installed?"
+    ],
+    "explanation_md": "En preguntas pasivas con *WH-* usamos **WH- + was/were + sujeto + participio**: **When was the telescope lens installed?**",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "telescope"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte médico y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Millions of vaccine doses have been distributed to rural clinics.",
+      "options": [
+        "Millions of vaccine doses have been distributed to rural clinics.",
+        "Millions of vaccine doses were destroyed in urban clinics.",
+        "Thousands of blood specimens are being sent to private schools."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Millions of vaccine doses have been distributed to rural clinics.",
+    "accepted_answers": [],
+    "explanation_md": "**Have been distributed** destaca el impacto presente de una campaña de salud reciente.",
+    "grammar": "b1-passive-present-perfect-modals",
+    "vocab": "vaccine"
+  },
+  {
+    "lesson_slug": "b1-u7-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la regla de seguridad del laboratorio.",
+    "content": {
+      "audio_text": "All laboratory doors are locked automatically at midnight.",
+      "audio_asset_id": null,
+      "hint": "'are locked automatically'"
+    },
+    "answer": "All laboratory doors are locked automatically at midnight.",
+    "accepted_answers": [],
+    "explanation_md": "Para rutinas automatizadas o normas permanentes usamos **Present Simple Passive** (**are locked**).",
+    "grammar": "b1-passive-present-and-past",
+    "vocab": "laboratory"
+  },
+
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura causativa ('have something done') en la óptica.",
+    "content": {
+      "sentence": "I go to the optician every two years to have my eyes ___.",
+      "hint": "have + objeto ('my eyes') + participio pasado",
+      "options": ["tested", "test", "testing"]
+    },
+    "answer": "tested",
+    "accepted_answers": [],
+    "explanation_md": "En la estructura causativa **have + objeto + participio pasado**, el verbo final va siempre en participio (**have my eyes tested** = *hacerme revisar la vista*).",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "optician"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 2,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella mandó a limpiar su abrigo en la tintorería.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella mandó a limpiar su abrigo en la tintorería."
+    },
+    "answer": "She had her coat cleaned at the dry cleaner's.",
+    "accepted_answers": [
+      "She got her coat cleaned at the dry cleaner's.",
+      "She had her coat cleaned at the dry cleaner.",
+      "She got her coat cleaned at the dry cleaner."
+    ],
+    "explanation_md": "En inglés nunca diríamos *She cleaned her coat* si pagó el servicio: usamos **had / got her coat cleaned**.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "dry cleaner"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración usando el causativo en Present Continuous.",
+    "content": {
+      "words": ["having", "installed", "We", "are", "air", "conditioning", "tomorrow"],
+      "translation": "Vamos a hacer instalar aire acondicionado mañana."
+    },
+    "answer": "We are having air conditioning installed tomorrow",
+    "accepted_answers": [
+      "We're having air conditioning installed tomorrow"
+    ],
+    "explanation_md": "El verbo **have** puede ir en cualquier tiempo (**are having**) mientras el objeto va en el medio y el participio (**installed**) al final.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "install"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración encargando el servicio con la palabra clave.",
+    "content": {
+      "original_sentence": "A local tailor shortened Bruno's wedding suit.",
+      "keyword": "had"
+    },
+    "answer": "Bruno had his wedding suit shortened by a local tailor.",
+    "accepted_answers": [
+      "Bruno had his wedding suit shortened."
+    ],
+    "explanation_md": "Transformamos *Un sastre acortó el traje de Bruno* en **Bruno had his wedding suit shortened** (*Bruno hizo acortar su traje*).",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "tailor"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el orden de palabras típico de hispanohablantes en la estructura causativa.",
+    "content": {
+      "incorrect_sentence": "We had repaired the kitchen pipes by a plumber yesterday.",
+      "hint": "'We had repaired' es Past Perfect activo (nosotros mismos lo reparamos). Pon el objeto antes del participio."
+    },
+    "answer": "We had the kitchen pipes repaired by a plumber yesterday.",
+    "accepted_answers": [
+      "We got the kitchen pipes repaired by a plumber yesterday."
+    ],
+    "explanation_md": "¡Contraste crucial! *We had repaired the pipes* = nosotros las habíamos reparado; **We had the kitchen pipes repaired** = encargamos al plomero que las reparara.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "plumber"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada oficio o servicio con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "locksmith", "es": "cerrajero" },
+        { "en": "plumber", "es": "plomero / fontanero" },
+        { "en": "tailor", "es": "sastre / modista" },
+        { "en": "alteration", "es": "arreglo de ropa" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Profesionales cotidianos con los que usamos constantemente **have / get something done**.",
+    "grammar": null,
+    "vocab": "locksmith"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota doméstica y elige la oración exacta.",
+    "content": {
+      "audio_text": "After losing my keys, I had the front lock changed by a locksmith.",
+      "options": [
+        "After losing my keys, I had the front lock changed by a locksmith.",
+        "After finding my keys, I changed the front lock all by myself.",
+        "Before selling my house, I had the kitchen painted by a neighbor."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "After losing my keys, I had the front lock changed by a locksmith.",
+    "accepted_answers": [],
+    "explanation_md": "**Had the front lock changed** indica que contrataste al cerrajero (**locksmith**) para hacer el cambio.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "locksmith"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre la remodelación del departamento.",
+    "content": {
+      "sentence": "They are planning to ___ their bathroom renovated next spring.",
+      "hint": "Infinitivo causativo después de 'planning to': 'have' o 'get'",
+      "options": ["get", "make", "be"]
+    },
+    "answer": "get",
+    "accepted_answers": ["have"],
+    "explanation_md": "**Get + objeto + participio** (**get their bathroom renovated**) equivale a *have something done* y es muy común en el habla cotidiana.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "renovate"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el lustrado del piso.",
+    "content": {
+      "audio_text": "We get the wooden floors polished once a year.",
+      "audio_asset_id": null,
+      "hint": "'get' + 'the wooden floors' + 'polished'"
+    },
+    "answer": "We get the wooden floors polished once a year.",
+    "accepted_answers": [],
+    "explanation_md": "Con Present Simple (**get ... polished**) expresamos un servicio profesional que contratamos periódicamente.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "polish"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre envío a domicilio.",
+    "content": {
+      "words": ["groceries", "delivered", "Do", "you", "your", "have", "weekly"],
+      "translation": "¿Haces entregar tus compras del supermercado a domicilio semanalmente?"
+    },
+    "answer": "Do you have your groceries delivered weekly",
+    "accepted_answers": [],
+    "explanation_md": "Para preguntar en Present Simple causativo usamos **Do/Does + sujeto + have/get + objeto + participio**.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "deliver"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para encargar arreglos de costura.",
+    "content": {
+      "sentence": "Clara ___ two dress alterations done before her cousin's wedding.",
+      "hint": "Pasado de 'have something done'",
+      "options": ["had", "was", "did"]
+    },
+    "answer": "had",
+    "accepted_answers": [],
+    "explanation_md": "**Had two dress alterations done** expresa que encargó esos arreglos (**alterations**) a un profesional en el pasado.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "alteration"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la forma del verbo final en la estructura 'get something done'.",
+    "content": {
+      "incorrect_sentence": "You should get your leather boots polish before the interview.",
+      "hint": "El verbo que cierra la estructura causativa va en participio pasado (-ed)."
+    },
+    "answer": "You should get your leather boots polished before the interview.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca dejes el verbo final en forma base: siempre es **get + objeto + participio pasado** (**get your leather boots polished**).",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "polish"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hicimos entregar el sofá nuevo ayer.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hicimos entregar el sofá nuevo ayer."
+    },
+    "answer": "We had the new sofa delivered yesterday.",
+    "accepted_answers": [
+      "We got the new sofa delivered yesterday.",
+      "We had the new couch delivered yesterday.",
+      "We got the new couch delivered yesterday."
+    ],
+    "explanation_md": "**Had / got the new sofa delivered** refleja con naturalidad que pedimos el envío a domicilio.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "deliver"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre las reformas y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Have you ever had an old apartment renovated from scratch?",
+      "options": [
+        "Have you ever had an old apartment renovated from scratch?",
+        "Did you renovate the old apartment all by yourself last year?",
+        "Have they ever had a new heater installed by a plumber?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Have you ever had an old apartment renovated from scratch?",
+    "accepted_answers": [],
+    "explanation_md": "En Present Perfect causativo decimos **Have you ever had + objeto + participio?** (**had an old apartment renovated**).",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "renovate"
+  },
+  {
+    "lesson_slug": "b1-u7-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el participio adecuado en la óptica.",
+    "content": {
+      "sentence": "My brother broke his glasses, so he's getting new lenses ___ at the optician's.",
+      "hint": "Participio pasado para 'colocar / ajustar lentes'",
+      "options": ["fitted", "fit", "fitting"]
+    },
+    "answer": "fitted",
+    "accepted_answers": [],
+    "explanation_md": "**Getting new lenses fitted** sigue el patrón **get + objeto + participio pasado**.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "optician"
+  },
+
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo sobre tecnología, satélites y verificación de datos y responde las preguntas.",
+    "content": {
+      "passage_md": "In the twenty-first century, **innovation** and **automation** are transforming how **knowledge** is shared across the globe. Thanks to **the** weather **satellites** orbiting Earth, severe storms can be predicted days in advance. Last year, a leading public **institution** in Madrid **had its entire climate database updated** so that researchers could verify environmental data with greater **accuracy**. Experts agree that **journalism** also benefits from open data: when **the** statistics cited in a report are checked carefully, public trust grows and **humanity** makes wiser decisions.",
+      "questions": [
+        {
+          "prompt": "What can be predicted days in advance thanks to the weather satellites orbiting Earth?",
+          "options": [
+            "Severe storms",
+            "Newspaper subscription prices",
+            "Electricity bills in small villages"
+          ],
+          "answer": "Severe storms"
+        },
+        {
+          "prompt": "What service did the public institution in Madrid have done last year?",
+          "options": [
+            "It had its entire climate database updated",
+            "It had a new telescope built on the coast",
+            "It got all its journalists moved to London"
+          ],
+          "answer": "It had its entire climate database updated"
+        },
+        {
+          "prompt": "According to experts, what happens when the statistics in a report are checked carefully?",
+          "options": [
+            "Public trust grows and humanity makes wiser decisions",
+            "Automation disappears from modern journalism",
+            "Researchers stop sharing knowledge online"
+          ],
+          "answer": "Public trust grows and humanity makes wiser decisions"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste clave de esta lección: sustantivos abstractos generales sin artículo (**Ø innovation, Ø automation, Ø knowledge, Ø journalism, Ø humanity**) frente a referentes específicos con **the** (**the weather satellites orbiting Earth**, **the statistics cited in a report**), además del causativo **had its entire climate database updated**.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "database"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el artículo correcto para una generalización con sustantivo incontable.",
+    "content": {
+      "sentence": "___ electricity changed everyday life in the twentieth century.",
+      "hint": "Hablamos de 'la electricidad' en general (concepto universal), no de una corriente específica.",
+      "options": ["— (sin artículo)", "The", "An"]
+    },
+    "answer": "— (sin artículo)",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *La electricidad cambió la vida*, pero en inglés los sustantivos incontables usados en sentido general llevan **artículo cero (Ø)**: **Electricity changed everyday life**.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "electricity"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el uso innecesario de 'the' al hablar en general.",
+    "content": {
+      "incorrect_sentence": "The knowledge is essential for the humanity to progress.",
+      "hint": "Tanto 'knowledge' como 'humanity' se usan aquí en sentido general y abstracto."
+    },
+    "answer": "Knowledge is essential for humanity to progress.",
+    "accepted_answers": [],
+    "explanation_md": "¡Error clásico de interferencia del español! Ni **knowledge** (*el conocimiento*) ni **humanity** (*la humanidad*) llevan *the* cuando hablamos en general.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "humanity"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Elige el artículo correcto cuando el sustantivo está especificado.",
+    "content": {
+      "sentence": "___ accuracy of this medical database impressed all the doctors.",
+      "hint": "No hablamos de la precisión en general, sino de 'la precisión DE esta base de datos'.",
+      "options": ["The", "A", "— (sin artículo)"]
+    },
+    "answer": "The",
+    "accepted_answers": [],
+    "explanation_md": "Cuando especificamos *de qué* hablamos (**of this medical database**), el artículo definido **The** pasa a ser obligatorio: **The accuracy of...**",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "accuracy"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El periodismo independiente requiere valentía y precisión.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El periodismo independiente requiere valentía y precisión."
+    },
+    "answer": "Independent journalism requires courage and accuracy.",
+    "accepted_answers": [
+      "Independent journalism requires bravery and accuracy."
+    ],
+    "explanation_md": "Aunque en español empieza con *El periodismo independiente*, en inglés hablamos de la disciplina en general -> **artículo cero**: **Independent journalism**.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "journalism"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración distinguiendo generalización y especificidad.",
+    "content": {
+      "words": ["hospital", "encourages", "innovation", "in", "The", "medical", "research"],
+      "translation": "El hospital fomenta la innovación en la investigación médica."
+    },
+    "answer": "The hospital encourages innovation in medical research",
+    "accepted_answers": [],
+    "explanation_md": "**The hospital** es un lugar específico conocido, mientras que **Ø innovation** y **Ø medical research** son conceptos generales sin *the*.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "innovation"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 7,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término académico o tecnológico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "automation", "es": "automatización" },
+        { "en": "institution", "es": "institución" },
+        { "en": "database", "es": "base de datos" },
+        { "en": "accuracy", "es": "precisión / exactitud" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro sustantivos frecuentes en textos expositivos sobre ciencia y sociedad.",
+    "grammar": null,
+    "vocab": "automation"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 8,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la estructura causativa con la palabra clave.",
+    "content": {
+      "original_sentence": "Technicians upgraded the institution's main database last weekend.",
+      "keyword": "had"
+    },
+    "answer": "The institution had its main database upgraded last weekend.",
+    "accepted_answers": [
+      "The institution had its main database upgraded by technicians last weekend."
+    ],
+    "explanation_md": "Repasamos el causativo de la unidad: **The institution had its main database upgraded** (*hizo actualizar su base de datos principal*).",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "institution"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha la afirmación sobre tecnología espacial y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The communications satellite launched in May sends images of the Amazon.",
+      "options": [
+        "The communications satellite launched in May sends images of the Amazon.",
+        "A communications satellite never sends images of the Atlantic.",
+        "Communications satellites were banned in May around the Amazon."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The communications satellite launched in May sends images of the Amazon.",
+    "accepted_answers": [],
+    "explanation_md": "Lleva **The** tanto **The communications satellite launched in May** (especificado) como **the Amazon** (ríos y regiones fluviales llevan *the*).",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "satellite"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para hablar de la automatización en general.",
+    "content": {
+      "sentence": "Experts debate how ___ automation is reshaping factory jobs.",
+      "hint": "Sustantivo abstracto e incontable en sentido general",
+      "options": ["— (sin artículo)", "the", "an"]
+    },
+    "answer": "— (sin artículo)",
+    "accepted_answers": [],
+    "explanation_md": "**Automation** en sentido global va sin artículo (**how automation is reshaping...**), a diferencia del español (*cómo la automatización...*).",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "automation"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la falta de artículo con un referente único y específico.",
+    "content": {
+      "incorrect_sentence": "We had the roof checked after electricity in our street went out.",
+      "hint": "Aquí no es la electricidad en general, sino 'la electricidad de nuestra calle'."
+    },
+    "answer": "We had the roof checked after the electricity in our street went out.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque *electricity* en general no lleva artículo, aquí está delimitada por **in our street**, por lo que exige **the electricity**.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "electricity"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el acceso al conocimiento.",
+    "content": {
+      "audio_text": "Scientific knowledge should be accessible to everyone on the internet.",
+      "audio_asset_id": null,
+      "hint": "Sin 'the' antes de 'Scientific knowledge', pero con 'the' en 'the internet'"
+    },
+    "answer": "Scientific knowledge should be accessible to everyone on the internet.",
+    "accepted_answers": [],
+    "explanation_md": "Contraste perfecto: **Ø Scientific knowledge** (incontable general) frente a **the internet** (sistema único que siempre lleva *the*).",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "knowledge"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena la oración integrando causativo y vocabulario técnico.",
+    "content": {
+      "words": ["repaired", "dish", "The", "institution", "satellite", "its", "had"],
+      "translation": "La institución hizo reparar su antena satelital."
+    },
+    "answer": "The institution had its satellite dish repaired",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos **The institution** (específica) con la estructura causativa **had + its satellite dish + repaired**.",
+    "grammar": "b1-causative-have-get-something-done",
+    "vocab": "satellite"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La base de datos que usamos en el trabajo es muy rápida.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La base de datos que usamos en el trabajo es muy rápida."
+    },
+    "answer": "The database that we use at work is very fast.",
+    "accepted_answers": [
+      "The database we use at work is very fast.",
+      "The database which we use at work is very fast."
+    ],
+    "explanation_md": "Lleva **The database** porque está especificada (*que usamos en el trabajo*), y recuerda la expresión fija sin artículo **at work**.",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "database"
+  },
+  {
+    "lesson_slug": "b1-u7-l5",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión final y elige la oración exacta.",
+    "content": {
+      "audio_text": "When innovation serves humanity, public institutions become stronger.",
+      "options": [
+        "When innovation serves humanity, public institutions become stronger.",
+        "When the innovation hurts the humanity, the institutions close.",
+        "When automation replaces journalism, satellite dishes stop working."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "When innovation serves humanity, public institutions become stronger.",
+    "accepted_answers": [],
+    "explanation_md": "Tres generalizaciones seguidas sin *the*: **Ø innovation** (incontable), **Ø humanity** (abstracto) y **Ø public institutions** (plural genérico).",
+    "grammar": "b1-articles-the-zero-article",
+    "vocab": "institution"
   }
 ]

@@ -6,8 +6,21 @@
     "title": "Novedades Recientes: Just, Already y Yet",
     "intro_md": "Comunica lo que acabas de hacer, lo que ya lograste y lo que aún está pendiente usando **just**, **already** y **yet** con el Present Perfect.",
     "is_level_exam": false,
-    "grammar": ["b1-present-perfect-just-already-yet"],
-    "vocab": ["experience", "already", "yet", "recently", "achieve"]
+    "grammar": [
+      "b1-present-perfect-just-already-yet"
+    ],
+    "vocab": [
+      "experience",
+      "already",
+      "yet",
+      "recently",
+      "achieve",
+      "just",
+      "milestone",
+      "enroll",
+      "unpack",
+      "update"
+    ]
   },
   {
     "slug": "b1-u1-l2",
@@ -16,8 +29,21 @@
     "title": "¿Desde Cuándo? For y Since sin Errores",
     "intro_md": "Expresa acciones que comenzaron en el pasado y continúan hoy combinando el **Present Perfect** con **for** (duración) y **since** (origen).",
     "is_level_exam": false,
-    "grammar": ["b1-present-perfect-for-since-vs-past"],
-    "vocab": ["since", "abroad", "opportunity", "improve"]
+    "grammar": [
+      "b1-present-perfect-for-since-vs-past"
+    ],
+    "vocab": [
+      "since",
+      "abroad",
+      "opportunity",
+      "improve",
+      "scholarship",
+      "fluency",
+      "accent",
+      "decade",
+      "settle",
+      "graduate"
+    ]
   },
   {
     "slug": "b1-u1-l3",
@@ -26,10 +52,70 @@
     "title": "Present Perfect vs. Past Simple en Contexto",
     "intro_md": "Contrasta experiencias abiertas o conectadas con el presente (**Present Perfect**) frente a hechos con fecha cerrada (**Past Simple**).",
     "is_level_exam": false,
-    "grammar": ["b1-present-perfect-just-already-yet", "b1-present-perfect-for-since-vs-past"],
-    "vocab": ["goal", "challenge", "confident", "memorable"]
+    "grammar": [
+      "b1-present-perfect-just-already-yet",
+      "b1-present-perfect-for-since-vs-past"
+    ],
+    "vocab": [
+      "goal",
+      "challenge",
+      "confident",
+      "memorable",
+      "overcome",
+      "proud",
+      "attempt",
+      "succeed",
+      "certificate",
+      "inspiring"
+    ]
   },
-
+  {
+    "slug": "b1-u1-l4",
+    "unit_slug": "b1-u1-present-perfect-experiences",
+    "position": 4,
+    "title": "Procesos en Curso: Present Perfect Continuous",
+    "intro_md": "Enfatiza cuánto tiempo llevas realizando una actividad y sus efectos visibles usando **have / has been + verbo-ing**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-present-perfect-continuous"
+    ],
+    "vocab": [
+      "progress",
+      "effort",
+      "practice",
+      "rehearse",
+      "concentrate",
+      "motivated",
+      "lately",
+      "marathon",
+      "sweat",
+      "steady"
+    ]
+  },
+  {
+    "slug": "b1-u1-l5",
+    "unit_slug": "b1-u1-present-perfect-experiences",
+    "position": 5,
+    "title": "Resultado vs. Proceso: Simple o Continuous",
+    "intro_md": "Distingue entre logros terminados (**How many / How much**) y actividades continuas (**How long**) combinando ambos tiempos.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-present-perfect-simple-vs-continuous",
+      "b1-present-perfect-continuous"
+    ],
+    "vocab": [
+      "accomplish",
+      "chapter",
+      "master",
+      "dedication",
+      "workshop",
+      "beginner",
+      "intermediate",
+      "feedback",
+      "revise",
+      "patience"
+    ]
+  },
   {
     "slug": "b1-u2-l1",
     "unit_slug": "b1-u2-past-perfect-narratives",
@@ -37,8 +123,21 @@
     "title": "Escenas en Progreso e Interrupciones",
     "intro_md": "Ambienta tus relatos con **Past Continuous** y marca los giros inesperados con **Past Simple**, **when**, **while** y **meanwhile**.",
     "is_level_exam": false,
-    "grammar": ["b1-past-continuous-vs-past-simple"],
-    "vocab": ["meanwhile", "suddenly", "notice", "journey", "exhausted"]
+    "grammar": [
+      "b1-past-continuous-vs-past-simple"
+    ],
+    "vocab": [
+      "meanwhile",
+      "suddenly",
+      "notice",
+      "journey",
+      "exhausted",
+      "platform",
+      "passenger",
+      "timetable",
+      "thunderstorm",
+      "rush"
+    ]
   },
   {
     "slug": "b1-u2-l2",
@@ -47,8 +146,21 @@
     "title": "El Pasado del Pasado (Past Perfect)",
     "intro_md": "Aclara qué había ocurrido antes de otro momento pasado usando **had + participio** en imprevistos de viaje.",
     "is_level_exam": false,
-    "grammar": ["b1-past-perfect-simple"],
-    "vocab": ["realize", "miss", "delay", "luggage"]
+    "grammar": [
+      "b1-past-perfect-simple"
+    ],
+    "vocab": [
+      "realize",
+      "miss",
+      "delay",
+      "luggage",
+      "boarding pass",
+      "departure",
+      "cancel",
+      "connection",
+      "customs",
+      "border"
+    ]
   },
   {
     "slug": "b1-u2-l3",
@@ -57,10 +169,70 @@
     "title": "Narrando una Anécdota Completa",
     "intro_md": "Integra los tres tiempos narrativos (**Past Simple**, **Past Continuous** y **Past Perfect**) evitando falsos amigos como *embarrassed*.",
     "is_level_exam": false,
-    "grammar": ["b1-past-continuous-vs-past-simple", "b1-past-perfect-simple"],
-    "vocab": ["relief", "embarrassed", "rescue", "fortunately"]
+    "grammar": [
+      "b1-past-continuous-vs-past-simple",
+      "b1-past-perfect-simple"
+    ],
+    "vocab": [
+      "relief",
+      "embarrassed",
+      "rescue",
+      "fortunately",
+      "panic",
+      "stranger",
+      "compass",
+      "trail",
+      "injure",
+      "first aid"
+    ]
   },
-
+  {
+    "slug": "b1-u2-l4",
+    "unit_slug": "b1-u2-past-perfect-narratives",
+    "position": 4,
+    "title": "Marcadores de Tiempo: During, For, While y By the Time",
+    "intro_md": "Elige con precisión entre **during**, **for** y **while**, y marca anterioridad límite con **by the time + Past Simple**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-during-for-while-time-linkers"
+    ],
+    "vocab": [
+      "during",
+      "harbor",
+      "ferry",
+      "sail",
+      "cabin",
+      "deck",
+      "turbulence",
+      "overnight",
+      "stopover",
+      "crew"
+    ]
+  },
+  {
+    "slug": "b1-u2-l5",
+    "unit_slug": "b1-u2-past-perfect-narratives",
+    "position": 5,
+    "title": "Conectores de Relato: At First, Eventually e In the End",
+    "intro_md": "Ordena historias de principio a fin con **at first**, **shortly afterwards**, **unfortunately** e **in the end / eventually**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-narrative-sequencing-adverbs",
+      "b1-during-for-while-time-linkers"
+    ],
+    "vocab": [
+      "eventually",
+      "unfortunately",
+      "unexpected",
+      "break down",
+      "tow",
+      "mechanic",
+      "spare",
+      "detour",
+      "hostel",
+      "itinerary"
+    ]
+  },
   {
     "slug": "b1-u3-l1",
     "unit_slug": "b1-u3-used-to-life-changes",
@@ -68,8 +240,21 @@
     "title": "Recuerdos de Infancia con Used To y Would",
     "intro_md": "Describe cómo solía ser tu vida y qué costumbres tenías usando **used to**, **didn't use to** y **would**.",
     "is_level_exam": false,
-    "grammar": ["b1-used-to-and-would"],
-    "vocab": ["childhood", "habit", "memory", "countryside", "remind"]
+    "grammar": [
+      "b1-used-to-and-would"
+    ],
+    "vocab": [
+      "childhood",
+      "habit",
+      "memory",
+      "countryside",
+      "remind",
+      "nostalgic",
+      "nickname",
+      "playground",
+      "strict",
+      "shy"
+    ]
   },
   {
     "slug": "b1-u3-l2",
@@ -78,8 +263,21 @@
     "title": "Estar Acostumbrado vs. Acostumbrarse",
     "intro_md": "Domina **be used to** y **get used to** seguidos de **-ing** o sustantivo para hablar de mudanzas y nuevos estilos de vida.",
     "is_level_exam": false,
-    "grammar": ["b1-be-used-to-get-used-to"],
-    "vocab": ["neighborhood", "move", "nowadays", "lifestyle"]
+    "grammar": [
+      "b1-be-used-to-get-used-to"
+    ],
+    "vocab": [
+      "neighborhood",
+      "move",
+      "nowadays",
+      "lifestyle",
+      "suburb",
+      "commute",
+      "climate",
+      "pace",
+      "homesick",
+      "settle in"
+    ]
   },
   {
     "slug": "b1-u3-l3",
@@ -88,10 +286,70 @@
     "title": "Etapas de Cambio e Independencia",
     "intro_md": "Contrasta el pasado (**used to**) con el proceso de adaptación actual (**getting used to**) en lecturas y escritura personal.",
     "is_level_exam": false,
-    "grammar": ["b1-used-to-and-would", "b1-be-used-to-get-used-to"],
-    "vocab": ["adapt", "routine", "independent", "gradually"]
+    "grammar": [
+      "b1-used-to-and-would",
+      "b1-be-used-to-get-used-to"
+    ],
+    "vocab": [
+      "adapt",
+      "routine",
+      "independent",
+      "gradually",
+      "flatmate",
+      "rent",
+      "household",
+      "chore",
+      "bill",
+      "mature"
+    ]
   },
-
+  {
+    "slug": "b1-u3-l4",
+    "unit_slug": "b1-u3-used-to-life-changes",
+    "position": 4,
+    "title": "Verbos de Estado vs. Dinámicos en Contexto",
+    "intro_md": "Distingue cuándo verbos como **think**, **have**, **see** o **look** expresan estados permanentes o acciones en progreso.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-stative-vs-dynamic-verbs"
+    ],
+    "vocab": [
+      "attitude",
+      "opinion",
+      "appreciate",
+      "recognize",
+      "resemble",
+      "taste",
+      "own",
+      "consider",
+      "mood",
+      "feeling"
+    ]
+  },
+  {
+    "slug": "b1-u3-l5",
+    "unit_slug": "b1-u3-used-to-life-changes",
+    "position": 5,
+    "title": "Vínculos y Reciprocidad: Reflexivos vs. Each Other",
+    "intro_md": "Diferencia acciones reflexivas (**ourselves, by myself**) de acciones mutuas (**each other / one another**) al hablar de relaciones.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-reflexive-pronouns-each-other",
+      "b1-stative-vs-dynamic-verbs"
+    ],
+    "vocab": [
+      "trust",
+      "support",
+      "friendship",
+      "acquaintance",
+      "relative",
+      "forgive",
+      "argue",
+      "compromise",
+      "bond",
+      "loyal"
+    ]
+  },
   {
     "slug": "b1-u4-l1",
     "unit_slug": "b1-u4-work-career-future",
@@ -99,8 +357,21 @@
     "title": "Postulaciones, Agenda y Decisiones Futuras",
     "intro_md": "Elige con naturalidad entre **Present Continuous**, **be going to** y **will** en situaciones reales de búsqueda laboral.",
     "is_level_exam": false,
-    "grammar": ["b1-future-forms-contrast"],
-    "vocab": ["apply", "interview", "qualification", "hire", "ambitious"]
+    "grammar": [
+      "b1-future-forms-contrast"
+    ],
+    "vocab": [
+      "apply",
+      "interview",
+      "qualification",
+      "hire",
+      "ambitious",
+      "resume",
+      "vacancy",
+      "candidate",
+      "strength",
+      "weakness"
+    ]
   },
   {
     "slug": "b1-u4-l2",
@@ -109,20 +380,93 @@
     "title": "Cláusulas de Tiempo: As Soon As y Until",
     "intro_md": "Coordina proyectos y horarios usando **Present Simple** después de **when, as soon as, until** y **before**.",
     "is_level_exam": false,
-    "grammar": ["b1-future-time-clauses"],
-    "vocab": ["schedule", "colleague", "remote", "salary"]
+    "grammar": [
+      "b1-future-time-clauses"
+    ],
+    "vocab": [
+      "schedule",
+      "colleague",
+      "remote",
+      "salary",
+      "shift",
+      "overtime",
+      "contract",
+      "permanent",
+      "temporary",
+      "department"
+    ]
   },
   {
     "slug": "b1-u4-l3",
     "unit_slug": "b1-u4-work-career-future",
     "position": 3,
     "title": "Crecimiento Profesional y Plazos",
-    "intro_md": "Integra todas las formas de futuro y vocabulario laboral en comunicaciones de equipo y redacción formal breve.",
+    "intro_md": "Integra todas las **formas de futuro** y **cláusulas temporales** con vocabulario laboral en comunicaciones de equipo.",
     "is_level_exam": false,
-    "grammar": ["b1-future-forms-contrast", "b1-future-time-clauses"],
-    "vocab": ["deadline", "promote", "skill", "as soon as"]
+    "grammar": [
+      "b1-future-forms-contrast",
+      "b1-future-time-clauses"
+    ],
+    "vocab": [
+      "deadline",
+      "promote",
+      "skill",
+      "as soon as",
+      "target",
+      "priority",
+      "assign",
+      "evaluate",
+      "leadership",
+      "retire"
+    ]
   },
-
+  {
+    "slug": "b1-u4-l4",
+    "unit_slug": "b1-u4-work-career-future",
+    "position": 4,
+    "title": "En Progreso Mañana: Future Continuous",
+    "intro_md": "Describe qué estarás haciendo en un momento puntual del futuro y formula preguntas corteses con **will be + verbo-ing**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-future-continuous-intro"
+    ],
+    "vocab": [
+      "presentation",
+      "conference",
+      "client",
+      "agenda",
+      "launch",
+      "headquarters",
+      "branch",
+      "negotiate",
+      "strategy",
+      "coworking"
+    ]
+  },
+  {
+    "slug": "b1-u4-l5",
+    "unit_slug": "b1-u4-work-career-future",
+    "position": 5,
+    "title": "Precauciones en Proyectos: In Case vs. If",
+    "intro_md": "Diferencia acciones preventivas (**in case + Present Simple**) de condiciones directas (**if**) en el trabajo cotidiano.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-in-case-vs-if",
+      "b1-future-continuous-intro"
+    ],
+    "vocab": [
+      "backup",
+      "crash",
+      "password",
+      "attachment",
+      "spreadsheet",
+      "charger",
+      "receipt",
+      "insurance",
+      "emergency",
+      "precaution"
+    ]
+  },
   {
     "slug": "b1-u5-l1",
     "unit_slug": "b1-u5-second-conditional-hypotheticals",
@@ -130,8 +474,21 @@
     "title": "¿Qué Harías Si...? (Second Conditional)",
     "intro_md": "Plantea escenarios imaginarios en el presente o futuro con **If + Past Simple, would + verbo base**.",
     "is_level_exam": false,
-    "grammar": ["b1-second-conditional"],
-    "vocab": ["imagine", "afford", "lottery", "volunteer", "instead"]
+    "grammar": [
+      "b1-second-conditional"
+    ],
+    "vocab": [
+      "imagine",
+      "afford",
+      "lottery",
+      "volunteer",
+      "instead",
+      "charity",
+      "donate",
+      "wealthy",
+      "shelter",
+      "invest"
+    ]
   },
   {
     "slug": "b1-u5-l2",
@@ -140,8 +497,21 @@
     "title": "Realidad vs. Hipótesis y Uso de Unless",
     "intro_md": "Distingue entre condiciones probables (**First Conditional**), imaginarias (**Second Conditional**) y advertencias con **unless**.",
     "is_level_exam": false,
-    "grammar": ["b1-first-vs-second-conditional-wish"],
-    "vocab": ["choice", "consequence", "risk", "unless"]
+    "grammar": [
+      "b1-first-vs-second-conditional-wish"
+    ],
+    "vocab": [
+      "choice",
+      "consequence",
+      "risk",
+      "unless",
+      "dilemma",
+      "outcome",
+      "cooperate",
+      "budget",
+      "savings",
+      "debt"
+    ]
   },
   {
     "slug": "b1-u5-l3",
@@ -150,10 +520,70 @@
     "title": "Consejos con 'If I Were You' y Deseos con 'I Wish'",
     "intro_md": "Aconseja con tacto y expresa lo que desearías cambiar del presente usando **If I were you** e **I wish + Past Simple**.",
     "is_level_exam": false,
-    "grammar": ["b1-second-conditional", "b1-first-vs-second-conditional-wish"],
-    "vocab": ["regret", "wise", "solution", "honest"]
+    "grammar": [
+      "b1-second-conditional",
+      "b1-first-vs-second-conditional-wish"
+    ],
+    "vocab": [
+      "regret",
+      "wise",
+      "solution",
+      "honest",
+      "fair",
+      "guilty",
+      "moral",
+      "principle",
+      "temptation",
+      "conscience"
+    ]
   },
-
+  {
+    "slug": "b1-u5-l4",
+    "unit_slug": "b1-u5-second-conditional-hypotheticals",
+    "position": 4,
+    "title": "Consejos Urgentes y Preferencias: Had Better y Would Rather",
+    "intro_md": "Advierte con firmeza usando **had better (not)** y expresa preferencias específicas con **would rather ... than**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-had-better-would-rather"
+    ],
+    "vocab": [
+      "prefer",
+      "option",
+      "alternative",
+      "urgent",
+      "rush hour",
+      "crowded",
+      "homemade",
+      "convenient",
+      "hesitate",
+      "advise"
+    ]
+  },
+  {
+    "slug": "b1-u5-l5",
+    "unit_slug": "b1-u5-second-conditional-hypotheticals",
+    "position": 5,
+    "title": "Condiciones Estrictas: As Long As, Provided That y Even If",
+    "intro_md": "Matiza acuerdos y compromisos usando **as long as**, **provided that** (*siempre y cuando*) y **even if** (*incluso si*).",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-conditional-linkers-provided-as-long-as",
+      "b1-had-better-would-rather"
+    ],
+    "vocab": [
+      "borrow",
+      "lend",
+      "guarantee",
+      "deposit",
+      "refund",
+      "agreement",
+      "condition",
+      "fee",
+      "bargain",
+      "worth"
+    ]
+  },
   {
     "slug": "b1-u6-l1",
     "unit_slug": "b1-u6-modals-of-deduction",
@@ -161,8 +591,21 @@
     "title": "Certezas e Imposibles: Must y Can't",
     "intro_md": "Saca conclusiones lógicas a partir de pistas usando **must** (certeza afirmativa) y **can't** (imposibilidad).",
     "is_level_exam": false,
-    "grammar": ["b1-modals-of-deduction-present"],
-    "vocab": ["clue", "evidence", "obvious", "belong", "locked"]
+    "grammar": [
+      "b1-modals-of-deduction-present"
+    ],
+    "vocab": [
+      "clue",
+      "evidence",
+      "obvious",
+      "belong",
+      "locked",
+      "footprint",
+      "witness",
+      "suspect",
+      "mystery",
+      "disappear"
+    ]
   },
   {
     "slug": "b1-u6-l2",
@@ -171,8 +614,21 @@
     "title": "Posibilidades con Might / Could y Falsos Amigos",
     "intro_md": "Expresa duda razonable con **might, may, could** y evita confundir el falso amigo **sensible** (*sensato*).",
     "is_level_exam": false,
-    "grammar": ["b1-modals-of-deduction-present"],
-    "vocab": ["doubt", "likely", "curious", "sensible"]
+    "grammar": [
+      "b1-modals-of-deduction-present"
+    ],
+    "vocab": [
+      "doubt",
+      "likely",
+      "curious",
+      "sensible",
+      "sensitive",
+      "coincidence",
+      "theory",
+      "genuine",
+      "fake",
+      "puzzle"
+    ]
   },
   {
     "slug": "b1-u6-l3",
@@ -181,10 +637,70 @@
     "title": "Prohibición, Opcionalidad y Consejos",
     "intro_md": "Contrasta **mustn't** vs. **don't have to** y formula recomendaciones con **should** y **ought to**.",
     "is_level_exam": false,
-    "grammar": ["b1-modals-of-deduction-present", "b1-modals-obligation-advice"],
-    "vocab": ["warn", "avoid", "rule", "require"]
+    "grammar": [
+      "b1-modals-of-deduction-present",
+      "b1-modals-obligation-advice"
+    ],
+    "vocab": [
+      "warn",
+      "avoid",
+      "rule",
+      "require",
+      "helmet",
+      "badge",
+      "unattended",
+      "fine",
+      "mandatory",
+      "optional"
+    ]
   },
-
+  {
+    "slug": "b1-u6-l4",
+    "unit_slug": "b1-u6-modals-of-deduction",
+    "position": 4,
+    "title": "Logros Puntuales: Be Able To y Managed To",
+    "intro_md": "Expresa capacidad en todos los tiempos con **be able to** y destaca logros difíciles en el pasado con **managed to**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-ability-can-could-be-able-to"
+    ],
+    "vocab": [
+      "manage",
+      "obstacle",
+      "jammed",
+      "escape",
+      "fix",
+      "recover",
+      "reach",
+      "locate",
+      "survive",
+      "struggle"
+    ]
+  },
+  {
+    "slug": "b1-u6-l5",
+    "unit_slug": "b1-u6-modals-of-deduction",
+    "position": 5,
+    "title": "Permisos y Obligaciones: Allowed To, Let y Make",
+    "intro_md": "Explica qué te permiten o te obligan a hacer cuidando el uso sin *to* de **let / make** frente a **be allowed to**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-permission-make-let-allowed-to",
+      "b1-ability-can-could-be-able-to"
+    ],
+    "vocab": [
+      "allow",
+      "forbid",
+      "permit",
+      "authority",
+      "supervise",
+      "access",
+      "zone",
+      "policy",
+      "restriction",
+      "exception"
+    ]
+  },
   {
     "slug": "b1-u7-l1",
     "unit_slug": "b1-u7-passive-voice-media-science",
@@ -192,8 +708,21 @@
     "title": "Inventos y Procesos en Voz Pasiva",
     "intro_md": "Construye la voz pasiva en **Present Simple** y **Past Simple** (**is/are made, was/were invented**) con o sin **by**.",
     "is_level_exam": false,
-    "grammar": ["b1-passive-present-and-past"],
-    "vocab": ["invent", "discover", "manufacture", "device", "worldwide"]
+    "grammar": [
+      "b1-passive-present-and-past"
+    ],
+    "vocab": [
+      "invent",
+      "discover",
+      "manufacture",
+      "device",
+      "worldwide",
+      "patent",
+      "assemble",
+      "export",
+      "prototype",
+      "blueprint"
+    ]
   },
   {
     "slug": "b1-u7-l2",
@@ -202,8 +731,21 @@
     "title": "Titulares y Noticias: Present Perfect Passive",
     "intro_md": "Comprende y redacta noticias recientes usando **has / have been + participio** y pasiva con modales.",
     "is_level_exam": false,
-    "grammar": ["b1-passive-present-perfect-modals"],
-    "vocab": ["publish", "broadcast", "article", "headline"]
+    "grammar": [
+      "b1-passive-present-perfect-modals"
+    ],
+    "vocab": [
+      "publish",
+      "broadcast",
+      "article",
+      "headline",
+      "editorial",
+      "correspondent",
+      "censorship",
+      "coverage",
+      "subscriber",
+      "bulletin"
+    ]
   },
   {
     "slug": "b1-u7-l3",
@@ -212,10 +754,70 @@
     "title": "Ciencia, Investigación y Fuentes Confiables",
     "intro_md": "Transforma oraciones activas a pasivas y analiza textos divulgativos sobre avances científicos.",
     "is_level_exam": false,
-    "grammar": ["b1-passive-present-and-past", "b1-passive-present-perfect-modals"],
-    "vocab": ["research", "experiment", "breakthrough", "reliable"]
+    "grammar": [
+      "b1-passive-present-and-past",
+      "b1-passive-present-perfect-modals"
+    ],
+    "vocab": [
+      "research",
+      "experiment",
+      "breakthrough",
+      "reliable",
+      "laboratory",
+      "vaccine",
+      "hypothesis",
+      "microscope",
+      "telescope",
+      "specimen"
+    ]
   },
-
+  {
+    "slug": "b1-u7-l4",
+    "unit_slug": "b1-u7-passive-voice-media-science",
+    "position": 4,
+    "title": "Servicios y Encargos: Have / Get Something Done",
+    "intro_md": "Distingue entre hacer algo por tu cuenta y encargar un servicio profesional con **have / get + objeto + participio pasado**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-causative-have-get-something-done"
+    ],
+    "vocab": [
+      "optician",
+      "dry cleaner",
+      "tailor",
+      "plumber",
+      "locksmith",
+      "install",
+      "renovate",
+      "polish",
+      "deliver",
+      "alteration"
+    ]
+  },
+  {
+    "slug": "b1-u7-l5",
+    "unit_slug": "b1-u7-passive-voice-media-science",
+    "position": 5,
+    "title": "Artículos: Generalizaciones vs. Especificidad",
+    "intro_md": "Evita poner **the** al hablar en general (*Ø Science changes Ø society*) y domina cuándo sí es obligatorio.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-articles-the-zero-article",
+      "b1-causative-have-get-something-done"
+    ],
+    "vocab": [
+      "humanity",
+      "innovation",
+      "institution",
+      "automation",
+      "satellite",
+      "database",
+      "journalism",
+      "electricity",
+      "knowledge",
+      "accuracy"
+    ]
+  },
   {
     "slug": "b1-u8-l1",
     "unit_slug": "b1-u8-reported-speech",
@@ -223,18 +825,45 @@
     "title": "Contando Qué Dijeron: Say vs. Tell y Backshift",
     "intro_md": "Pasa declaraciones al estilo indirecto retrocediendo un tiempo verbal y aplicando la diferencia exacta entre **say** y **tell**.",
     "is_level_exam": false,
-    "grammar": ["b1-reported-speech-statements"],
-    "vocab": ["claim", "explain", "mention", "statement", "truth"]
+    "grammar": [
+      "b1-reported-speech-statements"
+    ],
+    "vocab": [
+      "claim",
+      "explain",
+      "mention",
+      "statement",
+      "truth",
+      "spokesperson",
+      "eyewitness",
+      "quote",
+      "testimony",
+      "clarify"
+    ]
   },
   {
     "slug": "b1-u8-l2",
     "unit_slug": "b1-u8-reported-speech",
     "position": 2,
-    "title": "Promesas, Quejas y Cambios Temporales",
-    "intro_md": "Reporta promesas y reclamos usando **promised, admitted, complained** con **would, could** y **had**.",
+    "title": "Promesas, Quejas y Cambios de Tiempo y Lugar",
+    "intro_md": "Adapta referencias como **that day, the following week, the day before, there** al reportar promesas y reclamos.",
     "is_level_exam": false,
-    "grammar": ["b1-reported-speech-statements"],
-    "vocab": ["admit", "promise", "complain", "rumor"]
+    "grammar": [
+      "b1-reported-speech-time-place-shifts",
+      "b1-reported-speech-statements"
+    ],
+    "vocab": [
+      "admit",
+      "promise",
+      "complain",
+      "rumor",
+      "previous",
+      "following",
+      "beforehand",
+      "gossip",
+      "reimburse",
+      "faulty"
+    ]
   },
   {
     "slug": "b1-u8-l3",
@@ -243,10 +872,69 @@
     "title": "Preguntas y Pedidos en Estilo Indirecto",
     "intro_md": "Transforma preguntas con **if / whether** o **WH-** manteniendo el orden afirmativo, y reporta pedidos con **asked / told + to**.",
     "is_level_exam": false,
-    "grammar": ["b1-reported-speech-statements", "b1-reported-questions-commands"],
-    "vocab": ["confirm", "announce", "apologize", "whether"]
+    "grammar": [
+      "b1-reported-questions-commands"
+    ],
+    "vocab": [
+      "confirm",
+      "announce",
+      "apologize",
+      "whether",
+      "inquire",
+      "demand",
+      "instruct",
+      "prohibit",
+      "request",
+      "questionnaire"
+    ]
   },
-
+  {
+    "slug": "b1-u8-l4",
+    "unit_slug": "b1-u8-reported-speech",
+    "position": 4,
+    "title": "Verbos de Reporte: Suggest, Refuse, Offer y Remind",
+    "intro_md": "Resume intenciones comunicativas eligiendo el patrón exacto (**to + verbo**, **persona + to + verbo** o **-ing**).",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-reporting-verbs-patterns"
+    ],
+    "vocab": [
+      "deny",
+      "refuse",
+      "insist",
+      "accuse",
+      "persuade",
+      "encourage",
+      "blame",
+      "confess",
+      "threaten",
+      "urge"
+    ]
+  },
+  {
+    "slug": "b1-u8-l5",
+    "unit_slug": "b1-u8-reported-speech",
+    "position": 5,
+    "title": "Crónicas, Entrevistas y Verificación de Declaraciones",
+    "intro_md": "Integra declaraciones, preguntas indirectas y verbos de reporte en diálogos periodísticos y situaciones de atención al cliente.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-reported-questions-commands",
+      "b1-reporting-verbs-patterns"
+    ],
+    "vocab": [
+      "press conference",
+      "allegation",
+      "misunderstanding",
+      "exaggerate",
+      "contradict",
+      "assure",
+      "pledge",
+      "dispute",
+      "verdict",
+      "settlement"
+    ]
+  },
   {
     "slug": "b1-u9-l1",
     "unit_slug": "b1-u9-relative-clauses-phrasal-verbs",
@@ -254,30 +942,115 @@
     "title": "Personas, Lugares y Vínculos (Who, Whose, Where)",
     "intro_md": "Conecta ideas con cláusulas relativas especificativas y explicativas usando **who, which, that, whose** y **where**.",
     "is_level_exam": false,
-    "grammar": ["b1-defining-non-defining-relatives"],
-    "vocab": ["whose", "neighbor", "fluent", "get along", "look forward to"]
+    "grammar": [
+      "b1-defining-non-defining-relatives"
+    ],
+    "vocab": [
+      "whose",
+      "neighbor",
+      "fluent",
+      "get along",
+      "look forward to",
+      "architect",
+      "landmark",
+      "founder",
+      "resident",
+      "bilingual"
+    ]
   },
   {
     "slug": "b1-u9-l2",
     "unit_slug": "b1-u9-relative-clauses-phrasal-verbs",
     "position": 2,
-    "title": "Phrasal Verbs Inseparables y de Tres Palabras",
-    "intro_md": "Incorpora verbos clave de nivel intermedio como **give up, find out, run out of** y **carry on** en conversaciones naturales.",
+    "title": "Omisión del Relativo y Comentarios con \", which\"",
+    "intro_md": "Descubre cuándo puedes omitir **who / which / that** para sonar más natural y usa **, which** para evaluar toda una situación.",
     "is_level_exam": false,
-    "grammar": ["b1-phrasal-verbs-separable-inseparable"],
-    "vocab": ["give up", "find out", "run out of", "carry on"]
+    "grammar": [
+      "b1-omitting-relative-pronouns",
+      "b1-defining-non-defining-relatives"
+    ],
+    "vocab": [
+      "district",
+      "courtyard",
+      "peer",
+      "craftsman",
+      "renovation",
+      "tenant",
+      "outskirts",
+      "pedestrian",
+      "heritage",
+      "venue"
+    ]
   },
   {
     "slug": "b1-u9-l3",
     "unit_slug": "b1-u9-relative-clauses-phrasal-verbs",
     "position": 3,
-    "title": "Phrasal Verbs Separables y Pronombres en el Medio",
-    "intro_md": "Ubica correctamente los pronombres (*turn it down, put it off, pick you up*) e integra cláusulas relativas con comas y sin comas.",
+    "title": "Phrasal Verbs Inseparables y de Tres Palabras",
+    "intro_md": "Incorpora verbos clave de nivel intermedio como **give up, find out, run out of** y **carry on** en conversaciones naturales.",
     "is_level_exam": false,
-    "grammar": ["b1-defining-non-defining-relatives", "b1-phrasal-verbs-separable-inseparable"],
-    "vocab": ["turn down", "put off", "pick up", "set up"]
+    "grammar": [
+      "b1-phrasal-verbs-separable-inseparable"
+    ],
+    "vocab": [
+      "give up",
+      "find out",
+      "run out of",
+      "carry on",
+      "come across",
+      "look after",
+      "put up with",
+      "catch up with",
+      "run into",
+      "turn up"
+    ]
   },
-
+  {
+    "slug": "b1-u9-l4",
+    "unit_slug": "b1-u9-relative-clauses-phrasal-verbs",
+    "position": 4,
+    "title": "Phrasal Verbs Separables y Pronombres en el Medio",
+    "intro_md": "Ubica correctamente los pronombres (**turn it down, put it off, pick you up**) y amplía tu repertorio activo.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-phrasal-verbs-separable-inseparable"
+    ],
+    "vocab": [
+      "turn down",
+      "put off",
+      "pick up",
+      "set up",
+      "bring up",
+      "call off",
+      "sort out",
+      "hand in",
+      "throw away",
+      "try on"
+    ]
+  },
+  {
+    "slug": "b1-u9-l5",
+    "unit_slug": "b1-u9-relative-clauses-phrasal-verbs",
+    "position": 5,
+    "title": "Preposiciones Dependientes tras Adjetivos y Verbos",
+    "intro_md": "Domina combinaciones fijas como **keen on, fond of, fed up with, proud of, rely on, consist of** y **succeed in**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-dependent-prepositions-adj-verbs"
+    ],
+    "vocab": [
+      "keen on",
+      "fond of",
+      "fed up with",
+      "proud of",
+      "capable of",
+      "aware of",
+      "rely on",
+      "consist of",
+      "succeed in",
+      "concentrate on"
+    ]
+  },
   {
     "slug": "b1-u10-l1",
     "unit_slug": "b1-u10-social-issues-travel-exam",
@@ -285,35 +1058,356 @@
     "title": "Medio Ambiente y Patrones Verbales (-ing vs. to)",
     "intro_md": "Habla de sostenibilidad y acción ciudadana eligiendo con precisión entre **gerundio (-ing)** e **infinitivo con to**.",
     "is_level_exam": false,
-    "grammar": ["b1-gerunds-vs-infinitives"],
-    "vocab": ["environment", "pollution", "sustainable", "recycle", "reduce"]
+    "grammar": [
+      "b1-gerunds-vs-infinitives"
+    ],
+    "vocab": [
+      "environment",
+      "pollution",
+      "sustainable",
+      "recycle",
+      "reduce",
+      "renewable",
+      "carbon footprint",
+      "solar panel",
+      "landfill",
+      "packaging"
+    ]
   },
   {
     "slug": "b1-u10-l2",
     "unit_slug": "b1-u10-social-issues-travel-exam",
     "position": 2,
-    "title": "Viajes Responsables y Propósito (In Order To)",
-    "intro_md": "Planifica destinos, alojamiento y respeto por las costumbres locales expresando propósito con **in order to**.",
+    "title": "Verbos que Cambian de Sentido: Remember, Forget, Stop y Try",
+    "intro_md": "Domina la diferencia real entre **remember/stop/try + -ing** y **+ to + infinitivo** en relatos de viaje y conservación.",
     "is_level_exam": false,
-    "grammar": ["b1-connectors-contrast-purpose", "b1-gerunds-vs-infinitives"],
-    "vocab": ["destination", "accommodation", "custom", "community"]
+    "grammar": [
+      "b1-verb-patterns-meaning-change",
+      "b1-gerunds-vs-infinitives"
+    ],
+    "vocab": [
+      "wildlife",
+      "endangered",
+      "conservation",
+      "habitat",
+      "ecosystem",
+      "reusable",
+      "biodiversity",
+      "deforestation",
+      "preserve",
+      "species"
+    ]
   },
   {
     "slug": "b1-u10-l3",
     "unit_slug": "b1-u10-social-issues-travel-exam",
     "position": 3,
-    "title": "Argumentación B1: Although, Despite y However",
-    "intro_md": "Contrasta ideas complejas sin errores entre **although**, **despite** y **however** como preparación final para el examen.",
+    "title": "Viajes Responsables y Propósito (In Order To / So That)",
+    "intro_md": "Planifica destinos, alojamiento y respeto por las costumbres locales expresando propósito con **in order to** y **so that**.",
     "is_level_exam": false,
-    "grammar": ["b1-connectors-contrast-purpose", "b1-gerunds-vs-infinitives"],
-    "vocab": ["although", "despite", "however", "impact"]
+    "grammar": [
+      "b1-connectors-contrast-purpose"
+    ],
+    "vocab": [
+      "destination",
+      "accommodation",
+      "custom",
+      "community",
+      "ecotourism",
+      "off-season",
+      "handicraft",
+      "overcrowded",
+      "hospitality",
+      "excursion"
+    ]
   },
   {
     "slug": "b1-u10-l4",
     "unit_slug": "b1-u10-social-issues-travel-exam",
     "position": 4,
+    "title": "Contraste Avanzado: Although, Despite y However",
+    "intro_md": "Contrasta argumentos complejos sin errores gramaticales entre **although + cláusula**, **despite + sustantivo/-ing** y **however**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-connectors-contrast-purpose"
+    ],
+    "vocab": [
+      "although",
+      "despite",
+      "however",
+      "impact",
+      "awareness",
+      "consumption",
+      "shortage",
+      "emission",
+      "global warming",
+      "measure"
+    ]
+  },
+  {
+    "slug": "b1-u10-l5",
+    "unit_slug": "b1-u10-social-issues-travel-exam",
+    "position": 5,
+    "title": "Causa y Resultado: Due To, Therefore y As a Result",
+    "intro_md": "Redacta ensayos breves de opinión conectando causas (**due to / because of**) y consecuencias (**therefore / as a result**).",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-connectors-reason-result",
+      "b1-connectors-contrast-purpose"
+    ],
+    "vocab": [
+      "due to",
+      "therefore",
+      "furthermore",
+      "drought",
+      "flood",
+      "heatwave",
+      "campaign",
+      "ban",
+      "substitute",
+      "crisis"
+    ]
+  },
+  {
+    "slug": "b1-u11-l1",
+    "unit_slug": "b1-u11-culture-health-comparisons",
+    "position": 1,
+    "title": "Cine, Literatura y Énfasis Comparativo (Far Better, The More...)",
+    "intro_md": "Compara obras culturales con matices precisos (**much / far / slightly**) y dobles comparativos (**the more..., the more...**).",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-advanced-comparatives-modifiers"
+    ],
+    "vocab": [
+      "masterpiece",
+      "plot",
+      "soundtrack",
+      "sculpture",
+      "rehearsal",
+      "audience",
+      "critic",
+      "screenplay",
+      "portrait",
+      "genre"
+    ]
+  },
+  {
+    "slug": "b1-u11-l2",
+    "unit_slug": "b1-u11-culture-health-comparisons",
+    "position": 2,
+    "title": "Espectáculos y Deportes: So, Such, Too y Enough",
+    "intro_md": "Expresa grado y consecuencia con **so... that**, **such (a)... that**, **too... to** y **enough to** sin confundir contables e incontables.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-so-such-too-enough"
+    ],
+    "vocab": [
+      "performance",
+      "tournament",
+      "sprain",
+      "injury",
+      "heal",
+      "stamina",
+      "workout",
+      "spectator",
+      "championship",
+      "coach"
+    ]
+  },
+  {
+    "slug": "b1-u11-l3",
+    "unit_slug": "b1-u11-culture-health-comparisons",
+    "position": 3,
+    "title": "Adjetivos Graduables vs. Extremos (Absolutely Freezing!)",
+    "intro_md": "Enriquece tus descripciones combinando **very / extremely** con adjetivos normales y **absolutely / completely** con extremos.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-gradable-vs-extreme-adjectives"
+    ],
+    "vocab": [
+      "freezing",
+      "astonished",
+      "furious",
+      "hilarious",
+      "spotless",
+      "filthy",
+      "starving",
+      "fascinating",
+      "terrifying",
+      "tiny"
+    ]
+  },
+  {
+    "slug": "b1-u11-l4",
+    "unit_slug": "b1-u11-culture-health-comparisons",
+    "position": 4,
+    "title": "Salud, Nutrición y Cuantificadores (Both, Either, Neither, None)",
+    "intro_md": "Elige entre dos o más opciones saludables dominando **both, either... or, neither... nor** y **none of**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-quantifiers-all-both-either-neither"
+    ],
+    "vocab": [
+      "balanced",
+      "nutrient",
+      "symptom",
+      "treatment",
+      "allergy",
+      "hydrate",
+      "posture",
+      "well-being",
+      "immune system",
+      "remedy"
+    ]
+  },
+  {
+    "slug": "b1-u11-l5",
+    "unit_slug": "b1-u11-culture-health-comparisons",
+    "position": 5,
+    "title": "Reseñas Culturales y Hábitos de Bienestar",
+    "intro_md": "Integra comparativos avanzados, **so/such**, adjetivos extremos y cuantificadores en reseñas críticas y textos sobre salud.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-advanced-comparatives-modifiers",
+      "b1-gradable-vs-extreme-adjectives"
+    ],
+    "vocab": [
+      "gripping",
+      "overrated",
+      "underrated",
+      "breathtaking",
+      "uplifting",
+      "tedious",
+      "energetic",
+      "mindfulness",
+      "moderation",
+      "criticize"
+    ]
+  },
+  {
+    "slug": "b1-u12-l1",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 1,
+    "title": "Conversación Natural: Question Tags y Acuerdos (So / Neither)",
+    "intro_md": "Mantén charlas fluidas confirmando datos con **question tags** (*haven't you?, aren't I?*) y coincidiendo con **So do I / Neither have I**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-question-tags-indirect-agreements"
+    ],
+    "vocab": [
+      "small talk",
+      "intonation",
+      "awkward",
+      "gesture",
+      "interrupt",
+      "greet",
+      "compliment",
+      "sense of humor",
+      "in common",
+      "eye contact"
+    ]
+  },
+  {
+    "slug": "b1-u12-l2",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 2,
+    "title": "Cortesía y Trámites: Preguntas Indirectas (Could You Tell Me...?)",
+    "intro_md": "Realiza consultas educadas en bancos, correo y oficinas públicas manteniendo el orden **sujeto + verbo** sin auxiliares *do/did*.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-question-tags-indirect-agreements"
+    ],
+    "vocab": [
+      "inquiry",
+      "counter",
+      "voucher",
+      "surcharge",
+      "teller",
+      "parcel",
+      "queue",
+      "valid",
+      "exchange rate",
+      "identification"
+    ]
+  },
+  {
+    "slug": "b1-u12-l3",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 3,
+    "title": "Integración de Tiempos B1: Experiencias, Relatos y Planes",
+    "intro_md": "Consolida el contraste entre **Present Perfect Simple/Continuous**, **tiempos narrativos del pasado**, **hábitos** y **formas futuras**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-present-perfect-simple-vs-continuous",
+      "b1-during-for-while-time-linkers"
+    ],
+    "vocab": [
+      "watershed",
+      "turning point",
+      "setback",
+      "aftermath",
+      "tackle",
+      "postpone",
+      "prioritize",
+      "long-term",
+      "unforeseen",
+      "headway"
+    ]
+  },
+  {
+    "slug": "b1-u12-l4",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 4,
+    "title": "Integración de Condicionales, Modales, Pasiva y Reporte",
+    "intro_md": "Practica transformaciones tipo examen (*rephrase*) combinando **hipótesis, deducción, voz pasiva** y **estilo indirecto**.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-had-better-would-rather",
+      "b1-conditional-linkers-provided-as-long-as"
+    ],
+    "vocab": [
+      "quandary",
+      "safeguard",
+      "assumption",
+      "obligation",
+      "guideline",
+      "circumstance",
+      "likelihood",
+      "drawback",
+      "assess",
+      "verify"
+    ]
+  },
+  {
+    "slug": "b1-u12-l5",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 5,
+    "title": "Debate, Argumentación y Simulacro Pre-Examen B1",
+    "intro_md": "Afina tu comprensión lectora, escritura argumentativa, cláusulas relativas y conectores justo antes de la certificación B1.",
+    "is_level_exam": false,
+    "grammar": [
+      "b1-narrative-sequencing-adverbs",
+      "b1-stative-vs-dynamic-verbs"
+    ],
+    "vocab": [
+      "viewpoint",
+      "perspective",
+      "convincing",
+      "summarize",
+      "emphasize",
+      "command",
+      "proficiency",
+      "critique",
+      "brush up on",
+      "interpret"
+    ]
+  },
+  {
+    "slug": "b1-u12-l6",
+    "unit_slug": "b1-u12-communication-fluency-b1-exam",
+    "position": 6,
     "title": "Examen Final de Certificación B1",
-    "intro_md": "Evaluación integradora del nivel **B1**. Selecciona dinámicamente ejercicios de las 10 unidades mediante `get_level_exam`.",
+    "intro_md": "Evaluación integradora del nivel **MCER B1 (Intermedio)** (aprobación con 80% o más). Selecciona dinámicamente ejercicios equilibrados de las 12 unidades mediante `get_level_exam`.",
     "is_level_exam": true,
     "grammar": [
       "b1-present-perfect-for-since-vs-past",
@@ -322,10 +1416,12 @@
       "b1-future-time-clauses",
       "b1-second-conditional",
       "b1-modals-of-deduction-present",
-      "b1-passive-present-and-past",
+      "b1-causative-have-get-something-done",
       "b1-reported-speech-statements",
       "b1-defining-non-defining-relatives",
-      "b1-connectors-contrast-purpose"
+      "b1-connectors-contrast-purpose",
+      "b1-gradable-vs-extreme-adjectives",
+      "b1-question-tags-indirect-agreements"
     ],
     "vocab": []
   }

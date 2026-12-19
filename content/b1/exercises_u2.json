@@ -3,30 +3,30 @@
     "lesson_slug": "b1-u2-l1",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Completa la anécdota con la forma verbal adecuada.",
+    "prompt": "Completa la escena en la estación con la forma verbal adecuada.",
     "content": {
-      "sentence": "While we ___ across the bridge, a sudden storm started.",
-      "hint": "Acción larga en progreso en el pasado (we)",
-      "options": ["were driving", "drove", "had driven"]
+      "sentence": "While we ___ on platform three, the express train arrived.",
+      "hint": "Acción larga de fondo introducida por 'while'",
+      "options": ["were waiting", "waited", "have waited"]
     },
-    "answer": "were driving",
+    "answer": "were waiting",
     "accepted_answers": [],
-    "explanation_md": "Después de **while** usamos **Past Continuous** (**were driving**) para describir la acción en curso interrumpida por **started**.",
+    "explanation_md": "Después de **while** usamos **Past Continuous** (**were waiting**) para describir la acción en progreso cuando ocurrió la acción puntual (*arrived*).",
     "grammar": "b1-past-continuous-vs-past-simple",
-    "vocab": "journey"
+    "vocab": "platform"
   },
   {
     "lesson_slug": "b1-u2-l1",
     "position": 2,
     "type": "word_order",
-    "prompt": "Ordena la oración narrativa.",
+    "prompt": "Ordena las palabras para narrar una interrupción inesperada.",
     "content": {
-      "words": ["was", "sleeping", "I", "when", "suddenly", "rang", "my", "phone"],
-      "translation": "Estaba durmiendo cuando de repente sonó mi teléfono."
+      "words": ["went", "The", "lights", "out", "suddenly", "on", "the", "train"],
+      "translation": "Las luces se apagaron de repente en el tren."
     },
-    "answer": "I was sleeping when my phone suddenly rang",
-    "accepted_answers": ["I was sleeping when suddenly my phone rang"],
-    "explanation_md": "La escena de fondo va en **Past Continuous** (*I was sleeping*) y la interrupción puntual en **Past Simple** (*rang*).",
+    "answer": "The lights suddenly went out on the train",
+    "accepted_answers": ["Suddenly the lights went out on the train", "The lights went out suddenly on the train"],
+    "explanation_md": "El adverbio **suddenly** (*de repente*) suele colocarse antes del verbo principal en **Past Simple** (**suddenly went out**) para marcar un giro rápido en el relato.",
     "grammar": "b1-past-continuous-vs-past-simple",
     "vocab": "suddenly"
   },
@@ -34,260 +34,1275 @@
     "lesson_slug": "b1-u2-l1",
     "position": 3,
     "type": "translate_write",
-    "prompt": "Traduce al inglés: Estábamos agotados después del largo viaje.",
+    "prompt": "Traduce al inglés: Yo estaba revisando el cuadro de horarios cuando noté el cambio.",
     "content": {
       "direction": "es-en",
-      "source_text": "Estábamos agotados después del largo viaje."
+      "source_text": "Yo estaba revisando el cuadro de horarios cuando noté el cambio."
     },
-    "answer": "We were exhausted after the long journey.",
-    "accepted_answers": ["We were exhausted after the long trip."],
-    "explanation_md": "**Exhausted** (*agotado*) es un adjetivo extremo muy útil en narraciones de nivel B1.",
+    "answer": "I was checking the timetable when I noticed the change.",
+    "accepted_answers": [
+      "I was looking at the timetable when I noticed the change.",
+      "I was checking the schedule when I noticed the change."
+    ],
+    "explanation_md": "Combinamos **Past Continuous** (*I was checking the timetable*) para el contexto en curso y **when + Past Simple** (*when I noticed*) para el evento puntual.",
     "grammar": "b1-past-continuous-vs-past-simple",
-    "vocab": "exhausted"
+    "vocab": "timetable"
   },
   {
     "lesson_slug": "b1-u2-l1",
     "position": 4,
     "type": "listen_choose",
-    "prompt": "Escucha el relato y selecciona lo que oyes.",
+    "prompt": "Escucha el relato del viaje y selecciona la oración exacta.",
     "content": {
-      "audio_text": "I was checking the map; meanwhile, Leo noticed the last bus leaving.",
+      "audio_text": "Several passengers were sleeping while the coach crossed the valley.",
       "options": [
-        "I was checking the map; meanwhile, Leo noticed the last bus leaving.",
-        "I checked the map; meanwhile, Leo missed the first bus leaving.",
-        "I was checking the app; meanwhile, Leo noticed the train arriving."
+        "Several passengers were sleeping while the coach crossed the valley.",
+        "Several passengers slept when the coach was crossing the river.",
+        "Seven passengers have been sleeping during the morning journey."
       ],
       "audio_asset_id": null
     },
-    "answer": "I was checking the map; meanwhile, Leo noticed the last bus leaving.",
+    "answer": "Several passengers were sleeping while the coach crossed the valley.",
     "accepted_answers": [],
-    "explanation_md": "**Meanwhile** (*mientras tanto*) conecta acciones paralelas en distintos enunciados o cláusulas.",
+    "explanation_md": "**Were sleeping** pinta la escena en curso dentro del micro mientras avanzaba el trayecto.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "passenger"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige el conector adecuado para enlazar dos acciones simultáneas en oraciones separadas.",
+    "content": {
+      "sentence": "Lucas bought the tickets; ___, Clara looked for platform six.",
+      "hint": "Significa 'mientras tanto' y va seguido de coma",
+      "options": ["meanwhile", "while", "during"]
+    },
+    "answer": "meanwhile",
+    "accepted_answers": [],
+    "explanation_md": "**Meanwhile,** (*mientras tanto*) es un adverbio conector que inicia una nueva cláusula seguida de coma; **while** necesita unir directamente sujeto + verbo sin pausa (*while Clara looked*).",
     "grammar": "b1-past-continuous-vs-past-simple",
     "vocab": "meanwhile"
   },
   {
     "lesson_slug": "b1-u2-l1",
-    "position": 5,
-    "type": "error_correction",
-    "prompt": "Corrige el uso incorrecto del continuo con un verbo de percepción puntual.",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de viaje con su significado en español.",
     "content": {
-      "incorrect_sentence": "While I walked home, I was noticing smoke coming from the roof.",
-      "hint": "Cambia cuál es la acción en progreso y cuál el hecho puntual."
+      "pairs": [
+        { "en": "journey", "es": "trayecto / viaje" },
+        { "en": "exhausted", "es": "agotado" },
+        { "en": "thunderstorm", "es": "tormenta eléctrica" },
+        { "en": "timetable", "es": "cuadro de horarios" }
+      ]
     },
-    "answer": "While I was walking home, I noticed smoke coming from the roof.",
+    "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Caminar a casa es el proceso de fondo (**was walking**), mientras que notar el humo es el evento puntual (**noticed**).",
+    "explanation_md": "Recuerda que **journey** se refiere al trayecto de un punto a otro (es contable), a diferencia de *travel* (la actividad general de viajar).",
+    "grammar": null,
+    "vocab": "journey"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal del verbo de percepción puntual 'notice'.",
+    "content": {
+      "incorrect_sentence": "While I walked along the platform, I was noticing a lost backpack.",
+      "hint": "La caminata es la acción larga ('was walking') y notar la mochila es la acción puntual ('noticed')"
+    },
+    "answer": "While I was walking along the platform, I noticed a lost backpack.",
+    "accepted_answers": [
+      "I noticed a lost backpack while I was walking along the platform."
+    ],
+    "explanation_md": "Invertir los tiempos cambia el sentido: caminar es la acción en progreso (**was walking**) y notar la mochila es la interrupción puntual (**noticed**).",
     "grammar": "b1-past-continuous-vs-past-simple",
     "vocab": "notice"
   },
-
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre el inicio repentino de la tormenta.",
+    "content": {
+      "sentence": "Everyone was rushing toward the station when a heavy thunderstorm ___.",
+      "hint": "Acción corta que irrumpe después de 'when'",
+      "options": ["started", "was starting", "has started"]
+    },
+    "answer": "started",
+    "accepted_answers": [],
+    "explanation_md": "La multitud ya iba apurada (**was rushing**) cuando ocurrió el hecho puntual en **Past Simple** (**when a heavy thunderstorm started**).",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "thunderstorm"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre el momento en que comenzó la lluvia.",
+    "content": {
+      "words": ["rushing", "Where", "were", "the", "passengers", "when", "it", "rained?"],
+      "translation": "¿Hacia dónde iban apurados los pasajeros cuando llovió?"
+    },
+    "answer": "Where were the passengers rushing when it rained?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de **Past Continuous** colocamos **Where + was/were + sujeto + verbo-ing** antes de la cláusula con **when**.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "rush"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "We felt exhausted after the long train journey.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a la ortografía silenciosa de 'exhausted' (con h)"
+    },
+    "answer": "We felt exhausted after the long train journey.",
+    "accepted_answers": [],
+    "explanation_md": "**Exhausted** (*agotado*) lleva una **h** muda después de *ex-* y describe un cansancio extremo tras un trayecto (**journey**) largo.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "exhausted"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mientras manejábamos hacia el norte, empezó una tormenta eléctrica.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mientras manejábamos hacia el norte, empezó una tormenta eléctrica."
+    },
+    "answer": "While we were driving north, a thunderstorm started.",
+    "accepted_answers": [
+      "While we were driving north, a thunderstorm began.",
+      "A thunderstorm started while we were driving north.",
+      "While we were driving towards the north, a thunderstorm started."
+    ],
+    "explanation_md": "**Drive north** en inglés no necesita artículo ni preposición (*drive north*, no *drive to the north*). Usamos **while + Past Continuous** para la conducción en curso.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "thunderstorm"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha con atención y marca la oración exacta.",
+    "content": {
+      "audio_text": "Did you notice anything strange while you were waiting on the platform?",
+      "options": [
+        "Did you notice anything strange while you were waiting on the platform?",
+        "Were you noticing something strange when you waited at the platform?",
+        "Have you noticed anything strange since you arrived at the platform?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Did you notice anything strange while you were waiting on the platform?",
+    "accepted_answers": [],
+    "explanation_md": "En inglés decimos **on the platform** (*en el andén*), y formulamos la pregunta puntual en **Past Simple** (*Did you notice...*).",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "notice"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'while' y 'meanwhile'.",
+    "content": {
+      "incorrect_sentence": "Meanwhile we were boarding the train, my phone rang.",
+      "hint": "Para unir sujeto + verbo dentro de una cláusula subordinada usamos 'While', no 'Meanwhile'"
+    },
+    "answer": "While we were boarding the train, my phone rang.",
+    "accepted_answers": [
+      "My phone rang while we were boarding the train."
+    ],
+    "explanation_md": "¡Error típico de hispanohablantes! **While** es conjunción (*Mientras subíamos al tren...*), mientras que **Meanwhile,** significa *Mientras tanto,* y va seguido de coma en una oración independiente.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "meanwhile"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha el audio y transcribe la oración sin errores.",
+    "content": {
+      "audio_text": "People were rushing to the exit when the alarm sounded.",
+      "audio_asset_id": null,
+      "hint": "Combina 'were rushing' con 'when + Past Simple'"
+    },
+    "answer": "People were rushing to the exit when the alarm sounded.",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que **people** en inglés siempre es **plural**, por eso concuerda con **were rushing** (nunca *people was*).",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "rush"
+  },
+  {
+    "lesson_slug": "b1-u2-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Estábamos agotados porque el trayecto duró diez horas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Estábamos agotados porque el trayecto duró diez horas."
+    },
+    "answer": "We were exhausted because the journey lasted ten hours.",
+    "accepted_answers": [
+      "We were exhausted because the journey took ten hours."
+    ],
+    "explanation_md": "Para expresar cuánto duró un viaje cerrado en el pasado usamos **Past Simple**: **the journey lasted / took ten hours**.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "journey"
+  },
   {
     "lesson_slug": "b1-u2-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Completa con Past Perfect para indicar qué pasó primero.",
+    "prompt": "Completa la oración marcando qué había pasado antes de llegar a la puerta.",
     "content": {
-      "sentence": "By the time we got to the platform, the express train ___.",
-      "hint": "had + already + participio de 'leave'",
-      "options": ["had already left", "already left", "has already left"]
+      "sentence": "At the gate, Martin realized he ___ his boarding pass at the cafe.",
+      "hint": "Acción anterior a 'realized': Past Perfect ('had + participio')",
+      "options": ["had left", "left", "has left"]
     },
-    "answer": "had already left",
+    "answer": "had left",
     "accepted_answers": [],
-    "explanation_md": "El tren salió **antes** de que llegáramos al andén (*got*), por eso usamos **Past Perfect** (**had already left**).",
+    "explanation_md": "Darse cuenta (*realized*) ocurrió en el pasado, pero olvidar la tarjeta de embarque ocurrió **antes** de ese momento: usamos **Past Perfect** (**had left**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "boarding pass"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar por qué no llegaron a tiempo.",
+    "content": {
+      "words": ["canceled", "had", "The", "airline", "our", "already", "flight"],
+      "translation": "La aerolínea ya había cancelado nuestro vuelo."
+    },
+    "answer": "The airline had already canceled our flight",
+    "accepted_answers": ["The airline'd already canceled our flight"],
+    "explanation_md": "Igual que en el Present Perfect, **already** se ubica entre el auxiliar **had** y el participio pasado (**had already canceled**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "cancel"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Perdimos nuestra conexión porque el primer vuelo había tenido una demora.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Perdimos nuestra conexión porque el primer vuelo había tenido una demora."
+    },
+    "answer": "We missed our connection because the first flight had had a delay.",
+    "accepted_answers": [
+      "We missed our connection because the first flight'd had a delay.",
+      "We missed our connection because the first flight had been delayed."
+    ],
+    "explanation_md": "¡Sí, **had had** existe y es muy natural en inglés! El primer **had** es el auxiliar del *Past Perfect* y el segundo **had** es el participio del verbo *have* (*había tenido*).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "connection"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha lo que pasó en el aeropuerto y elige la oración exacta.",
+    "content": {
+      "audio_text": "When we passed customs, we saw that our luggage had arrived safely.",
+      "options": [
+        "When we passed customs, we saw that our luggage had arrived safely.",
+        "When we crossed the border, we heard that our luggage was lost.",
+        "Before we passed customs, our luggage has already arrived."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "When we passed customs, we saw that our luggage had arrived safely.",
+    "accepted_answers": [],
+    "explanation_md": "El equipaje había llegado **antes** de que ellos pasaran por la aduana (**customs**), por eso usamos **had arrived**.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "customs"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre la pantalla de salidas.",
+    "content": {
+      "sentence": "Before we checked the ___ board, nobody had told us about the gate change.",
+      "hint": "Sustantivo que significa 'salida / partida' de vuelos",
+      "options": ["departure", "border", "customs"]
+    },
+    "answer": "departure",
+    "accepted_answers": [],
+    "explanation_md": "**Departure board** es la pantalla de salidas en aeropuertos y terminales; observa cómo **nobody had told us** marca lo que no había ocurrido antes de mirarla.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "departure"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta el vocabulario de aeropuertos y fronteras con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "luggage", "es": "equipaje" },
+        { "en": "boarding pass", "es": "tarjeta de embarque" },
+        { "en": "delay", "es": "demora / retraso" },
+        { "en": "border", "es": "frontera" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Recuerda! **Luggage** es incontable en inglés: nunca decimos *two luggages*, sino *two pieces of luggage* o *two suitcases*.",
+    "grammar": null,
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe uniendo las dos ideas con Past Perfect y la palabra clave.",
+    "content": {
+      "original_sentence": "First the bus left. Five minutes later, I reached the stop.",
+      "keyword": "had"
+    },
+    "answer": "When I reached the stop, the bus had already left.",
+    "accepted_answers": [
+      "When I reached the stop, the bus had left.",
+      "The bus had already left when I reached the stop.",
+      "The bus had left when I reached the stop."
+    ],
+    "explanation_md": "Al situar el relato en el momento en que llegué a la parada (*When I reached the stop*), la partida previa del colectivo va en **Past Perfect** (**the bus had already left**).",
     "grammar": "b1-past-perfect-simple",
     "vocab": "miss"
   },
   {
     "lesson_slug": "b1-u2-l2",
-    "position": 2,
-    "type": "rephrase",
-    "prompt": "Une las dos ideas usando Past Perfect y la palabra clave.",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical al hablar de un hecho anterior a 'realized'.",
     "content": {
-      "original_sentence": "First the airline lost my luggage. Later I arrived in Lisbon.",
-      "keyword": "had"
+      "incorrect_sentence": "She realized at the border that she has forgotten her passport.",
+      "hint": "Si el verbo principal está en pasado ('realized'), la acción previa lleva 'had', no 'has'"
     },
-    "answer": "When I arrived in Lisbon, the airline had lost my luggage.",
+    "answer": "She realized at the border that she had forgotten her passport.",
     "accepted_answers": [
-      "The airline had lost my luggage before I arrived in Lisbon.",
-      "By the time I arrived in Lisbon, the airline had lost my luggage."
+      "She realized at the border that she'd forgotten her passport."
     ],
-    "explanation_md": "La pérdida del equipaje es anterior a la llegada a Lisboa, por lo que lleva **had lost** (y recuerda que **luggage** es incontable).",
-    "grammar": "b1-past-perfect-simple",
-    "vocab": "luggage"
-  },
-  {
-    "lesson_slug": "b1-u2-l2",
-    "position": 3,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración en inglés.",
-    "content": {
-      "audio_text": "She realized that she had booked the wrong date.",
-      "audio_asset_id": null,
-      "hint": "'realize' en pasado + Past Perfect"
-    },
-    "answer": "She realized that she had booked the wrong date.",
-    "accepted_answers": [
-      "She realized she had booked the wrong date.",
-      "She realized that she'd booked the wrong date."
-    ],
-    "explanation_md": "**Realize** significa *darse cuenta de* (falso amigo: no significa *realizar*). La reserva equivocada ocurrió antes: **had booked**.",
+    "explanation_md": "No podemos mezclar un relato en pasado (*She realized*) con *Present Perfect* (*has forgotten*): necesitamos **Past Perfect** (**had forgotten**).",
     "grammar": "b1-past-perfect-simple",
     "vocab": "realize"
   },
   {
     "lesson_slug": "b1-u2-l2",
-    "position": 4,
-    "type": "match_pairs",
-    "prompt": "Relaciona el vocabulario de imprevistos de viaje con su traducción.",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre una experiencia previa al cruce fronterizo.",
     "content": {
-      "pairs": [
-        { "en": "luggage", "es": "equipaje" },
-        { "en": "delay", "es": "demora" },
-        { "en": "realize", "es": "darse cuenta de" },
-        { "en": "miss", "es": "perder (un tren o vuelo)" }
-      ]
+      "sentence": "___ that border by car before your trip last summer?",
+      "hint": "Pregunta en Past Perfect: 'Had + sujeto + participio'",
+      "options": ["Had you crossed", "Did you cross", "Have you crossed"]
     },
-    "answer": null,
+    "answer": "Had you crossed",
     "accepted_answers": [],
-    "explanation_md": "Palabras esenciales para explicar contratiempos en estaciones, puertos y aeropuertos.",
-    "grammar": null,
+    "explanation_md": "Como tomamos como punto de referencia un viaje pasado (*before your trip last summer*), preguntamos por experiencias anteriores a ese viaje con **Had you crossed...?**",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "border"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el motivo por el que perdieron el tren.",
+    "content": {
+      "words": ["missed", "train", "We", "the", "because", "overslept", "we", "had"],
+      "translation": "Perdimos el tren porque nos habíamos quedado dormidos."
+    },
+    "answer": "We missed the train because we had overslept",
+    "accepted_answers": ["We missed the train because we'd overslept"],
+    "explanation_md": "**Because + Past Perfect** (**because we had overslept**) explica la causa anterior de una consecuencia pasada (**We missed the train**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "miss"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "There had been a long delay before our departure.",
+      "audio_asset_id": null,
+      "hint": "Usa el Past Perfect de 'there is/was': 'There had been...'"
+    },
+    "answer": "There had been a long delay before our departure.",
+    "accepted_answers": [],
+    "explanation_md": "El **Past Perfect** de *there was* (*hubo*) es **there had been** (*había habido*), ideal para explicar demoras previas a la salida (**departure**).",
+    "grammar": "b1-past-perfect-simple",
     "vocab": "delay"
   },
   {
     "lesson_slug": "b1-u2-l2",
-    "position": 5,
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta teniendo en cuenta que 'luggage' es incontable.",
+    "content": {
+      "sentence": "The airline apologized because our luggage ___ on an earlier plane.",
+      "hint": "Past Perfect para indicar que el equipaje había viajado antes",
+      "options": ["had arrived", "have arrived", "were arriving"]
+    },
+    "answer": "had arrived",
+    "accepted_answers": [],
+    "explanation_md": "**Had** es invariable para singular, plural e incontables como **luggage** (**our luggage had arrived**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "I hadn't printed my boarding pass, so I downloaded it on my phone.",
+      "options": [
+        "I hadn't printed my boarding pass, so I downloaded it on my phone.",
+        "I didn't print my boarding pass because I had lost my phone.",
+        "I haven't printed my boarding pass yet, so I'll ask at the desk."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I hadn't printed my boarding pass, so I downloaded it on my phone.",
+    "accepted_answers": [],
+    "explanation_md": "**Hadn't printed** indica lo que no había hecho de antemano, explicando por qué luego descargó la tarjeta en el celular.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "boarding pass"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el plural incorrecto del sustantivo incontable 'luggage'.",
+    "content": {
+      "incorrect_sentence": "Customs officers checked if we had packed our luggages ourselves.",
+      "hint": "'luggage' es incontable y nunca lleva '-s' final"
+    },
+    "answer": "Customs officers checked if we had packed our luggage ourselves.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *equipajes* o *valijas*, pero en inglés **luggage** (igual que *baggage*) jamás admite plural con `-s`.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "customs"
+  },
+  {
+    "lesson_slug": "b1-u2-l2",
+    "position": 15,
     "type": "translate_write",
-    "prompt": "Traduce al inglés: Perdimos la conexión porque el primer vuelo había tenido una demora.",
+    "prompt": "Traduce al inglés: Cuando me di cuenta del error, ya habían cerrado la puerta.",
     "content": {
       "direction": "es-en",
-      "source_text": "Perdimos la conexión porque el primer vuelo había tenido una demora."
+      "source_text": "Cuando me di cuenta del error, ya habían cerrado la puerta."
     },
-    "answer": "We missed the connection because the first flight had had a delay.",
+    "answer": "When I realized the mistake, they had already closed the gate.",
     "accepted_answers": [
-      "We missed our connection because the first flight had had a delay.",
-      "We missed the connection because the first flight had been delayed."
+      "When I realized the mistake, they'd already closed the gate.",
+      "When I realized the mistake, they had already closed the door.",
+      "When I realized the error, they had already closed the gate."
     ],
-    "explanation_md": "¡No temas usar **had had**! El primer **had** es el auxiliar del Past Perfect y el segundo **had** es el participio de *have*.",
+    "explanation_md": "En inglés *darse cuenta de algo* es **realize something** (transitivo directo, sin *of*: *realized the mistake*, nunca *realized of*).",
     "grammar": "b1-past-perfect-simple",
-    "vocab": "delay"
+    "vocab": "realize"
   },
-
   {
     "lesson_slug": "b1-u2-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee la anécdota de Sofía en Escocia y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Completa la anécdota de montaña combinando la escena en curso y lo ocurrido antes.",
     "content": {
-      "passage_md": "Last October, my cousin and I went hiking in the Scottish Highlands. When we set off at nine, the sun **was shining**, so we didn't worry much. However, by midday thick fog covered the valley, and we **realized** we **had taken** the wrong trail. I felt quite **embarrassed** because I had insisted on leading without downloading the offline map! **Fortunately**, a local ranger who was patrolling the area spotted our bright red jackets and **rescued** us. Reaching the village cafe was an enormous **relief**.",
-      "questions": [
-        {
-          "prompt": "What was the weather like when Sofia and her cousin started walking?",
-          "options": [
-            "It was sunny",
-            "It was already foggy",
-            "It was snowing heavily"
-          ],
-          "answer": "It was sunny"
-        },
-        {
-          "prompt": "Why did Sofia feel embarrassed?",
-          "options": [
-            "Because she had led the way without downloading the offline map",
-            "Because she had forgotten to bring her red jacket",
-            "Because she didn't have money at the village cafe"
-          ],
-          "answer": "Because she had led the way without downloading the offline map"
-        },
-        {
-          "prompt": "How did they get back safely?",
-          "options": [
-            "A local ranger saw their red jackets and rescued them",
-            "They downloaded a map in the middle of the valley",
-            "Other tourists lent them a compass"
-          ],
-          "answer": "A local ranger saw their red jackets and rescued them"
-        }
-      ]
+      "sentence": "We were following a forest trail when we realized our phone battery ___.",
+      "hint": "La batería se había agotado ANTES de que nos diéramos cuenta",
+      "options": ["had died", "was dying", "has died"]
     },
-    "answer": null,
+    "answer": "had died",
     "accepted_answers": [],
-    "explanation_md": "El relato combina el clima inicial (**was shining**), los errores previos (**had taken, had insisted**) y el desenlace (**spotted, rescued**).",
+    "explanation_md": "Aquí conviven los tres tiempos narrativos: seguíamos el sendero (**were following**), nos dimos cuenta (**realized**) y la batería se había agotado antes (**had died**).",
     "grammar": "b1-past-perfect-simple",
-    "vocab": "rescue"
+    "vocab": "trail"
   },
   {
     "lesson_slug": "b1-u2-l3",
     "position": 2,
-    "type": "error_correction",
-    "prompt": "Corrige el error en la estructura del Past Perfect negativo.",
+    "type": "fill_blank",
+    "prompt": "Elige el falso amigo correcto según el contexto.",
     "content": {
-      "incorrect_sentence": "He felt embarrassed because he didn't had checked the guest list.",
-      "hint": "El Past Perfect forma su negación directamente con 'hadn't + participio'."
+      "sentence": "I felt really ___ when I walked into the wrong hotel room by mistake!",
+      "hint": "Significa 'avergonzado' (¡cuidado con el falso amigo en español!)",
+      "options": ["embarrassed", "exhausted", "injured"]
     },
-    "answer": "He felt embarrassed because he hadn't checked the guest list.",
-    "accepted_answers": ["He felt embarrassed because he had not checked the guest list."],
-    "explanation_md": "En Past Perfect el auxiliar es **had**, por lo que negamos con **hadn't + participio** (nunca mezclamos *didn't* con *had*).",
-    "grammar": "b1-past-perfect-simple",
+    "answer": "embarrassed",
+    "accepted_answers": [],
+    "explanation_md": "¡Falso amigo clásico! **Embarrassed** significa *avergonzado / abochornado* (para decir *embarazada* en inglés se usa *pregnant*).",
+    "grammar": "b1-past-continuous-vs-past-simple",
     "vocab": "embarrassed"
   },
   {
     "lesson_slug": "b1-u2-l3",
     "position": 3,
-    "type": "rephrase",
-    "prompt": "Reescribe conectando ambas acciones con la palabra clave.",
+    "type": "word_order",
+    "prompt": "Ordena las palabras sobre el kit de emergencias de la guía.",
     "content": {
-      "original_sentence": "We were waiting for a taxi. At that moment, my friend found the car keys.",
-      "keyword": "while"
+      "words": ["packed", "Fortunately,", "the", "guide", "had", "a", "first", "aid", "kit"],
+      "translation": "Afortunadamente, la guía había empacado un botiquín de primeros auxilios."
     },
-    "answer": "While we were waiting for a taxi, my friend found the car keys.",
-    "accepted_answers": [
-      "My friend found the car keys while we were waiting for a taxi."
-    ],
-    "explanation_md": "**While** introduce la acción prolongada en **Past Continuous** (*were waiting*) durante la cual sucede el hallazgo puntual (*found*).",
-    "grammar": "b1-past-continuous-vs-past-simple",
-    "vocab": "relief"
+    "answer": "Fortunately, the guide had packed a first aid kit",
+    "accepted_answers": ["Fortunately, the guide'd packed a first aid kit"],
+    "explanation_md": "**Fortunately,** (*por suerte / afortunadamente*) encabeza la oración seguido de coma, y **had packed** indica la precaución tomada antes de salir.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "first aid"
   },
   {
     "lesson_slug": "b1-u2-l3",
     "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha el desenlace de la historia y selecciona la frase exacta.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¡Qué alivio! Un amable desconocido había encontrado nuestra brújula.",
     "content": {
-      "audio_text": "Fortunately, the receptionist had kept our passports in the safe.",
-      "options": [
-        "Fortunately, the receptionist had kept our passports in the safe.",
-        "Unfortunately, the receptionist has left our passports at the gate.",
-        "Fortunately, the receptionist was keeping our luggage at the desk."
-      ],
-      "audio_asset_id": null
+      "direction": "es-en",
+      "source_text": "¡Qué alivio! Un amable desconocido había encontrado nuestra brújula."
     },
-    "answer": "Fortunately, the receptionist had kept our passports in the safe.",
-    "accepted_answers": [],
-    "explanation_md": "**Had kept** muestra que el recepcionista guardó los pasaportes con anterioridad al momento en que preguntamos por ellos.",
+    "answer": "What a relief! A kind stranger had found our compass.",
+    "accepted_answers": [
+      "What a relief! A friendly stranger had found our compass.",
+      "What a relief! A kind stranger'd found our compass."
+    ],
+    "explanation_md": "En exclamaciones con sustantivos contables singulares usamos **What a + sustantivo!** (**What a relief!**), seguido de **Past Perfect** (*had found*).",
     "grammar": "b1-past-perfect-simple",
-    "vocab": "fortunately"
+    "vocab": "relief"
   },
   {
     "lesson_slug": "b1-u2-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una anécdota breve (50–90 palabras) sobre un imprevisto en un viaje o salida. Usa al menos un Past Continuous (qué estaba pasando), dos verbos en Past Simple y un Past Perfect (qué había ocurrido antes).",
+    "type": "listen_choose",
+    "prompt": "Escucha el relato del rescate y marca la oración exacta.",
     "content": {
-      "rubric_focus": [
-        "Ambientación inicial con Past Continuous",
-        "Secuencia principal en Past Simple",
-        "Al menos un Past Perfect ('had + participio') bien motivado",
-        "Conectores narrativos ('when', 'while', 'suddenly', 'fortunately')"
+      "audio_text": "One hiker had injured his ankle before the team rescued him.",
+      "options": [
+        "One hiker had injured his ankle before the team rescued him.",
+        "One hiker was injuring his ankle while the team rescued him.",
+        "One stranger injured his arm after the team had rescued him."
       ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "Last summer, I was traveling by bus to Cordoba when we suddenly stopped on the highway. Everyone looked worried because it was getting dark. Then the driver explained that the engine had overheated. While the mechanics were fixing the problem, I realized I had left my charger in my suitcase. Fortunately, another passenger lent me a power bank, and two hours later we continued our journey safely."
+      "audio_asset_id": null
+    },
+    "answer": "One hiker had injured his ankle before the team rescued him.",
+    "accepted_answers": [],
+    "explanation_md": "La lesión ocurrió primero (**had injured**) y el rescate vino después (**before the team rescued him**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "rescue"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra de aventuras e imprevistos con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "compass", "es": "brújula" },
+        { "en": "trail", "es": "sendero" },
+        { "en": "stranger", "es": "desconocido" },
+        { "en": "relief", "es": "alivio" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Combinar los tres tiempos narrativos permite guiar al lector sin confusión entre el contexto, la trama y las causas previas.",
+    "explanation_md": "Vocabulario esencial para relatar excursiones, extravíos y desenlaces favorables.",
+    "grammar": null,
+    "vocab": "compass"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración integrando Past Continuous y la palabra clave.",
+    "content": {
+      "original_sentence": "During our walk down the trail, we met a lost tourist.",
+      "keyword": "walking"
+    },
+    "answer": "While we were walking down the trail, we met a lost tourist.",
+    "accepted_answers": [
+      "We were walking down the trail when we met a lost tourist.",
+      "We met a lost tourist while we were walking down the trail."
+    ],
+    "explanation_md": "Transformamos el sustantivo *During our walk* en una cláusula verbal en progreso con **While we were walking down the trail**.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "trail"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la ortografía del pasado del verbo 'panic'.",
+    "content": {
+      "incorrect_sentence": "When the fog covered the mountain, nobody paniced.",
+      "hint": "Los verbos terminados en '-ic' agregan una 'k' antes de '-ed' ('panicked')"
+    },
+    "answer": "When the fog covered the mountain, nobody panicked.",
+    "accepted_answers": [],
+    "explanation_md": "¡Regla ortográfica útil! Verbos como **panic** o *picnic* suman una **k** antes de `-ed` o `-ing` (**panicked**, *panicking*) para conservar el sonido /k/ fuerte.",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "panic"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración contrastando la caída y la lesión previa.",
+    "content": {
+      "sentence": "Leo was limping slowly because he ___ his knee on the rocks.",
+      "hint": "Causa anterior al momento en que iba rengueando",
+      "options": ["had injured", "was injuring", "injures"]
+    },
+    "answer": "had injured",
+    "accepted_answers": [],
+    "explanation_md": "Renguear era el estado visible en curso (*was limping*), causado por una caída anterior en **Past Perfect** (**had injured**).",
     "grammar": "b1-past-perfect-simple",
+    "vocab": "injure"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre cómo ayudó el desconocido.",
+    "content": {
+      "words": ["helping", "A", "stranger", "was", "us", "when", "the", "police", "arrived"],
+      "translation": "Un desconocido nos estaba ayudando cuando llegó la policía."
+    },
+    "answer": "A stranger was helping us when the police arrived",
+    "accepted_answers": [],
+    "explanation_md": "**Was helping us** muestra la ayuda en pleno desarrollo en el instante en que llegó la policía (**when the police arrived**).",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "stranger"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Fortunately, nobody panicked when the lights went out.",
+      "audio_asset_id": null,
+      "hint": "Recuerda la coma tras 'Fortunately' y la 'k' en 'panicked'"
+    },
+    "answer": "Fortunately, nobody panicked when the lights went out.",
+    "accepted_answers": [],
+    "explanation_md": "Dos acciones puntuales sucesivas con **when** van ambas en **Past Simple**: cuando se cortó la luz (*went out*), nadie entró en pánico (*nobody panicked*).",
+    "grammar": "b1-past-continuous-vs-past-simple",
     "vocab": "fortunately"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa el relato eligiendo los tiempos adecuados.",
+    "content": {
+      "sentence": "It was snowing hard when the mountain guides finally ___ the climbers.",
+      "hint": "Acción puntual que logra el salvamento en medio de la nevada",
+      "options": ["rescued", "were rescuing", "have rescued"]
+    },
+    "answer": "rescued",
+    "accepted_answers": [],
+    "explanation_md": "La nieve era el telón de fondo (*It was snowing hard*) y el rescate concretado va en **Past Simple** (**rescued**).",
+    "grammar": "b1-past-continuous-vs-past-simple",
+    "vocab": "rescue"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "She felt embarrassed because she had forgotten the host's name.",
+      "options": [
+        "She felt embarrassed because she had forgotten the host's name.",
+        "She was embarrassing because she forgot the guest's name.",
+        "She felt relieved because she had remembered the stranger's name."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She felt embarrassed because she had forgotten the host's name.",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la diferencia entre **embarrassed** (*cómo se sintió ella: avergonzada*) y *embarrassing* (*una situación vergonzosa*), seguida de la causa previa (**had forgotten**).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "embarrassed"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la terminación del adjetivo de emoción personal.",
+    "content": {
+      "incorrect_sentence": "I was very embarrassing because I had taken someone else's coat.",
+      "hint": "Para describir cómo se siente una persona usamos '-ed' ('embarrassed'), no '-ing'"
+    },
+    "answer": "I was very embarrassed because I had taken someone else's coat.",
+    "accepted_answers": [
+      "I felt very embarrassed because I had taken someone else's coat."
+    ],
+    "explanation_md": "Los adjetivos con **-ed** describen la emoción que siente la persona (**I was embarrassed**), mientras que **-ing** califica lo que provoca la emoción (*It was an embarrassing mistake*).",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "embarrassed"
+  },
+  {
+    "lesson_slug": "b1-u2-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Por suerte, ella había aprendido primeros auxilios antes del viaje.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por suerte, ella había aprendido primeros auxilios antes del viaje."
+    },
+    "answer": "Fortunately, she had learned first aid before the trip.",
+    "accepted_answers": [
+      "Luckily, she had learned first aid before the trip.",
+      "Fortunately, she'd learned first aid before the trip.",
+      "Fortunately, she had learnt first aid before the trip.",
+      "Luckily, she had learnt first aid before the trip."
+    ],
+    "explanation_md": "Tanto **learned** (inglés internacional/americano) como **learnt** (británico) son participios válidos en el **Past Perfect**.",
+    "grammar": "b1-past-perfect-simple",
+    "vocab": "first aid"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición adecuada delante de un sustantivo de evento.",
+    "content": {
+      "sentence": "The pilot asked passengers to stay seated ___ the turbulence.",
+      "hint": "Va seguida de un sustantivo ('the turbulence'), no de una cantidad de tiempo",
+      "options": ["during", "while", "for"]
+    },
+    "answer": "during",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **during + sustantivo** (*during the turbulence / during the flight*) para responder *¿cuándo ocurrió?*.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "turbulence"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el conector de duración numérica.",
+    "content": {
+      "sentence": "We waited in Lisbon ___ four hours because of a long stopover.",
+      "hint": "Antecede a una cantidad de tiempo ('four hours')",
+      "options": ["for", "during", "while"]
+    },
+    "answer": "for",
+    "accepted_answers": [],
+    "explanation_md": "¡Cuidado con traducir literalmente *durante cuatro horas*! Delante de períodos cuantificados (*four hours, ten days*) en inglés siempre va **for**, nunca *during*.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "stopover"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración con 'by the time' y Past Perfect.",
+    "content": {
+      "words": ["sailed", "By", "the", "time", "we", "arrived,", "the", "ferry", "had"],
+      "translation": "Para cuando llegamos, el ferri ya había zarpado."
+    },
+    "answer": "By the time we arrived, the ferry had sailed",
+    "accepted_answers": ["The ferry had sailed by the time we arrived"],
+    "explanation_md": "La estructura clásica B1 es **By the time + Past Simple** (*para cuando llegamos*), **Sujeto + Past Perfect** (*the ferry had sailed*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "ferry"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mientras estábamos parados en la cubierta, vimos el puerto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mientras estábamos parados en la cubierta, vimos el puerto."
+    },
+    "answer": "While we were standing on the deck, we saw the harbor.",
+    "accepted_answers": [
+      "While we were standing on the deck, we saw the harbour.",
+      "We saw the harbor while we were standing on the deck."
+    ],
+    "explanation_md": "Como sigue una cláusula completa con sujeto y verbo (*we were standing*), usamos **while** (y decimos **on the deck**, *en la cubierta*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "deck"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato del viaje en barco y marca la oración exacta.",
+    "content": {
+      "audio_text": "The cabin crew served hot tea during our overnight flight.",
+      "options": [
+        "The cabin crew served hot tea during our overnight flight.",
+        "The ship crew slept in the cabin while our overnight flight.",
+        "The cabin crew had served coffee for our overnight stopover."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The cabin crew served hot tea during our overnight flight.",
+    "accepted_answers": [],
+    "explanation_md": "**During our overnight flight** combina **during + sustantivo**; aquí *overnight* funciona como adjetivo (*vuelo nocturno*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "crew"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término marítimo o aéreo con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "harbor", "es": "puerto" },
+        { "en": "cabin", "es": "camarote" },
+        { "en": "stopover", "es": "escala aérea" },
+        { "en": "sail", "es": "zarpar / navegar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos frecuentes en relatos de viajes por mar y escalas internacionales.",
+    "grammar": null,
+    "vocab": "harbor"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración reemplazando 'When' por una expresión de tiempo límite con la palabra clave.",
+    "content": {
+      "original_sentence": "When our taxi finally reached the harbor, the boat had already left.",
+      "keyword": "time"
+    },
+    "answer": "By the time our taxi reached the harbor, the boat had already left.",
+    "accepted_answers": [
+      "By the time our taxi finally reached the harbor, the boat had already left.",
+      "The boat had already left by the time our taxi reached the harbor."
+    ],
+    "explanation_md": "**By the time** (*para cuando*) enfatiza que llegamos demasiado tarde porque la otra acción ya se había completado antes.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "harbor"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'during' con una cantidad de horas.",
+    "content": {
+      "incorrect_sentence": "We slept in a small cabin during eight hours while the ferry crossed the sea.",
+      "hint": "Delante de una duración numérica ('eight hours') usamos 'for', nunca 'during'"
+    },
+    "answer": "We slept in a small cabin for eight hours while the ferry crossed the sea.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *durante ocho horas*, pero en inglés **during** jamás va con números de tiempo: decimos **for eight hours**.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "cabin"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el conector adecuado antes de sujeto + verbo en progreso.",
+    "content": {
+      "sentence": "My sister read a novel ___ we were sailing across the river.",
+      "hint": "Une una cláusula completa con sujeto y verbo ('we were sailing')",
+      "options": ["while", "during", "for"]
+    },
+    "answer": "while",
+    "accepted_answers": [],
+    "explanation_md": "Como después del espacio hay **sujeto + verbo** (*we were sailing*), es obligatorio usar la conjunción **while** (nunca *during*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "sail"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el viaje nocturno en ferri.",
+    "content": {
+      "words": ["traveled", "overnight", "We", "and", "slept", "during", "the", "crossing"],
+      "translation": "Viajamos durante toda la noche y dormimos durante el cruce."
+    },
+    "answer": "We traveled overnight and slept during the crossing",
+    "accepted_answers": ["We travelled overnight and slept during the crossing"],
+    "explanation_md": "**Overnight** funciona aquí como adverbio después del verbo (**traveled overnight** = *viajamos toda la noche*), y **during** precede al sustantivo *the crossing*.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "overnight"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Nobody left the cabin during the heavy turbulence.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a 'during + sustantivo' y a la ortografía de 'turbulence'"
+    },
+    "answer": "Nobody left the cabin during the heavy turbulence.",
+    "accepted_answers": [],
+    "explanation_md": "**During the heavy turbulence** responde *¿en qué momento nadie salió del camarote?* usando un grupo nominal.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "during"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el tiempo verbal que acompaña a 'By the time'.",
+    "content": {
+      "sentence": "By the time the storm cleared, the crew ___ the upper deck.",
+      "hint": "Acción completada antes de ese límite pasado -> Past Perfect",
+      "options": ["had closed", "has closed", "closes"]
+    },
+    "answer": "had closed",
+    "accepted_answers": [],
+    "explanation_md": "Con **By the time + Past Simple** (*the storm cleared*), la acción que ya estaba terminada antes va en **Past Perfect** (**had closed**).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "deck"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "We explored the old harbor while we were waiting during our stopover.",
+      "options": [
+        "We explored the old harbor while we were waiting during our stopover.",
+        "We explored the old harbor during we were waiting for our stopover.",
+        "We had explored the harbor for our stopover while six hours."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We explored the old harbor while we were waiting during our stopover.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste en la misma frase: **while + sujeto + verbo** (*while we were waiting*) frente a **during + sustantivo** (*during our stopover*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "stopover"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'while' y 'during' delante de un sustantivo.",
+    "content": {
+      "incorrect_sentence": "My brother got seasick while the ferry ride.",
+      "hint": "'the ferry ride' es un sustantivo sin verbo conjugado; requiere 'during'"
+    },
+    "answer": "My brother got seasick during the ferry ride.",
+    "accepted_answers": [],
+    "explanation_md": "**While** nunca puede ir seguido únicamente de un sustantivo (*the ferry ride*); delante de sustantivos usamos **during**.",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "ferry"
+  },
+  {
+    "lesson_slug": "b1-u2-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Para cuando subimos al ferri, la tripulación ya había revisado cada camarote.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Para cuando subimos al ferri, la tripulación ya había revisado cada camarote."
+    },
+    "answer": "By the time we boarded the ferry, the crew had already checked every cabin.",
+    "accepted_answers": [
+      "By the time we got on the ferry, the crew had already checked every cabin.",
+      "By the time we boarded the ferry, the crew'd already checked every cabin.",
+      "By the time we got on the ferry, the crew had already checked each cabin."
+    ],
+    "explanation_md": "Para medios de transporte grandes donde puedes caminar adentro (trenes, barcos, aviones, colectivos) usamos **board** o **get on** (*boarded / got on the ferry*).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "crew"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el desenlace del relato evitando el falso amigo en español.",
+    "content": {
+      "sentence": "At first we couldn't find a garage, but ___ a local mechanic helped us.",
+      "hint": "Significa 'finalmente / a la larga' (no significa 'de vez en cuando')",
+      "options": ["eventually", "during", "while"]
+    },
+    "answer": "eventually",
+    "accepted_answers": [],
+    "explanation_md": "¡Falso amigo importante! **Eventually** significa *finalmente / al cabo de un tiempo*, nunca *eventualmente / posiblemente* (eso se dice *possibly* o *occasionally*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "eventually"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el conector adecuado cuando no sigue la preposición 'of'.",
+    "content": {
+      "sentence": "___, we decided to spend the night at a cozy mountain hostel.",
+      "hint": "Significa 'Al final,' como conector independiente seguido de coma",
+      "options": ["In the end", "At the end", "During"]
+    },
+    "answer": "In the end",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **In the end,** (*al final, como conclusión de un proceso*) seguido de coma; en cambio, **at the end** exige **of + sustantivo** (*at the end of the road*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "hostel"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre la avería inesperada en la ruta.",
+    "content": {
+      "words": ["down", "Unfortunately,", "our", "car", "broke", "during", "the", "detour"],
+      "translation": "Lamentablemente, nuestro auto se averió durante el desvío."
+    },
+    "answer": "Unfortunately, our car broke down during the detour",
+    "accepted_answers": [],
+    "explanation_md": "**Unfortunately,** introduce una mala noticia en la historia, **broke down** es el pasado del phrasal verb *break down* (*averiarse*), y **during** acompaña al sustantivo *the detour*.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "break down"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Al principio nuestro itinerario parecía sencillo, pero tuvimos un desvío inesperado.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Al principio nuestro itinerario parecía sencillo, pero tuvimos un desvío inesperado."
+    },
+    "answer": "At first our itinerary seemed simple, but we had an unexpected detour.",
+    "accepted_answers": [
+      "At first, our itinerary seemed simple, but we had an unexpected detour.",
+      "At first our itinerary seemed easy, but we had an unexpected detour.",
+      "At first, our itinerary looked simple, but we had an unexpected detour."
+    ],
+    "explanation_md": "**At first** (*al principio*) sirve para contrastar cómo parecía una situación al comienzo frente a lo que ocurrió después (*but...*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "itinerary"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el desenlace de la avería y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Shortly afterwards, a truck arrived to tow our van to the mechanic.",
+      "options": [
+        "Shortly afterwards, a truck arrived to tow our van to the mechanic.",
+        "At first, a mechanic arrived to break down our spare truck.",
+        "Shortly before, a bus had arrived to tow our luggage to the hostel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Shortly afterwards, a truck arrived to tow our van to the mechanic.",
+    "accepted_answers": [],
+    "explanation_md": "**Shortly afterwards,** (*poco después,*) hace avanzar la secuencia cronológica sin repetir *and then* todo el tiempo.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "tow"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de imprevistos viales con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "spare", "es": "de repuesto" },
+        { "en": "detour", "es": "desvío" },
+        { "en": "mechanic", "es": "mecánico" },
+        { "en": "unexpected", "es": "inesperado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "**Spare** se usa muchísimo en viajes para hablar de *a spare tire* (rueda de repuesto) o *a spare key* (llave extra).",
+    "grammar": null,
+    "vocab": "spare"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 7,
+    "type": "reading_comprehension",
+    "prompt": "Lee la anécdota de viaje por la Patagonia y responde las tres preguntas.",
+    "content": {
+      "passage_md": "**At first**, our road trip **itinerary** across southern Chile seemed perfectly planned. While we were driving south, however, we took an **unexpected** **detour** because rain had flooded the bridge. **Unfortunately**, our rental car soon **broke down**, and there was no **spare** wheel inside. We waited **for** an hour until a truck arrived to **tow** us to a village **mechanic**. **By the time** we reached our **hostel**, the kitchen had closed, yet **in the end** the owner kindly made hot soup for us.",
+      "questions": [
+        {
+          "prompt": "Why did the travelers have to take an unexpected detour?",
+          "options": [
+            "Because rain had flooded the bridge",
+            "Because they wanted to visit a famous village mechanic",
+            "Because the hostel owner had changed their itinerary"
+          ],
+          "answer": "Because rain had flooded the bridge"
+        },
+        {
+          "prompt": "What problem did they have after their rental car broke down?",
+          "options": [
+            "There was no spare wheel inside",
+            "They had left their passports at the hostel",
+            "The tow truck had already left the village"
+          ],
+          "answer": "There was no spare wheel inside"
+        },
+        {
+          "prompt": "What happened by the time they finally reached the hostel?",
+          "options": [
+            "The kitchen had closed, yet the owner kindly made hot soup for them",
+            "They had to sleep in the car for three hours",
+            "The mechanic was waiting for them at reception"
+          ],
+          "answer": "The kitchen had closed, yet the owner kindly made hot soup for them"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto articula todo el recorrido con conectores de secuencia (**At first**, **Unfortunately**, **By the time**, **in the end**) y combina los tres tiempos narrativos.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "detour"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 8,
+    "type": "rephrase",
+    "prompt": "Reescribe la conclusión del relato reemplazando 'Finally, after many hours,' con la palabra clave.",
+    "content": {
+      "original_sentence": "Finally, after many hours, the mechanic found a spare part for our engine.",
+      "keyword": "eventually"
+    },
+    "answer": "Eventually, the mechanic found a spare part for our engine.",
+    "accepted_answers": [
+      "The mechanic eventually found a spare part for our engine."
+    ],
+    "explanation_md": "**Eventually** condensa la idea de *finalmente, después de una larga espera o dificultad*.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "mechanic"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'At the end' e 'In the end'.",
+    "content": {
+      "incorrect_sentence": "At the end, missing the ferry turned out to be an unexpected adventure.",
+      "hint": "Cuando significa 'Al final,' sin 'of + sustantivo', la expresión correcta es 'In the end,'"
+    },
+    "answer": "In the end, missing the ferry turned out to be an unexpected adventure.",
+    "accepted_answers": [],
+    "explanation_md": "¡Distinción clave de B1! **In the end,** significa *a fin de cuentas / finalmente*; **at the end** solo se usa para el punto final concreto de algo (*at the end of the movie*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "unexpected"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Unfortunately, the hostel had closed before midnight.",
+      "audio_asset_id": null,
+      "hint": "Empieza con 'Unfortunately,' seguido de Past Perfect"
+    },
+    "answer": "Unfortunately, the hostel had closed before midnight.",
+    "accepted_answers": [],
+    "explanation_md": "**Unfortunately,** expresa la actitud del narrador ante un contratiempo que había ocurrido antes de la medianoche (**had closed**).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "unfortunately"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la oración combinando 'by the time' y el vocabulario del taller.",
+    "content": {
+      "sentence": "By the time the tow truck arrived, we ___ for two hours in the cold.",
+      "hint": "Duración acumulada antes de otro hecho pasado",
+      "options": ["had waited", "have waited", "are waiting"]
+    },
+    "answer": "had waited",
+    "accepted_answers": [],
+    "explanation_md": "Observa la combinación de **By the time + Past Simple** con **Past Perfect + for two hours** (**had waited for two hours**).",
+    "grammar": "b1-during-for-while-time-linkers",
+    "vocab": "tow"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre la rueda de repuesto.",
+    "content": {
+      "words": ["spare", "Luckily,", "the", "mechanic", "had", "brought", "a", "tire"],
+      "translation": "Por suerte, el mecánico había traído una rueda de repuesto."
+    },
+    "answer": "Luckily, the mechanic had brought a spare tire",
+    "accepted_answers": ["Luckily, the mechanic'd brought a spare tire"],
+    "explanation_md": "**Luckily,** (*por suerte,*) es sinónimo de **Fortunately,** y da fluidez natural al relato oral y escrito.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "spare"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "At first we panicked, but eventually we adjusted our itinerary.",
+      "options": [
+        "At first we panicked, but eventually we adjusted our itinerary.",
+        "At the first we panicked, and possibly we canceled our itinerary.",
+        "At first we were panicking, during we changed our hostel."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "At first we panicked, but eventually we adjusted our itinerary.",
+    "accepted_answers": [],
+    "explanation_md": "Nota que decimos **At first** (sin artículo *the*, nunca *At the first*) en contraste con **eventually** (*finalmente*).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "itinerary"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el error al escribir 'Al principio' en inglés.",
+    "content": {
+      "incorrect_sentence": "At the first, nobody knew why the bus had broken down.",
+      "hint": "'Al principio' se dice 'At first' (sin el artículo 'the')"
+    },
+    "answer": "At first, nobody knew why the bus had broken down.",
+    "accepted_answers": [],
+    "explanation_md": "Por influencia del español (*Al principio*), es común agregar *the*, pero la expresión fija en inglés es siempre **At first,**.",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "break down"
+  },
+  {
+    "lesson_slug": "b1-u2-l5",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Lamentablemente, el auto se averió, pero finalmente llegamos al hostel.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lamentablemente, el auto se averió, pero finalmente llegamos al hostel."
+    },
+    "answer": "Unfortunately, the car broke down, but eventually we reached the hostel.",
+    "accepted_answers": [
+      "Unfortunately, the car broke down, but we eventually reached the hostel.",
+      "Unfortunately, the car broke down, but in the end we arrived at the hostel.",
+      "Unfortunately, the car broke down, but eventually we arrived at the hostel."
+    ],
+    "explanation_md": "Recuerda que **reach** no lleva preposición (**reached the hostel**), mientras que **arrive** pide **at** para edificios o lugares puntuales (**arrived at the hostel**).",
+    "grammar": "b1-narrative-sequencing-adverbs",
+    "vocab": "hostel"
   }
 ]

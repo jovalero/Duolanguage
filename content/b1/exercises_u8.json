@@ -25,7 +25,9 @@
       "translation": "Él afirmó que estaba diciendo la verdad."
     },
     "answer": "He claimed that he was telling the truth",
-    "accepted_answers": ["He claimed he was telling the truth"],
+    "accepted_answers": [
+      "He claimed he was telling the truth"
+    ],
     "explanation_md": "*\"I am telling the truth\"* retrocede de Present Continuous a **Past Continuous** (**he was telling the truth**).",
     "grammar": "b1-reported-speech-statements",
     "vocab": "claim"
@@ -42,9 +44,10 @@
     "answer": "She mentioned that she had already read the statement.",
     "accepted_answers": [
       "She mentioned she had already read the statement.",
-      "She mentioned that she'd already read the statement."
+      "She mentioned that she'd already read the statement.",
+      "She mentioned she'd already read the statement."
     ],
-    "explanation_md": "**Mention** funciona como *say* (no lleva persona directa detrás: *She mentioned (that)...*).",
+    "explanation_md": "**Mention** funciona como *say*: no lleva objeto directo de persona detrás (**She mentioned (that)...**).",
     "grammar": "b1-reported-speech-statements",
     "vocab": "statement"
   },
@@ -54,17 +57,18 @@
     "type": "error_correction",
     "prompt": "Corrige el error típico al usar 'told' sin receptor.",
     "content": {
-      "incorrect_sentence": "The technician told that the Wi-Fi router was working again.",
-      "hint": "Cambia 'told' por 'said' o agrega a quién se lo dijo ('us')."
+      "incorrect_sentence": "The spokesperson told that the minister was out of the country.",
+      "hint": "Cambia 'told' por 'said' porque no se menciona a quién se lo dijo."
     },
-    "answer": "The technician said that the Wi-Fi router was working again.",
+    "answer": "The spokesperson said that the minister was out of the country.",
     "accepted_answers": [
-      "The technician said the Wi-Fi router was working again.",
-      "The technician told us that the Wi-Fi router was working again."
+      "The spokesperson said the minister was out of the country.",
+      "The spokesperson told reporters that the minister was out of the country.",
+      "The spokesperson told us that the minister was out of the country."
     ],
     "explanation_md": "**Tell** jamás puede ir seguido directamente de *that* sin objeto indirecto; sin persona usamos **said (that)**.",
     "grammar": "b1-reported-speech-statements",
-    "vocab": "truth"
+    "vocab": "spokesperson"
   },
   {
     "lesson_slug": "b1-u8-l1",
@@ -72,89 +76,269 @@
     "type": "listen_choose",
     "prompt": "Escucha el reporte y selecciona la opción exacta.",
     "content": {
-      "audio_text": "Our guide explained that the castle had been built in 1640.",
+      "audio_text": "An eyewitness explained that the blue van had crossed the red light.",
       "options": [
-        "Our guide explained that the castle had been built in 1640.",
-        "Our guide told that the castle is built in 1640.",
-        "Our neighbor claimed that the bridge would be built in 2030."
+        "An eyewitness explained that the blue van had crossed the red light.",
+        "An eyewitness told that the blue van crosses the red light.",
+        "A spokesperson claimed that the green bus would stop at the corner."
       ],
       "audio_asset_id": null
     },
-    "answer": "Our guide explained that the castle had been built in 1640.",
+    "answer": "An eyewitness explained that the blue van had crossed the red light.",
     "accepted_answers": [],
-    "explanation_md": "El Past Simple pasivo (*was built*) pasa a **Past Perfect pasivo** (**had been built**) en estilo indirecto.",
+    "explanation_md": "El Past Simple de la declaración original (*crossed*) retrocede a **Past Perfect** (**had crossed**).",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "eyewitness"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada término sobre testimonios y declaraciones con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "spokesperson", "es": "vocero / portavoz" },
+        { "en": "eyewitness", "es": "testigo presencial" },
+        { "en": "testimony", "es": "testimonio" },
+        { "en": "clarify", "es": "aclarar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente al relatar noticias, juicios y comunicados oficiales.",
+    "grammar": null,
+    "vocab": "testimony"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Aplica el backshift adecuado de 'can' en estilo indirecto.",
+    "content": {
+      "sentence": "The lawyer clarified that she ___ share private documents with the press.",
+      "hint": "Pasado indirecto de 'can't'",
+      "options": ["couldn't", "can't", "hasn't"]
+    },
+    "answer": "couldn't",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el verbo de reporte está en pasado (**clarified**), *can / can't* retrocede a **could / couldn't**.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "clarify"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena la oración reportando lo que hizo la periodista con la cita.",
+    "content": {
+      "words": ["quoted", "she", "said", "The", "reporter", "had", "the", "mayor", "accurately"],
+      "translation": "La reportera dijo que había citado al alcalde con exactitud."
+    },
+    "answer": "The reporter said she had quoted the mayor accurately",
+    "accepted_answers": [
+      "The reporter said that she had quoted the mayor accurately"
+    ],
+    "explanation_md": "*\"I quoted the mayor accurately\"* pasa de Past Simple a **Past Perfect** (**she had quoted**), y *that* puede omitirse tras *said*.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "quote"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración cuidando cómo funciona el verbo 'explain'.",
+    "content": {
+      "sentence": "Mateo explained ___ that he had missed the connection.",
+      "hint": "A diferencia de 'tell', el verbo 'explain' exige 'to' antes de la persona",
+      "options": ["to us", "us", "for us"]
+    },
+    "answer": "to us",
+    "accepted_answers": [],
+    "explanation_md": "¡Trampa clásica para hispanohablantes! En español decimos *Nos explicó que...*, pero en inglés **NUNCA** se dice *explained us*; siempre es **explained to us (that)...**",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "explain"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El testigo presencial nos dijo que su testimonio era la verdad.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El testigo presencial nos dijo que su testimonio era la verdad."
+    },
+    "answer": "The eyewitness told us that his testimony was the truth.",
+    "accepted_answers": [
+      "The eyewitness told us his testimony was the truth.",
+      "The eyewitness told us that her testimony was the truth.",
+      "The eyewitness told us her testimony was the truth."
+    ],
+    "explanation_md": "Como aparece *nos* (*us*), elegimos **told us (that)** y retrocedemos *is* a **was**.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "truth"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración en Reported Speech.",
+    "content": {
+      "audio_text": "Sofia mentioned that she was preparing an official statement.",
+      "audio_asset_id": null,
+      "hint": "'mentioned that' + Past Continuous"
+    },
+    "answer": "Sofia mentioned that she was preparing an official statement.",
+    "accepted_answers": [
+      "Sofia mentioned she was preparing an official statement."
+    ],
+    "explanation_md": "*\"I'm preparing an official statement\"* se reporta con **Past Continuous** (**she was preparing**).",
     "grammar": "b1-reported-speech-statements",
     "vocab": "mention"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error con 'said' seguido de objeto personal sin 'to'.",
+    "content": {
+      "incorrect_sentence": "She said me that the witness's testimony had been recorded.",
+      "hint": "Nunca decimos 'said me': usa 'told me' o 'said to me'."
+    },
+    "answer": "She told me that the witness's testimony had been recorded.",
+    "accepted_answers": [
+      "She told me the witness's testimony had been recorded.",
+      "She said to me that the witness's testimony had been recorded."
+    ],
+    "explanation_md": "Recuerda la pareja opuesta: **said (that)...** (sin persona) frente a **told me (that)...** (con persona).",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "testimony"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la aclaración del vocero y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The spokesperson clarified that nobody had been injured in the fire.",
+      "options": [
+        "The spokesperson clarified that nobody had been injured in the fire.",
+        "The spokesperson claimed that everyone was trapped in the fire.",
+        "The eyewitness mentioned that two cars will be moved after the fire."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The spokesperson clarified that nobody had been injured in the fire.",
+    "accepted_answers": [],
+    "explanation_md": "**Had been injured** combina Past Perfect con voz pasiva para reportar un hecho previo a la declaración.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "clarify"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración reportando una cita textual mal atribuida.",
+    "content": {
+      "sentence": "The singer claimed that the magazine ___ her words out of context.",
+      "hint": "Backshift de Present Perfect ('has quoted') a Past Perfect",
+      "options": ["had quoted", "has quoted", "quotes"]
+    },
+    "answer": "had quoted",
+    "accepted_answers": [],
+    "explanation_md": "Tanto el Past Simple como el Present Perfect de la frase original pasan a **Past Perfect** (**had quoted**).",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "quote"
+  },
+  {
+    "lesson_slug": "b1-u8-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe lo que dijo el testigo.",
+    "content": {
+      "audio_text": "The eyewitness told police that he had seen everything clearly.",
+      "audio_asset_id": null,
+      "hint": "'told police that he had seen'"
+    },
+    "answer": "The eyewitness told police that he had seen everything clearly.",
+    "accepted_answers": [
+      "The eyewitness told police he had seen everything clearly.",
+      "The eyewitness told the police that he had seen everything clearly."
+    ],
+    "explanation_md": "**Told police (that)** incluye el receptor (*police*) y aplica backshift a **had seen**.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "eyewitness"
   },
 
   {
     "lesson_slug": "b1-u8-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Aplica el cambio verbal correspondiente de 'will' en estilo indirecto.",
+    "prompt": "Adapta 'tomorrow' y 'will' al estilo indirecto.",
     "content": {
-      "sentence": "Marco promised that he ___ call us the next day.",
-      "hint": "Backshift de 'will'",
-      "options": ["would", "will", "had"]
+      "sentence": "Marco promised that he would call us the ___ day.",
+      "hint": "'tomorrow' cambia a 'the next day' o 'the ___ day'",
+      "options": ["following", "previous", "beforehand"]
     },
-    "answer": "would",
-    "accepted_answers": ["'d"],
-    "explanation_md": "Cuando el verbo introductorio está en pasado (**promised**), *will* cambia a **would** y *tomorrow* a **the next day**.",
-    "grammar": "b1-reported-speech-statements",
-    "vocab": "promise"
+    "answer": "following",
+    "accepted_answers": [],
+    "explanation_md": "Al reportar días después, *tomorrow* se transforma en **the next day** o **the following day** (*el día siguiente*).",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "following"
   },
   {
     "lesson_slug": "b1-u8-l2",
     "position": 2,
     "type": "rephrase",
-    "prompt": "Pasa la cita directa a estilo indirecto usando la palabra clave.",
+    "prompt": "Pasa la cita directa a estilo indirecto adaptando también 'yesterday' con la palabra clave.",
     "content": {
-      "original_sentence": "\"I broke the coffee mug by accident,\" Leo said.",
-      "keyword": "admitted"
+      "original_sentence": "\"I received a faulty charger yesterday,\" Carla said.",
+      "keyword": "previous"
     },
-    "answer": "Leo admitted that he had broken the coffee mug by accident.",
+    "answer": "Carla said that she had received a faulty charger the previous day.",
     "accepted_answers": [
-      "Leo admitted he had broken the coffee mug by accident.",
-      "Leo admitted breaking the coffee mug by accident."
+      "Carla said she had received a faulty charger the previous day.",
+      "Carla said that she'd received a faulty charger the previous day."
     ],
-    "explanation_md": "El **Past Simple** (*broke*) retrocede a **Past Perfect** (**had broken**) tras **admitted (that)**.",
-    "grammar": "b1-reported-speech-statements",
-    "vocab": "admit"
+    "explanation_md": "*Received* retrocede a **had received** y *yesterday* pasa a **the previous day** (o *the day before*).",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "previous"
   },
   {
     "lesson_slug": "b1-u8-l2",
     "position": 3,
     "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
+    "prompt": "Escucha y transcribe la queja reportada.",
     "content": {
-      "audio_text": "Several neighbors complained that the music was too loud.",
+      "audio_text": "Several customers complained that the toaster was faulty.",
       "audio_asset_id": null,
-      "hint": "'complained that' + Past Simple"
+      "hint": "'complained that' + 'faulty'"
     },
-    "answer": "Several neighbors complained that the music was too loud.",
-    "accepted_answers": ["Several neighbors complained the music was too loud."],
-    "explanation_md": "**Complain (that)...** (*quejarse de que...*) no lleva la preposición *of* delante de *that*.",
+    "answer": "Several customers complained that the toaster was faulty.",
+    "accepted_answers": [
+      "Several customers complained the toaster was faulty."
+    ],
+    "explanation_md": "**Complain (that)...** (*quejarse de que...*) nunca lleva *of* delante de *that*.",
     "grammar": "b1-reported-speech-statements",
-    "vocab": "complain"
+    "vocab": "faulty"
   },
   {
     "lesson_slug": "b1-u8-l2",
     "position": 4,
     "type": "match_pairs",
-    "prompt": "Conecta cada verbo o sustantivo de reporte con su traducción.",
+    "prompt": "Conecta cada palabra de reclamos y referencias temporales con su traducción.",
     "content": {
       "pairs": [
-        { "en": "admit", "es": "admitir" },
-        { "en": "complain", "es": "quejarse" },
-        { "en": "promise", "es": "prometer" },
-        { "en": "rumor", "es": "rumor" }
+        { "en": "reimburse", "es": "reembolsar" },
+        { "en": "faulty", "es": "defectuoso" },
+        { "en": "beforehand", "es": "de antemano" },
+        { "en": "gossip", "es": "chisme" }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Usar verbos de reporte variados evita repetir *said* en cada oración.",
+    "explanation_md": "Términos muy útiles tanto para reclamos de consumo como para conversaciones cotidianas.",
     "grammar": null,
-    "vocab": "rumor"
+    "vocab": "reimburse"
   },
   {
     "lesson_slug": "b1-u8-l2",
@@ -171,51 +355,204 @@
       "The manager said that the rumor was not true.",
       "The manager said the rumor was not true."
     ],
-    "explanation_md": "*\"The rumor isn't true\"* pasa a **the rumor wasn't true**.",
+    "explanation_md": "*\"The rumor isn't true\"* retrocede a **the rumor wasn't true**.",
     "grammar": "b1-reported-speech-statements",
     "vocab": "rumor"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Adapta 'here' y 'today' al reportar desde otro lugar y otro día.",
+    "content": {
+      "sentence": "Leo told me he was working ___ that day because his office was closed.",
+      "hint": "Cambio de lugar para 'here'",
+      "options": ["there", "here", "this"]
+    },
+    "answer": "there",
+    "accepted_answers": [],
+    "explanation_md": "Cuando ya no estamos en el mismo sitio ni en el mismo día, *here* cambia a **there** y *today* a **that day**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "promise"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena la promesa de la aerolínea sobre el reembolso.",
+    "content": {
+      "words": ["reimburse", "week", "They", "promised", "would", "us", "the", "following", "they"],
+      "translation": "Prometieron que nos reembolsarían la semana siguiente."
+    },
+    "answer": "They promised they would reimburse us the following week",
+    "accepted_answers": [
+      "They promised that they would reimburse us the following week"
+    ],
+    "explanation_md": "*\"We will reimburse you next week\"* cambia a **they would reimburse us the following week**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "reimburse"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige las referencias de tiempo sin adaptar en una frase reportada semanas después.",
+    "content": {
+      "incorrect_sentence": "Last month, Nora promised that she would visit us tomorrow.",
+      "hint": "Si lo prometió el mes pasado ('Last month'), no puede decir 'tomorrow': usa 'the next day' o 'the following day'."
+    },
+    "answer": "Last month, Nora promised that she would visit us the next day.",
+    "accepted_answers": [
+      "Last month, Nora promised that she would visit us the following day.",
+      "Last month, Nora promised she would visit us the next day.",
+      "Last month, Nora promised she would visit us the following day."
+    ],
+    "explanation_md": "Como el evento ocurrió el mes pasado, dejar *tomorrow* contradice el punto de vista actual; debemos cambiarlo a **the next day / the following day**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "promise"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha lo que admitió el organizador y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "He admitted that he hadn't checked the sound system beforehand.",
+      "options": [
+        "He admitted that he hadn't checked the sound system beforehand.",
+        "He promised that he will check the sound system tomorrow.",
+        "She complained that they hadn't paid the musicians beforehand."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "He admitted that he hadn't checked the sound system beforehand.",
+    "accepted_answers": [],
+    "explanation_md": "**Admitted that he hadn't checked ... beforehand** (*admitió que no había revisado ... de antemano*) usa Past Perfect negativo.",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "beforehand"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el cambio correcto para 'this evening' en estilo indirecto.",
+    "content": {
+      "sentence": "Paula mentioned that she was flying to Lima ___ evening.",
+      "hint": "El demostrativo 'this' pasa a...",
+      "options": ["that", "this", "those"]
+    },
+    "answer": "that",
+    "accepted_answers": [],
+    "explanation_md": "En Reported Speech, los demostrativos cercanos se alejan: **this -> that** (*this evening -> that evening*) y **these -> those**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "admit"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre los chismes de oficina.",
+    "content": {
+      "words": ["gossip", "office", "ignored", "She", "said", "she", "always"],
+      "translation": "Ella dijo que siempre ignoraba los chismes de oficina."
+    },
+    "answer": "She said she always ignored office gossip",
+    "accepted_answers": [
+      "She said that she always ignored office gossip"
+    ],
+    "explanation_md": "Recuerda que **gossip** (*chisme / chismes*) es un sustantivo incontable en inglés (nunca *gossips*).",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "gossip"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Admitió que había llegado allí dos horas antes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Admitió que había llegado allí dos horas antes."
+    },
+    "answer": "He admitted that he had arrived there two hours before.",
+    "accepted_answers": [
+      "He admitted he had arrived there two hours before.",
+      "He admitted that he had arrived there two hours earlier.",
+      "She admitted that she had arrived there two hours before.",
+      "She admitted she had arrived there two hours before.",
+      "She admitted that she had arrived there two hours earlier."
+    ],
+    "explanation_md": "*\"I arrived here two hours ago\"* transforma *here* en **there** y *ago* en **before / earlier**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "admit"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición sobrante después de 'complained' antes de 'that'.",
+    "content": {
+      "incorrect_sentence": "The guests complained of that the heater wasn't working that night.",
+      "hint": "En español decimos 'se quejaron DE que', pero en inglés nunca va preposición antes de 'that'."
+    },
+    "answer": "The guests complained that the heater wasn't working that night.",
+    "accepted_answers": [
+      "The guests complained the heater wasn't working that night.",
+      "The guests complained that the heater was not working that night."
+    ],
+    "explanation_md": "¡Error típico de traducción literal! En inglés jamás ponemos preposición (*of / about*) delante de una cláusula con **that**: **complained that...**",
+    "grammar": "b1-reported-speech-statements",
+    "vocab": "complain"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato sobre la semana anterior y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Martin told us he had returned the faulty screen the previous week.",
+      "options": [
+        "Martin told us he had returned the faulty screen the previous week.",
+        "Martin told us he will buy a faulty screen next week.",
+        "Martin said us he returned the new keyboard last night."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Martin told us he had returned the faulty screen the previous week.",
+    "accepted_answers": [],
+    "explanation_md": "*Last week* se convierte en **the previous week** (o *the week before*) junto con **had returned**.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "previous"
+  },
+  {
+    "lesson_slug": "b1-u8-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adverbio que significa 'de antemano'.",
+    "content": {
+      "sentence": "She told me we should book tickets ___ because concerts sell out fast.",
+      "hint": "Equivale a 'in advance' / 'previamente'",
+      "options": ["beforehand", "following", "ago"]
+    },
+    "answer": "beforehand",
+    "accepted_answers": [],
+    "explanation_md": "**Beforehand** (*de antemano / con anticipación*) es un adverbio muy natural al planificar o reportar recomendaciones.",
+    "grammar": "b1-reported-speech-time-place-shifts",
+    "vocab": "beforehand"
   },
 
   {
     "lesson_slug": "b1-u8-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee el resumen de la reunión vecinal y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta indirecta cerrada eligiendo el conector adecuado.",
     "content": {
-      "passage_md": "Yesterday evening, the city council held an open meeting about the central square renovation. First, the chief architect **announced** that construction **would** begin in April and **confirmed** that none of the old oak trees would be cut down. During the Q&A session, a shop owner **asked whether** the street would remain open to pedestrians, and the architect assured her that all sidewalks would stay accessible. Finally, the coordinator **apologized** for starting fifteen minutes late and **asked** attendees **to fill in** a short feedback form before leaving.",
-      "questions": [
-        {
-          "prompt": "What did the chief architect confirm about the old oak trees?",
-          "options": [
-            "That none of them would be cut down",
-            "That all of them had already been removed",
-            "That they would be moved to another city"
-          ],
-          "answer": "That none of them would be cut down"
-        },
-        {
-          "prompt": "What did the shop owner ask?",
-          "options": [
-            "Whether the street would remain open to pedestrians",
-            "Why the meeting had been canceled",
-            "How much the feedback form cost"
-          ],
-          "answer": "Whether the street would remain open to pedestrians"
-        },
-        {
-          "prompt": "What did the coordinator ask attendees to do at the end?",
-          "options": [
-            "To fill in a short feedback form before leaving",
-            "To come back fifteen minutes earlier the next morning",
-            "To plant oak trees in April"
-          ],
-          "answer": "To fill in a short feedback form before leaving"
-        }
-      ]
+      "sentence": "The receptionist asked us ___ we needed a taxi to the station.",
+      "hint": "En preguntas reportadas de Sí/No usamos 'if' o...",
+      "options": ["whether", "that", "what"]
     },
-    "answer": null,
+    "answer": "whether",
     "accepted_answers": [],
-    "explanation_md": "El resumen integra declaraciones (**announced/confirmed that... would**), preguntas cerradas (**asked whether...**) y pedidos (**asked attendees to fill in**).",
+    "explanation_md": "Para reportar preguntas cerradas (*\"Do you need a taxi?\"*) nunca usamos *that*, sino **if** o **whether** (*si*).",
     "grammar": "b1-reported-questions-commands",
     "vocab": "whether"
   },
@@ -229,10 +566,12 @@
       "hint": "En Reported Questions quitamos 'did', aplicamos backshift y usamos orden afirmativo."
     },
     "answer": "The interviewer asked me where I had worked before.",
-    "accepted_answers": ["The interviewer asked me where I worked before."],
-    "explanation_md": "¡Error crucial de B1! Al reportar una pregunta **eliminamos `do/does/did`** y mantenemos **sujeto + verbo** sin signo `?`: **asked me where I had worked**.",
+    "accepted_answers": [
+      "The interviewer asked me where I worked before."
+    ],
+    "explanation_md": "¡Regla número uno de Reported Questions! Al reportar una pregunta **eliminamos `do/does/did`** y mantenemos **sujeto + verbo** sin signo `?`: **asked me where I had worked**.",
     "grammar": "b1-reported-questions-commands",
-    "vocab": "confirm"
+    "vocab": "inquire"
   },
   {
     "lesson_slug": "b1-u8-l3",
@@ -247,9 +586,9 @@
     "accepted_answers": [
       "Sofia asked me whether I'd confirmed the hotel booking."
     ],
-    "explanation_md": "Las preguntas de *Yes/No* se introducen con **if** o **whether**, sin inversión auxiliar: **whether I had confirmed...**",
+    "explanation_md": "*\"Have you confirmed...?\"* pierde la inversión interrogativa y retrocede a **whether I had confirmed...**",
     "grammar": "b1-reported-questions-commands",
-    "vocab": "whether"
+    "vocab": "confirm"
   },
   {
     "lesson_slug": "b1-u8-l3",
@@ -257,41 +596,745 @@
     "type": "listen_choose",
     "prompt": "Escucha la instrucción reportada y selecciona la opción exacta.",
     "content": {
-      "audio_text": "The flight attendant told passengers not to unfasten their seatbelts.",
+      "audio_text": "The flight attendant instructed passengers not to unfasten their seatbelts.",
       "options": [
-        "The flight attendant told passengers not to unfasten their seatbelts.",
+        "The flight attendant instructed passengers not to unfasten their seatbelts.",
         "The flight attendant asked passengers whether they had seatbelts.",
         "The pilot announced that passengers didn't need seatbelts."
       ],
       "audio_asset_id": null
     },
-    "answer": "The flight attendant told passengers not to unfasten their seatbelts.",
+    "answer": "The flight attendant instructed passengers not to unfasten their seatbelts.",
     "accepted_answers": [],
-    "explanation_md": "Las órdenes o pedidos negativos se reportan con **told / asked + persona + not to + verbo base**.",
+    "explanation_md": "Las instrucciones negativas se reportan con **told / asked / instructed + persona + not to + verbo base**.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "instruct"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada verbo formal o sustantivo con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "inquire", "es": "consultar formalmente" },
+        { "en": "demand", "es": "exigir" },
+        { "en": "prohibit", "es": "prohibir oficialmente" },
+        { "en": "questionnaire", "es": "cuestionario" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos precisos para reportar consultas, exigencias y reglamentos en registro formal.",
+    "grammar": null,
+    "vocab": "questionnaire"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena el pedido formal para completar el cuestionario.",
+    "content": {
+      "words": ["complete", "asked", "visitors", "She", "to", "a", "short", "questionnaire"],
+      "translation": "Ella pidió a los visitantes que completaran un breve cuestionario."
+    },
+    "answer": "She asked visitors to complete a short questionnaire",
+    "accepted_answers": [],
+    "explanation_md": "En español usamos subjuntivo (*pidió que completaran*), pero en inglés es **ask + persona + to + infinitivo** (**asked visitors to complete**).",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "questionnaire"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Un turista consultó a qué hora abría el museo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Un turista consultó a qué hora abría el museo."
+    },
+    "answer": "A tourist inquired what time the museum opened.",
+    "accepted_answers": [
+      "A tourist asked what time the museum opened.",
+      "A tourist inquired at what time the museum opened."
+    ],
+    "explanation_md": "Observa el orden afirmativo tras *what time*: **what time the museum opened** (nunca *what time did the museum open*).",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "inquire"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración reportando una exigencia.",
+    "content": {
+      "sentence": "Angry passengers demanded ___ why the flight had been canceled.",
+      "hint": "'demand' va seguido de 'to + infinitivo'",
+      "options": ["to know", "knowing", "for knowing"]
+    },
+    "answer": "to know",
+    "accepted_answers": [],
+    "explanation_md": "**Demand to know + WH- + sujeto + verbo** (*exigir saber por qué...*) es una colocación muy frecuente en noticias.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "demand"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la posición de 'not' en un pedido negativo en estilo indirecto.",
+    "content": {
+      "incorrect_sentence": "The librarian told the students to not eat inside the reading room.",
+      "hint": "En pedidos negativos estándar colocamos 'not' ANTES de 'to'."
+    },
+    "answer": "The librarian told the students not to eat inside the reading room.",
+    "accepted_answers": [],
+    "explanation_md": "El patrón estándar en exámenes B1 es **tell / ask + persona + not to + verbo** (**told the students not to eat**).",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "prohibit"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre lo que anunció el coordinador.",
+    "content": {
+      "words": ["apologized", "starting", "and", "He", "late", "for", "announced", "the", "winner"],
+      "translation": "Pidió disculpas por empezar tarde y anunció al ganador."
+    },
+    "answer": "He apologized for starting late and announced the winner",
+    "accepted_answers": [],
+    "explanation_md": "Nota la construcción **apologize for + verbo-ing** (**apologized for starting late**) combinada con **announced**.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "apologize"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el pedido formal reportado.",
+    "content": {
+      "audio_text": "The hotel manager requested guests to show their room cards.",
+      "audio_asset_id": null,
+      "hint": "'requested guests to show'"
+    },
+    "answer": "The hotel manager requested guests to show their room cards.",
+    "accepted_answers": [],
+    "explanation_md": "**Request + persona + to + infinitivo** funciona igual que *ask* pero en un registro más formal.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "request"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura correcta con 'prohibit'.",
+    "content": {
+      "sentence": "Park rules prohibit visitors ___ lighting fires near the trees.",
+      "hint": "Patrón fijo: 'prohibit somebody ___ doing something'",
+      "options": ["from", "to", "of"]
+    },
+    "answer": "from",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *forbid somebody to do*, el verbo **prohibit** usa el patrón **prohibit somebody from + verbo-ing**.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "prohibit"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella me preguntó dónde estaba la salida principal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella me preguntó dónde estaba la salida principal."
+    },
+    "answer": "She asked me where the main exit was.",
+    "accepted_answers": [
+      "She asked where the main exit was."
+    ],
+    "explanation_md": "¡Cuidado con el verbo *to be* al final! En español decimos *dónde estaba la salida*, pero en inglés va el sujeto antes del verbo: **where the main exit was** (nunca *where was the main exit*).",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "request"
+  },
+  {
+    "lesson_slug": "b1-u8-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el anuncio escolar y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The principal announced that final grades would be posted on Friday.",
+      "options": [
+        "The principal announced that final grades would be posted on Friday.",
+        "The principal asked why final grades had been deleted on Friday.",
+        "The secretary confirmed whether the school was closed on Monday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The principal announced that final grades would be posted on Friday.",
+    "accepted_answers": [],
+    "explanation_md": "**Announced that ... would be posted** combina Reported Speech con voz pasiva futura (*will be posted -> would be posted*).",
     "grammar": "b1-reported-questions-commands",
     "vocab": "announce"
   },
   {
     "lesson_slug": "b1-u8-l3",
-    "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un mensaje de 50–90 palabras a un amigo contándole una conversación reciente (por ejemplo, con un profesor, médico o jefe). Incluye al menos dos declaraciones en Reported Speech, una pregunta indirecta ('asked me if/whether/where...') y un pedido ('told/asked me to...').",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta indirecta.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de 'said (that)' vs. 'told me (that)' con backshift",
-        "Una pregunta reportada con orden sujeto + verbo y sin signo '?'",
-        "Un pedido o consejo reportado con 'asked/told + persona + (not) to + verbo'",
-        "Vocabulario de reporte (explain, promise, confirm, apologize)"
-      ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "Hi Nico! I spoke to Professor Vega after class today because you missed the seminar. First, she apologized for changing the room at the last minute and explained that the projector had broken. Then she asked me whether you were feeling better, and I told her you would return on Thursday. Finally, she asked me to remind you to upload your essay summary before Friday noon."
+      "audio_text": "My doctor asked me whether I was sleeping eight hours a night.",
+      "audio_asset_id": null,
+      "hint": "'asked me whether I was sleeping'"
+    },
+    "answer": "My doctor asked me whether I was sleeping eight hours a night.",
+    "accepted_answers": [
+      "My doctor asked me whether I was sleeping 8 hours a night."
+    ],
+    "explanation_md": "*\"Are you sleeping eight hours a night?\"* pasa a orden afirmativo con **whether I was sleeping...**",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "confirm"
+  },
+
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el patrón correcto después del verbo 'refuse'.",
+    "content": {
+      "sentence": "The driver refused ___ the fine because the sign was hidden.",
+      "hint": "'refuse' va seguido de 'to + infinitivo'",
+      "options": ["to pay", "paying", "for paying"]
+    },
+    "answer": "to pay",
+    "accepted_answers": [],
+    "explanation_md": "**Refuse** pertenece al grupo de verbos que exigen **to + infinitivo** (**refused to pay** = *se negó a pagar*).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "refuse"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "type": "fill_blank",
+    "position": 2,
+    "prompt": "Completa la oración con el patrón correcto de 'deny'.",
+    "content": {
+      "sentence": "The suspect strongly denied ___ the confidential files.",
+      "hint": "'deny' funciona como 'suggest' y 'admit': lleva verbo con '-ing'",
+      "options": ["stealing", "to steal", "steal"]
+    },
+    "answer": "stealing",
+    "accepted_answers": [],
+    "explanation_md": "**Deny** (*negar haber hecho algo*) va seguido de **verbo-ing** (**denied stealing**), nunca de *to + infinitivo*.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "deny"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Resume la frase directa usando 'insisted' con su preposición obligatoria.",
+    "content": {
+      "original_sentence": "\"No, really, let me pay for dinner!\" Elena said.",
+      "keyword": "insisted"
+    },
+    "answer": "Elena insisted on paying for dinner.",
+    "accepted_answers": [
+      "Elena insisted on paying for the dinner."
+    ],
+    "explanation_md": "En español decimos *insistió en pagar*; en inglés la preposición es **on**, seguida de **-ing**: **insisted on paying**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "insist"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 4,
+    "type": "error_correction",
+    "prompt": "Corrige el error muy frecuente con el verbo 'suggest'.",
+    "content": {
+      "incorrect_sentence": "Our coach encouraged us and suggested to practice early on Saturday.",
+      "hint": "'encourage somebody to do' es correcto, pero 'suggest' JAMÁS lleva 'to + infinitivo'."
+    },
+    "answer": "Our coach encouraged us and suggested practicing early on Saturday.",
+    "accepted_answers": [
+      "Our coach encouraged us and suggested that we practice early on Saturday."
+    ],
+    "explanation_md": "¡Trampa clásica de B1! **Suggest** nunca acepta *to + infinitivo*; usamos **suggest + verbo-ing** (**suggested practicing**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "encourage"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada verbo de reporte con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "persuade", "es": "persuadir / convencer" },
+        { "en": "accuse", "es": "acusar" },
+        { "en": "blame", "es": "culpar" },
+        { "en": "urge", "es": "instar / pedir con urgencia" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Relatar conversaciones reales combinando declaraciones, preguntas y encargos consolida todo el sistema de Reported Speech.",
+    "explanation_md": "Dominar estos verbos y sus preposiciones (*accuse of, blame for, persuade/urge somebody to*) eleva de inmediato tu nivel expresivo.",
+    "grammar": null,
+    "vocab": "persuade"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración con el patrón 'persuade + persona + to + verbo'.",
+    "content": {
+      "words": ["join", "persuaded", "My", "sister", "me", "to", "the", "choir"],
+      "translation": "Mi hermana me convenció de unirme al coro."
+    },
+    "answer": "My sister persuaded me to join the choir",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *me convenció DE unirme*, pero en inglés es **persuade + persona + to + infinitivo** (**persuaded me to join**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "persuade"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la preposición fija que exige el verbo 'accuse'.",
+    "content": {
+      "sentence": "The auditor accused the company ___ hiding financial losses.",
+      "hint": "'accuse somebody ___ doing something'",
+      "options": ["of", "for", "to"]
+    },
+    "answer": "of",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la diferencia: **accuse somebody OF + -ing** (*acusar de*) frente a **blame somebody FOR + -ing** (*culpar por*).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "accuse"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No me culpes por perder el tren.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No me culpes por perder el tren."
+    },
+    "answer": "Don't blame me for missing the train.",
+    "accepted_answers": [
+      "Do not blame me for missing the train."
+    ],
+    "explanation_md": "El patrón exacto es **blame + persona + for + verbo-ing** (**blame me for missing**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "blame"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte policial y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "The hacker eventually confessed to entering the private server.",
+      "options": [
+        "The hacker eventually confessed to entering the private server.",
+        "The hacker strongly denied entering the public library.",
+        "The director threatened to close the private server."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The hacker eventually confessed to entering the private server.",
+    "accepted_answers": [],
+    "explanation_md": "En **confess to + verbo-ing**, *to* es preposición (*confesó haber entrado* -> **confessed to entering**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "confess"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración con el verbo 'threaten'.",
+    "content": {
+      "words": ["cancel", "threatened", "They", "to", "the", "contract", "immediately"],
+      "translation": "Amenazaron con cancelar el contrato de inmediato."
+    },
+    "answer": "They threatened to cancel the contract immediately",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *amenazar CON hacer*, pero en inglés **threaten** lleva **to + infinitivo** (**threatened to cancel**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "threaten"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el error al omitir la persona después de 'encourage'.",
+    "content": {
+      "incorrect_sentence": "My English teacher always encouraged to read short stories aloud.",
+      "hint": "'encourage' con infinitivo necesita mencionar a QUIÉN alentó (por ejemplo, 'us' o 'me')."
+    },
+    "answer": "My English teacher always encouraged us to read short stories aloud.",
+    "accepted_answers": [
+      "My English teacher always encouraged me to read short stories aloud.",
+      "My English teacher always encouraged students to read short stories aloud."
+    ],
+    "explanation_md": "Verbos como **encourage, advise, remind, warn, urge** exigen objeto personal antes del infinitivo: **encouraged us to read**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "encourage"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia de protección civil con 'urge'.",
+    "content": {
+      "sentence": "Local authorities urged residents ___ indoors during the storm.",
+      "hint": "'urge + persona + to + infinitivo'",
+      "options": ["to stay", "staying", "stay"]
+    },
+    "answer": "to stay",
+    "accepted_answers": [],
+    "explanation_md": "**Urge + persona + to + verbo** (*instar a alguien a hacer algo*): **urged residents to stay indoors**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "urge"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'confess'.",
+    "content": {
+      "audio_text": "Lucas confessed that he had forgotten his mother's birthday.",
+      "audio_asset_id": null,
+      "hint": "'confessed that he had forgotten'"
+    },
+    "answer": "Lucas confessed that he had forgotten his mother's birthday.",
+    "accepted_answers": [
+      "Lucas confessed he had forgotten his mother's birthday."
+    ],
+    "explanation_md": "**Confess** también admite una cláusula con **that + Past Perfect** (**confessed that he had forgotten**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "confess"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Él negó haber roto la ventana.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Él negó haber roto la ventana."
+    },
+    "answer": "He denied breaking the window.",
+    "accepted_answers": [
+      "He denied having broken the window.",
+      "He denied that he had broken the window."
+    ],
+    "explanation_md": "En inglés **He denied breaking the window** expresa con total naturalidad *Él negó haber roto la ventana*.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "deny"
+  },
+  {
+    "lesson_slug": "b1-u8-l4",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo médico reportado y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Doctors urged commuters to wear masks when air quality dropped.",
+      "options": [
+        "Doctors urged commuters to wear masks when air quality dropped.",
+        "Doctors blamed commuters for wearing masks when air quality improved.",
+        "Commuters refused to leave home until the train arrived."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Doctors urged commuters to wear masks when air quality dropped.",
+    "accepted_answers": [],
+    "explanation_md": "**Urged commuters to wear** resume una recomendación urgente de salud pública.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "urge"
+  },
+
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica de la conferencia de prensa y responde las preguntas.",
+    "content": {
+      "passage_md": "At yesterday's **press conference**, GreenPort's director addressed a serious **allegation** regarding noise near the harbor. Reporters **asked whether** the company had ignored safety limits, but she denied breaking any law and explained that the conflict had started from a **misunderstanding** over night schedules. However, two neighbors **contradicted** her version and accused the firm of **exaggerating** its noise-reduction figures. After a long **dispute**, both sides reached a **settlement** instead of waiting for a court **verdict**: the director **assured** residents that night loading would stop and **pledged** to install sound barriers.",
+      "questions": [
+        {
+          "prompt": "How did GreenPort's director explain the origin of the conflict at the press conference?",
+          "options": [
+            "She said it had started from a misunderstanding over night schedules",
+            "She confessed to breaking every environmental law",
+            "She blamed the court verdict for closing the harbor"
+          ],
+          "answer": "She said it had started from a misunderstanding over night schedules"
+        },
+        {
+          "prompt": "What did the two neighbors accuse the company of doing?",
+          "options": [
+            "Exaggerating its noise-reduction figures",
+            "Canceling the press conference without warning",
+            "Installing too many sound barriers on the beach"
+          ],
+          "answer": "Exaggerating its noise-reduction figures"
+        },
+        {
+          "prompt": "How was the dispute resolved in the end?",
+          "options": [
+            "They reached a settlement, and the director pledged to stop night loading and install sound barriers",
+            "A judge announced a severe prison verdict that afternoon",
+            "Residents agreed to move away from the harbor"
+          ],
+          "answer": "They reached a settlement, and the director pledged to stop night loading and install sound barriers"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La crónica integra **asked whether...**, **denied breaking**, **accused the firm of exaggerating**, **assured residents that...** y **pledged to install**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "press conference"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el patrón correcto de 'assure'.",
+    "content": {
+      "sentence": "Customer support assured ___ that the overcharge was only a misunderstanding.",
+      "hint": "Igual que 'tell', el verbo 'assure' exige mencionar a la persona antes de 'that'",
+      "options": ["me", "to me", "that"]
+    },
+    "answer": "me",
+    "accepted_answers": [],
+    "explanation_md": "**Assure** funciona como *tell*: lleva siempre objeto personal directo sin *to* (**assured me that...** = *me aseguró que...*).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "assure"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el compromiso asumido en la conferencia.",
+    "content": {
+      "words": ["plant", "mayor", "pledged", "to", "five", "The", "thousand", "trees"],
+      "translation": "La alcaldesa se comprometió a plantar cinco mil árboles."
+    },
+    "answer": "The mayor pledged to plant five thousand trees",
+    "accepted_answers": [],
+    "explanation_md": "**Pledge** (*comprometerse formalmente / prometer*) sigue el patrón **pledge + to + infinitivo** (**pledged to plant**).",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "pledge"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Transforma la pregunta de los periodistas a estilo indirecto usando la palabra clave.",
+    "content": {
+      "original_sentence": "\"When will the judge announce the verdict?\" reporters asked.",
+      "keyword": "would"
+    },
+    "answer": "Reporters asked when the judge would announce the verdict.",
+    "accepted_answers": [
+      "The reporters asked when the judge would announce the verdict."
+    ],
+    "explanation_md": "Quitamos la inversión de *will* y la marca de pregunta: **when + sujeto (`the judge`) + would + verbo (`announce`)**.",
     "grammar": "b1-reported-questions-commands",
-    "vocab": "apologize"
+    "vocab": "verdict"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término jurídico o periodístico con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "allegation", "es": "acusación sin probar" },
+        { "en": "dispute", "es": "disputa / conflicto" },
+        { "en": "verdict", "es": "veredicto / fallo" },
+        { "en": "settlement", "es": "acuerdo / conciliación" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro sustantivos clave para entender crónicas legales, acuerdos laborales y debates públicos.",
+    "grammar": null,
+    "vocab": "settlement"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar 'assure' sin objeto personal.",
+    "content": {
+      "incorrect_sentence": "The airline assured that our luggage would arrive on the next flight.",
+      "hint": "'assure' funciona como 'tell': necesita indicar A QUIÉN aseguró ('us')."
+    },
+    "answer": "The airline assured us that our luggage would arrive on the next flight.",
+    "accepted_answers": [
+      "The airline assured us our luggage would arrive on the next flight.",
+      "The airline assured passengers that their luggage would arrive on the next flight."
+    ],
+    "explanation_md": "En español podemos decir *La aerolínea aseguró que...*, pero en inglés **assure** exige receptor: **assured us (that)...**",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "assure"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta reportada sobre las cifras exageradas.",
+    "content": {
+      "sentence": "The interviewer asked him why ___ the sales figures.",
+      "hint": "Orden afirmativo en Reported Questions: sujeto + Past Perfect",
+      "options": ["he had exaggerated", "had he exaggerated", "did he exaggerate"]
+    },
+    "answer": "he had exaggerated",
+    "accepted_answers": [],
+    "explanation_md": "Después de **why**, mantenemos el orden afirmativo **sujeto + verbo**: **why he had exaggerated**.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "exaggerate"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Todo comenzó por un simple malentendido.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Todo comenzó por un simple malentendido."
+    },
+    "answer": "Everything started because of a simple misunderstanding.",
+    "accepted_answers": [
+      "It all started because of a simple misunderstanding.",
+      "Everything began because of a simple misunderstanding.",
+      "Everything started from a simple misunderstanding."
+    ],
+    "explanation_md": "**A simple misunderstanding** (*un simple malentendido*) es contable en inglés y lleva el artículo **a**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "misunderstanding"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento del debate y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "New evidence contradicted what the witness had claimed earlier.",
+      "options": [
+        "New evidence contradicted what the witness had claimed earlier.",
+        "New evidence confirmed every word the witness had said earlier.",
+        "The spokesperson exaggerated what the mayor will announce tomorrow."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "New evidence contradicted what the witness had claimed earlier.",
+    "accepted_answers": [],
+    "explanation_md": "**Contradicted what the witness had claimed** usa Past Perfect para la afirmación anterior.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "contradict"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta indirecta sobre la acusación.",
+    "content": {
+      "words": ["allegation", "asked", "They", "whether", "was", "the", "based", "on", "facts"],
+      "translation": "Preguntaron si la acusación estaba basada en hechos."
+    },
+    "answer": "They asked whether the allegation was based on facts",
+    "accepted_answers": [],
+    "explanation_md": "Después de **whether**, el sujeto completo (**the allegation**) precede al verbo (**was based**).",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "allegation"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón verbal después de 'warned us' en estilo indirecto.",
+    "content": {
+      "incorrect_sentence": "Our lawyer warned us to not exaggerate our losses during the dispute.",
+      "hint": "Coloca 'not' delante de 'to' en advertencias negativas."
+    },
+    "answer": "Our lawyer warned us not to exaggerate our losses during the dispute.",
+    "accepted_answers": [],
+    "explanation_md": "**Warn + persona + not to + verbo** (**warned us not to exaggerate**) es la estructura estándar para advertencias negativas.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "dispute"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre la conferencia de prensa.",
+    "content": {
+      "audio_text": "The minister called a press conference to deny the allegation.",
+      "audio_asset_id": null,
+      "hint": "'called a press conference to deny the allegation'"
+    },
+    "answer": "The minister called a press conference to deny the allegation.",
+    "accepted_answers": [],
+    "explanation_md": "La colocación natural en inglés para *convocar una conferencia de prensa* es **call / hold a press conference**.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "press conference"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa el pedido indirecto del mediador durante el conflicto.",
+    "content": {
+      "sentence": "The mediator asked both sides ___ interrupting each other during the talks.",
+      "hint": "'ask + persona + to + infinitivo' (y luego 'stop + -ing')",
+      "options": ["to stop", "stopping", "for stopping"]
+    },
+    "answer": "to stop",
+    "accepted_answers": [],
+    "explanation_md": "**Asked both sides to stop** aplica el patrón **ask + objeto + to + infinitivo** para pedidos.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "dispute"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El abogado nos aconsejó aceptar el acuerdo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El abogado nos aconsejó aceptar el acuerdo."
+    },
+    "answer": "The lawyer advised us to accept the settlement.",
+    "accepted_answers": [
+      "Our lawyer advised us to accept the settlement."
+    ],
+    "explanation_md": "**Advise + persona + to + infinitivo** (**advised us to accept the settlement**) reporta consejos de forma directa y clara.",
+    "grammar": "b1-reporting-verbs-patterns",
+    "vocab": "settlement"
+  },
+  {
+    "lesson_slug": "b1-u8-l5",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión judicial y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Journalists asked the family whether they would appeal the verdict.",
+      "options": [
+        "Journalists asked the family whether they would appeal the verdict.",
+        "Journalists told the family why would they appeal the verdict.",
+        "The judge promised the family that he had forgotten the verdict."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Journalists asked the family whether they would appeal the verdict.",
+    "accepted_answers": [],
+    "explanation_md": "*\"Will you appeal the verdict?\"* se reporta sin inversión: **asked the family whether they would appeal the verdict**.",
+    "grammar": "b1-reported-questions-commands",
+    "vocab": "verdict"
   }
 ]

@@ -18,274 +18,1280 @@
   {
     "lesson_slug": "b1-u9-l1",
     "position": 2,
-    "type": "word_order",
-    "prompt": "Ordena la oración combinando 'look forward to' con '-ing'.",
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre relativo para esta cláusula explicativa entre comas.",
     "content": {
-      "words": ["am", "I", "looking", "forward", "to", "meeting", "your", "friends"],
-      "translation": "Tengo muchas ganas de conocer a tus amigos."
+      "sentence": "The old clock tower, ___ dates from 1880, is our city's main landmark.",
+      "hint": "Después de coma para cosas u objetos, nunca podemos usar 'that'",
+      "options": ["which", "that", "who"]
     },
-    "answer": "I am looking forward to meeting your friends",
-    "accepted_answers": ["I'm looking forward to meeting your friends"],
-    "explanation_md": "En **look forward to**, la palabra *to* es preposición, por lo que el verbo que sigue lleva **-ing** (**meeting**).",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "look forward to"
+    "answer": "which",
+    "accepted_answers": [],
+    "explanation_md": "En las **Non-Defining Relative Clauses** (entre comas) agregamos información adicional y para cosas usamos **which** (**jamás `that`**).",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "landmark"
   },
   {
     "lesson_slug": "b1-u9-l1",
     "position": 3,
-    "type": "error_correction",
-    "prompt": "Corrige el pronombre relativo prohibido después de coma (Non-Defining Relative Clause).",
+    "type": "fill_blank",
+    "prompt": "Completa con el relativo que identifica a una persona.",
     "content": {
-      "incorrect_sentence": "My cousin, that is fluent in Japanese, works as a translator.",
-      "hint": "En cláusulas explicativas entre comas nunca podemos usar 'that'."
+      "sentence": "The architect ___ restored this historic theater won an international award.",
+      "hint": "Se refiere a una persona ('The architect') que realiza la acción",
+      "options": ["who", "which", "whose"]
     },
-    "answer": "My cousin, who is fluent in Japanese, works as a translator.",
+    "answer": "who",
     "accepted_answers": [],
-    "explanation_md": "En **Non-Defining Relative Clauses** (entre comas) usamos **who** para personas y **which** para cosas, **jamás `that`**.",
+    "explanation_md": "En cláusulas especificativas (*defining*) sin comas usamos **who** (o *that*) para identificar a la persona de la que hablamos (**The architect who restored...**).",
     "grammar": "b1-defining-non-defining-relatives",
-    "vocab": "fluent"
+    "vocab": "architect"
   },
   {
     "lesson_slug": "b1-u9-l1",
     "position": 4,
+    "type": "fill_blank",
+    "prompt": "Selecciona el relativo adecuado para referirte a un lugar donde ocurre algo.",
+    "content": {
+      "sentence": "This is the community center ___ local residents hold weekly meetings.",
+      "hint": "Indica 'en donde' los residentes se reúnen",
+      "options": ["where", "which", "who"]
+    },
+    "answer": "where",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **where** cuando el sustantivo de lugar funciona como ubicación de la acción (*en donde se reúnen*), seguido de **sujeto + verbo**.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "resident"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el fundador de la organización.",
+    "content": {
+      "words": ["interviewed", "I", "the", "founder", "whose", "charity", "builds", "rural", "schools."],
+      "translation": "Entrevisté al fundador cuya organización benéfica construye escuelas rurales."
+    },
+    "answer": "I interviewed the founder whose charity builds rural schools.",
+    "accepted_answers": [],
+    "explanation_md": "**Whose charity** (*cuya organización benéfica*) une al poseedor (**the founder**) con lo poseído sin usar artículos intermedios.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "founder"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración combinando 'look forward to' y una cláusula relativa.",
+    "content": {
+      "words": ["are", "We", "looking", "forward", "to", "meeting", "the", "neighbors", "who", "moved", "in."],
+      "translation": "Tenemos muchas ganas de conocer a los vecinos que se mudaron."
+    },
+    "answer": "We are looking forward to meeting the neighbors who moved in.",
+    "accepted_answers": [
+      "We're looking forward to meeting the neighbors who moved in."
+    ],
+    "explanation_md": "Recuerda que en **look forward to** la palabra *to* es preposición y exige **-ing** (**meeting**), seguida de la cláusula **who moved in**.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "look forward to"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 7,
     "type": "translate_write",
-    "prompt": "Traduce al inglés: Me llevo bien con la vecina que vive en el piso de arriba.",
+    "prompt": "Traduce al inglés: Me llevo bien con los vecinos que viven en el piso de arriba.",
     "content": {
       "direction": "es-en",
-      "source_text": "Me llevo bien con la vecina que vive en el piso de arriba."
+      "source_text": "Me llevo bien con los vecinos que viven en el piso de arriba."
     },
-    "answer": "I get along with the neighbor who lives upstairs.",
+    "answer": "I get along with the neighbors who live upstairs.",
     "accepted_answers": [
-      "I get along with the neighbor that lives upstairs.",
-      "I get along well with the neighbor who lives upstairs."
+      "I get along with the neighbors that live upstairs.",
+      "I get along well with the neighbors who live upstairs.",
+      "I get along well with the neighbors that live upstairs."
     ],
-    "explanation_md": "Para mencionar con quién te llevas bien, agregamos **with**: **get along with somebody**.",
+    "explanation_md": "Para mencionar con quién te llevas bien añadimos **with** (**get along with**), y conectamos *que viven* con **who live** o **that live**.",
     "grammar": "b1-defining-non-defining-relatives",
     "vocab": "get along"
   },
   {
     "lesson_slug": "b1-u9-l1",
-    "position": 5,
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi prima, que creció en Montreal, es completamente bilingüe.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi prima, que creció en Montreal, es completamente bilingüe."
+    },
+    "answer": "My cousin, who grew up in Montreal, is completely bilingual.",
+    "accepted_answers": [
+      "My cousin, who grew up in Montreal, is fully bilingual."
+    ],
+    "explanation_md": "Al ir entre comas (*Non-Defining Relative Clause*), es obligatorio usar **who** (*My cousin, **who** grew up...*) y nunca *that*.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "bilingual"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella trabaja con guías que hablan tres idiomas con fluidez.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella trabaja con guías que hablan tres idiomas con fluidez."
+    },
+    "answer": "She works with guides who are fluent in three languages.",
+    "accepted_answers": [
+      "She works with guides that are fluent in three languages.",
+      "She works with guides who speak three languages fluently.",
+      "She works with guides that speak three languages fluently."
+    ],
+    "explanation_md": "En inglés natural expresamos fluidez con **be fluent in + idioma** (**who are fluent in three languages**) o con el adverbio *fluently* al final.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "fluent"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo prohibido después de coma.",
+    "content": {
+      "incorrect_sentence": "Our neighbor, that is a professional chef, baked bread for everyone.",
+      "hint": "En cláusulas explicativas entre comas nunca se usa 'that'"
+    },
+    "answer": "Our neighbor, who is a professional chef, baked bread for everyone.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la información va entre comas (**Non-Defining Relative Clause**), debemos usar **who** para personas y **which** para cosas, nunca *that*.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "neighbor"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el error al expresar posesión en la cláusula relativa.",
+    "content": {
+      "incorrect_sentence": "I met a young architect who her designs won the national contest.",
+      "hint": "Reemplaza 'who her' por el único pronombre relativo posesivo en inglés"
+    },
+    "answer": "I met a young architect whose designs won the national contest.",
+    "accepted_answers": [],
+    "explanation_md": "Un error típico del español (*que sus diseños*) es escribir *who her* o *that her*. En inglés siempre usamos **whose + sustantivo** (**whose designs**).",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "whose"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 12,
     "type": "listen_choose",
     "prompt": "Escucha y selecciona la oración relativa exacta.",
     "content": {
-      "audio_text": "This is the bookstore where I bought my first English novel.",
+      "audio_text": "Local residents who cycle to work asked for safer bike lanes.",
       "options": [
-        "This is the bookstore where I bought my first English novel.",
-        "This is the library which lent me my first French novel.",
-        "That is the author whose first English novel won a prize."
+        "Local residents who cycle to work asked for safer bike lanes.",
+        "Local tourists who drive to work asked for wider parking lots.",
+        "The founder whose charity repairs bikes opened a new shop."
       ],
       "audio_asset_id": null
     },
-    "answer": "This is the bookstore where I bought my first English novel.",
+    "answer": "Local residents who cycle to work asked for safer bike lanes.",
     "accepted_answers": [],
-    "explanation_md": "Usamos **where** cuando el lugar cumple función de ubicación (*en donde compré*).",
+    "explanation_md": "La cláusula especificativa **who cycle to work** (sin comas) define exactamente qué grupo de residentes hizo el pedido.",
     "grammar": "b1-defining-non-defining-relatives",
-    "vocab": "neighbor"
+    "vocab": "resident"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción del monumento y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "The stone cathedral, which stands near the harbor, is a famous landmark.",
+      "options": [
+        "The stone cathedral, which stands near the harbor, is a famous landmark.",
+        "The modern bridge that crosses the river is a recent landmark.",
+        "The architect who designed the harbor lives near the cathedral."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The stone cathedral, which stands near the harbor, is a famous landmark.",
+    "accepted_answers": [],
+    "explanation_md": "Las pausas en el audio reflejan las comas de **, which stands near the harbor,**, una aclaración extra sobre un edificio ya identificado.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "landmark"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa con atención a las comas.",
+    "content": {
+      "audio_text": "Elena, who is fluent in French, gets along with every neighbor.",
+      "audio_asset_id": null,
+      "hint": "Incluye la cláusula entre comas ', who is fluent in French,'"
+    },
+    "answer": "Elena, who is fluent in French, gets along with every neighbor.",
+    "accepted_answers": [],
+    "explanation_md": "Como *Elena* es un nombre propio ya definido, la aclaración **, who is fluent in French,** va entre comas con **who**.",
+    "grammar": "b1-defining-non-defining-relatives",
+    "vocab": "fluent"
+  },
+  {
+    "lesson_slug": "b1-u9-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona las palabras de comunidad y arquitectura con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "landmark", "es": "punto emblemático / monumento" },
+        { "en": "founder", "es": "fundador / fundadora" },
+        { "en": "bilingual", "es": "bilingüe" },
+        { "en": "get along", "es": "llevarse bien" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Este vocabulario te permite describir personas (**founder, bilingual**), vínculos (**get along**) y lugares clave (**landmark**) con cláusulas relativas.",
+    "grammar": null,
+    "vocab": "founder"
   },
 
   {
     "lesson_slug": "b1-u9-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Completa con el phrasal verb adecuado según el contexto.",
+    "prompt": "Elige la opción donde el pronombre relativo puede omitirse correctamente.",
     "content": {
-      "sentence": "We need to stop at a gas station before we ___ fuel.",
-      "hint": "Quedarse sin / agotarse algo",
-      "options": ["run out of", "turn down", "set up"]
+      "sentence": "The historic district ___ yesterday is completely closed to cars.",
+      "hint": "Se puede omitir 'that/which' porque le sigue otro sujeto ('we') + verbo ('visited')",
+      "options": ["we visited", "visited", "what we visited"]
     },
-    "answer": "run out of",
+    "answer": "we visited",
     "accepted_answers": [],
-    "explanation_md": "**Run out of** (*quedarse sin*) es un phrasal verb inseparable de tres palabras muy frecuente.",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "run out of"
+    "explanation_md": "Podemos omitir **that / which** cuando **no es el sujeto** de la cláusula relativa: **The historic district (that) we visited yesterday**.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "district"
   },
   {
     "lesson_slug": "b1-u9-l2",
     "position": 2,
-    "type": "rephrase",
-    "prompt": "Sustituye el verbo subrayado en sentido usando el phrasal verb indicado.",
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula de comentario sobre toda la oración anterior.",
     "content": {
-      "original_sentence": "Did you discover what time the museum closes on holidays?",
-      "keyword": "find out"
+      "sentence": "The library reopened after its renovation, ___ delighted the whole town.",
+      "hint": "Equivale a ', lo cual' para comentar toda la situación previa",
+      "options": ["which", "what", "that"]
     },
-    "answer": "Did you find out what time the museum closes on holidays?",
+    "answer": "which",
     "accepted_answers": [],
-    "explanation_md": "**Find out** equivale a *averiguar o enterarse de una información*.",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "find out"
+    "explanation_md": "¡Cuidado con el calco del español! Para decir *, lo cual...* comentando toda la oración anterior usamos siempre **, which** (nunca *, what* ni *, that*).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "renovation"
   },
   {
     "lesson_slug": "b1-u9-l2",
     "position": 3,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración completa.",
+    "type": "fill_blank",
+    "prompt": "Decide si el pronombre relativo es obligatorio en esta oración.",
     "content": {
-      "audio_text": "Even when grammar feels tricky, don't give up—just carry on practicing.",
-      "audio_asset_id": null,
-      "hint": "'give up' (rendirse) y 'carry on + -ing' (seguir haciendo)"
+      "sentence": "The leather craftsman ___ made this belt has a workshop downtown.",
+      "hint": "Aquí el relativo es el sujeto del verbo 'made', por lo que NO puede omitirse",
+      "options": ["who", "we", "what"]
     },
-    "answer": "Even when grammar feels tricky, don't give up—just carry on practicing.",
-    "accepted_answers": [
-      "Even when grammar feels tricky, don't give up, just carry on practicing.",
-      "Even when grammar feels tricky, do not give up, just carry on practicing."
-    ],
-    "explanation_md": "Después de **carry on** (*continuar*), el verbo va con **-ing** (**carry on practicing**).",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "carry on"
+    "answer": "who",
+    "accepted_answers": [],
+    "explanation_md": "Cuando al pronombre relativo le sigue directamente un **verbo** (**who made**), funciona como **sujeto** y **jamás puede omitirse**.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "craftsman"
   },
   {
     "lesson_slug": "b1-u9-l2",
     "position": 4,
-    "type": "match_pairs",
-    "prompt": "Conecta cada phrasal verb con su significado en español.",
+    "type": "word_order",
+    "prompt": "Ordena la oración con pronombre relativo omitido sobre el patio interno.",
     "content": {
-      "pairs": [
-        { "en": "give up", "es": "rendirse / dejar un hábito" },
-        { "en": "find out", "es": "averiguar" },
-        { "en": "run out of", "es": "quedarse sin" },
-        { "en": "carry on", "es": "continuar" }
-      ]
+      "words": ["apartment", "The", "they", "rented", "has", "a", "sunny", "courtyard."],
+      "translation": "El departamento que alquilaron tiene un patio interno soleado."
     },
-    "answer": null,
+    "answer": "The apartment they rented has a sunny courtyard.",
     "accepted_answers": [],
-    "explanation_md": "Cuatro phrasal verbs indispensables para sonar natural en conversaciones cotidianas.",
-    "grammar": null,
-    "vocab": "give up"
+    "explanation_md": "En **The apartment (that) they rented**, omitimos *that* porque *they* es el sujeto de *rented*, logrando un inglés B1 muy fluido.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "courtyard"
   },
   {
     "lesson_slug": "b1-u9-l2",
     "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración con ', which' sobre la nueva calle peatonal.",
+    "content": {
+      "words": ["created", "They", "a", "pedestrian", "avenue,", "which", "reduced", "traffic", "noise."],
+      "translation": "Crearon una avenida peatonal, lo cual redujo el ruido del tránsito."
+    },
+    "answer": "They created a pedestrian avenue, which reduced traffic noise.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura **, which reduced traffic noise** evalúa el efecto positivo de toda la acción principal (*crear una avenida peatonal*).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "pedestrian"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 6,
     "type": "translate_write",
-    "prompt": "Traduce al inglés: Mi abuelo dejó de fumar hace veinte años.",
+    "prompt": "Traduce al inglés omitiendo el relativo: La cabaña que alquilamos en las afueras era tranquila.",
     "content": {
       "direction": "es-en",
-      "source_text": "Mi abuelo dejó de fumar hace veinte años."
+      "source_text": "La cabaña que alquilamos en las afueras era tranquila."
     },
-    "answer": "My grandfather gave up smoking twenty years ago.",
+    "answer": "The cottage we rented on the outskirts was peaceful.",
     "accepted_answers": [
-      "My grandpa gave up smoking twenty years ago.",
-      "My grandfather gave up smoking 20 years ago."
+      "The cottage we rented on the outskirts was quiet.",
+      "The cottage that we rented on the outskirts was peaceful.",
+      "The cabin we rented on the outskirts was peaceful."
     ],
-    "explanation_md": "Para abandonar un hábito usamos **give up + -ing** (en pasado: **gave up smoking**).",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "give up"
+    "explanation_md": "Omitimos *that/which* en **The cottage we rented** y recordamos la preposición fija **on the outskirts** (*en las afueras*).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "outskirts"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El inquilino anterior pintó las paredes, lo cual nos ahorró tiempo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El inquilino anterior pintó las paredes, lo cual nos ahorró tiempo."
+    },
+    "answer": "The previous tenant painted the walls, which saved us time.",
+    "accepted_answers": [
+      "The former tenant painted the walls, which saved us time."
+    ],
+    "explanation_md": "Traducimos *, lo cual nos ahorró tiempo* mediante coma + **which** (**painted the walls, which saved us time**).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "tenant"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error al traducir ', lo cual' en una cláusula de comentario.",
+    "content": {
+      "incorrect_sentence": "The concert venue holds600 people, what makes it ideal for festivals.",
+      "hint": "Cambia 'what' por el relativo correcto después de coma y escribe 'six hundred' o '600' correctamente"
+    },
+    "answer": "The concert venue holds 600 people, which makes it ideal for festivals.",
+    "accepted_answers": [
+      "The concert venue holds six hundred people, which makes it ideal for festivals."
+    ],
+    "explanation_md": "En inglés nunca usamos *, what* para traducir *, lo cual*. Después de coma para referirnos a toda la idea anterior siempre va **, which**.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "venue"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Elimina el pronombre objeto redundante al final de la cláusula relativa.",
+    "content": {
+      "incorrect_sentence": "The peers I met them at the seminar shared great advice.",
+      "hint": "En una cláusula relativa no debemos repetir el objeto ('them') que ya representa al sustantivo inicial"
+    },
+    "answer": "The peers I met at the seminar shared great advice.",
+    "accepted_answers": [
+      "The peers who I met at the seminar shared great advice.",
+      "The peers that I met at the seminar shared great advice."
+    ],
+    "explanation_md": "¡Error muy común! Como **The peers** ya es el objeto de *met*, añadir *them* duplica el objeto (*los colegas que conocí* -> **The peers I met**, sin *them*).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "peer"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Une las dos oraciones comentando toda la primera idea con la palabra clave ('which').",
+    "content": {
+      "original_sentence": "UNESCO protected the stone bridge as a heritage site. This attracted responsible tourism.",
+      "keyword": "which"
+    },
+    "answer": "UNESCO protected the stone bridge as a heritage site, which attracted responsible tourism.",
+    "accepted_answers": [],
+    "explanation_md": "Reemplazamos *. This...* por **, which...** para conectar fluidamente un hecho con su valoración o consecuencia.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige la oración exacta con relativo omitido.",
+    "content": {
+      "audio_text": "The concert venue they booked has excellent acoustics.",
+      "options": [
+        "The concert venue they booked has excellent acoustics.",
+        "The concert venue that opened last night was too noisy.",
+        "The tenant who lives downstairs plays acoustic guitar."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The concert venue they booked has excellent acoustics.",
+    "accepted_answers": [],
+    "explanation_md": "En el habla natural omitimos *that/which* entre **venue** y **they booked** porque cambia el sujeto.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "venue"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre la remodelación y elige la opción correcta.",
+    "content": {
+      "audio_text": "The museum finished its renovation on schedule, which surprised everyone.",
+      "options": [
+        "The museum finished its renovation on schedule, which surprised everyone.",
+        "The craftsman delayed the renovation, which disappointed the mayor.",
+        "The heritage site closed in winter, which worried local shops."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The museum finished its renovation on schedule, which surprised everyone.",
+    "accepted_answers": [],
+    "explanation_md": "La pausa antes de **which surprised everyone** marca que lo sorprendente fue el hecho completo de terminar a tiempo.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "renovation"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el puente patrimonial.",
+    "content": {
+      "audio_text": "The bridge we crossed is a cultural heritage site.",
+      "audio_asset_id": null,
+      "hint": "Observa el relativo omitido en 'The bridge we crossed'"
+    },
+    "answer": "The bridge we crossed is a cultural heritage site.",
+    "accepted_answers": [],
+    "explanation_md": "**The bridge (that) we crossed** omite el pronombre objeto con total naturalidad.",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa incluyendo la coma antes de 'which'.",
+    "content": {
+      "audio_text": "Our courtyard gets morning sun, which keeps the apartment bright.",
+      "audio_asset_id": null,
+      "hint": "Recuerda escribir la coma antes de 'which'"
+    },
+    "answer": "Our courtyard gets morning sun, which keeps the apartment bright.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **morning sun,** usamos **which keeps** (en singular, porque toda una situación cuenta como tercera persona singular).",
+    "grammar": "b1-omitting-relative-pronouns",
+    "vocab": "courtyard"
+  },
+  {
+    "lesson_slug": "b1-u9-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja el vocabulario urbano y cultural con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "outskirts", "es": "afueras / periferia" },
+        { "en": "tenant", "es": "inquilino / arrendatario" },
+        { "en": "craftsman", "es": "artesano" },
+        { "en": "pedestrian", "es": "peatón / peatonal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que **outskirts** siempre va en plural (*on the outskirts of the city*) y que el plural de **craftsman** es **craftsmen**.",
+    "grammar": null,
+    "vocab": "craftsman"
   },
 
   {
     "lesson_slug": "b1-u9-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee el perfil de emprendimiento de Martín y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Completa con el phrasal verb de tres palabras que significa 'quedarse sin'.",
     "content": {
-      "passage_md": "Two years ago, Martin—**who** had worked in logistics for a decade—decided to **set up** a bicycle repair cooperative in Rosario. At first, a big retail chain offered to buy his brand name, which sounded tempting, but he **turned it down** because he wanted the shop to stay independent. Whenever workshops get busy, he never **puts off** answering customer messages, and he even **picks up** broken bikes from elderly **neighbors** who can't carry them. Today, the workshop, **where** six young mechanics have trained, is thriving.",
+      "sentence": "My phone ___ battery right before the online interview started.",
+      "hint": "Pasado de 'run out of' ('ran out of')",
+      "options": ["ran out of", "came across", "turned up"]
+    },
+    "answer": "ran out of",
+    "accepted_answers": [],
+    "explanation_md": "**Run out of** (*quedarse sin*) es un phrasal verb inseparable de tres palabras; el objeto (**battery**) va siempre al final.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "run out of"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el phrasal verb inseparable que significa 'encontrar por casualidad'.",
+    "content": {
+      "sentence": "While cleaning the attic, I ___ some old postcards from Lisbon.",
+      "hint": "Toparse con un objeto sin estar buscándolo",
+      "options": ["came across", "gave up", "put up with"]
+    },
+    "answer": "came across",
+    "accepted_answers": [],
+    "explanation_md": "**Come across + objeto** significa *toparse con / encontrar por casualidad* cosas o datos. Es inseparable (*I came across them*, nunca *came them across*).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "come across"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el phrasal verb que expresa 'tolerar o aguantar' algo molesto.",
+    "content": {
+      "sentence": "It's really hard to ___ loud construction noise early in the morning.",
+      "hint": "Phrasal verb de tres palabras equivalente a 'tolerate'",
+      "options": ["put up with", "catch up with", "look after"]
+    },
+    "answer": "put up with",
+    "accepted_answers": [],
+    "explanation_md": "**Put up with** (*aguantar / tolerar*) es inseparable y muy frecuente en exámenes B1 como sinónimo idiomático de *tolerate*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "put up with"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre cuidar a una mascota durante un viaje.",
+    "content": {
+      "words": ["look", "Could", "you", "after", "our", "cat", "while", "we", "are", "away?"],
+      "translation": "¿Podrías cuidar a nuestro gato mientras estamos de viaje?"
+    },
+    "answer": "Could you look after our cat while we are away?",
+    "accepted_answers": [],
+    "explanation_md": "**Look after** (*cuidar de / encargarse de*) es inseparable: el objeto (**our cat** o *him*) va siempre después de *after*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "look after"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la invitación para ponerse al día con las novedades.",
+    "content": {
+      "words": ["meet", "Let's", "soon", "so", "I", "can", "catch", "up", "with", "your", "news."],
+      "translation": "Veámonos pronto así puedo ponerme al día con tus novedades."
+    },
+    "answer": "Let's meet soon so I can catch up with your news.",
+    "accepted_answers": [],
+    "explanation_md": "Todos los phrasal verbs de tres palabras (**catch up with, put up with, run out of**) son **inseparables**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "catch up with"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Me crucé con mi antiguo profesor de inglés afuera de la librería.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Me crucé con mi antiguo profesor de inglés afuera de la librería."
+    },
+    "answer": "I ran into my former English teacher outside the bookshop.",
+    "accepted_answers": [
+      "I ran into my former English teacher outside the bookstore.",
+      "I ran into my old English teacher outside the bookshop.",
+      "I ran into my old English teacher outside the bookstore."
+    ],
+    "explanation_md": "Usamos **run into** (pasado **ran into**) para cruzarse por casualidad con una **persona** (mientras que *come across* suele usarse con objetos o textos).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "run into"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: ¿Cómo te enteraste de este intercambio de idiomas?",
+    "content": {
+      "direction": "es-en",
+      "source_text": "¿Cómo te enteraste de este intercambio de idiomas?"
+    },
+    "answer": "How did you find out about this language exchange?",
+    "accepted_answers": [],
+    "explanation_md": "**Find out (about)** significa *enterarse de / averiguar* información que antes desconocías.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "find out"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el orden incorrecto del pronombre con un phrasal verb inseparable.",
+    "content": {
+      "incorrect_sentence": "My niece is sick today, so I am looking her after.",
+      "hint": "'look after' es inseparable: el pronombre siempre va después de 'after'"
+    },
+    "answer": "My niece is sick today, so I am looking after her.",
+    "accepted_answers": [
+      "My niece is sick today, so I'm looking after her."
+    ],
+    "explanation_md": "Como **look after** es **inseparable**, ni sustantivos ni pronombres pueden meterse en el medio: **looking after her**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "look after"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal después de 'carry on' o 'give up'.",
+    "content": {
+      "incorrect_sentence": "Sorry for the interruption; please carry on to speak.",
+      "hint": "Después de partículas preposicionales como 'carry on' o 'give up', el verbo va con '-ing'"
+    },
+    "answer": "Sorry for the interruption; please carry on speaking.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **carry on** (*continuar*) y **give up** (*dejar de*), si sigue otro verbo debe ir en **gerundio (-ing)**: **carry on speaking**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "carry on"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado con la palabra clave ('put').",
+    "content": {
+      "original_sentence": "I can't tolerate his constant complaints any longer.",
+      "keyword": "put"
+    },
+    "answer": "I can't put up with his constant complaints any longer.",
+    "accepted_answers": [
+      "I cannot put up with his constant complaints any longer."
+    ],
+    "explanation_md": "**Tolerate** equivale exactamente al phrasal verb de tres palabras **put up with**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "put up with"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta sobre el evento benéfico.",
+    "content": {
+      "audio_text": "Over sixty guests turned up at the neighborhood charity auction.",
+      "options": [
+        "Over sixty guests turned up at the neighborhood charity auction.",
+        "Only sixteen guests gave up before the charity race finished.",
+        "Over sixty residents ran out of tickets before Friday evening."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Over sixty guests turned up at the neighborhood charity auction.",
+    "accepted_answers": [],
+    "explanation_md": "**Turn up** (intransitivo, sin objeto) significa *aparecer / presentarse / asistir* a un lugar.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "turn up"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de ánimo y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Don't give up practicing; your pronunciation improves every week!",
+      "options": [
+        "Don't give up practicing; your pronunciation improves every week!",
+        "Don't carry on reading if the light in the room is too dim!",
+        "Did you find out when the speaking workshop starts next week?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Don't give up practicing; your pronunciation improves every week!",
+    "accepted_answers": [],
+    "explanation_md": "**Give up** (*rendirse / dejar una actividad*) va seguido de **-ing** cuando lleva otro verbo (**give up practicing**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "give up"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "We ran out of milk, so I walked to the corner shop.",
+      "audio_asset_id": null,
+      "hint": "Usa el pasado de 'run out of' ('ran out of')"
+    },
+    "answer": "We ran out of milk, so I walked to the corner shop.",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda la conjugación irregular *run - ran - run* en **We ran out of milk** (*Nos quedamos sin leche*).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "run out of"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el hallazgo casual.",
+    "content": {
+      "audio_text": "She came across a rare dictionary at the flea market.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'came across' ('se topó con')"
+    },
+    "answer": "She came across a rare dictionary at the flea market.",
+    "accepted_answers": [],
+    "explanation_md": "**Came across a rare dictionary** muestra cómo el objeto va siempre después de la preposición *across*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "come across"
+  },
+  {
+    "lesson_slug": "b1-u9-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona estos cuatro phrasal verbs con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "turn up", "es": "aparecer / presentarse" },
+        { "en": "find out", "es": "averiguar / enterarse" },
+        { "en": "carry on", "es": "continuar / seguir" },
+        { "en": "run into", "es": "cruzarse con alguien por casualidad" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Dominar estos cuatro verbos frecuentes reemplaza verbos latinos rígidos y hace que tu comprensión auditiva B1 dé un gran salto.",
+    "grammar": null,
+    "vocab": "turn up"
+  },
+
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la posición correcta del pronombre con el phrasal verb separable 'turn down'.",
+    "content": {
+      "sentence": "The salary was too low, so Clara decided to ___.",
+      "hint": "Con phrasal verbs separables, los pronombres ('it') van obligatoriamente en el medio",
+      "options": ["turn it down", "turn down it", "it turn down"]
+    },
+    "answer": "turn it down",
+    "accepted_answers": [],
+    "explanation_md": "¡Regla de oro! Con phrasal verbs separables (*turn down, put off, pick up*), si el objeto es un **pronombre** (*it, them, you*), va **siempre en el medio**: **turn it down**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "turn down"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el phrasal verb separable que significa 'cancelar'.",
+    "content": {
+      "sentence": "Because of the severe thunderstorm, the organizers had to ___.",
+      "hint": "Suspender el partido ('it') colocándolo entre el verbo y 'off'",
+      "options": ["call it off", "call off it", "bring it up"]
+    },
+    "answer": "call it off",
+    "accepted_answers": [],
+    "explanation_md": "No confundas **call off** (*cancelar / suspender*) con **put off** (*posponer*). Con el pronombre *it*, decimos **call it off**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "call off"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para aconsejar probarse un abrigo.",
+    "content": {
+      "sentence": "That winter coat looks warm on you—why don't you ___?",
+      "hint": "'try on' con el pronombre 'it' en posición intermedia",
+      "options": ["try it on", "try on it", "hand it in"]
+    },
+    "answer": "try it on",
+    "accepted_answers": [],
+    "explanation_md": "**Try on** (*probarse ropa o calzado*) es separable: podemos decir *try on the coat*, *try the coat on*, pero únicamente **try it on**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "try on"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Selecciona el phrasal verb que significa 'resolver un problema'.",
+    "content": {
+      "sentence": "There was a small error on our hotel bill, but the receptionist ___ quickly.",
+      "hint": "Resolver u ordenar un inconveniente ('sort out' + 'it')",
+      "options": ["sorted it out", "threw it away", "brought it up"]
+    },
+    "answer": "sorted it out",
+    "accepted_answers": [],
+    "explanation_md": "**Sort out** (*resolver / solucionar / poner en orden*) es separable, por eso el pronombre va en el medio: **sorted it out**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "sort out"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena el ofrecimiento para pasar a buscar a alguien por la estación.",
+    "content": {
+      "words": ["pick", "I", "will", "you", "up", "at", "the", "train", "station", "at", "six."],
+      "translation": "Te pasaré a buscar por la estación de tren a las seis."
+    },
+    "answer": "I will pick you up at the train station at six.",
+    "accepted_answers": [
+      "I'll pick you up at the train station at six."
+    ],
+    "explanation_md": "Con el pronombre personal **you**, la única ubicación válida es entre **pick** y **up** (**pick you up**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "pick up"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena el pedido para no tirar los frascos de vidrio.",
+    "content": {
+      "words": ["jars", "Those", "are", "useful,", "so", "please", "don't", "throw", "them", "away."],
+      "translation": "Esos frascos son útiles, así que por favor no los tires a la basura."
+    },
+    "answer": "Those jars are useful, so please don't throw them away.",
+    "accepted_answers": [],
+    "explanation_md": "**Throw away** (*tirar a la basura*) exige el pronombre plural **them** antes de la partícula *away* (**throw them away**).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "throw away"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ese es un tema delicado, así que por favor no lo saques esta noche.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ese es un tema delicado, así que por favor no lo saques esta noche."
+    },
+    "answer": "That's a delicate topic, so please don't bring it up tonight.",
+    "accepted_answers": [
+      "That is a delicate topic, so please don't bring it up tonight.",
+      "That's a sensitive issue, so please don't bring it up tonight.",
+      "That's a delicate issue, so please don't bring it up tonight."
+    ],
+    "explanation_md": "**Bring up** significa tanto *criar a un niño* como *sacar/mencionar un tema en conversación*. Con pronombre: **bring it up**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "bring up"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cuando termines tu ensayo, entrégalo en recepción.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cuando termines tu ensayo, entrégalo en recepción."
+    },
+    "answer": "When you finish your essay, hand it in at reception.",
+    "accepted_answers": [
+      "When you finish your essay, hand it in at the front desk.",
+      "Once you finish your essay, hand it in at reception."
+    ],
+    "explanation_md": "**Hand in** (*entregar una tarea, examen o formulario*) lleva el pronombre *it* en el medio (**hand it in**), además de Present Simple en la cláusula con *when*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "hand in"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la ubicación del pronombre 'it' con el verbo separable 'put off'.",
+    "content": {
+      "incorrect_sentence": "The dental checkup is important, so don't put off it again.",
+      "hint": "Mueve el pronombre 'it' entre 'put' y 'off'"
+    },
+    "answer": "The dental checkup is important, so don't put it off again.",
+    "accepted_answers": [],
+    "explanation_md": "**Put off** (*posponer / postergar*) es separable; decir *put off it* es agramatical. Siempre decimos **put it off**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "put off"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el orden del pronombre 'them' con 'set up'.",
+    "content": {
+      "incorrect_sentence": "We bought two new printers, and the technician set up them this morning.",
+      "hint": "Coloca el pronombre 'them' en el medio de 'set up'"
+    },
+    "answer": "We bought two new printers, and the technician set them up this morning.",
+    "accepted_answers": [],
+    "explanation_md": "**Set up** (*configurar / instalar / fundar*) es separable y su pasado también es *set*: con pronombre debemos decir **set them up**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "set up"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración reemplazando 'postponed the meeting' por un pronombre y la palabra clave ('put').",
+    "content": {
+      "original_sentence": "The meeting was too late, so the director postponed it until Friday.",
+      "keyword": "put"
+    },
+    "answer": "The meeting was too late, so the director put it off until Friday.",
+    "accepted_answers": [],
+    "explanation_md": "**Postponed it** se transforma en **put it off** (recuerda que el pasado de *put* es *put*, sin *-ed*).",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "put off"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha y selecciona la oración exacta sobre la empresa emergente.",
+    "content": {
+      "audio_text": "Two university friends set up this software company five years ago.",
+      "options": [
+        "Two university friends set up this software company five years ago.",
+        "Two technicians called off the software launch five days ago.",
+        "Our manager turned down their business proposal last Friday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Two university friends set up this software company five years ago.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el objeto es un **sustantivo completo** (*this software company*), puede ir perfectamente después de **set up**.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "set up"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el diálogo cotidiano y elige la opción correcta.",
+    "content": {
+      "audio_text": "The music next door is too loud; could you ask them to turn it down?",
+      "options": [
+        "The music next door is too loud; could you ask them to turn it down?",
+        "The radio is broken, so we decided to throw it away.",
+        "Your essay is ready, so remember to hand it in before noon."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The music next door is too loud; could you ask them to turn it down?",
+    "accepted_answers": [],
+    "explanation_md": "**Turn it down** tiene dos usos clave en B1: *bajar el volumen/calefacción* y *rechazar una oferta*.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "turn down"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "There was a schedule mix-up, but Elena sorted it out.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a 'sorted it out'"
+    },
+    "answer": "There was a schedule mix-up, but Elena sorted it out.",
+    "accepted_answers": [],
+    "explanation_md": "**Sorted it out** demuestra el uso natural del pronombre objeto entre el verbo y la partícula.",
+    "grammar": "b1-phrasal-verbs-separable-inseparable",
+    "vocab": "sort out"
+  },
+  {
+    "lesson_slug": "b1-u9-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja estos phrasal verbs separables con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "call off", "es": "cancelar / suspender" },
+        { "en": "put off", "es": "posponer / postergar" },
+        { "en": "hand in", "es": "entregar (un trabajo)" },
+        { "en": "bring up", "es": "sacar un tema / criar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Contrasta especialmente **call off** (*cancelar definitivamente*) frente a **put off** (*pasar para una fecha posterior*).",
+    "grammar": null,
+    "vocab": "call off"
+  },
+
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica sobre el club barrial de restauración y responde las tres preguntas.",
+    "content": {
+      "passage_md": "Last spring, residents who were **fed up with** seeing an abandoned railway station on the outskirts of town formed a volunteer team. Their project **consisted of** cleaning the sunny courtyard and restoring the wooden roof. At first, sceptics doubted they were **capable of** raising enough funds, **which** only motivated them further. Because local craftsmen could **rely on** one another, they **succeeded in** opening a weekend cultural venue. Today, teenagers **keen on** photography and retirees **fond of** jazz exhibitions share a space everyone feels **proud of**.",
       "questions": [
         {
-          "prompt": "What kind of business did Martin set up in Rosario?",
+          "prompt": "Why did local residents decide to form a volunteer team?",
           "options": [
-            "A bicycle repair cooperative",
-            "A large retail clothing chain",
-            "An international logistics airline"
+            "They were fed up with seeing an abandoned railway station",
+            "They wanted to demolish the historic bridge downtown",
+            "They needed to sell their apartments on the outskirts"
           ],
-          "answer": "A bicycle repair cooperative"
+          "answer": "They were fed up with seeing an abandoned railway station"
         },
         {
-          "prompt": "Why did Martin turn down the retail chain's offer?",
+          "prompt": "What did the restoration project consist of?",
           "options": [
-            "Because he wanted his shop to remain independent",
-            "Because he had already sold the shop to his neighbors",
-            "Because he wanted to give up repairing bikes"
+            "Cleaning the courtyard and restoring the wooden roof",
+            "Building a highway and a shopping mall parking lot",
+            "Closing the pedestrian district to tourists"
           ],
-          "answer": "Because he wanted his shop to remain independent"
+          "answer": "Cleaning the courtyard and restoring the wooden roof"
         },
         {
-          "prompt": "How does Martin help elderly neighbors?",
+          "prompt": "Who uses the new weekend cultural venue today?",
           "options": [
-            "He picks up their broken bikes when they can't carry them",
-            "He puts off repairing their bikes until winter",
-            "He teaches them Japanese at the cooperative"
+            "Teenagers keen on photography and retirees fond of jazz exhibitions",
+            "Only professional architects who work abroad",
+            "Commuters waiting for overnight international trains"
           ],
-          "answer": "He picks up their broken bikes when they can't carry them"
+          "answer": "Teenagers keen on photography and retirees fond of jazz exhibitions"
         }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Nota la combinación de cláusulas relativas con comas (*Martin—who...*, *the workshop, where...*) y sin comas (*neighbors who can't...*), además de **turned it down**.",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "set up"
+    "explanation_md": "El texto integra cláusulas relativas y preposiciones dependientes clave seguidas de sustantivo o **-ing** (**fed up with seeing, capable of raising, succeeded in opening**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "capable of"
   },
   {
-    "lesson_slug": "b1-u9-l3",
+    "lesson_slug": "b1-u9-l5",
     "position": 2,
-    "type": "error_correction",
-    "prompt": "Corrige la posición del pronombre objeto con un phrasal verb separable.",
+    "type": "fill_blank",
+    "prompt": "Completa con la preposición fija y la forma verbal adecuada tras 'succeeded'.",
     "content": {
-      "incorrect_sentence": "The meeting wasn't urgent, so we decided to put off it until Monday.",
-      "hint": "Cuando el objeto de un phrasal verb separable es un pronombre ('it'), ¿dónde debe ubicarse?"
+      "sentence": "After months of training, Sofia succeeded ___ ten kilometers without stopping.",
+      "hint": "'succeed' exige la preposición 'in' + verbo con '-ing'",
+      "options": ["in running", "to run", "on running"]
     },
-    "answer": "The meeting wasn't urgent, so we decided to put it off until Monday.",
-    "accepted_answers": ["The meeting was not urgent, so we decided to put it off until Monday."],
-    "explanation_md": "Con pronombres personales (*it, them, me, you*), la posición intermedia es **obligatoria**: **put it off** (nunca *put off it*).",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "put off"
-  },
-  {
-    "lesson_slug": "b1-u9-l3",
-    "position": 3,
-    "type": "rephrase",
-    "prompt": "Reescribe usando el phrasal verb indicado y un pronombre en la posición correcta.",
-    "content": {
-      "original_sentence": "The job offer required night shifts, so Clara rejected it.",
-      "keyword": "turned"
-    },
-    "answer": "The job offer required night shifts, so Clara turned it down.",
+    "answer": "in running",
     "accepted_answers": [],
-    "explanation_md": "*Rejected it* equivale al phrasal verb separable **turned it down**.",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "turn down"
+    "explanation_md": "A diferencia de *manage to run*, el verbo **succeed** exige siempre **in + sustantivo / verbo-ing** (**succeeded in running**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "succeed in"
   },
   {
-    "lesson_slug": "b1-u9-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha el mensaje de voz y elige la transcripción exacta.",
+    "lesson_slug": "b1-u9-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Elige la combinación correcta para expresar 'estar harto de'.",
     "content": {
-      "audio_text": "My train arrives at seven—could you pick me up at the main exit?",
+      "sentence": "Daily commuters are ___ constant train delays on the northern line.",
+      "hint": "La expresión fija lleva 'up with'",
+      "options": ["fed up with", "fed up of", "keen to"]
+    },
+    "answer": "fed up with",
+    "accepted_answers": [],
+    "explanation_md": "Decimos **fed up with** (*harto de*), nunca *fed up of*. Si le sigue un verbo, va en **-ing** (*fed up with waiting*).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "fed up with"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Selecciona la expresión verbal que significa 'constar de / componerse de'.",
+    "content": {
+      "sentence": "The B1 speaking exam ___ three short interactive parts.",
+      "hint": "Cuidado: 'consist' lleva 'of' (nunca 'in') y no se usa en pasiva",
+      "options": ["consists of", "consists in", "is consisted of"]
+    },
+    "answer": "consists of",
+    "accepted_answers": [],
+    "explanation_md": "¡Falso amigo preposicional! *Consistir en / constar de* sus partes se traduce **consist of** (**consists of three parts**), y nunca lleva voz pasiva.",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "consist of"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre apagar notificaciones para concentrarse.",
+    "content": {
+      "words": ["muted", "I", "my", "phone", "to", "concentrate", "on", "finishing", "the", "report."],
+      "translation": "Silencié mi teléfono para concentrarme en terminar el informe."
+    },
+    "answer": "I muted my phone to concentrate on finishing the report.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *concentrarse **en***, pero en inglés el verbo pide **on** + **-ing**: **concentrate on finishing**.",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "concentrate on"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre la conciencia ambiental de los consumidores.",
+    "content": {
+      "words": ["consumers", "Are", "aware", "of", "how", "much", "water", "factories", "use?"],
+      "translation": "¿Son conscientes los consumidores de cuánta agua usan las fábricas?"
+    },
+    "answer": "Are consumers aware of how much water factories use?",
+    "accepted_answers": [],
+    "explanation_md": "**Be aware of** (*ser consciente de / estar al tanto de*) va seguido aquí de una cláusula nominal con orden afirmativo (**how much water factories use**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "aware of"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Las islas pequeñas dependen de los ferris para los suministros diarios.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las islas pequeñas dependen de los ferris para los suministros diarios."
+    },
+    "answer": "Small islands rely on ferries for daily supplies.",
+    "accepted_answers": [
+      "Small islands depend on ferries for daily supplies."
+    ],
+    "explanation_md": "Tanto **rely on** como **depend on** llevan siempre la preposición **on** (¡jamás *of*, aunque en español digamos *depender de*!).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "rely on"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Deberías sentirte orgulloso de aprobar un curso tan exigente.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Deberías sentirte orgulloso de aprobar un curso tan exigente."
+    },
+    "answer": "You should feel proud of passing such a demanding course.",
+    "accepted_answers": [
+      "You should be proud of passing such a demanding course."
+    ],
+    "explanation_md": "Después de **proud of** (*orgulloso de*), cualquier verbo debe ir en **gerundio (-ing)**: **proud of passing**.",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "proud of"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición y la forma verbal después de 'keen'.",
+    "content": {
+      "incorrect_sentence": "My nieces are really keen in to climb outdoors.",
+      "hint": "El adjetivo 'keen' exige la preposición 'on' seguida de verbo con '-ing'"
+    },
+    "answer": "My nieces are really keen on climbing outdoors.",
+    "accepted_answers": [],
+    "explanation_md": "**Keen on** (*entusiasmado con / aficionado a*) lleva siempre **on**, y como toda preposición en inglés, transforma el verbo siguiente a **-ing** (**keen on climbing**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "keen on"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición incorrecta después del verbo 'rely'.",
+    "content": {
+      "incorrect_sentence": "You can always rely of your teammates during difficult matches.",
+      "hint": "'rely' y 'depend' llevan siempre la preposición 'on', nunca 'of'"
+    },
+    "answer": "You can always rely on your teammates during difficult matches.",
+    "accepted_answers": [],
+    "explanation_md": "Por interferencia de *confiar en / depender de*, muchos hispanohablantes usan *in* u *of*, pero en inglés es obligatorio **rely on**.",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "rely on"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado con la palabra clave ('capable').",
+    "content": {
+      "original_sentence": "Our engineering team can handle complex international projects.",
+      "keyword": "capable"
+    },
+    "answer": "Our engineering team is capable of handling complex international projects.",
+    "accepted_answers": [],
+    "explanation_md": "Al pasar de **can + verbo base** (*can handle*) al adjetivo **be capable**, debemos añadir **of + -ing** (**is capable of handling**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "capable of"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha y elige la oración exacta sobre gustos musicales.",
+    "content": {
+      "audio_text": "My grandfather has always been fond of classic jazz records.",
       "options": [
-        "My train arrives at seven—could you pick me up at the main exit?",
-        "My bus leaves at seven—did you put me off at the north gate?",
-        "My flight lands at nine—could you set it up in the main hall?"
+        "My grandfather has always been fond of classic jazz records.",
+        "My grandfather is fed up with loud rock concerts.",
+        "My grandmother succeeded in recording her own jazz album."
       ],
       "audio_asset_id": null
     },
-    "answer": "My train arrives at seven—could you pick me up at the main exit?",
+    "answer": "My grandfather has always been fond of classic jazz records.",
     "accepted_answers": [],
-    "explanation_md": "De nuevo vemos el pronombre en el medio: **pick me up** (*pasarme a buscar*).",
-    "grammar": "b1-phrasal-verbs-separable-inseparable",
-    "vocab": "pick up"
+    "explanation_md": "**Be fond of** expresa un cariño o gusto duradero por alguien o algo (**fond of classic jazz records**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "fond of"
   },
   {
-    "lesson_slug": "b1-u9-l3",
-    "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un párrafo (50–90 palabras) recomendando un lugar especial de tu barrio o una persona que admires. Incluye al menos dos cláusulas relativas ('who', 'which', 'where' o 'whose') y dos phrasal verbs de esta unidad.",
+    "lesson_slug": "b1-u9-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario laboral y selecciona la opción correcta.",
     "content": {
-      "rubric_focus": [
-        "Al menos dos cláusulas relativas bien puntuadas (con o sin comas)",
-        "Uso natural de al menos dos phrasal verbs (set up, get along, look forward to, give up, pick up)",
-        "Posición correcta del objeto si se usa un pronombre",
-        "Fluidez descriptiva propia de nivel B1"
+      "audio_text": "She is fully aware of the risks and capable of leading the team.",
+      "options": [
+        "She is fully aware of the risks and capable of leading the team.",
+        "She is proud of her colleagues but fed up with overtime.",
+        "He succeeded in reducing costs by relying on local suppliers."
       ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "One place where I love spending Saturday mornings is El Solar, a small cultural cafe in my neighborhood. It was set up by Elena, a former music teacher whose passion for books brought everyone together. Even when costs rose last year, she refused to give up. Neighbors who visit the cafe get along easily, and I always look forward to picking up a fresh pastry and chatting there."
+      "audio_asset_id": null
+    },
+    "answer": "She is fully aware of the risks and capable of leading the team.",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **aware of** como **capable of** comparten la preposición **of**, seguida de sustantivo (**the risks**) o gerundio (**leading**).",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "aware of"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Are your cousins keen on learning outdoor photography?",
+      "audio_asset_id": null,
+      "hint": "Recuerda usar 'keen on learning'"
+    },
+    "answer": "Are your cousins keen on learning outdoor photography?",
+    "accepted_answers": [],
+    "explanation_md": "**Keen on learning** ejemplifica la regla general B1: **preposición + verbo-ing**.",
+    "grammar": "b1-dependent-prepositions-adj-verbs",
+    "vocab": "keen on"
+  },
+  {
+    "lesson_slug": "b1-u9-l5",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada expresión con preposición dependiente con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "fond of", "es": "encariñado con / gustarle mucho" },
+        { "en": "fed up with", "es": "harto de" },
+        { "en": "consist of", "es": "constar de / componerse de" },
+        { "en": "succeed in", "es": "lograr / tener éxito en" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Integrar cláusulas relativas (*where, whose, who*) y phrasal verbs conecta tus oraciones con soltura de nivel intermedio consolidado.",
-    "grammar": "b1-defining-non-defining-relatives",
-    "vocab": "set up"
+    "explanation_md": "Memorizar cada adjetivo o verbo junto con su preposición (**fond of, fed up with, consist of, succeed in**) evita errores de traducción literal.",
+    "grammar": null,
+    "vocab": "fond of"
   }
 ]

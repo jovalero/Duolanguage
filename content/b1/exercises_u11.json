@@ -1,0 +1,1306 @@
+[
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el modificador adecuado para expresar una gran diferencia con un comparativo.",
+    "content": {
+      "sentence": "The novel's plot was ___ more unpredictable than the movie adaptation.",
+      "hint": "Delante de un comparativo ('more unpredictable'), nunca usamos 'very'",
+      "options": ["far", "very", "more"]
+    },
+    "answer": "far",
+    "accepted_answers": [],
+    "explanation_md": "Para enfatizar una gran diferencia con comparativos usamos **far / much / a lot + comparativo** (**far more unpredictable**), jamás *very more*.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "plot"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa el doble comparativo progresivo ('Cuantos más..., mejor...').",
+    "content": {
+      "sentence": "The more rehearsals the orchestra held, ___ they sounded on stage.",
+      "hint": "Estructura 'The + comparativo..., the + comparativo...'",
+      "options": ["the better", "better", "the best"]
+    },
+    "answer": "the better",
+    "accepted_answers": [],
+    "explanation_md": "En los dobles comparativos (**The more..., the better...**), ambas mitades comienzan obligatoriamente con **the + forma comparativa**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "rehearsal"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la expresión que significa 'ni cerca de ser tan... como'.",
+    "content": {
+      "sentence": "This oil portrait is ___ as famous as the artist's later sculptures.",
+      "hint": "Enfatiza que está muy lejos de alcanzar el mismo nivel",
+      "options": ["nowhere near", "slightly", "much"]
+    },
+    "answer": "nowhere near",
+    "accepted_answers": [],
+    "explanation_md": "**Nowhere near as + adjetivo + as** (*ni cerca de ser tan... como*) expresa una gran diferencia usando la estructura de igualdad negativa.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "portrait"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Elige el modificador para indicar una diferencia pequeña.",
+    "content": {
+      "sentence": "The second act of the screenplay felt ___ longer than the first one.",
+      "hint": "Significa 'levemente / un poquito' delante de un comparativo",
+      "options": ["slightly", "quite", "too"]
+    },
+    "answer": "slightly",
+    "accepted_answers": [],
+    "explanation_md": "Para matizar diferencias leves antes de un comparativo usamos **slightly / a bit / a little** (**slightly longer**).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "screenplay"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la comparación sobre la banda sonora en vivo.",
+    "content": {
+      "words": ["the", "soundtrack", "Hearing", "live", "is", "much", "more", "exciting", "than", "streaming", "it."],
+      "translation": "Escuchar la banda sonora en vivo es mucho más emocionante que reproducirla en línea."
+    },
+    "answer": "Hearing the soundtrack live is much more exciting than streaming it.",
+    "accepted_answers": [],
+    "explanation_md": "**Much more exciting than** intensifica el comparativo largo con naturalidad; además ambos verbos comparados van en **-ing** (*Hearing... / streaming...*).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "soundtrack"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración con doble comparativo sobre el público del teatro.",
+    "content": {
+      "words": ["closer", "The", "the", "audience", "sits,", "the", "clearer", "every", "whisper", "sounds."],
+      "translation": "Cuanto más cerca se sienta el público, más claro suena cada susurro."
+    },
+    "answer": "The closer the audience sits, the clearer every whisper sounds.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el orden en cada bloque de **The + comparativo + sujeto + verbo**: **The closer the audience sits, the clearer every whisper sounds**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "audience"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La mayoría de los críticos coinciden en que su última escultura es una obra maestra.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La mayoría de los críticos coinciden en que su última escultura es una obra maestra."
+    },
+    "answer": "Most critics agree that her latest sculpture is a masterpiece.",
+    "accepted_answers": [
+      "Most critics agree that his latest sculpture is a masterpiece.",
+      "Most critics agree her latest sculpture is a masterpiece.",
+      "Most of the critics agree that her latest sculpture is a masterpiece."
+    ],
+    "explanation_md": "Para generalizar decimos **Most critics** (sin *of the*) y usamos el superlativo temporal **latest** (*la más reciente*, distinto de *last* = la última definitiva).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "masterpiece"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La ciencia ficción es exactamente tan popular como el misterio entre los lectores jóvenes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La ciencia ficción es exactamente tan popular como el misterio entre los lectores jóvenes."
+    },
+    "answer": "Science fiction is just as popular as mystery among young readers.",
+    "accepted_answers": [
+      "Science fiction is equally as popular as mystery among young readers."
+    ],
+    "explanation_md": "Enfatizamos la igualdad exacta agregando **just** delante de **as + adjetivo + as** (**just as popular as**).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "genre"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 9,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cuanto más atentamente lees el guion, más detalles descubres.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cuanto más atentamente lees el guion, más detalles descubres."
+    },
+    "answer": "The more carefully you read the screenplay, the more details you discover.",
+    "accepted_answers": [
+      "The more closely you read the screenplay, the more details you discover.",
+      "The more carefully you read the screenplay, the more details you notice."
+    ],
+    "explanation_md": "El doble comparativo también funciona con adverbios (**The more carefully...**) y sustantivos (**the more details...**).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "screenplay"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el modificador incorrecto delante del adjetivo comparativo.",
+    "content": {
+      "incorrect_sentence": "Watching live theater is very better than staying home with television.",
+      "hint": "Nunca uses 'very' antes de un comparativo ('better'); usa 'much', 'far' o 'a lot'"
+    },
+    "answer": "Watching live theater is much better than staying home with television.",
+    "accepted_answers": [
+      "Watching live theater is far better than staying home with television.",
+      "Watching live theater is a lot better than staying home with television."
+    ],
+    "explanation_md": "*Very* solo modifica adjetivos en grado positivo (*very good*). Con comparativos (*better*), debemos usar **much / far / a lot better**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "audience"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura incompleta en el doble comparativo.",
+    "content": {
+      "incorrect_sentence": "More I explore this literary genre, more I admire its creativity.",
+      "hint": "En inglés ambas cláusulas comparativas deben empezar con el artículo 'The'"
+    },
+    "answer": "The more I explore this literary genre, the more I admire its creativity.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia del español (*Cuanto más..., más...*), en inglés es obligatorio incluir **The** al inicio de ambas partes: **The more..., the more...**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "genre"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la opinión del crítico de arte y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Every critic agreed that the bronze sculpture was far more expressive than the sketch.",
+      "options": [
+        "Every critic agreed that the bronze sculpture was far more expressive than the sketch.",
+        "Every critic complained that the marble portrait was slightly smaller than expected.",
+        "The audience felt that the soundtrack was nowhere near as loud as before."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every critic agreed that the bronze sculpture was far more expressive than the sketch.",
+    "accepted_answers": [],
+    "explanation_md": "**Far more expressive than** combina el intensificador **far** con un adjetivo largo de tres sílabas.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "critic"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el ensayo teatral y elige la opción correcta.",
+    "content": {
+      "audio_text": "Today's dress rehearsal went slightly smoother than yesterday's session.",
+      "options": [
+        "Today's dress rehearsal went slightly smoother than yesterday's session.",
+        "Today's final performance lasted much longer than the original screenplay.",
+        "Yesterday's rehearsal was nowhere near as chaotic as last Monday's."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Today's dress rehearsal went slightly smoother than yesterday's session.",
+    "accepted_answers": [],
+    "explanation_md": "**Slightly smoother than** indica una mejora moderada pero perceptible entre un ensayo y el siguiente.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "rehearsal"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "This sequel is nowhere near as clever as the original masterpiece.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'nowhere near as clever as'"
+    },
+    "answer": "This sequel is nowhere near as clever as the original masterpiece.",
+    "accepted_answers": [],
+    "explanation_md": "**Nowhere near as + adjetivo + as** es una estructura B1 excelente para reseñas de cine y literatura.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "masterpiece"
+  },
+  {
+    "lesson_slug": "b1-u11-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona los términos de cine, teatro y artes visuales con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "plot", "es": "trama / argumento" },
+        { "en": "sculpture", "es": "escultura" },
+        { "en": "portrait", "es": "retrato" },
+        { "en": "critic", "es": "crítico / crítica de arte" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "No confundas **critic** (la persona que escribe reseñas) con *review* (la reseña publicada) ni con *criticism* (la crítica en abstracto).",
+    "grammar": null,
+    "vocab": "sculpture"
+  },
+
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración de resultado delante de un sustantivo contable singular.",
+    "content": {
+      "sentence": "It was ___ powerful performance that the whole theater stood up to applaud.",
+      "hint": "Delante de 'adjetivo + sustantivo contable singular' usamos 'such a'",
+      "options": ["such a", "so", "such"]
+    },
+    "answer": "such a",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **such a / an + adjetivo + sustantivo singular + that** (**such a powerful performance that...**), mientras que *so* va solo con adjetivo o adverbio.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "performance"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura correcta con un adverbio ('consistently').",
+    "content": {
+      "sentence": "Elena played ___ consistently that she won the regional tennis tournament.",
+      "hint": "Delante de un adverbio sin sustantivo usamos 'so'",
+      "options": ["so", "such", "too"]
+    },
+    "answer": "so",
+    "accepted_answers": [],
+    "explanation_md": "Cuando sigue únicamente un **adjetivo o adverbio** (*consistently*) sin sustantivo detrás, usamos **so ... that**.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "tournament"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona la posición correcta de 'enough' con el adjetivo 'fit'.",
+    "content": {
+      "sentence": "After he sprained his ankle, he wasn't ___ to compete on Sunday.",
+      "hint": "'enough' siempre se ubica DESPUÉS del adjetivo o adverbio",
+      "options": ["fit enough", "enough fit", "so fit"]
+    },
+    "answer": "fit enough",
+    "accepted_answers": [],
+    "explanation_md": "En inglés **enough** va **después** de adjetivos y adverbios (**fit enough to compete**), aunque vaya antes de sustantivos (*enough stamina*).",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "sprain"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre la cantidad de espectadores en el estadio.",
+    "content": {
+      "words": ["were", "There", "so", "many", "spectators", "that", "the", "gates", "closed", "early."],
+      "translation": "Había tantos espectadores que las puertas cerraron temprano."
+    },
+    "answer": "There were so many spectators that the gates closed early.",
+    "accepted_answers": [],
+    "explanation_md": "Con cuantificadores de cantidad (*many, much, few, little*) usamos siempre **so** (nunca *such*): **so many spectators that...**",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "spectator"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre los consejos de nuestra entrenadora.",
+    "content": {
+      "words": ["coach", "Our", "gave", "us", "such", "useful", "advice", "before", "the", "championship."],
+      "translation": "Nuestra entrenadora nos dio consejos tan útiles antes del campeonato."
+    },
+    "answer": "Our coach gave us such useful advice before the championship.",
+    "accepted_answers": [],
+    "explanation_md": "¡Trampa clásica de examen! **Advice** es **incontable** en inglés, por lo que lleva **such** SIN artículo *a*: **such useful advice**.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "coach"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Su lesión en la rodilla aún no ha sanado lo suficiente como para entrenar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Su lesión en la rodilla aún no ha sanado lo suficiente como para entrenar."
+    },
+    "answer": "His knee injury hasn't healed enough to train yet.",
+    "accepted_answers": [
+      "Her knee injury hasn't healed enough to train yet.",
+      "His knee injury has not healed enough to train yet.",
+      "Yet his knee injury hasn't healed enough to train."
+    ],
+    "explanation_md": "**Healed enough to train** coloca *enough* después del verbo/participio seguido de **to + infinitivo**, con **yet** al final de la negativa.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "heal"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La rutina de ejercicio era demasiado intensa para principiantes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La rutina de ejercicio era demasiado intensa para principiantes."
+    },
+    "answer": "The workout was too intense for beginners.",
+    "accepted_answers": [
+      "The workout routine was too intense for beginners."
+    ],
+    "explanation_md": "Usamos **too + adjetivo (+ for + persona)** para expresar exceso con matiz de dificultad o límite (**too intense for beginners**).",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "workout"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el uso indebido del artículo 'a' con un sustantivo incontable.",
+    "content": {
+      "incorrect_sentence": "Marathon runners have such a remarkable stamina that they rarely slow down.",
+      "hint": "'stamina' es un sustantivo incontable: elimina el artículo 'a' después de 'such'"
+    },
+    "answer": "Marathon runners have such remarkable stamina that they rarely slow down.",
+    "accepted_answers": [],
+    "explanation_md": "Con sustantivos incontables (**stamina, advice, weather, progress**) o plurales usamos **such + adjetivo + sustantivo** sin *a/an*.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "stamina"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la posición de 'enough' respecto al adjetivo 'strong'.",
+    "content": {
+      "incorrect_sentence": "Is her shoulder enough strong to lift weights after the injury?",
+      "hint": "Ubica 'enough' inmediatamente después del adjetivo 'strong'"
+    },
+    "answer": "Is her shoulder strong enough to lift weights after the injury?",
+    "accepted_answers": [],
+    "explanation_md": "Nunca digas *enough strong*; el orden inglés fijo con adjetivos es **adjetivo + enough + to + verbo** (**strong enough to lift**).",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "injury"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado exacto con la palabra clave ('enough').",
+    "content": {
+      "original_sentence": "The gym was too noisy for us to hear the coach's instructions.",
+      "keyword": "enough"
+    },
+    "answer": "The gym wasn't quiet enough for us to hear the coach's instructions.",
+    "accepted_answers": [
+      "The gym was not quiet enough for us to hear the coach's instructions."
+    ],
+    "explanation_md": "Transformación clásica de nivel B1: **too + adjetivo** (*too noisy*) equivale a **not + adjetivo opuesto + enough** (**wasn't quiet enough**).",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "coach"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la crónica deportiva y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Winning the national championship required both teamwork and extraordinary stamina.",
+      "options": [
+        "Winning the national championship required both teamwork and extraordinary stamina.",
+        "Losing the regional tournament caused a serious knee injury.",
+        "The morning workout was too short to build real stamina."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Winning the national championship required both teamwork and extraordinary stamina.",
+    "accepted_answers": [],
+    "explanation_md": "**Championship** (*campeonato*) y **stamina** (*resistencia física*) son términos esenciales del bloque de deportes y salud en B1.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "championship"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario tras el partido y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "The final match was so tense that every spectator stayed until the end.",
+      "options": [
+        "The final match was so tense that every spectator stayed until the end.",
+        "It was such a boring tournament that half the spectators left early.",
+        "The player sprained his wrist, so he couldn't finish the match."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The final match was so tense that every spectator stayed until the end.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **so tense that...** porque *tense* es un adjetivo predicativo sin sustantivo inmediato detrás.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "spectator"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Warming up before a workout prevents muscle injuries.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'workout' y 'muscle injuries'"
+    },
+    "answer": "Warming up before a workout prevents muscle injuries.",
+    "accepted_answers": [],
+    "explanation_md": "**Warming up** funciona como sujeto en gerundio, por lo que concuerda con el verbo en singular **prevents**.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "injury"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'such an'.",
+    "content": {
+      "audio_text": "It was such an exciting tournament that tickets sold out.",
+      "audio_asset_id": null,
+      "hint": "Recuerda usar 'such an' antes del sonido vocálico de 'exciting'"
+    },
+    "answer": "It was such an exciting tournament that tickets sold out.",
+    "accepted_answers": [],
+    "explanation_md": "Como *exciting* empieza con vocal y *tournament* es contable singular, la combinación exacta es **such an exciting tournament**.",
+    "grammar": "b1-so-such-too-enough",
+    "vocab": "tournament"
+  },
+  {
+    "lesson_slug": "b1-u11-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja el vocabulario de entrenamiento y lesiones con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "sprain", "es": "esguinzar / esguince" },
+        { "en": "heal", "es": "sanar / cicatrizar" },
+        { "en": "stamina", "es": "resistencia física" },
+        { "en": "performance", "es": "actuación / rendimiento" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa que **performance** sirve tanto en artes escénicas (*función / actuación*) como en deportes (*rendimiento deportivo*).",
+    "grammar": null,
+    "vocab": "stamina"
+  },
+
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbio compatible con el adjetivo extremo 'freezing'.",
+    "content": {
+      "sentence": "Put on your thermal jacket—it's ___ freezing outside tonight!",
+      "hint": "Los adjetivos extremos nunca llevan 'very' ni 'a bit'",
+      "options": ["absolutely", "very", "slightly"]
+    },
+    "answer": "absolutely",
+    "accepted_answers": [],
+    "explanation_md": "**Freezing** (*helado*) es un **adjetivo extremo (non-gradable)**: ya significa *very cold*, así que se intensifica con **absolutely / completely / totally**, nunca con *very*.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "freezing"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la reacción del público con un intensificador de adjetivo extremo.",
+    "content": {
+      "sentence": "We were ___ astonished when the acrobat jumped without a safety net.",
+      "hint": "'astonished' ('atónito') es extremo; elige el adverbio de grado total",
+      "options": ["completely", "very", "fairly"]
+    },
+    "answer": "completely",
+    "accepted_answers": [],
+    "explanation_md": "Con adjetivos extremos como **astonished** (*asombrado / atónito*) usamos **completely, absolutely** o **totally** (jamás *very* ni *fairly*).",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "astonished"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adjetivo extremo que corresponde a 'absolutely' tras una caminata bajo la lluvia.",
+    "content": {
+      "sentence": "After crossing the muddy valley, our hiking boots were completely ___.",
+      "hint": "Adjetivo extremo que significa 'inmundo / sucísimo' (equivalente a 'very dirty')",
+      "options": ["filthy", "dirty", "clean"]
+    },
+    "answer": "filthy",
+    "accepted_answers": [],
+    "explanation_md": "*Completely* exige un adjetivo extremo o de estado total: **completely filthy** (*totalmente sucias*), mientras que *dirty* pediría *very dirty*.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "filthy"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el espectáculo de comedia.",
+    "content": {
+      "words": ["stand-up", "That", "comedy", "show", "was", "absolutely", "hilarious!"],
+      "translation": "¡Ese espectáculo de comedia en vivo fue absolutamente divertidísimo!"
+    },
+    "answer": "That stand-up comedy show was absolutely hilarious!",
+    "accepted_answers": [],
+    "explanation_md": "**Hilarious** equivale a *very funny*, por lo que forma pareja natural con **absolutely hilarious**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "hilarious"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre cómo quedó la cocina tras limpiarla.",
+    "content": {
+      "words": ["hours", "After", "two", "of", "cleaning,", "the", "kitchen", "looked", "totally", "spotless."],
+      "translation": "Después de dos horas de limpieza, la cocina lucía totalmente impecable."
+    },
+    "answer": "After two hours of cleaning, the kitchen looked totally spotless.",
+    "accepted_answers": [],
+    "explanation_md": "**Spotless** (*sin una sola mancha / impecable*) es el equivalente extremo de *very clean* y combina perfecto con **totally**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "spotless"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los pasajeros estaban absolutamente furiosos por la cancelación del vuelo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los pasajeros estaban absolutamente furiosos por la cancelación del vuelo."
+    },
+    "answer": "The passengers were absolutely furious about the flight cancellation.",
+    "accepted_answers": [
+      "Passengers were absolutely furious about the flight cancellation.",
+      "The passengers were completely furious about the flight cancellation."
+    ],
+    "explanation_md": "**Furious** (*muy enojado*) se intensifica con **absolutely** y suele llevar la preposición **about** ante un hecho (*furious about the cancellation*).",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "furious"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Para las dos en punto estábamos muertos de hambre, así que pedimos pasta.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Para las dos en punto estábamos muertos de hambre, así que pedimos pasta."
+    },
+    "answer": "By two o'clock we were starving, so we ordered pasta.",
+    "accepted_answers": [
+      "By two o'clock we were absolutely starving, so we ordered pasta.",
+      "By two o'clock, we were starving, so we ordered pasta.",
+      "By 2 o'clock we were starving, so we ordered pasta."
+    ],
+    "explanation_md": "**Starving** traduce de manera idiomática *muerto de hambre* (*very hungry*), y **by two o'clock** expresa *para las dos*.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "starving"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el intensificador incompatible con el adjetivo extremo 'terrifying'.",
+    "content": {
+      "incorrect_sentence": "Looking down from the glass bridge felt very terrifying at first.",
+      "hint": "Reemplaza 'very' por 'absolutely', 'completely' o 'really'"
+    },
+    "answer": "Looking down from the glass bridge felt absolutely terrifying at first.",
+    "accepted_answers": [
+      "Looking down from the glass bridge felt really terrifying at first.",
+      "Looking down from the glass bridge felt completely terrifying at first."
+    ],
+    "explanation_md": "Nunca combinamos *very* con adjetivos extremos como **terrifying**. Nota útil: **really** es comodín porque sirve tanto con graduables como con extremos.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "terrifying"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'absolutely' con un adjetivo graduable común.",
+    "content": {
+      "incorrect_sentence": "They served the espresso in an absolutely small ceramic cup.",
+      "hint": "Con 'absolutely' debes usar el adjetivo extremo equivalente a 'very small' ('tiny')"
+    },
+    "answer": "They served the espresso in an absolutely tiny ceramic cup.",
+    "accepted_answers": [
+      "They served the espresso in a very small ceramic cup."
+    ],
+    "explanation_md": "La regla funciona en ambos sentidos: *small* es graduable (*very small*), mientras que **tiny** (*diminuto*) es extremo (**absolutely tiny**).",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "tiny"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando un adjetivo extremo de la lección y la palabra clave ('absolutely').",
+    "content": {
+      "original_sentence": "Her lecture on ancient astronomy was very interesting.",
+      "keyword": "absolutely"
+    },
+    "answer": "Her lecture on ancient astronomy was absolutely fascinating.",
+    "accepted_answers": [],
+    "explanation_md": "Sustituimos *very interesting* por el par de nivel B1 **absolutely fascinating**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "fascinating"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la anécdota de viaje y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "We stayed in a tiny cabin that was completely spotless inside.",
+      "options": [
+        "We stayed in a tiny cabin that was completely spotless inside.",
+        "We visited a huge castle that was absolutely freezing inside.",
+        "They found a filthy backpack near the terrifying cliff."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We stayed in a tiny cabin that was completely spotless inside.",
+    "accepted_answers": [],
+    "explanation_md": "**Tiny** (*diminuta*) y **completely spotless** (*completamente impecable*) aportan precisión descriptiva sin abusar de *very*.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "tiny"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el documental y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "The documentary on deep-sea creatures was truly fascinating.",
+      "options": [
+        "The documentary on deep-sea creatures was truly fascinating.",
+        "The horror movie about deep-sea sharks was slightly boring.",
+        "The audience was furious because the projector stopped working."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The documentary on deep-sea creatures was truly fascinating.",
+    "accepted_answers": [],
+    "explanation_md": "Adverbios como **truly, really** y **absolutely** realzan con elegancia adjetivos extremos como **fascinating**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "fascinating"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Everyone was astonished by her hilarious speech at dinner.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a la ortografía de 'astonished' y 'hilarious'"
+    },
+    "answer": "Everyone was astonished by her hilarious speech at dinner.",
+    "accepted_answers": [],
+    "explanation_md": "**Astonished by** (*asombrado por*) y **hilarious** (*desopilante*) son dos adjetivos frecuentes en relatos personales B1.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "astonished"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el agua del lago.",
+    "content": {
+      "audio_text": "The mountain lake wasn't just cold; it was absolutely freezing.",
+      "audio_asset_id": null,
+      "hint": "Contrasta el graduable 'cold' con el extremo 'absolutely freezing'"
+    },
+    "answer": "The mountain lake wasn't just cold; it was absolutely freezing.",
+    "accepted_answers": [],
+    "explanation_md": "Esta estructura (*wasn't just cold; it was absolutely freezing*) muestra de forma clarísima el salto de adjetivo graduable a extremo.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "freezing"
+  },
+  {
+    "lesson_slug": "b1-u11-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada adjetivo extremo con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "spotless", "es": "impecable / reluciente" },
+        { "en": "filthy", "es": "inmundo / sucísimo" },
+        { "en": "starving", "es": "muerto de hambre" },
+        { "en": "terrifying", "es": "aterrador" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Fíjate en el par de antónimos extremos **spotless** (*very clean*) frente a **filthy** (*very dirty*).",
+    "grammar": null,
+    "vocab": "spotless"
+  },
+
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el cuantificador negativo para descartar dos opciones con verbo afirmativo.",
+    "content": {
+      "sentence": "___ patient showed any serious symptoms after resting for a day.",
+      "hint": "Se refiere a 'ninguno de los dos' pacientes + sustantivo singular",
+      "options": ["Neither", "Both", "None"]
+    },
+    "answer": "Neither",
+    "accepted_answers": [],
+    "explanation_md": "**Neither + sustantivo singular** significa *ninguno de los dos* y lleva verbo **afirmativo** (en inglés evitamos la doble negación).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "symptom"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la recomendación médica sobre dos opciones igualmente válidas.",
+    "content": {
+      "sentence": "Both treatments are effective, so ___ option is completely safe.",
+      "hint": "Significa 'cualquiera de las dos' opciones (+ sustantivo singular)",
+      "options": ["either", "both", "all"]
+    },
+    "answer": "either",
+    "accepted_answers": [],
+    "explanation_md": "Cuando hay **dos** alternativas y da igual cuál elegir, usamos **either + sustantivo singular** (*cualquiera de las dos opciones*).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "treatment"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Selecciona el cuantificador adecuado para descartar todos los platos de un menú amplio.",
+    "content": {
+      "sentence": "___ of the dishes on this menu trigger peanut or dairy allergies.",
+      "hint": "Para 'ninguno de' entre tres o más elementos usamos 'None of'",
+      "options": ["None", "Neither", "No"]
+    },
+    "answer": "None",
+    "accepted_answers": [],
+    "explanation_md": "Para **tres o más** elementos usamos **None of the...** (*Ninguno de los platos*), reservando *neither* exclusivamente para grupos de dos.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "allergy"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena la oración con 'both ... and' sobre el sueño y el bienestar.",
+    "content": {
+      "words": ["vital", "Sleep", "is", "for", "both", "mental", "and", "physical", "well-being."],
+      "translation": "El sueño es vital para el bienestar tanto mental como físico."
+    },
+    "answer": "Sleep is vital for both mental and physical well-being.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura correlativa **both A and B** (*tanto A como B*) une dos elementos de la misma categoría gramatical (**both mental and physical**).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "well-being"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena el consejo sobre hidratarse antes y después de correr.",
+    "content": {
+      "words": ["hydrate", "Remember", "to", "well", "both", "before", "and", "after", "exercising."],
+      "translation": "Recuerda hidratarte bien tanto antes como después de hacer ejercicio."
+    },
+    "answer": "Remember to hydrate well both before and after exercising.",
+    "accepted_answers": [],
+    "explanation_md": "**Remember to hydrate** (*acordarse de cumplir un hábito*) se combina con **both before and after** para abarcar los dos momentos.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "hydrate"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ni el café ni las bebidas azucaradas fortalecen tu sistema inmunológico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ni el café ni las bebidas azucaradas fortalecen tu sistema inmunológico."
+    },
+    "answer": "Neither coffee nor sugary drinks strengthen your immune system.",
+    "accepted_answers": [
+      "Neither coffee nor sweet drinks strengthen your immune system.",
+      "Neither coffee nor sugary drinks boost your immune system."
+    ],
+    "explanation_md": "**Neither A nor B** traduce *Ni A ni B* con el verbo en **afirmativo** (**strengthen**), sin *don't*.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "immune system"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Una dieta equilibrada aporta todos los nutrientes esenciales que tu cuerpo necesita.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Una dieta equilibrada aporta todos los nutrientes esenciales que tu cuerpo necesita."
+    },
+    "answer": "A balanced diet provides all the essential nutrients your body needs.",
+    "accepted_answers": [
+      "A balanced diet gives all the essential nutrients that your body needs.",
+      "A balanced diet provides all the essential nutrients that your body needs."
+    ],
+    "explanation_md": "**All (the) + sustantivo plural** abarca la totalidad de un conjunto de tres o más elementos (**all the essential nutrients**).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "balanced"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error de doble negación con 'neither'.",
+    "content": {
+      "incorrect_sentence": "I tried two herbal remedies, but neither of them didn't relieve my cough.",
+      "hint": "'neither' ya es negativo; el verbo principal debe ir en pasado afirmativo ('relieved')"
+    },
+    "answer": "I tried two herbal remedies, but neither of them relieved my cough.",
+    "accepted_answers": [],
+    "explanation_md": "En inglés estándar, **neither** ya aporta la negación total, por lo que escribir *neither ... didn't* es una doble negación incorrecta.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "remedy"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'neither' (2 elementos) y 'none' (3 o más elementos).",
+    "content": {
+      "incorrect_sentence": "We checked five pharmacies downtown, and neither of them was open.",
+      "hint": "Cuando hablamos de cinco farmacias (más de dos), no podemos usar 'neither'"
+    },
+    "answer": "We checked five pharmacies downtown, and none of them was open.",
+    "accepted_answers": [
+      "We checked five pharmacies downtown, and none of them were open."
+    ],
+    "explanation_md": "*Neither* se limita estrictamente a **dos**. Como son cinco farmacias, debemos usar **none of them** (con verbo singular o plural).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "treatment"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración sin doble negación usando la palabra clave ('neither').",
+    "content": {
+      "original_sentence": "Poor posture doesn't help your neck, and a low screen doesn't help it either.",
+      "keyword": "neither"
+    },
+    "answer": "Neither poor posture nor a low screen helps your neck.",
+    "accepted_answers": [
+      "Neither poor posture nor a low screen help your neck."
+    ],
+    "explanation_md": "Unimos ambas ideas negativas en una sola estructura elegante con **Neither A nor B + verbo afirmativo**.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "posture"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo postural y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "You can improve your desk posture either by raising your monitor or by adjusting your chair.",
+      "options": [
+        "You can improve your desk posture either by raising your monitor or by adjusting your chair.",
+        "Neither your monitor nor your keyboard can affect your lower back posture.",
+        "Both remedies cured her seasonal allergy within twenty-four hours."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "You can improve your desk posture either by raising your monitor or by adjusting your chair.",
+    "accepted_answers": [],
+    "explanation_md": "**Either ... or ...** presenta dos soluciones prácticas alternativas para cuidar la postura frente al escritorio.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "posture"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la explicación nutricional y elige la opción correcta.",
+    "content": {
+      "audio_text": "Both walnuts and berries are rich in nutrients that protect cells.",
+      "options": [
+        "Both walnuts and berries are rich in nutrients that protect cells.",
+        "None of these packaged snacks contain artificial sugar or salt.",
+        "Neither tea nor honey is recommended as a throat remedy."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Both walnuts and berries are rich in nutrients that protect cells.",
+    "accepted_answers": [],
+    "explanation_md": "**Both A and B** siempre toma verbo en **plural** (**are rich in nutrients**).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "nutrient"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Warm ginger tea is a natural remedy for mild cold symptoms.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'natural remedy' y 'cold symptoms'"
+    },
+    "answer": "Warm ginger tea is a natural remedy for mild cold symptoms.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la colocación **a remedy for + síntoma/enfermedad** (*un remedio para los síntomas leves de resfrío*).",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "remedy"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'either ... or'.",
+    "content": {
+      "audio_text": "We can schedule your allergy test on either Tuesday or Thursday.",
+      "audio_asset_id": null,
+      "hint": "Recuerda escribir los días de la semana con mayúscula inicial"
+    },
+    "answer": "We can schedule your allergy test on either Tuesday or Thursday.",
+    "accepted_answers": [],
+    "explanation_md": "**Either Tuesday or Thursday** ofrece dos días concretos a elección del paciente.",
+    "grammar": "b1-quantifiers-all-both-either-neither",
+    "vocab": "allergy"
+  },
+  {
+    "lesson_slug": "b1-u11-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja los términos de salud y bienestar con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "well-being", "es": "bienestar" },
+        { "en": "immune system", "es": "sistema inmunológico" },
+        { "en": "nutrient", "es": "nutriente" },
+        { "en": "hydrate", "es": "hidratarse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "**Well-being** es incontable y suele acompañarse de los adjetivos *mental, emotional* o *physical*.",
+    "grammar": null,
+    "vocab": "immune system"
+  },
+
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 1,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reseña cultural y guía de hábitos saludables y responde las tres preguntas.",
+    "content": {
+      "passage_md": "Many blockbusters feel **slightly overrated**, yet *Mountain Echoes* is **far more gripping** than reviewers expected. Set against **absolutely breathtaking** Alpine valleys, it follows a violinist who **criticizes** toxic perfectionism after burnout. Instead of **tedious** lectures, the film offers an **uplifting** reminder that **moderation** and ten minutes of daily **mindfulness** are **underrated** habits. **The more** the protagonist slows down, **the more energetic** and creative she becomes—proving that **neither** constant stress **nor** sleepless ambition leads to lasting art.",
+      "questions": [
+        {
+          "prompt": "How does the reviewer compare 'Mountain Echoes' to expectations?",
+          "options": [
+            "It is far more gripping than reviewers expected",
+            "It is much more tedious than most blockbusters",
+            "It is slightly overrated despite having a famous cast"
+          ],
+          "answer": "It is far more gripping than reviewers expected"
+        },
+        {
+          "prompt": "Which daily habits are described as underrated in the review?",
+          "options": [
+            "Moderation and ten minutes of daily mindfulness",
+            "Sleepless ambition and strict perfectionism",
+            "Counting calories during long orchestra tours"
+          ],
+          "answer": "Moderation and ten minutes of daily mindfulness"
+        },
+        {
+          "prompt": "What happens the more the protagonist slows down?",
+          "options": [
+            "The more energetic and creative she becomes",
+            "The less interested she feels in playing the violin",
+            "She stops practicing music altogether"
+          ],
+          "answer": "The more energetic and creative she becomes"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La reseña integra todos los puntos de la Unidad 11: modificadores comparativos (**slightly, far more**), extremos (**absolutely breathtaking**), doble comparativo y **neither ... nor**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "gripping"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Elige el intensificador correcto para el adjetivo extremo 'breathtaking'.",
+    "content": {
+      "sentence": "The sunset view from the stone amphitheater is ___ breathtaking.",
+      "hint": "'breathtaking' ('imponente') es un adjetivo extremo, no graduable",
+      "options": ["absolutely", "very", "slightly"]
+    },
+    "answer": "absolutely",
+    "accepted_answers": [],
+    "explanation_md": "**Breathtaking** ya encierra un grado máximo (*que quita el aliento*), por lo que exige **absolutely / truly**, nunca *very*.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "breathtaking"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 3,
+    "type": "fill_blank",
+    "prompt": "Completa la opinión crítica matizando el adjetivo con un modificador suave.",
+    "content": {
+      "sentence": "Although everyone praised that trendy cafe, I found its desserts ___ overrated.",
+      "hint": "Modificador que significa 'un poco / levemente'",
+      "options": ["slightly", "far", "nowhere"]
+    },
+    "answer": "slightly",
+    "accepted_answers": [],
+    "explanation_md": "**Slightly overrated** (*levemente sobrevalorado*) suaviza una crítica con cortesía y naturalidad propia del nivel B1.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "overrated"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 4,
+    "type": "fill_blank",
+    "prompt": "Completa el doble comparativo sobre el ejercicio regular.",
+    "content": {
+      "sentence": "The more consistently I swim in the morning, ___ I feel at work.",
+      "hint": "Segunda mitad del doble comparativo con 'energetic'",
+      "options": ["the more energetic", "more energetic", "the most energetic"]
+    },
+    "answer": "the more energetic",
+    "accepted_answers": [],
+    "explanation_md": "Con un adjetivo largo como **energetic**, la segunda cláusula del doble comparativo se forma con **the more energetic + sujeto + verbo**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "energetic"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 5,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el hábito subestimado de estirar.",
+    "content": {
+      "words": ["daily", "Stretching", "is", "a", "far", "more", "underrated", "habit", "than", "people", "think."],
+      "translation": "Estirar a diario es un hábito mucho más subestimado de lo que la gente cree."
+    },
+    "answer": "Stretching daily is a far more underrated habit than people think.",
+    "accepted_answers": [],
+    "explanation_md": "Contrasta **underrated** (*subestimado / poco valorado*) con **overrated** (*sobrevalorado*) para enriquecer tus textos de opinión.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "underrated"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre disfrutar la comida con moderación.",
+    "content": {
+      "words": ["sweets", "Enjoying", "in", "moderation", "is", "much", "healthier", "than", "strict", "diets."],
+      "translation": "Disfrutar de los dulces con moderación es mucho más saludable que las dietas estrictas."
+    },
+    "answer": "Enjoying sweets in moderation is much healthier than strict diets.",
+    "accepted_answers": [],
+    "explanation_md": "La locución fija es **in moderation** (*con moderación*, no *with moderation*), seguida del comparativo intensificado **much healthier than**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "moderation"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Diez minutos de atención plena reducen la ansiedad mucho más rápido de lo que esperaba.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Diez minutos de atención plena reducen la ansiedad mucho más rápido de lo que esperaba."
+    },
+    "answer": "Ten minutes of mindfulness reduce anxiety much faster than I expected.",
+    "accepted_answers": [
+      "Ten minutes of mindfulness reduces anxiety much faster than I expected.",
+      "Ten minutes of mindfulness reduce anxiety far faster than I expected."
+    ],
+    "explanation_md": "**Much / far faster than I expected** intensifica el adverbio comparativo *faster* (recuerda que no existe *more fast*).",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "mindfulness"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los críticos criticaron la secuela por ser mucho más tediosa que la primera película.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los críticos criticaron la secuela por ser mucho más tediosa que la primera película."
+    },
+    "answer": "Critics criticized the sequel for being much more tedious than the first movie.",
+    "accepted_answers": [
+      "Critics criticized the sequel for being far more tedious than the first film.",
+      "The critics criticized the sequel for being much more tedious than the first film."
+    ],
+    "explanation_md": "Observa el patrón **criticize + objeto + for + verbo-ing** (**criticized the sequel for being...**) junto con **much more tedious than**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "criticize"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el adverbio incompatible con el adjetivo extremo 'breathtaking'.",
+    "content": {
+      "incorrect_sentence": "The choir's uplifting concert in the cathedral was very breathtaking.",
+      "hint": "'breathtaking' es un adjetivo extremo; cambia 'very' por 'absolutely' o 'truly'"
+    },
+    "answer": "The choir's uplifting concert in the cathedral was absolutely breathtaking.",
+    "accepted_answers": [
+      "The choir's uplifting concert in the cathedral was truly breathtaking.",
+      "The choir's uplifting concert in the cathedral was completely breathtaking."
+    ],
+    "explanation_md": "Jamás uses *very* delante de **breathtaking**; combínalo con **absolutely** o **truly**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "uplifting"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el doble comparativo mal formado con 'more'.",
+    "content": {
+      "incorrect_sentence": "This thriller is much more better than the tedious novel I dropped.",
+      "hint": "'better' ya es comparativo; nunca uses 'more' delante de 'better'"
+    },
+    "answer": "This thriller is much better than the tedious novel I dropped.",
+    "accepted_answers": [
+      "This thriller is far better than the tedious novel I dropped."
+    ],
+    "explanation_md": "*More better* duplica la marca comparativa. Decimos simplemente **much better** o **far better**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "tedious"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la comparación enfatizando la gran diferencia con la palabra clave ('nowhere').",
+    "content": {
+      "original_sentence": "The first chapter was tedious, whereas the ending was far more gripping.",
+      "keyword": "nowhere"
+    },
+    "answer": "The first chapter was nowhere near as gripping as the ending.",
+    "accepted_answers": [],
+    "explanation_md": "Invertimos *B was far more gripping than A* en **A was nowhere near as gripping as B** manteniendo el sentido intacto.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "gripping"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación cultural y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "It was such an uplifting documentary that everyone left feeling energetic.",
+      "options": [
+        "It was such an uplifting documentary that everyone left feeling energetic.",
+        "It was such a tedious lecture that half the audience fell asleep.",
+        "Reviewers criticized the exhibition for being overrated and expensive."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It was such an uplifting documentary that everyone left feeling energetic.",
+    "accepted_answers": [],
+    "explanation_md": "**Uplifting** (*inspirador / alentador*) empieza con sonido vocálico (`/ʌ/`), por lo que lleva **such an**.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "uplifting"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión sobre bienestar y elige la opción exacta.",
+    "content": {
+      "audio_text": "Practicing mindfulness in the evening is far more relaxing than scrolling on your phone.",
+      "options": [
+        "Practicing mindfulness in the evening is far more relaxing than scrolling on your phone.",
+        "Counting every calorie is slightly more tedious than exercising outdoors.",
+        "Walking in moderation is nowhere near as tiring as sprinting."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Practicing mindfulness in the evening is far more relaxing than scrolling on your phone.",
+    "accepted_answers": [],
+    "explanation_md": "Comparamos dos hábitos nocturnos en **-ing** (*Practicing mindfulness* vs. *scrolling on your phone*) usando **far more relaxing than**.",
+    "grammar": "b1-advanced-comparatives-modifiers",
+    "vocab": "mindfulness"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "The mystery novel had a gripping plot and breathtaking descriptions.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'gripping plot' y 'breathtaking descriptions'"
+    },
+    "answer": "The mystery novel had a gripping plot and breathtaking descriptions.",
+    "accepted_answers": [],
+    "explanation_md": "**A gripping plot** (*una trama atrapante*) es una de las colocaciones más valoradas al escribir una reseña en exámenes B1.",
+    "grammar": "b1-gradable-vs-extreme-adjectives",
+    "vocab": "gripping"
+  },
+  {
+    "lesson_slug": "b1-u11-l5",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona los adjetivos de reseñas críticas con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "gripping", "es": "atrapante / apasionante" },
+        { "en": "overrated", "es": "sobrevalorado" },
+        { "en": "underrated", "es": "subestimado / poco valorado" },
+        { "en": "tedious", "es": "tedioso / monótono" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Con estos cuatro adjetivos precisos puedes reemplazar palabras vagas como *good* o *boring* en cualquier comentario cultural.",
+    "grammar": null,
+    "vocab": "overrated"
+  }
+]

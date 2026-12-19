@@ -3,83 +3,260 @@
     "lesson_slug": "b1-u6-l1",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Deduce qué es imposible según la evidencia dada.",
+    "prompt": "Elige el modal de deducción adecuado ante una pista evidente.",
     "content": {
-      "sentence": "That ___ be Mr. Gomez at the door—he flew to Tokyo this morning!",
-      "hint": "Imposibilidad lógica en presente (95% seguro de que no)",
-      "options": ["can't", "mustn't", "must"]
+      "sentence": "Look at those wet footprints by the entrance—someone ___ be in the hall!",
+      "hint": "Certeza lógica afirmativa (95% seguro de que sí)",
+      "options": ["must", "can't", "mustn't"]
     },
-    "answer": "can't",
-    "accepted_answers": ["cannot"],
-    "explanation_md": "Para expresar que algo es **lógicamente imposible** usamos **can't** (**That can't be...**), nunca *mustn't* (que solo expresa prohibición).",
+    "answer": "must",
+    "accepted_answers": [],
+    "explanation_md": "Cuando las pistas hacen que estemos casi seguros de algo en el presente, usamos **must + verbo base** (**someone must be** = *alguien debe de estar*).",
     "grammar": "b1-modals-of-deduction-present",
-    "vocab": "evidence"
+    "vocab": "footprint"
   },
   {
     "lesson_slug": "b1-u6-l1",
     "position": 2,
     "type": "word_order",
-    "prompt": "Ordena la deducción afirmativa.",
+    "prompt": "Ordena la deducción negativa a partir de una puerta cerrada con llave.",
     "content": {
-      "words": ["must", "These", "keys", "belong", "to", "our", "guest"],
-      "translation": "Estas llaves deben de pertenecerle a nuestro huésped."
+      "words": ["inside", "He", "can't", "be", "because", "the", "door", "is", "locked"],
+      "translation": "Él no puede estar adentro porque la puerta está cerrada con llave."
     },
-    "answer": "These keys must belong to our guest",
-    "accepted_answers": [],
-    "explanation_md": "**Must + verbo base** expresa una deducción casi segura, y **belong** lleva siempre la preposición **to** (**belong to**).",
-    "grammar": "b1-modals-of-deduction-present",
-    "vocab": "belong"
-  },
-  {
-    "lesson_slug": "b1-u6-l1",
-    "position": 3,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Es obvio que la puerta trasera está cerrada con llave.",
-    "content": {
-      "direction": "es-en",
-      "source_text": "Es obvio que la puerta trasera está cerrada con llave."
-    },
-    "answer": "It's obvious that the back door is locked.",
+    "answer": "He can't be inside because the door is locked",
     "accepted_answers": [
-      "It is obvious that the back door is locked.",
-      "It's obvious the back door is locked."
+      "He cannot be inside because the door is locked"
     ],
-    "explanation_md": "En inglés nunca omitimos el sujeto impersonal **It**: **It's obvious that...**",
+    "explanation_md": "Para expresar que algo es **lógicamente imposible** en el presente usamos **can't + verbo base** (**He can't be inside**).",
     "grammar": "b1-modals-of-deduction-present",
     "vocab": "locked"
   },
   {
     "lesson_slug": "b1-u6-l1",
-    "position": 4,
-    "type": "error_correction",
-    "prompt": "Corrige el verbo modal usado erróneamente para una deducción negativa.",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Él no puede ser el sospechoso; estaba en otro vuelo.",
     "content": {
-      "incorrect_sentence": "She just had a big lunch, so she mustn't be hungry right now.",
-      "hint": "¿Qué modal usamos para 'no puede tener hambre'?"
+      "direction": "es-en",
+      "source_text": "Él no puede ser el sospechoso; estaba en otro vuelo."
     },
-    "answer": "She just had a big lunch, so she can't be hungry right now.",
-    "accepted_answers": ["She just had a big lunch, so she cannot be hungry right now."],
-    "explanation_md": "El opuesto deductivo de *she must be hungry* es **she can't be hungry**, nunca *mustn't be*.",
+    "answer": "He can't be the suspect; he was on another flight.",
+    "accepted_answers": [
+      "He cannot be the suspect; he was on another flight.",
+      "He can't be the suspect, he was on another flight.",
+      "He can't be the suspect. He was on another flight."
+    ],
+    "explanation_md": "**He can't be the suspect** descarta por completo esa posibilidad basándose en pruebas concretas.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "suspect"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión del detective y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "My keys can't just disappear—they must be in my winter coat!",
+      "options": [
+        "My keys can't just disappear—they must be in my winter coat!",
+        "My keys disappeared yesterday, so you mustn't touch my coat!",
+        "My luggage might disappear if we leave the front door unlocked."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "My keys can't just disappear—they must be in my winter coat!",
+    "accepted_answers": [],
+    "explanation_md": "La oración contrasta ambos extremos de la deducción presente: **can't disappear** (imposible) frente a **must be** (conclusión lógica segura).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "disappear"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico al negar una deducción en inglés.",
+    "content": {
+      "incorrect_sentence": "That umbrella mustn't belong to Leo; he hates bright yellow!",
+      "hint": "El opuesto deductivo de 'must' (imposibilidad lógica) NO es 'mustn't'."
+    },
+    "answer": "That umbrella can't belong to Leo; he hates bright yellow!",
+    "accepted_answers": [
+      "That umbrella cannot belong to Leo; he hates bright yellow!"
+    ],
+    "explanation_md": "¡Trampa número uno con modales en B1! *Mustn't* solo expresa **prohibición**. Para decir que es imposible que le pertenezca a Leo usamos **can't belong to Leo**.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "belong"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de investigación con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "clue", "es": "pista / indicio" },
+        { "en": "evidence", "es": "evidencia / pruebas" },
+        { "en": "witness", "es": "testigo" },
+        { "en": "mystery", "es": "misterio" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que **clue** es contable (*two clues*), mientras que **evidence** en inglés es **incontable** (*some evidence / a piece of evidence*, nunca *evidences*).",
+    "grammar": null,
+    "vocab": "clue"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la deducción basada en lo que declara la testigo.",
+    "content": {
+      "sentence": "The witness looks shaking and pale—she ___ still be in shock.",
+      "hint": "Certeza afirmativa a partir de señales visibles",
+      "options": ["must", "can't", "must to"]
+    },
+    "answer": "must",
+    "accepted_answers": [],
+    "explanation_md": "Los verbos modales como **must** van seguidos directamente del verbo base **sin `to`** (**she must still be**).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "witness"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "It's obvious from the evidence that two people were in the room.",
+      "audio_asset_id": null,
+      "hint": "'It's obvious', 'evidence' (incontable singular) y 'were'"
+    },
+    "answer": "It's obvious from the evidence that two people were in the room.",
+    "accepted_answers": [
+      "It is obvious from the evidence that two people were in the room."
+    ],
+    "explanation_md": "**It's obvious from the evidence** (*es evidente por las pruebas*) introduce una conclusión respaldada por hechos.",
     "grammar": "b1-modals-of-deduction-present",
     "vocab": "obvious"
   },
   {
     "lesson_slug": "b1-u6-l1",
-    "position": 5,
-    "type": "listen_choose",
-    "prompt": "Escucha el comentario detectivesco y elige la transcripción exacta.",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para descartar una conclusión imposible.",
     "content": {
-      "audio_text": "This receipt is an important clue; the suspect must live nearby.",
+      "sentence": "This notebook ___ belong to Carla; her handwriting is completely different.",
+      "hint": "Deducción negativa: 95% seguro de que NO es de ella",
+      "options": ["can't", "must", "mustn't"]
+    },
+    "answer": "can't",
+    "accepted_answers": ["cannot"],
+    "explanation_md": "La letra completamente distinta prueba que es imposible: **This notebook can't belong to Carla** (recuerda siempre **belong to**).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "belong"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre una pista clave para resolver el misterio.",
+    "content": {
+      "words": ["clue", "This", "new", "must", "be", "the", "key", "to", "the", "mystery"],
+      "translation": "Esta nueva pista debe de ser la clave del misterio."
+    },
+    "answer": "This new clue must be the key to the mystery",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *debe **de** ser* para suposición, pero en inglés usamos **must + verbo base** sin preposición (**must be**).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "mystery"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No hay suficiente evidencia, así que el caso sigue siendo un misterio.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No hay suficiente evidencia, así que el caso sigue siendo un misterio."
+    },
+    "answer": "There isn't enough evidence, so the case remains a mystery.",
+    "accepted_answers": [
+      "There is not enough evidence, so the case remains a mystery.",
+      "There isn't enough evidence, so the case is still a mystery.",
+      "There is not enough evidence, so the case is still a mystery."
+    ],
+    "explanation_md": "Como **evidence** es incontable, concuerda siempre en singular (**There isn't enough evidence**). *Sigue siendo* se expresa muy bien con **remains** o **is still**.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "evidence"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el diálogo frente a la cafetería y marca la frase exacta.",
+    "content": {
+      "audio_text": "The café can't be open yet; all the lights are off and the gate is locked.",
       "options": [
-        "This receipt is an important clue; the suspect must live nearby.",
-        "This ticket is an obvious clue; the suspect can't live nearby.",
-        "There isn't any evidence; the suspect might live abroad."
+        "The café can't be open yet; all the lights are off and the gate is locked.",
+        "The café must be open now; there are fresh footprints on the patio.",
+        "The witness can't remember whether the side gate was locked or open."
       ],
       "audio_asset_id": null
     },
-    "answer": "This receipt is an important clue; the suspect must live nearby.",
+    "answer": "The café can't be open yet; all the lights are off and the gate is locked.",
     "accepted_answers": [],
-    "explanation_md": "**Must live** refleja una conclusión firme basada en la pista (*clue*) hallada.",
+    "explanation_md": "Las luces apagadas y la reja cerrada con llave (**locked**) llevan a la deducción negativa segura: **can't be open yet**.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "locked"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical con el sustantivo incontable 'evidence' y el modal 'must'.",
+    "content": {
+      "incorrect_sentence": "There are clear evidences here, so the suspect must to know the code.",
+      "hint": "'Evidence' es incontable singular, y después de 'must' nunca va 'to'."
+    },
+    "answer": "There is clear evidence here, so the suspect must know the code.",
+    "accepted_answers": [
+      "There's clear evidence here, so the suspect must know the code."
+    ],
+    "explanation_md": "Dos correcciones esenciales de B1: **There is clear evidence** (incontable, sin plural) y **must know** (modal seguido de verbo base sin *to*).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "evidence"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la conclusión lógica con el modal adecuado.",
+    "content": {
+      "sentence": "You walked ten kilometers in the sun without water—you ___ be really thirsty!",
+      "hint": "Deducción casi segura sobre cómo se siente la otra persona ahora",
+      "options": ["must", "can't", "belong"]
+    },
+    "answer": "must",
+    "accepted_answers": [],
+    "explanation_md": "En conversación cotidiana usamos muchísimo **You must be + adjetivo** (*¡Debes de estar...!*) para mostrar empatía ante una situación obvia.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "obvious"
+  },
+  {
+    "lesson_slug": "b1-u6-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "The detective found a tiny clue next to a muddy footprint.",
+      "audio_asset_id": null,
+      "hint": "'tiny clue' y 'muddy footprint' (una sola palabra)"
+    },
+    "answer": "The detective found a tiny clue next to a muddy footprint.",
+    "accepted_answers": [],
+    "explanation_md": "**Footprint** (*huella de pie o calzado*) se escribe en una sola palabra, igual que *fingerprint* (*huella dactilar*).",
     "grammar": "b1-modals-of-deduction-present",
     "vocab": "clue"
   },
@@ -88,203 +265,1071 @@
     "lesson_slug": "b1-u6-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Elige el modal que expresa posibilidad sin certeza.",
+    "prompt": "Completa la suposición cuando existe una posibilidad del 50%, sin certeza.",
     "content": {
-      "sentence": "Take a light sweater—it ___ get cool near the river tonight.",
-      "hint": "50% de posibilidad en presente o futuro cercano",
+      "sentence": "This painting looks quite old, so it ___ be genuine, though we need an expert.",
+      "hint": "Modal de posibilidad/duda razonable en presente",
       "options": ["might", "can't", "mustn't"]
     },
     "answer": "might",
-    "accepted_answers": [],
-    "explanation_md": "Usamos **might**, **may** o **could** cuando algo es posible pero no seguro.",
+    "accepted_answers": ["may", "could"],
+    "explanation_md": "Cuando no estamos seguros pero algo es posible, usamos **might, may** o **could + verbo base** (**it might be genuine** = *podría ser auténtico*).",
     "grammar": "b1-modals-of-deduction-present",
-    "vocab": "likely"
+    "vocab": "genuine"
   },
   {
     "lesson_slug": "b1-u6-l2",
     "position": 2,
     "type": "rephrase",
-    "prompt": "Reescribe expresando posibilidad con la palabra clave.",
+    "prompt": "Reescribe la suposición usando el modal indicado en la palabra clave.",
     "content": {
-      "original_sentence": "Perhaps Paula is in a meeting right now.",
-      "keyword": "could"
+      "original_sentence": "Perhaps their meeting in Rome is pure coincidence.",
+      "keyword": "might"
     },
-    "answer": "Paula could be in a meeting right now.",
-    "accepted_answers": [],
-    "explanation_md": "*Perhaps + is* equivale a **could / might / may + be** para indicar posibilidad presente.",
+    "answer": "Their meeting in Rome might be pure coincidence.",
+    "accepted_answers": [
+      "Their meeting in Rome might be a pure coincidence."
+    ],
+    "explanation_md": "*Perhaps + is* se expresa de forma muy natural en nivel B1 con **might + verbo base** (**might be**).",
     "grammar": "b1-modals-of-deduction-present",
-    "vocab": "doubt"
+    "vocab": "coincidence"
   },
   {
     "lesson_slug": "b1-u6-l2",
     "position": 3,
-    "type": "dictation",
-    "prompt": "Escucha y escribe la oración prestando atención al falso amigo.",
+    "type": "word_order",
+    "prompt": "Ordena la deducción sobre un reloj demasiado barato.",
     "content": {
-      "audio_text": "Comparing prices before buying is a very sensible habit.",
-      "audio_asset_id": null,
-      "hint": "'sensible' = sensato / razonable"
+      "words": ["fake", "At", "ten", "dollars,", "that", "designer", "watch", "must", "be"],
+      "translation": "Por diez dólares, ese reloj de marca debe de ser falso."
     },
-    "answer": "Comparing prices before buying is a very sensible habit.",
+    "answer": "At ten dollars, that designer watch must be fake",
     "accepted_answers": [],
-    "explanation_md": "¡Falso amigo clave! **Sensible** significa *sensato o prudente* (mientras que *sensible/emocional* en español se dice *sensitive*).",
-    "grammar": "b1-modals-obligation-advice",
-    "vocab": "sensible"
+    "explanation_md": "El precio ridículamente bajo elimina la duda: pasamos de *might* a **must be fake** (*debe de ser una imitación*).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "fake"
   },
   {
     "lesson_slug": "b1-u6-l2",
     "position": 4,
     "type": "match_pairs",
-    "prompt": "Conecta cada palabra con su equivalente exacto en español.",
+    "prompt": "Distingue estos adjetivos y sustantivos clave uniendo cada uno con su traducción.",
     "content": {
       "pairs": [
-        { "en": "sensible", "es": "sensato" },
-        { "en": "curious", "es": "curioso" },
-        { "en": "likely", "es": "probable" },
-        { "en": "doubt", "es": "duda" }
+        { "en": "sensible", "es": "sensato / razonable" },
+        { "en": "sensitive", "es": "sensible (emocional o físico)" },
+        { "en": "genuine", "es": "auténtico / genuino" },
+        { "en": "likely", "es": "probable" }
       ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Dominar matices como **sensible** y **likely** eleva notablemente tu comprensión en B1.",
+    "explanation_md": "¡Falso amigo clásico de B1! **Sensible** significa **sensato / con sentido común**, mientras que *sensible* en español se dice **sensitive**.",
     "grammar": null,
-    "vocab": "curious"
+    "vocab": "sensible"
   },
   {
     "lesson_slug": "b1-u6-l2",
     "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el falso amigo entre 'sensible' y 'sensitive'.",
+    "content": {
+      "incorrect_sentence": "Be gentle when you critique his essay; he's quite sensible to negative comments.",
+      "hint": "'Sensible' en inglés significa 'sensato'. Para una persona 'sensible' a las críticas usamos otro adjetivo."
+    },
+    "answer": "Be gentle when you critique his essay; he's quite sensitive to negative comments.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando alguien se afecta fácilmente por comentarios, luz o frío, es **sensitive** (**sensitive to negative comments**). *Sensible* describiría una decisión prudente.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "sensitive"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 6,
     "type": "translate_write",
-    "prompt": "Traduce al inglés: Él podría no saber el nuevo código de entrada.",
+    "prompt": "Traduce al inglés: Tu teoría podría ser correcta, pero todavía tengo algunas dudas.",
     "content": {
       "direction": "es-en",
-      "source_text": "Él podría no saber el nuevo código de entrada."
+      "source_text": "Tu teoría podría ser correcta, pero todavía tengo algunas dudas."
     },
-    "answer": "He might not know the new entry code.",
+    "answer": "Your theory could be right, but I still have some doubts.",
     "accepted_answers": [
-      "He may not know the new entry code.",
-      "He might not know the new entrance code."
+      "Your theory might be right, but I still have some doubts.",
+      "Your theory could be correct, but I still have some doubts.",
+      "Your theory might be correct, but I still have some doubts."
     ],
-    "explanation_md": "Para **posibilidad negativa** (*quizás no*) usamos **might not** o **may not** (no *couldn't*, que significa *es imposible que*).",
+    "explanation_md": "Tanto **could be** como **might be** expresan posibilidad abierta en el presente. Recuerda que la **b** de **doubt / doubts** es muda (/daʊts/).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "theory"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre la candidata y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "Without a doubt, Elena must be the most sensible person on the committee.",
+      "options": [
+        "Without a doubt, Elena must be the most sensible person on the committee.",
+        "I have serious doubts because Elena might be too sensitive for the committee.",
+        "It's pure coincidence that Elena solved the puzzle before the committee met."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Without a doubt, Elena must be the most sensible person on the committee.",
+    "accepted_answers": [],
+    "explanation_md": "**Without a doubt** (*sin lugar a dudas*) refuerza la certeza de **must be**, y **sensible** significa *sensata / juiciosa*.",
     "grammar": "b1-modals-of-deduction-present",
     "vocab": "doubt"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige la forma negativa correcta para expresar 'puede que NO...'.",
+    "content": {
+      "sentence": "Take a warm jacket; the forecast says snow is likely, though the storm ___ reach the valley.",
+      "hint": "Para posibilidad negativa (50% de duda) usamos 'might not', nunca 'couldn't'",
+      "options": ["might not", "couldn't", "can't to"]
+    },
+    "answer": "might not",
+    "accepted_answers": ["may not"],
+    "explanation_md": "¡Detalle crucial! En afirmativo *might* y *could* son similares para posibilidad, pero en negativo **might not / may not** significa *quizás no*, mientras que *couldn't / can't* significa *es imposible*.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "likely"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "We were curious about the noise upstairs, which could be the neighbor's cat.",
+      "audio_asset_id": null,
+      "hint": "'curious about', 'upstairs' y 'could be'"
+    },
+    "answer": "We were curious about the noise upstairs, which could be the neighbor's cat.",
+    "accepted_answers": [
+      "We were curious about the noise upstairs, which could be the neighbour's cat."
+    ],
+    "explanation_md": "Con el adjetivo **curious** usamos la preposición **about** (*tener curiosidad por algo*), y **could be** plantea una hipótesis posible.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "curious"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la suposición sobre la pieza faltante del acertijo.",
+    "content": {
+      "words": ["missing", "The", "piece", "of", "the", "puzzle", "might", "be", "under", "the", "rug"],
+      "translation": "La pieza faltante del rompecabezas podría estar debajo de la alfombra."
+    },
+    "answer": "The missing piece of the puzzle might be under the rug",
+    "accepted_answers": [],
+    "explanation_md": "**Might be under the rug** indica una ubicación probable pero no confirmada para la pieza del **puzzle**.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "puzzle"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el adjetivo adecuado al contexto.",
+    "content": {
+      "sentence": "Checking whether the online shop is genuine before paying is a very ___ habit.",
+      "hint": "Significa 'sensato / prudente'",
+      "options": ["sensible", "sensitive", "fake"]
+    },
+    "answer": "sensible",
+    "accepted_answers": [],
+    "explanation_md": "Verificar si una tienda es auténtica (**genuine**) demuestra sentido común: es un hábito **sensible** (*sensato*).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "sensible"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el modal negativo cuando solo queremos expresar duda ('quizás no recuerde').",
+    "content": {
+      "incorrect_sentence": "She met hundreds of guests, so she can't remember our names, though maybe she will!",
+      "hint": "Si el hablante agrega 'aunque quizás sí se acuerde', no es imposible ('can't'); usa el modal de duda negativa."
+    },
+    "answer": "She met hundreds of guests, so she might not remember our names, though maybe she will!",
+    "accepted_answers": [
+      "She met hundreds of guests, so she may not remember our names, though maybe she will!"
+    ],
+    "explanation_md": "Si la puerta sigue abierta (*though maybe she will!*), no hay certeza de imposibilidad: debemos usar **might not remember** (*puede que no recuerde*) en lugar de *can't*.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "doubt"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Esta firma parece diferente; el documento podría ser falso.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esta firma parece diferente; el documento podría ser falso."
+    },
+    "answer": "This signature looks different; the document might be fake.",
+    "accepted_answers": [
+      "This signature looks different; the document could be fake.",
+      "This signature looks different, so the document might be fake.",
+      "This signature looks different, so the document could be fake."
+    ],
+    "explanation_md": "**Looks different** funciona como pista visual preliminar y **might / could be fake** expresa sospecha razonable sin afirmarlo al 100%.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "fake"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el intercambio sobre el misterio y elige la opción exacta.",
+    "content": {
+      "audio_text": "It's a curious theory, and an early train delay is quite likely on Mondays.",
+      "options": [
+        "It's a curious theory, and an early train delay is quite likely on Mondays.",
+        "It's an obvious fake, so a full refund isn't likely on Mondays.",
+        "It's a simple puzzle, and there is no doubt about the genuine painting."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It's a curious theory, and an early train delay is quite likely on Mondays.",
+    "accepted_answers": [],
+    "explanation_md": "**Quite likely** significa *bastante probable*; recuerda que *likely* es un adjetivo a pesar de terminar en *-ly*.",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "likely"
+  },
+  {
+    "lesson_slug": "b1-u6-l2",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para expresar una acción en progreso que deducimos como posible.",
+    "content": {
+      "sentence": "Tomas isn't answering his phone; he ___ driving through a tunnel right now.",
+      "hint": "Posibilidad sobre algo en progreso ahora: 'might / could + be + verbo-ing'",
+      "options": ["might be", "can't", "must to be"]
+    },
+    "answer": "might be",
+    "accepted_answers": ["could be", "may be"],
+    "explanation_md": "También podemos deducir acciones en curso con **modal + be + verbo-ing**: **he might be driving** (*podría estar manejando*).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "puzzle"
   },
 
   {
     "lesson_slug": "b1-u6-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee las normas de visita al observatorio astronómico y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Elige entre prohibición estricta y ausencia de obligación en una estación.",
     "content": {
-      "passage_md": "**Night Tour Guidelines — Cerro Azul Observatory**\n\nWelcome! To protect our telescopes, visitors **mustn't** use flash photography or bright phone screens near the dome—even a brief flash can ruin a long exposure. However, you **don't have to** bring your own binoculars, as we provide equipment at every station. Because mountain temperatures drop fast after sunset, you **ought to** wear a thermal jacket; it **must** be below five degrees outside right now! Finally, children under twelve **have to** stay with an adult at all times.",
-      "questions": [
-        {
-          "prompt": "What is strictly prohibited near the observatory dome?",
-          "options": [
-            "Using flash photography or bright phone screens",
-            "Bringing your own thermal jacket",
-            "Asking questions to the astronomers"
-          ],
-          "answer": "Using flash photography or bright phone screens"
-        },
-        {
-          "prompt": "What does 'you don't have to bring your own binoculars' mean?",
-          "options": [
-            "It isn't necessary because the observatory provides equipment",
-            "Binoculars are completely forbidden inside the park",
-            "Only children under twelve can use binoculars"
-          ],
-          "answer": "It isn't necessary because the observatory provides equipment"
-        },
-        {
-          "prompt": "What piece of advice does the guide give visitors?",
-          "options": [
-            "They ought to wear a thermal jacket because of the cold",
-            "They should leave before sunset",
-            "They ought to take flash photos of the sky"
-          ],
-          "answer": "They ought to wear a thermal jacket because of the cold"
-        }
-      ]
+      "sentence": "For security reasons, passengers ___ leave their bags unattended on the platform.",
+      "hint": "Prohibición estricta ('no deben / está prohibido')",
+      "options": ["mustn't", "don't have to", "ought"]
     },
-    "answer": null,
-    "accepted_answers": [],
-    "explanation_md": "El texto contrasta prohibición (**mustn't**), ausencia de necesidad (**don't have to**), consejo (**ought to**) y deducción (**must be**).",
+    "answer": "mustn't",
+    "accepted_answers": ["must not"],
+    "explanation_md": "**Mustn't** indica **prohibición estricta**. Si usaras *don't have to*, dirías que 'no hace falta que dejen las valijas solas, pero pueden hacerlo si quieren'.",
     "grammar": "b1-modals-obligation-advice",
-    "vocab": "rule"
+    "vocab": "unattended"
   },
   {
     "lesson_slug": "b1-u6-l3",
     "position": 2,
-    "type": "error_correction",
-    "prompt": "Corrige el error gramatical con 'ought'.",
+    "type": "rephrase",
+    "prompt": "Reescribe la frase indicando que algo es opcional usando la palabra clave.",
     "content": {
-      "incorrect_sentence": "You ought avoid driving when you feel sleepy.",
-      "hint": "'ought' siempre va acompañado de una partícula antes del verbo base."
+      "original_sentence": "Wearing a suit is optional; formal dress isn't necessary on Fridays.",
+      "keyword": "have"
     },
-    "answer": "You ought to avoid driving when you feel sleepy.",
-    "accepted_answers": [],
-    "explanation_md": "A diferencia de *should*, el modal de consejo es siempre **ought to + verbo base** (**ought to avoid**).",
+    "answer": "You don't have to wear a suit on Fridays.",
+    "accepted_answers": [
+      "You do not have to wear a suit on Fridays.",
+      "Employees don't have to wear a suit on Fridays."
+    ],
+    "explanation_md": "Cuando algo es **optional** (*no es necesario*), en inglés usamos **don't / doesn't have to + verbo base** (*no hace falta que...*).",
     "grammar": "b1-modals-obligation-advice",
-    "vocab": "avoid"
+    "vocab": "optional"
   },
   {
     "lesson_slug": "b1-u6-l3",
     "position": 3,
-    "type": "rephrase",
-    "prompt": "Reescribe indicando que no es necesario usando la palabra clave.",
+    "type": "word_order",
+    "prompt": "Ordena la recomendación con 'ought to'.",
     "content": {
-      "original_sentence": "It isn't necessary for members to book a table on Tuesdays.",
-      "keyword": "have"
+      "words": ["avoid", "You", "ought", "to", "parking", "there", "or", "you'll", "get", "a", "fine"],
+      "translation": "Deberías evitar estacionar ahí o recibirás una multa."
     },
-    "answer": "Members don't have to book a table on Tuesdays.",
+    "answer": "You ought to avoid parking there or you'll get a fine",
     "accepted_answers": [
-      "Members do not have to book a table on Tuesdays."
+      "You ought to avoid parking there or you will get a fine"
     ],
-    "explanation_md": "*It isn't necessary to...* equivale a **don't / doesn't have to + verbo base**.",
+    "explanation_md": "**Ought to + verbo base** equivale a **should** para dar consejos sensatos, pero recuerda que **ought** sí lleva **to** (**You ought to avoid**), y *avoid* va seguido de **-ing** (*avoid parking*).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "fine"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada elemento de seguridad y normativa con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "mandatory", "es": "obligatorio" },
+        { "en": "optional", "es": "opcional" },
+        { "en": "badge", "es": "credencial / identificación" },
+        { "en": "helmet", "es": "casco" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "**Mandatory** (*obligatorio*) y **optional** (*opcional*) son antónimos directos muy frecuentes en avisos laborales, aeropuertos y universidades.",
+    "grammar": null,
+    "vocab": "mandatory"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'mustn't' y 'don't have to' cuando algo es gratuito/opcional.",
+    "content": {
+      "incorrect_sentence": "The audio guide is completely optional, so visitors mustn't pay anything extra for it.",
+      "hint": "No está 'prohibido' pagar: simplemente 'no hace falta / no tienen que' pagar."
+    },
+    "answer": "The audio guide is completely optional, so visitors don't have to pay anything extra for it.",
+    "accepted_answers": [
+      "The audio guide is completely optional, so visitors do not have to pay anything extra for it."
+    ],
+    "explanation_md": "¡Contraste clave! En español a veces decimos *no debes pagar* con sentido suave, pero en inglés *mustn't pay* significa *está prohibido pagar*. Para ausencia de necesidad usamos **don't have to pay**.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "optional"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Todos los visitantes tienen que llevar una credencial y seguir las reglas de seguridad.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Todos los visitantes tienen que llevar una credencial y seguir las reglas de seguridad."
+    },
+    "answer": "All visitors have to wear a badge and follow the safety rules.",
+    "accepted_answers": [
+      "Every visitor has to wear a badge and follow the safety rules.",
+      "All visitors must wear a badge and follow the safety rules."
+    ],
+    "explanation_md": "Para ropa, accesorios, cascos o credenciales que llevamos puestos sobre el cuerpo usamos **wear** (**wear a badge / wear a helmet**).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "badge"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso en la obra en construcción y elige la frase exacta.",
+    "content": {
+      "audio_text": "Wearing a helmet is mandatory here, so he must be one of the site engineers.",
+      "options": [
+        "Wearing a helmet is mandatory here, so he must be one of the site engineers.",
+        "Wearing a helmet is optional here, so you don't have to bring one today.",
+        "Leaving tools unattended is forbidden, or the company will pay a heavy fine."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Wearing a helmet is mandatory here, so he must be one of the site engineers.",
+    "accepted_answers": [],
+    "explanation_md": "La frase combina **mandatory** (norma obligatoria) con **he must be** (deducción lógica sobre quién es esa persona).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "helmet"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta sobre los requisitos de un taller.",
+    "content": {
+      "sentence": "Does this climbing course ___ special equipment, or can beginners rent a helmet there?",
+      "hint": "Verbo en forma base tras 'Does...?' que significa 'requerir / exigir'",
+      "options": ["require", "requires", "required"]
+    },
+    "answer": "require",
+    "accepted_answers": [],
+    "explanation_md": "Después del auxiliar **Does** el verbo vuelve a su forma base sin *-s*: **Does this climbing course require...?**",
     "grammar": "b1-modals-obligation-advice",
     "vocab": "require"
   },
   {
     "lesson_slug": "b1-u6-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha la advertencia de seguridad y elige la opción exacta.",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
     "content": {
-      "audio_text": "Lifeguards warn visitors that they mustn't swim near the rocks.",
-      "options": [
-        "Lifeguards warn visitors that they mustn't swim near the rocks.",
-        "Lifeguards tell visitors that they don't have to swim today.",
-        "Guides warn tourists that they shouldn't climb the old walls."
-      ],
-      "audio_asset_id": null
+      "audio_text": "Beach signs warn tourists that they shouldn't swim near the rocks.",
+      "audio_asset_id": null,
+      "hint": "'Beach signs warn tourists' y 'shouldn't swim'"
     },
-    "answer": "Lifeguards warn visitors that they mustn't swim near the rocks.",
-    "accepted_answers": [],
-    "explanation_md": "**Mustn't swim** expresa prohibición por seguridad.",
+    "answer": "Beach signs warn tourists that they shouldn't swim near the rocks.",
+    "accepted_answers": [
+      "Beach signs warn tourists that they should not swim near the rocks."
+    ],
+    "explanation_md": "**Warn** (*advertir*) puede usarse con **warn someone (not) to do** o con cláusula **warn someone that they shouldn't...**",
     "grammar": "b1-modals-obligation-advice",
     "vocab": "warn"
   },
   {
     "lesson_slug": "b1-u6-l3",
-    "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Imagina que un amigo extranjero viene por primera vez a tu ciudad o lugar de estudio. Escríbele una nota de 50–90 palabras con consejos y reglas prácticas usando 'should / ought to', 'don't have to', 'mustn't' y una deducción ('must' o 'might').",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre una norma obligatoria en el edificio.",
     "content": {
-      "rubric_focus": [
-        "Diferencia clara entre 'mustn't' (prohibición) y 'don't have to' (opcional)",
-        "Al menos un consejo con 'should' u 'ought to'",
-        "Una deducción natural con 'must', 'might' o 'can't'",
-        "Tono cercano y vocabulario pertinente (rule, avoid, sensible)"
+      "words": ["follow", "Visitors", "must", "every", "safety", "rule", "inside", "the", "laboratory"],
+      "translation": "Los visitantes deben seguir cada regla de seguridad dentro del laboratorio."
+    },
+    "answer": "Visitors must follow every safety rule inside the laboratory",
+    "accepted_answers": [],
+    "explanation_md": "En reglamentos escritos y carteles oficiales se prefiere **must + verbo base** (**Visitors must follow**) para indicar normas obligatorias.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "rule"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Distingue entre 'must' de obligación y 'can't' de deducción según el contexto.",
+    "content": {
+      "sentence": "That cyclist isn't wearing a helmet or a team badge—he ___ be part of the official race!",
+      "hint": "Deducción negativa: es imposible que sea parte de la carrera oficial",
+      "options": ["can't", "don't have to", "ought"]
+    },
+    "answer": "can't",
+    "accepted_answers": ["cannot"],
+    "explanation_md": "Aquí no le estamos dando una orden al ciclista, sino **deduciendo** por la falta de casco y credencial que es imposible que compita oficialmente (**he can't be**).",
+    "grammar": "b1-modals-of-deduction-present",
+    "vocab": "helmet"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical con el modal de consejo 'ought to'.",
+    "content": {
+      "incorrect_sentence": "You ought avoid using your phone while crossing the avenue.",
+      "hint": "A diferencia de 'should', 'ought' necesita una partícula antes del verbo base."
+    },
+    "answer": "You ought to avoid using your phone while crossing the avenue.",
+    "accepted_answers": [],
+    "explanation_md": "**Should** va sin *to* (*You should avoid*), pero **ought** siempre lleva **to** (**You ought to avoid**).",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "avoid"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El guía nos advirtió que no debíamos dejar mochilas sin supervisión.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El guía nos advirtió que no debíamos dejar mochilas sin supervisión."
+    },
+    "answer": "The guide warned us that we mustn't leave backpacks unattended.",
+    "accepted_answers": [
+      "The guide warned us not to leave backpacks unattended.",
+      "The guide warned us that we shouldn't leave backpacks unattended.",
+      "The guide warned us that we must not leave backpacks unattended."
+    ],
+    "explanation_md": "Tanto **warned us that we mustn't / shouldn't leave** como **warned us not to leave** son estructuras naturales de B1 con el adjetivo **unattended** colocado detrás del sustantivo.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "warn"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la explicación sobre el estacionamiento y marca la opción exacta.",
+    "content": {
+      "audio_text": "You don't have to pay after eight p.m., so you won't get a parking fine tonight.",
+      "options": [
+        "You don't have to pay after eight p.m., so you won't get a parking fine tonight.",
+        "You mustn't park here after eight p.m., or you'll pay a mandatory fine.",
+        "Does the city require a special resident badge on Sunday evenings?"
       ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "Welcome to Buenos Aires! You must be excited after planning this trip for months. First, you ought to get a SUBE card to ride the subway and buses easily. You don't have to carry much cash because most cafes accept cards, though keeping a little is sensible. Also, you mustn't leave your phone on outdoor tables on busy avenues. Tonight might be windy, so bring a jacket!"
+      "audio_asset_id": null
+    },
+    "answer": "You don't have to pay after eight p.m., so you won't get a parking fine tonight.",
+    "accepted_answers": [],
+    "explanation_md": "**You don't have to pay** aclara que el pago deja de ser obligatorio después de las 20:00.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "fine"
+  },
+  {
+    "lesson_slug": "b1-u6-l3",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la norma del gimnasio con el adjetivo adecuado.",
+    "content": {
+      "sentence": "Bringing a clean towel is ___ in the weight room; nobody can train without one.",
+      "hint": "Adjetivo que significa 'obligatorio'",
+      "options": ["mandatory", "optional", "unattended"]
+    },
+    "answer": "mandatory",
+    "accepted_answers": [],
+    "explanation_md": "Si nadie puede entrenar sin toalla, llevarla es **mandatory** (*obligatorio*), lo contrario de *optional*.",
+    "grammar": "b1-modals-obligation-advice",
+    "vocab": "mandatory"
+  },
+
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para un logro puntual difícil en el pasado.",
+    "content": {
+      "sentence": "The printer was badly jammed, but Sofia ___ clear the paper before the meeting.",
+      "hint": "Para un logro específico con esfuerzo en pasado afirmativo NO usamos 'could'",
+      "options": ["managed to", "could", "able to"]
+    },
+    "answer": "managed to",
+    "accepted_answers": ["was able to"],
+    "explanation_md": "¡Regla de oro de B1! *Could* afirmativo sirve para habilidades generales del pasado (*I could swim at five*), pero para un **logro puntual en una ocasión concreta** usamos **managed to** o **was/were able to**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "jammed"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave sin cambiar el sentido.",
+    "content": {
+      "original_sentence": "Luckily, the technician succeeded in recovering all our deleted photos.",
+      "keyword": "managed"
+    },
+    "answer": "Luckily, the technician managed to recover all our deleted photos.",
+    "accepted_answers": [
+      "Luckily the technician managed to recover all our deleted photos."
+    ],
+    "explanation_md": "*Succeeded in + -ing* equivale exactamente a **managed to + verbo base** (**managed to recover**) para destacar que se logró algo difícil.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "recover"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta en Present Perfect con 'be able to'.",
+    "content": {
+      "words": ["fix", "Have", "been", "you", "able", "to", "the", "heating", "yet"],
+      "translation": "¿Ya has podido arreglar la calefacción?"
+    },
+    "answer": "Have you been able to fix the heating yet",
+    "accepted_answers": [
+      "Have you been able to fix the heating yet?"
+    ],
+    "explanation_md": "Como el modal *can* no tiene participio pasado, en **Present Perfect** usamos siempre **have / has been able to + verbo base**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "fix"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo o sustantivo de superación con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "obstacle", "es": "obstáculo" },
+        { "en": "locate", "es": "localizar / ubicar" },
+        { "en": "survive", "es": "sobrevivir" },
+        { "en": "struggle", "es": "costar mucho esfuerzo / luchar" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Combinar deducciones empáticas (*You must be excited*) con consejos y normas prácticas produce mensajes claros y naturales.",
-    "grammar": "b1-modals-obligation-advice",
-    "vocab": "sensible"
+    "explanation_md": "Observa la combinación frecuente **struggle with something** (*costarle a uno algo*) o **struggle to do something** (*hacer un gran esfuerzo por lograr algo*).",
+    "grammar": null,
+    "vocab": "obstacle"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el uso indebido de 'could' para un rescate específico de ayer.",
+    "content": {
+      "incorrect_sentence": "After searching for three hours yesterday, the rescue dogs could locate the lost hiker.",
+      "hint": "Fue un logro específico en una sola ocasión con esfuerzo, no una habilidad general."
+    },
+    "answer": "After searching for three hours yesterday, the rescue dogs were able to locate the lost hiker.",
+    "accepted_answers": [
+      "After searching for three hours yesterday, the rescue dogs managed to locate the lost hiker."
+    ],
+    "explanation_md": "En pasado afirmativo, cuando alguien consigue hacer algo específico tras esforzarse (*after searching for three hours yesterday*), sustituimos *could* por **were able to** o **managed to**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "locate"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Intenté llamar tres veces y finalmente logré comunicarme con ella.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Intenté llamar tres veces y finalmente logré comunicarme con ella."
+    },
+    "answer": "I tried calling three times and finally managed to reach her.",
+    "accepted_answers": [
+      "I tried to call three times and finally managed to reach her.",
+      "I tried calling three times, and I finally managed to reach her.",
+      "I tried to call three times, and I finally managed to reach her."
+    ],
+    "explanation_md": "**Reach someone** significa *lograr comunicarse con alguien* (sin preposición *with* en este sentido), y **managed to reach** enfatiza que costó varios intentos.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "reach"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato sobre la emergencia y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "All the guests were able to escape through the garden before the smoke spread.",
+      "options": [
+        "All the guests were able to escape through the garden before the smoke spread.",
+        "None of the guests could escape because the garden gate was jammed.",
+        "The firefighters haven't been able to locate the source of the smoke yet."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "All the guests were able to escape through the garden before the smoke spread.",
+    "accepted_answers": [],
+    "explanation_md": "**Were able to escape** describe con precisión un logro concreto en una situación de emergencia.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "escape"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre capacidad futura donde 'can' no puede usarse tras 'will'.",
+    "content": {
+      "sentence": "Once we fix the antenna, we ___ reach the mountain shelter by radio.",
+      "hint": "Futuro de habilidad: 'will + be able to'",
+      "options": ["'ll be able to", "will can", "can to"]
+    },
+    "answer": "'ll be able to",
+    "accepted_answers": ["will be able to"],
+    "explanation_md": "En inglés jamás pueden ir dos modales seguidos (*will can* es incorrecto). Para hablar de capacidad futura usamos **will ('ll) be able to + verbo base**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "reach"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "With teamwork, they were able to overcome every obstacle on the expedition.",
+      "audio_asset_id": null,
+      "hint": "'teamwork', 'were able to overcome' y 'every obstacle'"
+    },
+    "answer": "With teamwork, they were able to overcome every obstacle on the expedition.",
+    "accepted_answers": [],
+    "explanation_md": "**Overcome every obstacle** (*superar cada obstáculo*) es una colocación de alto valor para narraciones y ensayos de nivel B1.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "obstacle"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre sobrevivir a una noche helada en la montaña.",
+    "content": {
+      "words": ["survive", "The", "climbers", "managed", "to", "the", "freezing", "night", "inside", "a", "cave"],
+      "translation": "Los escaladores lograron sobrevivir a la noche helada dentro de una cueva."
+    },
+    "answer": "The climbers managed to survive the freezing night inside a cave",
+    "accepted_answers": [],
+    "explanation_md": "¡Atención! En español decimos *sobrevivir **a** la noche*, pero en inglés **survive** es transitivo directo sin preposición: **survive the freezing night**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "survive"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta cuando hablamos de pasado NEGATIVO.",
+    "content": {
+      "sentence": "The window lock was completely jammed, so we ___ open it from the inside.",
+      "hint": "En negativo de pasado SÍ podemos usar 'couldn't' tanto para habilidad general como puntual",
+      "options": ["couldn't", "didn't could", "weren't able"]
+    },
+    "answer": "couldn't",
+    "accepted_answers": ["could not"],
+    "explanation_md": "La restricción de *could* solo aplica al pasado **afirmativo**. En pasado **negativo**, **couldn't** es totalmente correcto tanto para habilidades generales como para ocasiones puntuales (*weren't able to* llevaría *to*).",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "jammed"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la combinación imposible de modales después de 'would like'.",
+    "content": {
+      "incorrect_sentence": "I struggled with broken electronics before, so I'd love to can fix my own bike.",
+      "hint": "'Can' no tiene infinitivo con 'to'; usa su equivalente de tres palabras."
+    },
+    "answer": "I struggled with broken electronics before, so I'd love to be able to fix my own bike.",
+    "accepted_answers": [
+      "I struggled with broken electronics before, so I would love to be able to fix my own bike."
+    ],
+    "explanation_md": "Siempre que necesitemos un infinitivo con *to* (*want to, hope to, would love to*), reemplazamos *can* por **to be able to + verbo base**.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "struggle"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: A pesar de la tormenta, logramos armar la carpa antes del anochecer.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "A pesar de la tormenta, logramos armar la carpa antes del anochecer."
+    },
+    "answer": "Despite the storm, we managed to set up the tent before dark.",
+    "accepted_answers": [
+      "Despite the storm, we managed to pitch the tent before dark.",
+      "Despite the storm, we were able to set up the tent before dark.",
+      "In spite of the storm, we managed to set up the tent before dark.",
+      "Despite the storm, we managed to put up the tent before nightfall."
+    ],
+    "explanation_md": "**Despite + sustantivo** (sin *of*) introduce el obstáculo, y **we managed to set up / pitch** resalta el logro puntual bajo presión.",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "manage"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre aprendizaje y selecciona la frase exacta.",
+    "content": {
+      "audio_text": "At first I struggled with fast audio, but when I was younger I could memorize songs easily.",
+      "options": [
+        "At first I struggled with fast audio, but when I was younger I could memorize songs easily.",
+        "Yesterday I struggled with my password, so I could recover my account in five hours.",
+        "Next month I will can fix any jammed machine without calling a technician."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "At first I struggled with fast audio, but when I was younger I could memorize songs easily.",
+    "accepted_answers": [],
+    "explanation_md": "Aquí **I could memorize songs easily** sí es correcto porque expresa una **habilidad general** durante una etapa pasada (*when I was younger*).",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "struggle"
+  },
+  {
+    "lesson_slug": "b1-u6-l4",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en Present Perfect negativo sobre recuperar archivos.",
+    "content": {
+      "sentence": "Unfortunately, IT support hasn't ___ recover the corrupted folder yet.",
+      "hint": "Participio necesario entre 'hasn't' y 'recover'",
+      "options": ["been able to", "managed", "could"]
+    },
+    "answer": "been able to",
+    "accepted_answers": [],
+    "explanation_md": "Con **hasn't** necesitamos un participio pasado seguito de *to*: **hasn't been able to recover** (*managed* requeriría *to* detrás).",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "recover"
+  },
+
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración cuidando el patrón exacto del verbo 'let'.",
+    "content": {
+      "sentence": "Our company policy lets employees ___ from home twice a week.",
+      "hint": "'let + persona + verbo base SIN to'",
+      "options": ["work", "to work", "working"]
+    },
+    "answer": "work",
+    "accepted_answers": [],
+    "explanation_md": "¡Contraste crucial! **Allow** lleva *to* (*allows employees **to work***), pero **let** va seguido de **objeto + verbo base SIN `to`** (**lets employees work**).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "policy"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la prohibición usando la estructura pasiva con la palabra clave.",
+    "content": {
+      "original_sentence": "The hospital rules don't let visitors enter this restricted zone.",
+      "keyword": "allowed"
+    },
+    "answer": "Visitors aren't allowed to enter this restricted zone.",
+    "accepted_answers": [
+      "Visitors are not allowed to enter this restricted zone."
+    ],
+    "explanation_md": "*Let* no se usa normalmente en voz pasiva; en su lugar usamos **be (not) allowed to + verbo base** (**Visitors aren't allowed to enter**).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "zone"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre una obligación impuesta por el instructor.",
+    "content": {
+      "words": ["repeat", "The", "instructor", "made", "the", "trainees", "the", "safety", "check"],
+      "translation": "El instructor hizo que los aprendices repitieran el control de seguridad."
+    },
+    "answer": "The instructor made the trainees repeat the safety check",
+    "accepted_answers": [],
+    "explanation_md": "En voz activa, **make + persona + verbo base (SIN `to`)** significa *obligar a alguien a hacer algo* o *hacer que alguien haga algo* (**made the trainees repeat**).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "supervise"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 4,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término sobre permisos y normativas con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "permit", "es": "permiso escrito / autorización" },
+        { "en": "forbid", "es": "prohibir" },
+        { "en": "restriction", "es": "restricción" },
+        { "en": "exception", "es": "excepción" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Como sustantivo, **permit** se pronuncia con acento en la primera sílaba (/ˈpɜːrmɪt/) y se refiere a una autorización oficial o documento.",
+    "grammar": null,
+    "vocab": "permit"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 5,
+    "type": "error_correction",
+    "prompt": "Corrige el uso sobrante de 'to' después de 'made' en voz activa.",
+    "content": {
+      "incorrect_sentence": "Port authorities made the captain to wait until the storm passed.",
+      "hint": "En voz activa ('make someone do something'), nunca se usa 'to'."
+    },
+    "answer": "Port authorities made the captain wait until the storm passed.",
+    "accepted_answers": [
+      "The port authorities made the captain wait until the storm passed."
+    ],
+    "explanation_md": "Tanto **let** como **make** en voz activa llevan **verbo base sin `to`**: **made the captain wait** (solo en pasiva lleva *to*: *The captain was made to wait*).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "authority"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los estudiantes no tienen permitido usar calculadoras durante este examen.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los estudiantes no tienen permitido usar calculadoras durante este examen."
+    },
+    "answer": "Students aren't allowed to use calculators during this exam.",
+    "accepted_answers": [
+      "Students are not allowed to use calculators during this exam.",
+      "Students aren't allowed to use calculators during this test.",
+      "Students are not allowed to use calculators during this test."
+    ],
+    "explanation_md": "Al hablar de los estudiantes en general no ponemos *The* inicial (**Students aren't allowed to use...**), y recuerda incluir **to** después de *allowed*.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "allow"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha la norma del parque nacional y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Park rules strictly forbid camping here unless you obtain a special permit.",
+      "options": [
+        "Park rules strictly forbid camping here unless you obtain a special permit.",
+        "Park authorities let everyone camp here without any luggage restrictions.",
+        "Only tour guides are made to supervise visitors inside the picnic zone."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Park rules strictly forbid camping here unless you obtain a special permit.",
+    "accepted_answers": [],
+    "explanation_md": "**Strictly forbid + -ing** (*prohíben estrictamente...*) es muy común en reglamentos formales, combinado aquí con el sustantivo **a special permit**.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "forbid"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración en futuro sobre permisos de acceso.",
+    "content": {
+      "sentence": "Once your badge is approved, you ___ access the server room without supervision.",
+      "hint": "Futuro de permiso o capacidad ('will be allowed to' / 'will be able to')",
+      "options": ["'ll be allowed to", "will can", "let"]
+    },
+    "answer": "'ll be allowed to",
+    "accepted_answers": ["will be allowed to"],
+    "explanation_md": "Igual que *be able to*, **be allowed to** puede conjugarse en todos los tiempos: **you'll be allowed to access** (*tendrás permitido acceder*).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "access"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa.",
+    "content": {
+      "audio_text": "Pets aren't allowed inside the restaurant, with the exception of guide dogs.",
+      "audio_asset_id": null,
+      "hint": "'aren't allowed inside' y 'with the exception of'"
+    },
+    "answer": "Pets aren't allowed inside the restaurant, with the exception of guide dogs.",
+    "accepted_answers": [
+      "Pets are not allowed inside the restaurant, with the exception of guide dogs."
+    ],
+    "explanation_md": "**With the exception of...** (*con la excepción de...*) es una frase preposicional muy útil para matizar reglas generales.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "exception"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre restricciones de equipaje y permiso.",
+    "content": {
+      "words": ["take", "Are", "passengers", "allowed", "to", "two", "bags", "without", "weight", "restrictions"],
+      "translation": "¿Tienen permitido los pasajeros llevar dos bolsos sin restricciones de peso?"
+    },
+    "answer": "Are passengers allowed to take two bags without weight restrictions",
+    "accepted_answers": [
+      "Are passengers allowed to take two bags without weight restrictions?"
+    ],
+    "explanation_md": "Para preguntar con **be allowed to** invertimos el verbo *to be* y el sujeto: **Are passengers allowed to take...?**",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "restriction"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar 'allow' como si fuera 'let'.",
+    "content": {
+      "incorrect_sentence": "Security staff didn't allow us enter the building until someone came to supervise us.",
+      "hint": "'Let' va sin 'to', pero 'allow + persona' SIEMPRE exige 'to + verbo base'."
+    },
+    "answer": "Security staff didn't allow us to enter the building until someone came to supervise us.",
+    "accepted_answers": [
+      "The security staff didn't allow us to enter the building until someone came to supervise us."
+    ],
+    "explanation_md": "¡Memoriza el par! **let someone do** (sin *to*) vs. **allow someone to do** (con *to*): **didn't allow us to enter**.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "supervise"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Integra logros pasados ('managed to') con permisos oficiales.",
+    "content": {
+      "sentence": "Although permits are hard to get, our research team ___ obtain official access to the reserve.",
+      "hint": "Logro específico con esfuerzo en el pasado ('managed to + verbo base')",
+      "options": ["managed to", "could", "let"]
+    },
+    "answer": "managed to",
+    "accepted_answers": ["was able to"],
+    "explanation_md": "Como conseguir el permiso era difícil y lo lograron en esa ocasión concreta, usamos **managed to obtain** (nunca *could obtain*).",
+    "grammar": "b1-ability-can-could-be-able-to",
+    "vocab": "access"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Las autoridades portuarias no dejaron salir a los botes pequeños durante la tormenta.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las autoridades portuarias no dejaron salir a los botes pequeños durante la tormenta."
+    },
+    "answer": "Port authorities didn't let small boats leave during the storm.",
+    "accepted_answers": [
+      "The port authorities didn't let small boats leave during the storm.",
+      "Port authorities did not let small boats leave during the storm.",
+      "The port authorities didn't let the small boats leave during the storm."
+    ],
+    "explanation_md": "**Didn't let + objeto (*small boats*) + verbo base sin `to` (*leave*)** traduce de manera directa y natural *no dejaron salir a los botes pequeños*.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "authority"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario de un empleado sobre la nueva normativa y marca la opción exacta.",
+    "content": {
+      "audio_text": "Under the new policy, interns aren't allowed to use the lab unless a senior chemist supervises them.",
+      "options": [
+        "Under the new policy, interns aren't allowed to use the lab unless a senior chemist supervises them.",
+        "Under the old policy, interns made the senior chemist clean the lab without any exception.",
+        "Without a written permit, no chemist was able to survive the strict safety inspection."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Under the new policy, interns aren't allowed to use the lab unless a senior chemist supervises them.",
+    "accepted_answers": [],
+    "explanation_md": "**Under the new policy** (*según la nueva normativa*) introduce la regla general **aren't allowed to use** y su condición **unless ... supervises them**.",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "policy"
+  },
+  {
+    "lesson_slug": "b1-u6-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee las normas de visita al Observatorio Astronómico Andino y responde las preguntas.",
+    "content": {
+      "passage_md": "Planning a night tour at the Andean Observatory? Because of strict light **restrictions**, drivers **aren't allowed to** use high-beam headlights inside the reserve **zone**. Under our safety **policy**, security guards **make** all visitors switch their phones to airplane mode at the gate, and they won't **let** anyone enter the dome without a printed **permit**. Last Friday, a university group arrived ten minutes late when the main gate was already locked, but they **managed to** reach the coordinator by radio and obtained a one-time **exception** while an astronomer agreed to **supervise** their visit.",
+      "questions": [
+        {
+          "prompt": "Why aren't drivers allowed to use high-beam headlights inside the reserve zone?",
+          "options": [
+            "Because of strict light restrictions at the observatory",
+            "Because cars are completely forbidden on the mountain road",
+            "Because the road is only open during morning rush hour"
+          ],
+          "answer": "Because of strict light restrictions at the observatory"
+        },
+        {
+          "prompt": "What do security guards make all visitors do at the gate?",
+          "options": [
+            "Switch their phones to airplane mode",
+            "Leave their winter coats in a locked cabinet",
+            "Pay an extra cash fine before entering the dome"
+          ],
+          "answer": "Switch their phones to airplane mode"
+        },
+        {
+          "prompt": "How did the university group get in last Friday after arriving late?",
+          "options": [
+            "They managed to reach the coordinator by radio and got a supervised exception",
+            "They found an unlocked back door and entered unattended",
+            "They waited until Saturday morning because no exceptions are ever made"
+          ],
+          "answer": "They managed to reach the coordinator by radio and got a supervised exception"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje contrasta las estructuras de permiso y obligación (**aren't allowed to use**, **make visitors switch**, **won't let anyone enter**) con un logro específico en el pasado (**managed to reach**).",
+    "grammar": "b1-permission-make-let-allowed-to",
+    "vocab": "restriction"
   }
 ]

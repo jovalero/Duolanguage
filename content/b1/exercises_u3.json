@@ -3,289 +3,1311 @@
     "lesson_slug": "b1-u3-l1",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Completa la oración sobre un estado en el pasado.",
+    "prompt": "Completa la oración sobre un estado pasado que ya cambió.",
     "content": {
-      "sentence": "My grandparents ___ have a small farm in the countryside.",
-      "hint": "Con verbos de estado como 'have' usamos 'used to', no 'would'",
+      "sentence": "I ___ be very shy in my childhood, but now I enjoy speaking in public.",
+      "hint": "Con verbos de estado como 'be' usamos 'used to' (nunca 'would')",
       "options": ["used to", "would", "use to"]
     },
     "answer": "used to",
     "accepted_answers": [],
-    "explanation_md": "Para **estados o posesiones** en el pasado (*be, have, live, know*) solo es válido **used to**, nunca *would*.",
+    "explanation_md": "Para **estados** del pasado que ya no son ciertos (*be shy, live, have*), solo es válido **used to + verbo base** (**used to be**), nunca *would*.",
     "grammar": "b1-used-to-and-would",
-    "vocab": "countryside"
+    "vocab": "shy"
   },
   {
     "lesson_slug": "b1-u3-l1",
     "position": 2,
     "type": "word_order",
-    "prompt": "Ordena la pregunta sobre hábitos de la infancia.",
+    "prompt": "Ordena las palabras para describir un recuerdo nostálgico con 'would'.",
     "content": {
-      "words": ["use", "Did", "to", "you", "collect", "stickers"],
-      "translation": "¿Solías coleccionar figuritas?"
+      "words": ["meet", "We", "would", "at", "the", "playground", "after", "school"],
+      "translation": "Solíamos encontrarnos en el patio de juegos después de la escuela."
     },
-    "answer": "Did you use to collect stickers",
-    "accepted_answers": [],
-    "explanation_md": "Con el auxiliar **Did**, el verbo vuelve a su forma base sin *-d*: **Did you use to...?**",
+    "answer": "We would meet at the playground after school",
+    "accepted_answers": ["We'd meet at the playground after school", "After school we would meet at the playground"],
+    "explanation_md": "Con acciones repetidas y nostálgicas del pasado (*meet, play, walk*), podemos usar **would + verbo base** igual que *used to*.",
     "grammar": "b1-used-to-and-would",
-    "vocab": "childhood"
+    "vocab": "playground"
   },
   {
     "lesson_slug": "b1-u3-l1",
     "position": 3,
-    "type": "error_correction",
-    "prompt": "Corrige el error ortográfico tras el auxiliar negativo.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi abuela solía vivir en el campo.",
     "content": {
-      "incorrect_sentence": "I didn't used to drink black coffee, but now I love it.",
-      "hint": "Revisa cómo se escribe 'used' después de 'didn't'."
+      "direction": "es-en",
+      "source_text": "Mi abuela solía vivir en el campo."
     },
-    "answer": "I didn't use to drink black coffee, but now I love it.",
-    "accepted_answers": ["I did not use to drink black coffee, but now I love it."],
-    "explanation_md": "Después de **didn't** siempre escribimos **use to** (sin *-d* final).",
+    "answer": "My grandmother used to live in the countryside.",
+    "accepted_answers": [
+      "My grandma used to live in the countryside."
+    ],
+    "explanation_md": "En inglés decimos **in the countryside** (con artículo *the*) y usamos **used to live** porque vivir en un lugar es un estado permanente pasado.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "countryside"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta sobre la escuela primaria y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Did your primary school teachers use to be very strict?",
+      "options": [
+        "Did your primary school teachers use to be very strict?",
+        "Did your primary school teachers used to be very shy?",
+        "Would your primary school teachers use to be strict?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Did your primary school teachers use to be very strict?",
+    "accepted_answers": [],
+    "explanation_md": "Al formar la pregunta con el auxiliar **Did**, el verbo pierde la *-d* final: **Did ... use to be...?**",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "strict"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Completa la oración negativa sobre una costumbre pasada.",
+    "content": {
+      "sentence": "Elena didn't ___ have that reading habit when she was twelve.",
+      "hint": "Después de 'didn't' escribimos la forma sin '-d'",
+      "options": ["use to", "used to", "using to"]
+    },
+    "answer": "use to",
+    "accepted_answers": [],
+    "explanation_md": "Con **didn't**, la marca de pasado ya está en el auxiliar, por lo que va **use to** sin *-d* (**didn't use to have**).",
     "grammar": "b1-used-to-and-would",
     "vocab": "habit"
   },
   {
     "lesson_slug": "b1-u3-l1",
-    "position": 4,
-    "type": "translate_write",
-    "prompt": "Traduce al inglés: Ese olor siempre me hace acordar a mi infancia.",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta el vocabulario de recuerdos de infancia con su traducción.",
     "content": {
-      "direction": "es-en",
-      "source_text": "Ese olor siempre me hace acordar a mi infancia."
+      "pairs": [
+        { "en": "childhood", "es": "infancia / niñez" },
+        { "en": "nickname", "es": "apodo / sobrenombre" },
+        { "en": "memory", "es": "recuerdo" },
+        { "en": "nostalgic", "es": "nostálgico" }
+      ]
     },
-    "answer": "That smell always reminds me of my childhood.",
-    "accepted_answers": ["That scent always reminds me of my childhood."],
-    "explanation_md": "La colocación exacta en inglés es **remind somebody of something** (*hacer acordar algo a alguien*).",
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos y adjetivos clave para contar historias personales sobre cómo creciste.",
+    "grammar": null,
+    "vocab": "childhood"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'would' con un verbo de posesión o estado.",
+    "content": {
+      "incorrect_sentence": "When we were kids, my brother would have a funny nickname.",
+      "hint": "'have' (tener un apodo) es un estado, no una acción repetida: usa 'used to have'"
+    },
+    "answer": "When we were kids, my brother used to have a funny nickname.",
+    "accepted_answers": [],
+    "explanation_md": "**Would** para hábitos pasados nunca se usa con verbos estáticos como *have, be, live, know, like*; en esos casos es obligatorio **used to**.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "nickname"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige el verbo adecuado para decir 'hacer acordar a alguien de algo'.",
+    "content": {
+      "sentence": "This old song always ___ me of our childhood summers.",
+      "hint": "Significa 'hacerme acordar' y va seguido de 'me of'",
+      "options": ["reminds", "remembers", "memories"]
+    },
+    "answer": "reminds",
+    "accepted_answers": [],
+    "explanation_md": "¡Contraste esencial! **Remember** es recordar por uno mismo (*I remember that summer*), mientras que **remind someone of something** es *hacer acordar a alguien de algo* (**reminds me of**).",
     "grammar": "b1-used-to-and-would",
     "vocab": "remind"
   },
   {
     "lesson_slug": "b1-u3-l1",
-    "position": 5,
-    "type": "listen_choose",
-    "prompt": "Escucha el recuerdo familiar y elige la transcripción correcta.",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre juegos de la infancia.",
     "content": {
-      "audio_text": "On rainy Sundays, my father would bake homemade bread for us.",
-      "options": [
-        "On rainy Sundays, my father would bake homemade bread for us.",
-        "On sunny Sundays, my father used to buy homemade bread for us.",
-        "On rainy Mondays, my mother would make vegetable soup for us."
-      ],
-      "audio_asset_id": null
+      "words": ["use", "Did", "you", "to", "climb", "trees", "in", "your", "childhood?"],
+      "translation": "¿Solías trepar árboles en tu infancia?"
     },
-    "answer": "On rainy Sundays, my father would bake homemade bread for us.",
+    "answer": "Did you use to climb trees in your childhood?",
     "accepted_answers": [],
-    "explanation_md": "**Would + verbo base** (*would bake*) evoca acciones repetidas y nostálgicas del pasado.",
+    "explanation_md": "La estructura interrogativa es **Did + sujeto + use to + verbo base** (**Did you use to climb...?**).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "childhood"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Old family photos always make my father feel nostalgic.",
+      "audio_asset_id": null,
+      "hint": "Observa la estructura 'make + persona + verbo sin to' ('make my father feel')"
+    },
+    "answer": "Old family photos always make my father feel nostalgic.",
+    "accepted_answers": [],
+    "explanation_md": "Con **make + objeto + verbo base** (*make my father feel nostalgic*) expresamos qué emoción despiertan los recuerdos.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "nostalgic"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ese viaje es uno de mis recuerdos más felices.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ese viaje es uno de mis recuerdos más felices."
+    },
+    "answer": "That trip is one of my happiest memories.",
+    "accepted_answers": [
+      "That journey is one of my happiest memories."
+    ],
+    "explanation_md": "Después de **one of my + superlativo** el sustantivo siempre va en **plural** (**one of my happiest memories**, con *-y* -> *-ies*).",
     "grammar": "b1-used-to-and-would",
     "vocab": "memory"
   },
-
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el relato sobre los abuelos y marca la oración exacta.",
+    "content": {
+      "audio_text": "Every Sunday, my grandfather would tell us stories in the garden.",
+      "options": [
+        "Every Sunday, my grandfather would tell us stories in the garden.",
+        "Every Sunday, my grandfather used to telling us stories at school.",
+        "Nowadays, my grandfather would tell us memories in the countryside."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every Sunday, my grandfather would tell us stories in the garden.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando ya fijamos el marco temporal pasado (*Every Sunday* en un recuerdo), **would tell us stories** suena cálido y natural para acciones habituales.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "memory"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el falso presente 'use to' para hablar de un hábito actual.",
+    "content": {
+      "incorrect_sentence": "I used to be shy, but nowadays I use to talk to everyone.",
+      "hint": "Para hábitos del PRESENTE nunca existe 'I use to'; usa 'I usually talk'"
+    },
+    "answer": "I used to be shy, but nowadays I usually talk to everyone.",
+    "accepted_answers": [],
+    "explanation_md": "¡Trampa clásica para hispanohablantes! *Suelo hablar* en presente **jamás** se dice *I use to talk*: en presente usamos **I usually talk**.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "shy"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha el audio y escribe la oración completa.",
+    "content": {
+      "audio_text": "We didn't use to have strict rules at home.",
+      "audio_asset_id": null,
+      "hint": "Recuerda escribir 'didn't use to' sin '-d' en 'use'"
+    },
+    "answer": "We didn't use to have strict rules at home.",
+    "accepted_answers": [
+      "We did not use to have strict rules at home."
+    ],
+    "explanation_md": "En el audio *use to* y *used to* suenan casi idénticos, pero al escribir detrás de **didn't** siempre va **use to**.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "strict"
+  },
+  {
+    "lesson_slug": "b1-u3-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Este parque siempre me hace acordar a mis amigos de la infancia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Este parque siempre me hace acordar a mis amigos de la infancia."
+    },
+    "answer": "This park always reminds me of my childhood friends.",
+    "accepted_answers": [
+      "This park always reminds me of the friends from my childhood."
+    ],
+    "explanation_md": "Fíjate en la preposición fija: **remind someone OF something / someone** (*me hace acordar A mis amigos* -> **reminds me of my childhood friends**, nunca *to*).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "remind"
+  },
   {
     "lesson_slug": "b1-u3-l2",
     "position": 1,
     "type": "fill_blank",
-    "prompt": "Elige la forma correcta después de 'be used to'.",
+    "prompt": "Completa la oración con la forma correcta después de 'getting used to'.",
     "content": {
-      "sentence": "After two years in Amsterdam, Carla is used to ___ everywhere.",
-      "hint": "Aquí 'to' es una preposición, no parte del infinitivo",
-      "options": ["cycling", "cycle", "cycled"]
+      "sentence": "Since I moved to the suburb, I'm still getting used to ___ by train.",
+      "hint": "En 'get used to', 'to' es preposición y exige verbo con '-ing'",
+      "options": ["commuting", "commute", "commuted"]
     },
-    "answer": "cycling",
+    "answer": "commuting",
     "accepted_answers": [],
-    "explanation_md": "En **be used to** (*estar acostumbrado a*), *to* funciona como preposición y exige un sustantivo o **verbo con -ing** (**cycling**).",
+    "explanation_md": "En **be / get used to**, la palabra *to* es una preposición (*acostumbrarse a algo*), por lo que el verbo que sigue va obligatoriamente en **-ing** (**getting used to commuting**).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "commute"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena la pregunta sobre el ritmo de la gran ciudad.",
+    "content": {
+      "words": ["used", "Are", "you", "to", "the", "fast", "pace", "yet?"],
+      "translation": "¿Ya estás acostumbrado al ritmo acelerado?"
+    },
+    "answer": "Are you used to the fast pace yet?",
+    "accepted_answers": [],
+    "explanation_md": "**Be used to + sustantivo** (**Are you used to the fast pace...?**) pregunta si algo ya te resulta familiar y normal.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "pace"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 3,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: A Sofía le llevó meses acostumbrarse al clima frío.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "A Sofía le llevó meses acostumbrarse al clima frío."
+    },
+    "answer": "It took Sofia months to get used to the cold climate.",
+    "accepted_answers": [
+      "It took Sofia several months to get used to the cold climate."
+    ],
+    "explanation_md": "Para el **proceso** de adaptación usamos **get used to + sustantivo** (**to get used to the cold climate**).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "climate"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre la mudanza y elige la oración exacta.",
+    "content": {
+      "audio_text": "Our new neighbors are settling in nicely in this quiet neighborhood.",
+      "options": [
+        "Our new neighbors are settling in nicely in this quiet neighborhood.",
+        "Our old neighbors used to settle in noisily in the downtown suburb.",
+        "Our new neighbors aren't used to moving into this busy neighborhood."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Our new neighbors are settling in nicely in this quiet neighborhood.",
+    "accepted_answers": [],
+    "explanation_md": "El phrasal verb **settle in** significa *instalarse y empezar a sentirse cómodo* en una casa, barrio o trabajo nuevo.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "settle in"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 5,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura que expresa que hoy ya no le cuesta madrugar.",
+    "content": {
+      "sentence": "Nowadays, Leo ___ waking up at six for his new lifestyle.",
+      "hint": "Expresa el estado actual de 'estar acostumbrado a' + '-ing'",
+      "options": ["is used to", "used to", "uses to"]
+    },
+    "answer": "is used to",
+    "accepted_answers": [],
+    "explanation_md": "Con **Nowadays** (*hoy en día*) y el verbo en **-ing** (*waking up*), necesitamos **be used to**: **Leo is used to waking up at six**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "nowadays"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra sobre mudanzas y vida urbana con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "suburb", "es": "zona residencial en las afueras" },
+        { "en": "homesick", "es": "que extraña su hogar" },
+        { "en": "lifestyle", "es": "estilo de vida" },
+        { "en": "neighborhood", "es": "barrio / vecindario" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Nota cultural: en países angloparlantes un **suburb** suele ser una zona residencial tranquila y arbolada fuera del centro.",
+    "grammar": null,
+    "vocab": "suburb"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración manteniendo el significado con la palabra clave.",
+    "content": {
+      "original_sentence": "Living in a quiet suburb still feels strange and unfamiliar to me.",
+      "keyword": "used"
+    },
+    "answer": "I'm still not used to living in a quiet suburb.",
+    "accepted_answers": [
+      "I am still not used to living in a quiet suburb.",
+      "I still aren't used to living in a quiet suburb.",
+      "I still haven't got used to living in a quiet suburb.",
+      "I still haven't gotten used to living in a quiet suburb."
+    ],
+    "explanation_md": "Si algo todavía te resulta extraño, significa que aún no estás acostumbrado: **I'm still not used to living...** (con *-ing*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "suburb"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la forma del verbo que sigue a 'is used to'.",
+    "content": {
+      "incorrect_sentence": "She moved from Lima, so she isn't used to drive in the snow.",
+      "hint": "Después de 'be used to' el verbo siempre lleva '-ing' ('driving')"
+    },
+    "answer": "She moved from Lima, so she isn't used to driving in the snow.",
+    "accepted_answers": [
+      "She moved from Lima, so she's not used to driving in the snow.",
+      "She moved from Lima, so she is not used to driving in the snow."
+    ],
+    "explanation_md": "¡Nunca pongas infinitivo tras *be/get used to*! Decimos **she isn't used to driving** (*no está acostumbrada a manejar*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "move"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa el consejo de ánimo para alguien que recién se mudó.",
+    "content": {
+      "sentence": "You feel homesick now, but you will soon ___ living in this neighborhood.",
+      "hint": "Proceso futuro de adaptación después de 'will': 'get used to'",
+      "options": ["get used to", "be use to", "used to"]
+    },
+    "answer": "get used to",
+    "accepted_answers": [],
+    "explanation_md": "Con **will** para predecir la adaptación futura usamos **will get used to + -ing** (*te acostumbrarás a vivir...*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "homesick"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el cambio de estilo de vida.",
+    "content": {
+      "words": ["getting", "He", "is", "used", "to", "a", "healthier", "lifestyle"],
+      "translation": "Él se está acostumbrando a un estilo de vida más saludable."
+    },
+    "answer": "He is getting used to a healthier lifestyle",
+    "accepted_answers": ["He's getting used to a healthier lifestyle"],
+    "explanation_md": "**Is getting used to** en Present Continuous subraya que la adaptación está ocurriendo en esta etapa actual.",
     "grammar": "b1-be-used-to-get-used-to",
     "vocab": "lifestyle"
   },
   {
     "lesson_slug": "b1-u3-l2",
-    "position": 2,
-    "type": "rephrase",
-    "prompt": "Reescribe manteniendo el sentido y usando la palabra clave.",
-    "content": {
-      "original_sentence": "Waking up at six doesn't feel strange to me anymore.",
-      "keyword": "used"
-    },
-    "answer": "I am used to waking up at six now.",
-    "accepted_answers": [
-      "I'm used to waking up at six now.",
-      "I am used to waking up at six.",
-      "I'm used to waking up at six."
-    ],
-    "explanation_md": "Cuando algo ya nos resulta familiar usamos **am/is/are used to + -ing** (*waking up*).",
-    "grammar": "b1-be-used-to-get-used-to",
-    "vocab": "nowadays"
-  },
-  {
-    "lesson_slug": "b1-u3-l2",
-    "position": 3,
+    "position": 11,
     "type": "dictation",
-    "prompt": "Escucha y transcribe la oración.",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
     "content": {
-      "audio_text": "When we moved, it was hard to get used to the noisy neighborhood.",
+      "audio_text": "When we moved abroad, I felt homesick at first.",
       "audio_asset_id": null,
-      "hint": "Pasado + 'get used to' + frase nominal"
+      "hint": "'homesick' se escribe todo junto en una sola palabra"
     },
-    "answer": "When we moved, it was hard to get used to the noisy neighborhood.",
-    "accepted_answers": ["When we moved it was hard to get used to the noisy neighborhood."],
-    "explanation_md": "**Get used to** expresa el proceso de adaptación y puede ir seguido directamente de un sustantivo (*the noisy neighborhood*).",
-    "grammar": "b1-be-used-to-get-used-to",
-    "vocab": "neighborhood"
-  },
-  {
-    "lesson_slug": "b1-u3-l2",
-    "position": 4,
-    "type": "match_pairs",
-    "prompt": "Une cada palabra sobre cambios de vida con su traducción.",
-    "content": {
-      "pairs": [
-        { "en": "neighborhood", "es": "barrio" },
-        { "en": "nowadays", "es": "hoy en día" },
-        { "en": "lifestyle", "es": "estilo de vida" },
-        { "en": "move", "es": "mudarse" }
-      ]
-    },
-    "answer": null,
+    "answer": "When we moved abroad, I felt homesick at first.",
     "accepted_answers": [],
-    "explanation_md": "Términos clave para comparar cómo vivíamos antes con cómo vivimos hoy.",
-    "grammar": null,
+    "explanation_md": "**Feel homesick** expresa de forma concisa *extrañar la casa, la familia o el país propio*.",
+    "grammar": "b1-be-used-to-get-used-to",
     "vocab": "move"
   },
   {
     "lesson_slug": "b1-u3-l2",
-    "position": 5,
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la oración contrastando el clima anterior con la adaptación actual.",
+    "content": {
+      "sentence": "Have you ___ the humid climate here, or do you still find it exhausting?",
+      "hint": "Present Perfect del proceso de acostumbrarse: 'have you got/gotten used to'",
+      "options": ["got used to", "used to", "be used to"]
+    },
+    "answer": "got used to",
+    "accepted_answers": [],
+    "explanation_md": "**Get used to** puede conjugarse en cualquier tiempo verbal: aquí en **Present Perfect** (**Have you got used to...?** = *¿Ya te has acostumbrado a...?*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "climate"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Nowadays, most commuters are used to working on the train.",
+      "options": [
+        "Nowadays, most commuters are used to working on the train.",
+        "Nowadays, most commuters used to work on the train.",
+        "Nowadays, most neighbors get use to commute by train."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Nowadays, most commuters are used to working on the train.",
+    "accepted_answers": [],
+    "explanation_md": "De **commute** (*viajar a diario al trabajo*) deriva **commuter** (*quien viaja a diario*), seguido de **are used to working**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "commute"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la omisión de la '-d' en el adjetivo 'used'.",
+    "content": {
+      "incorrect_sentence": "It took us a few weeks to settle in and get use to the slower pace.",
+      "hint": "En 'be/get used to', 'used' es adjetivo y SIEMPRE conserva la '-d'"
+    },
+    "answer": "It took us a few weeks to settle in and get used to the slower pace.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *didn't use to*, en **be used to** y **get used to** la palabra **used** funciona como adjetivo (*acostumbrado*) y siempre lleva **-d**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "pace"
+  },
+  {
+    "lesson_slug": "b1-u3-l2",
+    "position": 15,
     "type": "translate_write",
-    "prompt": "Traduce al inglés (atención al hábito presente): Hoy en día suelo trabajar desde casa los viernes.",
+    "prompt": "Traduce al inglés: Hoy en día estoy acostumbrado a viajar cuarenta minutos al trabajo.",
     "content": {
       "direction": "es-en",
-      "source_text": "Hoy en día suelo trabajar desde casa los viernes."
+      "source_text": "Hoy en día estoy acostumbrado a viajar cuarenta minutos al trabajo."
     },
-    "answer": "Nowadays, I usually work from home on Fridays.",
+    "answer": "Nowadays, I'm used to commuting forty minutes.",
     "accepted_answers": [
-      "Nowadays I usually work from home on Fridays.",
-      "I usually work from home on Fridays nowadays."
+      "Nowadays, I am used to commuting forty minutes.",
+      "Nowadays I'm used to commuting for forty minutes.",
+      "Nowadays, I'm used to commuting for forty minutes.",
+      "Nowadays, I am used to commuting for 40 minutes to work."
     ],
-    "explanation_md": "¡Trampa clásica! *Suelo hacer* en presente se dice **I usually do**, **nunca** *I use to do* (*used to* existe solo para el pasado).",
-    "grammar": "b1-used-to-and-would",
-    "vocab": "nowadays"
+    "explanation_md": "**Commute** ya incluye la idea de *viajar hacia el trabajo o lugar de estudio*, y detrás de **I'm used to** toma la forma **commuting**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "neighborhood"
   },
-
   {
     "lesson_slug": "b1-u3-l3",
     "position": 1,
-    "type": "reading_comprehension",
-    "prompt": "Lee la columna de Valentina sobre independizarse y responde las preguntas.",
+    "type": "fill_blank",
+    "prompt": "Contrasta el hábito adolescente pasado con la vida independiente actual.",
     "content": {
-      "passage_md": "Moving out of my parents' house last year changed my daily **routine** completely. Before that, I **used to** rely on my mom to remind me about bills, and we **would** always have dinner together at nine. During my first month living alone, cooking for one person felt strange, and I wasn't **used to** coming back to a silent apartment. However, I **gradually** adapted. Nowadays, I enjoy planning my weekly meals, and managing my own budget has made me much more **independent**.",
-      "questions": [
-        {
-          "prompt": "What did Valentina use to do when she lived with her parents?",
-          "options": [
-            "She had dinner with her family at nine and relied on her mom for bill reminders",
-            "She cooked every meal alone in a silent apartment",
-            "She managed the entire household budget by herself"
-          ],
-          "answer": "She had dinner with her family at nine and relied on her mom for bill reminders"
-        },
-        {
-          "prompt": "What was difficult for her during the first month on her own?",
-          "options": [
-            "Cooking for one person and returning to a quiet apartment",
-            "Finding a supermarket in her new neighborhood",
-            "Waking up early to catch the train"
-          ],
-          "answer": "Cooking for one person and returning to a quiet apartment"
-        },
-        {
-          "prompt": "How does she feel about living alone now?",
-          "options": [
-            "She has adapted and feels much more independent",
-            "She regrets moving out and wants to return home",
-            "She still hates planning her weekly meals"
-          ],
-          "answer": "She has adapted and feels much more independent"
-        }
-      ]
+      "sentence": "I didn't ___ do many household chores, but now I clean every weekend.",
+      "hint": "Hábito negativo en el pasado detrás de 'didn't'",
+      "options": ["use to", "used to", "got used to"]
     },
-    "answer": null,
+    "answer": "use to",
     "accepted_answers": [],
-    "explanation_md": "El texto muestra en acción la diferencia entre **used to rely** (pasado), **wasn't used to coming** (falta de costumbre) y el presente con **nowadays**.",
-    "grammar": "b1-be-used-to-get-used-to",
-    "vocab": "independent"
+    "explanation_md": "Para algo que no solías hacer en el pasado usamos **didn't use to + verbo base** (**didn't use to do**).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "chore"
   },
   {
     "lesson_slug": "b1-u3-l3",
     "position": 2,
-    "type": "error_correction",
-    "prompt": "Corrige la forma verbal después de 'getting used to'.",
+    "type": "fill_blank",
+    "prompt": "Completa la segunda parte sobre la adaptación gradual en el presente.",
     "content": {
-      "incorrect_sentence": "He is gradually getting used to speak English on the phone.",
-      "hint": "Después de 'get used to', el verbo no va en infinitivo."
+      "sentence": "Carla is gradually getting used to ___ the monthly rent with two flatmates.",
+      "hint": "'getting used to' exige un verbo terminado en '-ing'",
+      "options": ["splitting", "split", "splits"]
     },
-    "answer": "He is gradually getting used to speaking English on the phone.",
-    "accepted_answers": ["He's gradually getting used to speaking English on the phone."],
-    "explanation_md": "Tanto **be used to** como **get used to** van seguidos de **-ing**: **getting used to speaking**.",
+    "answer": "splitting",
+    "accepted_answers": [],
+    "explanation_md": "**Gradually getting used to + -ing** (**splitting**, con doble *t*) describe la adaptación paso a paso a compartir gastos.",
     "grammar": "b1-be-used-to-get-used-to",
-    "vocab": "gradually"
+    "vocab": "rent"
   },
   {
     "lesson_slug": "b1-u3-l3",
     "position": 3,
-    "type": "rephrase",
-    "prompt": "Transforma la oración usando la palabra clave.",
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el aprendizaje de la independencia.",
     "content": {
-      "original_sentence": "Ten years ago, there was a cinema on this corner, but not anymore.",
-      "keyword": "used"
+      "words": ["used", "Are", "you", "to", "your", "new", "morning", "routine?"],
+      "translation": "¿Estás acostumbrado a tu nueva rutina matutina?"
     },
-    "answer": "There used to be a cinema on this corner.",
-    "accepted_answers": [
-      "There used to be a cinema on this corner ten years ago."
-    ],
-    "explanation_md": "**There used to be** (*solía haber / antes había*) es muy natural para describir cómo cambiaron los lugares.",
-    "grammar": "b1-used-to-and-would",
-    "vocab": "adapt"
-  },
-  {
-    "lesson_slug": "b1-u3-l3",
-    "position": 4,
-    "type": "listen_choose",
-    "prompt": "Escucha y elige la oración que oyes.",
-    "content": {
-      "audio_text": "It took me a few weeks to adapt to the new routine.",
-      "options": [
-        "It took me a few weeks to adapt to the new routine.",
-        "It took me a few months to adopt a new lifestyle.",
-        "It takes me a few days to adapt to a new schedule."
-      ],
-      "audio_asset_id": null
-    },
-    "answer": "It took me a few weeks to adapt to the new routine.",
+    "answer": "Are you used to your new morning routine?",
     "accepted_answers": [],
-    "explanation_md": "Observa el patrón **adapt to something** (*adaptarse a algo*).",
+    "explanation_md": "**Are you used to + sustantivo?** consulta si el cambio de rutina ya está asimilado en el presente.",
     "grammar": "b1-be-used-to-get-used-to",
     "vocab": "routine"
   },
   {
     "lesson_slug": "b1-u3-l3",
-    "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un texto breve (50–90 palabras) comparando cómo era tu vida hace cinco o diez años con tu vida hoy. Usa 'used to' (afirmativo o negativo), 'nowadays' y una estructura con 'be used to' o 'get used to + -ing'.",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Vivir con compañeros de departamento me ayudó a volverme más maduro e independiente.",
     "content": {
-      "rubric_focus": [
-        "Uso correcto de 'used to / didn't use to + verbo base'",
-        "Uso correcto de 'be/get used to + -ing' o sustantivo",
-        "Contraste temporal claro con el presente ('nowadays', 'now')",
-        "Cohesión y vocabulario de rutinas y cambios"
+      "direction": "es-en",
+      "source_text": "Vivir con compañeros de departamento me ayudó a volverme más maduro e independiente."
+    },
+    "answer": "Living with flatmates helped me become more mature and independent.",
+    "accepted_answers": [
+      "Living with flatmates helped me to become more mature and independent.",
+      "Living with roommates helped me become more mature and independent."
+    ],
+    "explanation_md": "Cuando un verbo funciona como sujeto al inicio de la oración en inglés usamos **-ing** (**Living with flatmates** = *Vivir con compañeros*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "mature"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre las cuentas del hogar y elige la oración exacta.",
+    "content": {
+      "audio_text": "My parents used to pay the bills, so I'm still adapting to managing my budget.",
+      "options": [
+        "My parents used to pay the bills, so I'm still adapting to managing my budget.",
+        "My parents are used to paying the rent, so I adapted to manage my bills.",
+        "My flatmates would have the bills before I got used to pay them."
       ],
-      "min_words": 50,
-      "max_words": 90,
-      "target_level": "B1",
-      "sample_answer": "Five years ago, my daily life was very different. I used to study late at night, and I didn't use to exercise regularly. When I started my first full-time job, getting up at six was tough at first, but I gradually got used to waking up early. Nowadays, I follow a healthier routine, cook my own lunches, and feel much more organized and independent."
+      "audio_asset_id": null
+    },
+    "answer": "My parents used to pay the bills, so I'm still adapting to managing my budget.",
+    "accepted_answers": [],
+    "explanation_md": "Excelente contraste: **used to pay** (lo que ocurría antes) frente a **adapting to managing** (igual que *getting used to*, la preposición *to* en *adapt to* pide **-ing**).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "bill"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona el vocabulario de vida doméstica e independencia con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "flatmate", "es": "compañero/a de departamento" },
+        { "en": "chore", "es": "tarea doméstica" },
+        { "en": "bill", "es": "factura de servicios" },
+        { "en": "household", "es": "hogar / doméstico" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Contrastaste el pasado con **used to / didn't use to** y la adaptación con **got used to + -ing**.",
+    "explanation_md": "Palabras cotidianas indispensables cuando alquilas o compartes vivienda.",
+    "grammar": null,
+    "vocab": "flatmate"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración reemplazando 'adapting step by step to' con 'getting used to' y la palabra clave.",
+    "content": {
+      "original_sentence": "Tom is adapting step by step to cooking for the whole household.",
+      "keyword": "gradually"
+    },
+    "answer": "Tom is gradually getting used to cooking for the whole household.",
+    "accepted_answers": [
+      "Tom's gradually getting used to cooking for the whole household.",
+      "Gradually, Tom is getting used to cooking for the whole household."
+    ],
+    "explanation_md": "**Gradually getting used to + -ing** equivale exactamente a *adaptarse poco a poco a hacer algo*.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "gradually"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre 'used to + verbo base' y 'be used to + -ing'.",
+    "content": {
+      "incorrect_sentence": "When I lived with my parents, I was used to wake up late on Sundays.",
+      "hint": "Para decir 'solía despertarme tarde' usa 'I used to wake up' (o si mantienes 'was used to', el verbo debe ir en '-ing')"
+    },
+    "answer": "When I lived with my parents, I used to wake up late on Sundays.",
+    "accepted_answers": [
+      "When I lived with my parents, I was used to waking up late on Sundays.",
+      "When I lived with my parents, I would wake up late on Sundays."
+    ],
+    "explanation_md": "Nunca mezcles *was used to* con verbo base: o dices **I used to wake up** (*solía despertarme*) o **I was used to waking up** (*estaba acostumbrado a despertarme*).",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "routine"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre la rapidez con que alguien se adapta.",
+    "content": {
+      "sentence": "Independent students usually ___ quickly to living away from home.",
+      "hint": "Verbo en Present Simple que significa 'adaptarse'",
+      "options": ["adapt", "rent", "remind"]
+    },
+    "answer": "adapt",
+    "accepted_answers": [],
+    "explanation_md": "**Adapt to + sustantivo / verbo-ing** (*adapt quickly to living away from home*) expresa flexibilidad ante etapas nuevas.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "adapt"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre el reparto de tareas en el hogar.",
+    "content": {
+      "words": ["share", "Everyone", "in", "our", "household", "used", "to", "chores"],
+      "translation": "Todos en nuestro hogar solían compartir las tareas domésticas."
+    },
+    "answer": "Everyone in our household used to share chores",
+    "accepted_answers": [],
+    "explanation_md": "**Used to share** es invariable para todos los sujetos, incluido **Everyone in our household**.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "household"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "I'm gradually getting used to paying the electricity bills.",
+      "audio_asset_id": null,
+      "hint": "Escucha la contracción 'I'm' y el gerundio 'paying'"
+    },
+    "answer": "I'm gradually getting used to paying the electricity bills.",
+    "accepted_answers": [
+      "I am gradually getting used to paying the electricity bills."
+    ],
+    "explanation_md": "Pagar las cuentas (**paying the electricity bills**) va con **-ing** tras **getting used to**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "bill"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Elige la opción adecuada para describir una costumbre pasada repetida.",
+    "content": {
+      "sentence": "On Saturday mornings, my flatmate and I ___ clean the kitchen together.",
+      "hint": "Acción habitual repetida en el pasado con un marco temporal claro",
+      "options": ["would", "are used to", "get used to"]
+    },
+    "answer": "would",
+    "accepted_answers": [],
+    "explanation_md": "Con un marco temporal explícito y un verbo de acción (*clean*), **would clean** describe con naturalidad la rutina compartida del pasado.",
+    "grammar": "b1-used-to-and-would",
+    "vocab": "flatmate"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha con atención y marca la oración exacta.",
+    "content": {
+      "audio_text": "Living on her own made her much more independent and mature.",
+      "options": [
+        "Living on her own made her much more independent and mature.",
+        "Living by her flatmate made her less independent and shy.",
+        "She used to live on her own before she became mature."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Living on her own made her much more independent and mature.",
+    "accepted_answers": [],
+    "explanation_md": "**On her own** (*por su cuenta / sola*) se asocia directamente con volverse **independent** y **mature**.",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "independent"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la ortografía de 'independent' (error muy frecuente por influencia del español).",
+    "content": {
+      "incorrect_sentence": "Paying my own rent made me feel truly independant.",
+      "hint": "'independent' termina con '-ent' (con 'e', nunca '-ant')"
+    },
+    "answer": "Paying my own rent made me feel truly independent.",
+    "accepted_answers": [],
+    "explanation_md": "Asegúrate de escribir las tres **e** de **indEpEndEnt** (termina en **-ent**, nunca *-ant*).",
+    "grammar": "b1-be-used-to-get-used-to",
+    "vocab": "rent"
+  },
+  {
+    "lesson_slug": "b1-u3-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No solía cocinar, pero poco a poco me estoy acostumbrando a mi nueva rutina.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No solía cocinar, pero poco a poco me estoy acostumbrando a mi nueva rutina."
+    },
+    "answer": "I didn't use to cook, but I'm gradually getting used to my new routine.",
+    "accepted_answers": [
+      "I didn't use to cook, but gradually I'm getting used to my new routine.",
+      "I did not use to cook, but I am gradually getting used to my new routine.",
+      "I didn't use to cook, but little by little I'm getting used to my new routine."
+    ],
+    "explanation_md": "Esta oración reúne las dos estructuras estrella de la unidad: **didn't use to cook** (pasado) frente a **I'm gradually getting used to my new routine** (adaptación actual).",
     "grammar": "b1-used-to-and-would",
     "vocab": "adapt"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta de 'taste' cuando describe el sabor que tiene una comida.",
+    "content": {
+      "sentence": "This homemade tomato soup ___ delicious! What herbs did you add?",
+      "hint": "Describir el sabor de algo es un estado permanente -> Present Simple",
+      "options": ["tastes", "is tasting", "tasting"]
+    },
+    "answer": "tastes",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **taste** significa *tener cierto sabor*, es un **verbo de estado** (**The soup tastes delicious**); solo usa *-ing* cuando alguien está probando activamente la comida (*The chef is tasting the soup*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "taste"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración donde el verbo expresa evaluar o planear un cambio.",
+    "content": {
+      "sentence": "We ___ moving to a smaller town next year, so we're comparing schools.",
+      "hint": "Evaluar una decisión en curso es un proceso dinámico -> Present Continuous",
+      "options": ["are considering", "own", "resemble"]
+    },
+    "answer": "are considering",
+    "accepted_answers": [],
+    "explanation_md": "Igual que *thinking about*, **considering + -ing** (*evaluando la posibilidad de*) describe un proceso mental activo y admite **Present Continuous** (**are considering**).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "consider"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración con el verbo estático 'appreciate'.",
+    "content": {
+      "words": ["appreciate", "I", "really", "your", "positive", "attitude", "today"],
+      "translation": "Realmente valoro tu actitud positiva hoy."
+    },
+    "answer": "I really appreciate your positive attitude today",
+    "accepted_answers": ["Today I really appreciate your positive attitude"],
+    "explanation_md": "**Appreciate** (*valorar / agradecer*) es un verbo de estado: incluso si decimos *today* o *right now*, siempre va en **Present Simple** (nunca *I'm appreciating*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "appreciate"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi tío es dueño de una librería cerca de la estación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi tío es dueño de una librería cerca de la estación."
+    },
+    "answer": "My uncle owns a bookstore near the station.",
+    "accepted_answers": [
+      "My uncle owns a bookshop near the station."
+    ],
+    "explanation_md": "Los verbos de posesión (**own**, *belong, possess*) son estrictamente estáticos y nunca usan tiempos continuos.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "own"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste de significados y elige la oración exacta.",
+    "content": {
+      "audio_text": "I think your opinion makes sense, so I'm thinking about changing our plan.",
+      "options": [
+        "I think your opinion makes sense, so I'm thinking about changing our plan.",
+        "I'm thinking your opinion makes sense, so I think about changing our plan.",
+        "I appreciate your mood, so I'm owning a different opinion right now."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I think your opinion makes sense, so I'm thinking about changing our plan.",
+    "accepted_answers": [],
+    "explanation_md": "¡Contraste B1 perfecto! **I think** = *opino / creo* (estático -> Simple), mientras que **I'm thinking about** = *estoy evaluando / dándole vueltas a* (dinámico -> Continuous).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "opinion"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona estos verbos y sustantivos con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "resemble", "es": "parecerse a" },
+        { "en": "recognize", "es": "reconocer" },
+        { "en": "mood", "es": "estado de ánimo / humor" },
+        { "en": "attitude", "es": "actitud" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Tanto **resemble** como **recognize** son verbos estáticos y no llevan preposición detrás (*She resembles her mother*, nunca *resembles to*).",
+    "grammar": null,
+    "vocab": "resemble"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando el verbo estático de posesión en la palabra clave.",
+    "content": {
+      "original_sentence": "That red bicycle belongs to Sara.",
+      "keyword": "owns"
+    },
+    "answer": "Sara owns that red bicycle.",
+    "accepted_answers": [],
+    "explanation_md": "**That bicycle belongs to Sara** y **Sara owns that bicycle** expresan la misma posesión desde sujetos inversos, ambos siempre en **Present Simple**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "own"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige dos errores típicos con el verbo estático 'resemble'.",
+    "content": {
+      "incorrect_sentence": "Julia is resembling to her grandmother more and more every year.",
+      "hint": "'resemble' es un verbo de estado (Present Simple 'resembles') y NO lleva la preposición 'to'"
+    },
+    "answer": "Julia resembles her grandmother more and more every year.",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *parecerse A alguien*, pero en inglés **resemble** es transitivo directo y estático: **Julia resembles her grandmother**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "resemble"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma dinámica de 'taste' cuando describe una acción voluntaria.",
+    "content": {
+      "sentence": "Look! The chef ___ the sauce right now to check if it needs salt.",
+      "hint": "Acción física en progreso que puedes observar en este instante",
+      "options": ["is tasting", "tastes", "taste"]
+    },
+    "answer": "is tasting",
+    "accepted_answers": [],
+    "explanation_md": "Aquí el chef está realizando la acción voluntaria de **probar** la salsa en este momento, por eso **is tasting** es dinámico y válido en continuo.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "taste"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre reconocer a un viejo amigo.",
+    "content": {
+      "words": ["recognize", "I", "hardly", "could", "Diego", "with", "his", "beard"],
+      "translation": "Apenas pude reconocer a Diego con su barba."
+    },
+    "answer": "I could hardly recognize Diego with his beard",
+    "accepted_answers": [],
+    "explanation_md": "El adverbio **hardly** (*apenas / casi no*) va entre el modal **could** y el verbo principal **recognize**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "recognize"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 11,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "I have the feeling that she is in a cheerful mood today.",
+      "audio_asset_id": null,
+      "hint": "'have the feeling' (tener la sensación) es estático y va en Present Simple"
+    },
+    "answer": "I have the feeling that she is in a cheerful mood today.",
+    "accepted_answers": [
+      "I have the feeling that she's in a cheerful mood today."
+    ],
+    "explanation_md": "**Have the feeling** (*tener la sensación*) es un estado mental -> **I have**; y en inglés decimos **in a good / cheerful mood** (*de buen humor*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "mood"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa la pregunta diferenciando 'see' como cita agendada.",
+    "content": {
+      "sentence": "___ the dentist tomorrow morning, or is your appointment on Friday?",
+      "hint": "'see' con el sentido dinámico de 'tener cita / reunirse con alguien'",
+      "options": ["Are you seeing", "Do you see", "Have you seen"]
+    },
+    "answer": "Are you seeing",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **see** significa *visitar / tener una cita con* (o *salir en pareja con alguien*), pasa a ser dinámico y admite **Present Continuous** (**Are you seeing the dentist tomorrow?**).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "feeling"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Do you recognize that singer, or does everyone just look similar on stage?",
+      "options": [
+        "Do you recognize that singer, or does everyone just look similar on stage?",
+        "Are you recognizing that singer while she is looking similar on stage?",
+        "Did you appreciate that singer when she was owning the stage?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Do you recognize that singer, or does everyone just look similar on stage?",
+    "accepted_answers": [],
+    "explanation_md": "**Recognize** (*reconocer*) es un verbo de percepción instantánea/estado, por lo que preguntamos **Do you recognize...?** (nunca *Are you recognizing*).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "recognize"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el uso indebido de Present Continuous para expresar una opinión.",
+    "content": {
+      "incorrect_sentence": "Right now I'm thinking that honesty is the best attitude at work.",
+      "hint": "Cuando 'think' significa 'opinar / creer', siempre va en Present Simple ('I think')"
+    },
+    "answer": "Right now I think that honesty is the best attitude at work.",
+    "accepted_answers": [
+      "I think that honesty is the best attitude at work.",
+      "Right now, I think honesty is the best attitude at work."
+    ],
+    "explanation_md": "Aunque empiece con *Right now*, expresar una opinión o creencia exige **I think** en **Present Simple**.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "attitude"
+  },
+  {
+    "lesson_slug": "b1-u3-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Tengo la sensación de que están considerando nuestra opinión.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tengo la sensación de que están considerando nuestra opinión."
+    },
+    "answer": "I have the feeling that they are considering our opinion.",
+    "accepted_answers": [
+      "I have the feeling they're considering our opinion.",
+      "I have the feeling that they're considering our opinion.",
+      "I have a feeling that they are considering our opinion."
+    ],
+    "explanation_md": "Combinamos el estado **I have the feeling** (Simple) con la deliberación activa en curso **they are considering our opinion** (Continuous).",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "feeling"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para expresar confianza mutua entre dos amigos.",
+    "content": {
+      "sentence": "Clara and Mateo have known ___ for ten years and trust one another completely.",
+      "hint": "Acción recíproca entre persona A y persona B (no cada uno a sí mismo)",
+      "options": ["each other", "themselves", "ourselves"]
+    },
+    "answer": "each other",
+    "accepted_answers": [],
+    "explanation_md": "**Each other** (*el uno al otro / mutuamente*) indica reciprocidad: Clara conoce a Mateo y Mateo conoce a Clara. *Themselves* significaría que cada uno se conoce a sí mismo.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "trust"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el pronombre reflexivo plural correspondiente a 'we'.",
+    "content": {
+      "sentence": "Nobody helped us paint the apartment—we did the whole job by ___.",
+      "hint": "'by + reflexivo' significa 'solos, sin ayuda' para 'we'",
+      "options": ["ourselves", "each other", "ourself"]
+    },
+    "answer": "ourselves",
+    "accepted_answers": [],
+    "explanation_md": "En plural la terminación cambia de *-self* a **-selves** (**ourselves**), y **by ourselves** significa *nosotros solos, sin ayuda externa*.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "support"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena la oración sobre reconciliación tras una discusión.",
+    "content": {
+      "words": ["forgave", "They", "each", "other", "immediately", "after", "they", "argued"],
+      "translation": "Se perdonaron mutuamente enseguida después de discutir."
+    },
+    "answer": "They forgave each other immediately after they argued",
+    "accepted_answers": [],
+    "explanation_md": "En español decimos *se perdonaron*, que podría sonar reflexivo, pero como A perdonó a B y B a A, en inglés es **They forgave each other**.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "forgive"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 4,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Todos nuestros parientes se apoyan mutuamente en los momentos difíciles.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Todos nuestros parientes se apoyan mutuamente en los momentos difíciles."
+    },
+    "answer": "All our relatives support each other in difficult times.",
+    "accepted_answers": [
+      "All of our relatives support each other in difficult times.",
+      "All our relatives support one another in difficult times.",
+      "All our relatives support each other during hard times."
+    ],
+    "explanation_md": "¡Recuerda el falso amigo! **Relatives** significa *parientes / familiares* (no *relativos*), y la ayuda mutua se expresa con **support each other / one another**.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "relative"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la aclaración sobre un contacto laboral y elige la oración exacta.",
+    "content": {
+      "audio_text": "Julian isn't a close friend, just a polite work acquaintance.",
+      "options": [
+        "Julian isn't a close friend, just a polite work acquaintance.",
+        "Julian isn't a loyal relative, just an old school flatmate.",
+        "Julian and I don't trust ourselves, so we often argue at work."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Julian isn't a close friend, just a polite work acquaintance.",
+    "accepted_answers": [],
+    "explanation_md": "**Acquaintance** (*conocido/a*) designa a alguien que tratas ocasionalmente pero con quien aún no tienes una **friendship** profunda.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "acquaintance"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada término sobre vínculos humanos con su significado preciso (¡cuidado con los falsos amigos!).",
+    "content": {
+      "pairs": [
+        { "en": "relative", "es": "pariente / familiar" },
+        { "en": "compromise", "es": "ceder ambos para llegar a un acuerdo" },
+        { "en": "bond", "es": "vínculo / lazo afectivo" },
+        { "en": "loyal", "es": "leal / fiel" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "¡Ojo con **compromise**! Significa *llegar a un punto medio cediendo ambas partes* (para decir *compromiso / obligación* usamos *commitment* o *engagement*).",
+    "grammar": null,
+    "vocab": "compromise"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 7,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reflexión sobre cómo cambian las amistades en la vida adulta y responde las preguntas.",
+    "content": {
+      "passage_md": "Maintaining a strong **friendship** in adulthood takes honest effort. When my cousin Laura and I shared an apartment at twenty, we used to **argue** over small household rules because neither of us wanted to **compromise**. Over time, however, we taught **ourselves** to listen calmly instead of blaming **each other**. Today we live in different cities, yet our **bond** feels stronger than ever. Unlike casual work **acquaintances**, **loyal** friends and close **relatives** **support** **one another** through big life changes and **forgive** mistakes without keeping score.",
+      "questions": [
+        {
+          "prompt": "Why did the narrator and Laura use to argue when they shared an apartment?",
+          "options": [
+            "Because neither of them wanted to compromise on small household rules",
+            "Because they were only casual work acquaintances",
+            "Because they lived in different cities at age twenty"
+          ],
+          "answer": "Because neither of them wanted to compromise on small household rules"
+        },
+        {
+          "prompt": "Why does the text say 'we taught ourselves' instead of 'we taught each other'?",
+          "options": [
+            "Because each of them learned self-control on their own rather than blaming the other",
+            "Because 'each other' can never be used with plural pronouns",
+            "Because a third flatmate gave them formal lessons"
+          ],
+          "answer": "Because each of them learned self-control on their own rather than blaming the other"
+        },
+        {
+          "prompt": "According to the passage, how do loyal friends differ from casual acquaintances?",
+          "options": [
+            "They support one another through big changes and forgive mistakes",
+            "They never disagree or talk about household rules",
+            "They always work in the same office building"
+          ],
+          "answer": "They support one another through big changes and forgive mistakes"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto contrasta con claridad la acción reflexiva de autorregulación (**taught ourselves**) frente a las acciones recíprocas entre dos personas (**blaming each other**, **support one another**).",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "friendship"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 8,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando una expresión reflexiva con la palabra clave.",
+    "content": {
+      "original_sentence": "Lucas organized the entire family reunion alone, without anyone's help.",
+      "keyword": "himself"
+    },
+    "answer": "Lucas organized the entire family reunion by himself.",
+    "accepted_answers": [
+      "Lucas organized the entire family reunion all by himself.",
+      "Lucas organised the entire family reunion by himself."
+    ],
+    "explanation_md": "**By himself** (o *all by himself*) equivale exactamente a *alone / on his own / without anyone's help*.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "relative"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el error al traducir 'Nos miramos el uno al otro y sonreímos'.",
+    "content": {
+      "incorrect_sentence": "After the argument, Sofia and I looked at ourselves and smiled.",
+      "hint": "Si Sofía me miró a mí y yo a Sofía (sin un espejo), es recíproco: 'looked at each other'"
+    },
+    "answer": "After the argument, Sofia and I looked at each other and smiled.",
+    "accepted_answers": [
+      "After the argument, Sofia and I looked at one another and smiled."
+    ],
+    "explanation_md": "*Looked at ourselves* significaría que ambos nos miramos en un espejo o una foto; para miradas cruzadas entre dos personas siempre va **looked at each other**.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "argue"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Traveling together created a strong bond between the cousins.",
+      "audio_asset_id": null,
+      "hint": "'bond' (vínculo) se escribe con b inicial y d final"
+    },
+    "answer": "Traveling together created a strong bond between the cousins.",
+    "accepted_answers": [
+      "Travelling together created a strong bond between the cousins."
+    ],
+    "explanation_md": "**A strong bond** (*un vínculo fuerte*) es una colocación natural de nivel B1 para describir lazos familiares o de amistad.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "bond"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta recordando qué verbos de emoción/estado no usan '-ing' ni reflexivo en inglés.",
+    "content": {
+      "sentence": "Even loyal partners sometimes disagree, so they learn to ___ calmly.",
+      "hint": "Significa 'ceder ambos para llegar a un punto medio'",
+      "options": ["compromise", "resemble", "injure"]
+    },
+    "answer": "compromise",
+    "accepted_answers": [],
+    "explanation_md": "**Learn to compromise** (*aprender a ceder y consensuar*) es esencial para resolver desacuerdos en pareja o convivencia.",
+    "grammar": "b1-stative-vs-dynamic-verbs",
+    "vocab": "loyal"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena el consejo usando el reflexivo plural de segunda persona 'yourselves'.",
+    "content": {
+      "words": ["blame", "Please", "don't", "yourselves", "for", "that", "misunderstanding"],
+      "translation": "Por favor, no se culpen a ustedes mismos por ese malentendido."
+    },
+    "answer": "Please don't blame yourselves for that misunderstanding",
+    "accepted_answers": [],
+    "explanation_md": "Cuando te diriges a dos o más personas (*ustedes*), el reflexivo es **yourselves** (en singular para *vos/tú* es *yourself*).",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "forgive"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el audio y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "True friendship means trusting each other even when you disagree.",
+      "options": [
+        "True friendship means trusting each other even when you disagree.",
+        "True acquaintance means trusting yourselves only when you agree.",
+        "Loyal relatives are trusting themselves while they compromise."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "True friendship means trusting each other even when you disagree.",
+    "accepted_answers": [],
+    "explanation_md": "Observa que **trust** también es un verbo estático (*We trust each other*, nunca *We are trusting*) salvo detrás de estructuras que piden *-ing* como **means trusting**.",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "friendship"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el reflexivo innecesario calcado del español ('relajarse / concentrarse / sentirse').",
+    "content": {
+      "incorrect_sentence": "When my friends argue, I try to relax myself and help them compromise.",
+      "hint": "En inglés los verbos 'relax', 'concentrate' y 'feel' NO llevan pronombre reflexivo"
+    },
+    "answer": "When my friends argue, I try to relax and help them compromise.",
+    "accepted_answers": [],
+    "explanation_md": "¡Diferencia clave español-inglés! En español decimos *relajarse, concentrarse, sentirse*, pero en inglés **relax**, **concentrate** y **feel** van **sin** pronombre reflexivo (*try to relax*, nunca *relax myself*).",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "compromise"
+  },
+  {
+    "lesson_slug": "b1-u3-l5",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella ha sido una amiga leal y siempre confiamos la una en la otra.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella ha sido una amiga leal y siempre confiamos la una en la otra."
+    },
+    "answer": "She has been a loyal friend and we always trust each other.",
+    "accepted_answers": [
+      "She's been a loyal friend and we always trust each other.",
+      "She has been a loyal friend, and we always trust each other.",
+      "She has been a loyal friend and we always trust one another."
+    ],
+    "explanation_md": "En inglés **trust** no lleva la preposición *in* delante de personas: decimos **we trust each other** (*confiamos la una en la otra*).",
+    "grammar": "b1-reflexive-pronouns-each-other",
+    "vocab": "trust"
   }
 ]
