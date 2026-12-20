@@ -87,6 +87,176 @@
     "grammar": null,
     "vocab": "hindsight"
   },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si no hubiéramos cometido ese error de cálculo, el trimestre habría cerrado con ganancias.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si no hubiéramos cometido ese error de cálculo, el trimestre habría cerrado con ganancias."
+    },
+    "answer": "If we hadn't made that miscalculation, the quarter would have ended in profit.",
+    "accepted_answers": [
+      "If we had not made that miscalculation, the quarter would have ended in profit.",
+      "If we hadn't made that miscalculation, the quarter would have closed with a profit."
+    ],
+    "explanation_md": "Condición pasada irreal (**If we hadn't made...**) + resultado pasado hipotético (**would have ended**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "miscalculation"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error en el verbo modal de la cláusula principal del Third Conditional.",
+    "content": {
+      "incorrect_sentence": "A simple clerical oversight could cost the firm millions in fines last year if auditors hadn't caught it.",
+      "hint": "Cuando el hecho está cerrado en el pasado ('last year'), 'could' debe ir seguido de 'have + participio'."
+    },
+    "answer": "A simple clerical oversight could have cost the firm millions in fines last year if auditors hadn't caught it.",
+    "accepted_answers": [
+      "A simple clerical oversight could have cost the firm millions in fines last year if the auditors hadn't caught it."
+    ],
+    "explanation_md": "Para expresar una posibilidad pasada que no llegó a ocurrir, usamos **could have + participio** (**could have cost**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "oversight"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el análisis financiero y escribe la oración exacta en inglés.",
+    "content": {
+      "audio_text": "If they had acted earlier, they would have mitigated the currency shock.",
+      "audio_asset_id": null,
+      "hint": "Third Conditional completo + 'mitigated'"
+    },
+    "answer": "If they had acted earlier, they would have mitigated the currency shock.",
+    "accepted_answers": [
+      "If they'd acted earlier, they would have mitigated the currency shock."
+    ],
+    "explanation_md": "Observa la correspondencia entre **If + Past Perfect** (*had acted*) y **would have + participio** (*would have mitigated*).",
+    "grammar": "b2-third-conditional",
+    "vocab": "mitigate"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la evaluación sobre asignación presupuestaria en el pasado.",
+    "content": {
+      "sentence": "If the committee ___ more funds in spring, the clinic would have opened two months sooner.",
+      "hint": "condición pasada irreal (Third Conditional)",
+      "options": ["had allocated", "allocated", "would allocate", "has allocated"]
+    },
+    "answer": "had allocated",
+    "accepted_answers": [],
+    "explanation_md": "Al evaluar un pasado que ya no puede cambiarse (*would have opened*), la cláusula con *if* exige **had allocated**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "allocate"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar que las pérdidas podrían haberse evitado.",
+    "content": {
+      "words": ["avoidable", "had", "if", "been", "would", "staff", "The", "have", "checked", "losses"],
+      "translation": "Las pérdidas habrían sido evitables si el personal hubiera verificado."
+    },
+    "answer": "The losses would have been avoidable if staff had checked",
+    "accepted_answers": [],
+    "explanation_md": "El orden natural en inglés es **would have been avoidable** en la cláusula principal y **if staff had checked** en la condicional.",
+    "grammar": "b2-third-conditional",
+    "vocab": "avoidable"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la valoración crítica de una decisión pasada y elige la opción exacta.",
+    "content": {
+      "audio_text": "If the director had consulted the lab, that regrettable delay might never have occurred.",
+      "options": [
+        "If the director had consulted the lab, that regrettable delay might never have occurred.",
+        "If the director consulted the lab, that regrettable delay might never occur.",
+        "If the director would have consulted the lab, that regrettable delay never occurred."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If the director had consulted the lab, that regrettable delay might never have occurred.",
+    "accepted_answers": [],
+    "explanation_md": "**Might never have occurred** matiza un resultado probable pero no absoluto en el tercer condicional.",
+    "grammar": "b2-third-conditional",
+    "vocab": "regrettable"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'mitigated' para expresar un desenlace pasado distinto (comienza con 'We could...'):",
+    "content": {
+      "original_sentence": "Because we didn't sign the insurance policy, we were unable to reduce the storm damage.",
+      "keyword": "MITIGATED"
+    },
+    "answer": "We could have mitigated the storm damage if we had signed the insurance policy.",
+    "accepted_answers": [
+      "We could have mitigated the storm damage if we'd signed the insurance policy."
+    ],
+    "explanation_md": "Convertimos *unable to reduce* en **could have mitigated** e invertimos la causa real en **if we had signed**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "mitigate"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal de la cláusula principal en este condicional pasado.",
+    "content": {
+      "incorrect_sentence": "If the city had allocated enough engineers, the bridge would open on schedule last July.",
+      "hint": "'Last July' exige el resultado en pasado irreal: 'would have + participio'."
+    },
+    "answer": "If the city had allocated enough engineers, the bridge would have opened on schedule last July.",
+    "accepted_answers": [],
+    "explanation_md": "Como la consecuencia se ubica en **last July** (pasado cerrado), corresponde **would have opened** (Third Conditional), no *would open*.",
+    "grammar": "b2-third-conditional",
+    "vocab": "allocate"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Sin ese descuido, nadie habría perdido el archivo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sin ese descuido, nadie habría perdido el archivo."
+    },
+    "answer": "Without that oversight, nobody would have lost the file.",
+    "accepted_answers": [
+      "Without that oversight, no one would have lost the file.",
+      "If it hadn't been for that oversight, nobody would have lost the file."
+    ],
+    "explanation_md": "**Without + sustantivo** puede condensar una condición pasada negativa seguida de **would have lost**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "oversight"
+  },
+  {
+    "lesson_slug": "b2-u3-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha el comentario sobre un error financiero y escríbelo en inglés.",
+    "content": {
+      "audio_text": "A minor miscalculation in the forecast could have ruined the entire budget.",
+      "audio_asset_id": null,
+      "hint": "'could have ruined' + 'miscalculation'"
+    },
+    "answer": "A minor miscalculation in the forecast could have ruined the entire budget.",
+    "accepted_answers": [],
+    "explanation_md": "**Could have ruined** expresa un riesgo real pasado que por suerte no llegó a concretarse.",
+    "grammar": "b2-third-conditional",
+    "vocab": "miscalculation"
+  },
 
   {
     "lesson_slug": "b2-u3-l2",
@@ -176,6 +346,179 @@
     "explanation_md": "Al invertir *the crew had received*, omitimos *if* y anteponemos **Had**: **Had the crew received...**",
     "grammar": "b2-third-conditional",
     "vocab": "turning point"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada término corporativo y económico con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "merger", "es": "fusión empresarial" },
+        { "en": "stakeholder", "es": "parte interesada o actor clave" },
+        { "en": "recession", "es": "recesión económica" },
+        { "en": "bailout", "es": "rescate financiero" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente en artículos económicos y análisis de decisiones estratégicas en B2.",
+    "grammar": null,
+    "vocab": "merger"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una inversión formal sobre una fusión empresarial.",
+    "content": {
+      "words": ["approved", "have", "would", "cut", "Had", "regulators", "the", "merger", "airlines", "routes"],
+      "translation": "De haber aprobado los reguladores la fusión, las aerolíneas habrían recortado rutas."
+    },
+    "answer": "Had regulators approved the merger airlines would have cut routes",
+    "accepted_answers": [],
+    "explanation_md": "La inversión **Had regulators approved the merger** sustituye con elegancia a *If regulators had approved the merger*.",
+    "grammar": "b2-third-conditional",
+    "vocab": "merger"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre una huelga evitada y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Had the CEO consulted key stakeholders, the strike might not have happened.",
+      "options": [
+        "Had the CEO consulted key stakeholders, the strike might not have happened.",
+        "If the CEO had consulted key stakeholders, the strike wouldn't happened.",
+        "Had the CEO not consulted key stakeholders, the strike might not have happened."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Had the CEO consulted key stakeholders, the strike might not have happened.",
+    "accepted_answers": [],
+    "explanation_md": "**Had the CEO consulted...** introduce una hipótesis pasada formal cuyo desenlace posible se expresa con **might not have happened**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "stakeholder"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con inversión condicional negativa formal.",
+    "content": {
+      "sentence": "___ stronger reserves, a public bailout would have been unavoidable.",
+      "hint": "inversión formal negativa: 'Had + sujeto + not + participio'",
+      "options": ["Had the bank not held", "Hadn't the bank held", "If had the bank not held", "Would the bank not hold"]
+    },
+    "answer": "Had the bank not held",
+    "accepted_answers": [],
+    "explanation_md": "En inversiones formales negativas no se contrae *hadn't* al principio; el orden correcto es **Had + sujeto + not + participio**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "bailout"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la inversión negativa del Third Conditional.",
+    "content": {
+      "incorrect_sentence": "Hadn't the recession hit so suddenly, smaller retailers wouldn't have folded so fast.",
+      "hint": "En inversiones con 'Had', nunca uses la contracción 'Hadn't' delante del sujeto."
+    },
+    "answer": "Had the recession not hit so suddenly, smaller retailers wouldn't have folded so fast.",
+    "accepted_answers": [
+      "If the recession hadn't hit so suddenly, smaller retailers wouldn't have folded so fast."
+    ],
+    "explanation_md": "En estilo formal invertido siempre se separa el auxiliar del negativo: **Had the recession not hit...**",
+    "grammar": "b2-third-conditional",
+    "vocab": "recession"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés con inversión formal: Si el director no hubiera renunciado, la junta habría perdido confianza.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si el director no hubiera renunciado, la junta habría perdido confianza."
+    },
+    "answer": "Had the director not resigned, the board would have lost confidence.",
+    "accepted_answers": [
+      "Had the director not resigned, the board would have lost trust.",
+      "If the director hadn't resigned, the board would have lost confidence."
+    ],
+    "explanation_md": "**Had the director not resigned** equivale a *If the director hadn't resigned* con mayor registro formal.",
+    "grammar": "b2-third-conditional",
+    "vocab": "resign"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'prudent' en un Third Conditional formal (comienza con 'Had the committee...'):",
+    "content": {
+      "original_sentence": "Because the committee wasn't more prudent, they approved high-interest loans too quickly.",
+      "keyword": "PRUDENT"
+    },
+    "answer": "Had the committee been more prudent, they wouldn't have approved high-interest loans so quickly.",
+    "accepted_answers": [
+      "Had the committee been more prudent, they would not have approved high-interest loans so quickly."
+    ],
+    "explanation_md": "Sustituimos *wasn't more prudent* por la inversión contrafactual **Had the committee been more prudent**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "prudent"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha el comentario sobre gobernanza corporativa y escríbelo exactamente.",
+    "content": {
+      "audio_text": "Every stakeholder would have backed the plan if management had shared clear figures.",
+      "audio_asset_id": null,
+      "hint": "'would have backed' + 'if management had shared'"
+    },
+    "answer": "Every stakeholder would have backed the plan if management had shared clear figures.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la cláusula principal va primero no hace falta coma antes de **if**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "stakeholder"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para analizar una dimisión hipotética en el pasado.",
+    "content": {
+      "words": ["resigned", "earlier", "we", "might", "recovered", "he", "Had", "have", "sooner"],
+      "translation": "Si él hubiera renunciado antes, podríamos habernos recuperado más pronto."
+    },
+    "answer": "Had he resigned earlier we might have recovered sooner",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos la inversión **Had he resigned earlier** con **might have recovered** para expresar una posibilidad perdida.",
+    "grammar": "b2-third-conditional",
+    "vocab": "resign"
+  },
+  {
+    "lesson_slug": "b2-u3-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión de auditoría y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "A more prudent board would have rejected those risky loans immediately.",
+      "options": [
+        "A more prudent board would have rejected those risky loans immediately.",
+        "A more prudent board had rejected those risky loans immediately.",
+        "A more prudent board would reject those risky loans yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "A more prudent board would have rejected those risky loans immediately.",
+    "accepted_answers": [],
+    "explanation_md": "Un grupo nominal como **A more prudent board** puede condensar implícitamente la condición (*If the board had been more prudent*).",
+    "grammar": "b2-third-conditional",
+    "vocab": "prudent"
   },
 
   {
@@ -275,24 +618,742 @@
   {
     "lesson_slug": "b2-u3-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una reflexión (80–140 palabras) sobre un punto de inflexión personal, académico o histórico: explica qué habría pasado si se hubiera tomado otra decisión en aquel momento y cómo sería el presente hoy.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si hubiéramos salvaguardado nuestros datos el año pasado, hoy no enfrentaríamos esta multa.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de al menos un Third Conditional y un Mixed Conditional",
-        "Inclusión opcional de inversión formal (Had...) o conector 'otherwise'",
-        "Vocabulario B2 (turning point, hindsight, outcome, consequence, foresee, take for granted)",
-        "Claridad argumentativa entre pasado irreal y presente actual"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Looking back, accepting a six-month internship in Cork was a decisive turning point in my life. At the time I nearly turned it down because I was afraid of living abroad on a tight budget. Had I stayed in my hometown, I wouldn't have met the mentors who encouraged me to specialize in data ethics, and I certainly wouldn't be leading international projects today. In hindsight, nobody could have foreseen how valuable that leap would prove. That experience taught me never to take growth opportunities for granted; otherwise, fear ends up shaping every outcome."
+      "direction": "es-en",
+      "source_text": "Si hubiéramos salvaguardado nuestros datos el año pasado, hoy no enfrentaríamos esta multa."
+    },
+    "answer": "If we had safeguarded our data last year, we wouldn't be facing this fine today.",
+    "accepted_answers": [
+      "If we had safeguarded our data last year, we wouldn't face this fine today.",
+      "If we'd safeguarded our data last year, we wouldn't be facing this fine today.",
+      "If we had safeguarded our data last year, we would not face this fine today."
+    ],
+    "explanation_md": "Condicional mixto **Pasado -> Presente**: **If we had safeguarded** (hecho pasado) + **wouldn't be facing / wouldn't face ... today** (efecto actual).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "safeguard"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra de riesgo financiero y estrategia con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "debt", "es": "deuda" },
+        { "en": "insolvent", "es": "insolvente" },
+        { "en": "repercussion", "es": "repercusión o secuela" },
+        { "en": "diversify", "es": "diversificar" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Excelente integración de **Had I stayed... wouldn't have met** (Third Conditional invertido) con **wouldn't be leading... today** (Mixed Conditional).",
+    "explanation_md": "Términos esenciales para analizar causas pasadas y efectos presentes en economía y negocios.",
+    "grammar": null,
+    "vocab": "debt"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa este condicional mixto vinculando una deuda pasada con el presente.",
+    "content": {
+      "sentence": "If they hadn't taken on excessive debt in 2022, the company ___ profitable today.",
+      "hint": "resultado actual en el presente ('today')",
+      "options": ["would be", "would have been", "had been", "will be"]
+    },
+    "answer": "would be",
+    "accepted_answers": [],
+    "explanation_md": "La marca temporal **today** pide **would be** (verbo base) tras una condición pasada (**hadn't taken on**).",
     "grammar": "b2-mixed-conditionals",
-    "vocab": "safeguard"
+    "vocab": "debt"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre un proveedor y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "If the lender hadn't approved emergency credit, the supplier would have become insolvent last winter.",
+      "options": [
+        "If the lender hadn't approved emergency credit, the supplier would have become insolvent last winter.",
+        "If the lender didn't approve emergency credit, the supplier would become insolvent last winter.",
+        "If the lender hadn't approved emergency credit, the supplier would become insolvent last winter."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If the lender hadn't approved emergency credit, the supplier would have become insolvent last winter.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando tanto la condición como el resultado (**last winter**) pertenecen al pasado cerrado, usamos **Third Conditional** puro.",
+    "grammar": "b2-third-conditional",
+    "vocab": "insolvent"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha el condicional mixto y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "If leaders had considered long-term repercussions, we wouldn't face this deficit now.",
+      "audio_asset_id": null,
+      "hint": "Pasado ('had considered') -> Presente ('wouldn't face ... now')"
+    },
+    "answer": "If leaders had considered long-term repercussions, we wouldn't face this deficit now.",
+    "accepted_answers": [
+      "If leaders had considered long term repercussions, we wouldn't face this deficit now."
+    ],
+    "explanation_md": "**Now** conecta la falta de previsión pasada (**had considered**) con una consecuencia vigente hoy (**wouldn't face**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "repercussion"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para unir una acción bancaria temprana con la situación actual.",
+    "content": {
+      "words": ["bank", "stabilizing", "central", "the", "would", "Had", "acted", "prices", "be", "now"],
+      "translation": "Si el banco central hubiera actuado, los precios estarían estabilizándose ahora."
+    },
+    "answer": "Had the central bank acted prices would be stabilizing now",
+    "accepted_answers": [],
+    "explanation_md": "Unimos la inversión pasada (**Had the central bank acted**) con un resultado presente en progreso (**would be stabilizing now**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "stabilize"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el condicional mixto donde un rasgo permanente actual explica un hecho del pasado.",
+    "content": {
+      "incorrect_sentence": "If the exporter wouldn't be so cautious by nature, it would have diversified into three regions years ago.",
+      "hint": "Un rasgo permanente en la cláusula 'if' usa Past Simple ('weren't'), nunca 'wouldn't be'."
+    },
+    "answer": "If the exporter weren't so cautious by nature, it would have diversified into three regions years ago.",
+    "accepted_answers": [
+      "If the exporter wasn't so cautious by nature, it would have diversified into three regions years ago.",
+      "If the exporter were not so cautious by nature, it would have diversified into three regions years ago."
+    ],
+    "explanation_md": "En el condicional mixto **Presente general -> Pasado**, la cláusula con *if* usa **Past Simple / subjuntivo were** (**weren't**), jamás *would*.",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "diversify"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si ella no fuera tan disciplinada, habría abandonado tras la primera repercusión.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si ella no fuera tan disciplinada, habría abandonado tras la primera repercusión."
+    },
+    "answer": "If she weren't so disciplined, she would have quit after the first repercussion.",
+    "accepted_answers": [
+      "If she wasn't so disciplined, she would have quit after the first repercussion.",
+      "If she were not so disciplined, she would have given up after the first repercussion.",
+      "If she weren't so disciplined, she would have given up after the first repercussion."
+    ],
+    "explanation_md": "Rasgo actual permanente (**If she weren't**) -> desenlace pasado alternativo (**would have quit / given up**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "repercussion"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la hipótesis sobre una estrategia pasada que habría evitado pérdidas en 2020.",
+    "content": {
+      "sentence": "If the exporter ___ into Asia back in 2019, it wouldn't have suffered such steep losses in 2020.",
+      "hint": "ambos hechos están cerrados en el pasado ('2019' y '2020')",
+      "options": ["had diversified", "diversified", "would diversify", "were diversifying"]
+    },
+    "answer": "had diversified",
+    "accepted_answers": [],
+    "explanation_md": "Como tanto 2019 como 2020 pertenecen al pasado cerrado, corresponde el **Third Conditional** (**had diversified ... wouldn't have suffered**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "diversify"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la frase sobre estabilidad económica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "If investors trusted the new framework, markets would be stabilizing faster right now.",
+      "options": [
+        "If investors trusted the new framework, markets would be stabilizing faster right now.",
+        "If investors had trusted the new framework, markets would have stabilized right now.",
+        "If investors would trust the new framework, markets were stabilizing faster right now."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If investors trusted the new framework, markets would be stabilizing faster right now.",
+    "accepted_answers": [],
+    "explanation_md": "Situación irreal en el presente (**trusted**) con efecto en curso ahora (**would be stabilizing**).",
+    "grammar": "b2-mixed-conditionals",
+    "vocab": "stabilize"
+  },
+  {
+    "lesson_slug": "b2-u3-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración exacta sobre prevención de insolvencia.",
+    "content": {
+      "audio_text": "Without timely restructuring, the retailer would have gone insolvent in November.",
+      "audio_asset_id": null,
+      "hint": "'would have gone insolvent'"
+    },
+    "answer": "Without timely restructuring, the retailer would have gone insolvent in November.",
+    "accepted_answers": [],
+    "explanation_md": "**Without + sustantivo** equivale aquí a *If there hadn't been timely restructuring*, seguido de **would have gone insolvent**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "insolvent"
+  },
+
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el conector condicional adecuado para establecer una condición estricta de contrato.",
+    "content": {
+      "sentence": "We can sign the commercial lease today, ___ the warranty covers structural repairs.",
+      "hint": "equivale a 'siempre y cuando / a condición de que'",
+      "options": ["provided that", "in case", "unless", "otherwise"]
+    },
+    "answer": "provided that",
+    "accepted_answers": [],
+    "explanation_md": "**Provided that** introduce un requisito indispensable (*siempre y cuando*) para que el acuerdo se concrete.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "provided that"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'as long as' sin cambiar el sentido (comienza con 'The credit line...'):",
+    "content": {
+      "original_sentence": "The credit line will stay open only if monthly payments arrive on schedule.",
+      "keyword": "LONG"
+    },
+    "answer": "The credit line will stay open as long as monthly payments arrive on schedule.",
+    "accepted_answers": [
+      "The credit line stays open as long as monthly payments arrive on schedule."
+    ],
+    "explanation_md": "**As long as** equivale a *solo si / siempre que*, y al igual que *if* va seguido de presente simple (**arrive**) cuando se refiere al futuro.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "as long as"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para plantear un escenario hipotético con 'supposing'.",
+    "content": {
+      "words": ["next", "doubled", "costs", "how", "would", "fuel", "Supposing", "we", "year", "adapt"],
+      "translation": "Suponiendo que los costos de combustible se duplicaran el próximo año, ¿cómo nos adaptaríamos?"
+    },
+    "answer": "Supposing fuel costs doubled next year how would we adapt",
+    "accepted_answers": [],
+    "explanation_md": "**Supposing** funciona como *what if*, seguido de Past Simple (**doubled**) para una hipótesis distante y **would** en la pregunta principal.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "supposing"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación financiera y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Keep an extra liquid reserve in case customer demand drops unexpectedly.",
+      "options": [
+        "Keep an extra liquid reserve in case customer demand drops unexpectedly.",
+        "Keep an extra liquid reserve in case customer demand will drop unexpectedly.",
+        "Keep an extra liquid reserve provided that customer demand drops unexpectedly."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Keep an extra liquid reserve in case customer demand drops unexpectedly.",
+    "accepted_answers": [],
+    "explanation_md": "**In case** (*por si acaso*) introduce una medida preventiva previa y **nunca** lleva *will* después.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "in case"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término contractual y de gestión de riesgos con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "clause", "es": "cláusula contractual" },
+        { "en": "collateral", "es": "garantía o aval" },
+        { "en": "contingency", "es": "contingencia o plan de respaldo" },
+        { "en": "binding", "es": "vinculante o de cumplimiento obligatorio" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico indispensable para leer contratos, pólizas y acuerdos corporativos en inglés B2.",
+    "grammar": null,
+    "vocab": "clause"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error temporal después de 'in case'.",
+    "content": {
+      "incorrect_sentence": "Print a signed copy of the contract in case the server will fail during the audit.",
+      "hint": "Tras 'in case' para precauciones futuras se usa Present Simple, nunca 'will'."
+    },
+    "answer": "Print a signed copy of the contract in case the server fails during the audit.",
+    "accepted_answers": [
+      "Print a signed copy of the contract in case the server should fail during the audit."
+    ],
+    "explanation_md": "Después de **in case** (como tras *if*, *unless* o *provided that*), usamos **Present Simple** (**fails**) para el futuro, jamás *will fail*.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "in case"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Aceptaremos el acuerdo a condición de que eliminen esa cláusula.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aceptaremos el acuerdo a condición de que eliminen esa cláusula."
+    },
+    "answer": "We will accept the agreement on condition that they remove that clause.",
+    "accepted_answers": [
+      "We'll accept the agreement on condition that they remove that clause.",
+      "We will accept the deal on condition that they remove that clause.",
+      "We will accept the agreement provided that they remove that clause."
+    ],
+    "explanation_md": "**On condition that** (y **provided that**) expresan exactamente *a condición de que* con Present Simple (**remove**) para condiciones futuras.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "clause"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha la condición bancaria y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "The bank will approve the loan provided that you pledge commercial property as collateral.",
+      "audio_asset_id": null,
+      "hint": "'provided that' + 'collateral'"
+    },
+    "answer": "The bank will approve the loan provided that you pledge commercial property as collateral.",
+    "accepted_answers": [],
+    "explanation_md": "**Provided that you pledge...** fija la condición indispensable para la aprobación del préstamo.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "collateral"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Distingue entre 'in case' (precaución previa) y 'provided that' (condición).",
+    "content": {
+      "sentence": "Every project director sets aside a contingency fund ___ suppliers delay delivery.",
+      "hint": "acción preventiva 'por si acaso' ocurre un retraso",
+      "options": ["in case", "on condition that", "supposing that", "only if"]
+    },
+    "answer": "in case",
+    "accepted_answers": [],
+    "explanation_md": "El fondo de contingencia se prepara **por adelantado** *por si acaso* hay retrasos (**in case**), no solo después de que ocurran.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "contingency"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar el requisito continuo de cumplimiento normativo.",
+    "content": {
+      "words": ["audits", "as", "retain", "their", "long", "safety", "Suppliers", "as", "they", "contract", "comply", "with"],
+      "translation": "Los proveedores conservan su contrato siempre que cumplan con las auditorías de seguridad."
+    },
+    "answer": "Suppliers retain their contract as long as they comply with safety audits",
+    "accepted_answers": [],
+    "explanation_md": "**As long as** une la continuidad del contrato con la condición continua de cumplir (**comply with**).",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "comply with"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la aclaración legal sobre validez de un contrato y elige la opción exacta.",
+    "content": {
+      "audio_text": "An agreement becomes legally binding only once both directors sign every page.",
+      "options": [
+        "An agreement becomes legally binding only once both directors sign every page.",
+        "An agreement becomes legally binding in case both directors will sign every page.",
+        "An agreement became legally binding supposing both directors sign every page."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "An agreement becomes legally binding only once both directors sign every page.",
+    "accepted_answers": [],
+    "explanation_md": "**Only once + Present Simple** (**sign**) marca el punto exacto en que se activa el carácter vinculante (**legally binding**).",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "binding"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'provided' para reemplazar 'only if' (comienza con 'We will extend...'):",
+    "content": {
+      "original_sentence": "We will extend the license only if the vendor meets every privacy clause.",
+      "keyword": "PROVIDED"
+    },
+    "answer": "We will extend the license provided that the vendor meets every privacy clause.",
+    "accepted_answers": [
+      "We will extend the license provided the vendor meets every privacy clause.",
+      "We'll extend the license provided that the vendor meets every privacy clause."
+    ],
+    "explanation_md": "**Provided (that)** reemplaza a *only if* con un tono contractual claro y formal.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "provided that"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error en el verbo tras 'provided that' para una situación futura.",
+    "content": {
+      "incorrect_sentence": "We can guarantee fixed rates for twelve months provided that raw material costs won't surge.",
+      "hint": "Después de 'provided that' no uses 'won't'; emplea Present Simple negativo."
+    },
+    "answer": "We can guarantee fixed rates for twelve months provided that raw material costs don't surge.",
+    "accepted_answers": [
+      "We can guarantee fixed rates for twelve months provided that raw material costs do not surge."
+    ],
+    "explanation_md": "Al igual que *if*, **provided that** rechaza *will / won't* para referirse al futuro; usamos **don't surge**.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "guarantee"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Suponiendo que todos cumplan con el plazo, presentaremos el informe el viernes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Suponiendo que todos cumplan con el plazo, presentaremos el informe el viernes."
+    },
+    "answer": "Supposing everyone complies with the deadline, we will submit the report on Friday.",
+    "accepted_answers": [
+      "Supposing that everyone complies with the deadline, we will submit the report on Friday.",
+      "Supposing everybody complies with the deadline, we'll submit the report on Friday.",
+      "Supposing everyone complies with the deadline, we will present the report on Friday."
+    ],
+    "explanation_md": "**Supposing (that)** con **Present Simple** (**complies with**) plantea una condición probable cuyo resultado futuro lleva **will**.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "comply with"
+  },
+  {
+    "lesson_slug": "b2-u3-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha la frase sobre asesoría financiera y escríbela exactamente en inglés.",
+    "content": {
+      "audio_text": "No advisor can guarantee steady returns as long as bond markets keep fluctuating.",
+      "audio_asset_id": null,
+      "hint": "'guarantee' + 'as long as'"
+    },
+    "answer": "No advisor can guarantee steady returns as long as bond markets keep fluctuating.",
+    "accepted_answers": [
+      "No adviser can guarantee steady returns as long as bond markets keep fluctuating."
+    ],
+    "explanation_md": "**As long as** significa aquí *mientras siga ocurriendo que...* y enlaza directamente con **keep fluctuating**.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "guarantee"
+  },
+
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia financiera usando el nexo negativo correcto.",
+    "content": {
+      "sentence": "The startup will run out of cash by October ___ it secures bridge financing.",
+      "hint": "equivale a 'a menos que / si no'",
+      "options": ["unless", "without", "but for", "in case"]
+    },
+    "answer": "unless",
+    "accepted_answers": [],
+    "explanation_md": "**Unless** va seguido de sujeto + verbo (**it secures**) y significa *a menos que / salvo que*.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "unless"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el doble negativo tras 'unless'.",
+    "content": {
+      "incorrect_sentence": "Unless the board doesn't approve emergency funding, the regional plant will close in May.",
+      "hint": "'Unless' ya contiene el sentido negativo ('if... not'), así que el verbo debe ir en afirmativa."
+    },
+    "answer": "Unless the board approves emergency funding, the regional plant will close in May.",
+    "accepted_answers": [
+      "If the board doesn't approve emergency funding, the regional plant will close in May."
+    ],
+    "explanation_md": "Nunca combines **unless** con otro negativo (*doesn't*): **Unless the board approves...** significa *Si la junta no aprueba...*",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "unless"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un factor decisivo en el pasado con 'But for'.",
+    "content": {
+      "words": ["have", "grant", "for", "clinic", "closed", "would", "that", "But", "our"],
+      "translation": "De no ser por esa subvención, nuestra clínica habría cerrado."
+    },
+    "answer": "But for that grant our clinic would have closed",
+    "accepted_answers": [],
+    "explanation_md": "**But for + sintagma nominal** equivale formalmente a *If it hadn't been for...* o *Without...*.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "but for"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario macroeconómico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "If it hadn't been for swift central bank intervention, credit markets would have frozen.",
+      "options": [
+        "If it hadn't been for swift central bank intervention, credit markets would have frozen.",
+        "If it weren't for swift central bank intervention, credit markets would have frozen.",
+        "If it hadn't been for swift central bank intervention, credit markets froze."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If it hadn't been for swift central bank intervention, credit markets would have frozen.",
+    "accepted_answers": [],
+    "explanation_md": "**If it hadn't been for + sustantivo** (*De no haber sido por...*) se combina con **would have frozen** para un hecho pasado.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "intervention"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término económico de resiliencia y riesgo con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "subsidy", "es": "subsidio o subvención" },
+        { "en": "reserve", "es": "reserva financiera o de capital" },
+        { "en": "vulnerability", "es": "vulnerabilidad" },
+        { "en": "downturn", "es": "caída económica o desaceleración" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Este léxico aparece con frecuencia en ensayos de economía, política pública y análisis de riesgos.",
+    "grammar": null,
+    "vocab": "subsidy"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 6,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'But for' para sustituir 'If it weren't for' (comienza con 'But for...'):",
+    "content": {
+      "original_sentence": "If it weren't for our emergency reserve, production would stall tomorrow.",
+      "keyword": "FOR"
+    },
+    "answer": "But for our emergency reserve, production would stall tomorrow.",
+    "accepted_answers": [],
+    "explanation_md": "**But for + sustantivo** reemplaza directamente a *If it weren't for* (presente/futuro) o *If it hadn't been for* (pasado).",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "but for"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Si no fuera por nuestra reserva de emergencia, la avería detendría la producción.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si no fuera por nuestra reserva de emergencia, la avería detendría la producción."
+    },
+    "answer": "If it weren't for our emergency reserve, the breakdown would halt production.",
+    "accepted_answers": [
+      "If it weren't for our emergency reserve, the breakdown would stop production.",
+      "If it were not for our emergency reserve, the breakdown would stall production.",
+      "But for our emergency reserve, the breakdown would halt production."
+    ],
+    "explanation_md": "Para expresar 'Si no fuera por...' en el presente, usamos **If it weren't for + sustantivo** (o **But for**) + **would + verbo base**.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "reserve"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el análisis agrícola y escribe la oración exacta en inglés.",
+    "content": {
+      "audio_text": "Without the agricultural subsidy, small farms could scarcely survive poor harvests.",
+      "audio_asset_id": null,
+      "hint": "'Without' + 'subsidy' + 'could scarcely survive'"
+    },
+    "answer": "Without the agricultural subsidy, small farms could scarcely survive poor harvests.",
+    "accepted_answers": [],
+    "explanation_md": "**Without + sintagma nominal** equivale aquí a *If it weren't for the agricultural subsidy*.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "subsidy"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula condicional de viabilidad con el conector adecuado.",
+    "content": {
+      "sentence": "Regional rail lines remain financially viable ___ commuter ridership stays above sixty percent.",
+      "hint": "nexo equivalente a 'siempre que'",
+      "options": ["as long as", "unless", "but for", "without"]
+    },
+    "answer": "as long as",
+    "accepted_answers": [],
+    "explanation_md": "Como la condición es positiva (*siempre que la afluencia se mantenga por encima del 60%*), corresponde **as long as** (no *unless*).",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "viable"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un riesgo sin soluciones rápidas.",
+    "content": {
+      "words": ["This", "unless", "persists", "diversify", "suppliers", "vulnerability", "we", "our"],
+      "translation": "Esta vulnerabilidad persiste a menos que diversifiquemos nuestros proveedores."
+    },
+    "answer": "This vulnerability persists unless we diversify our suppliers",
+    "accepted_answers": [],
+    "explanation_md": "**Unless** va seguido de sujeto y verbo en afirmativa (**we diversify**) para expresar *a menos que*.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "vulnerability"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia sobre márgenes empresariales y elige la opción exacta.",
+    "content": {
+      "audio_text": "Unless firms cut waste early, a mild downturn can wipe out thin margins.",
+      "options": [
+        "Unless firms cut waste early, a mild downturn can wipe out thin margins.",
+        "Unless firms don't cut waste early, a mild downturn can wipe out thin margins.",
+        "Without firms cut waste early, a mild downturn can wipe out thin margins."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Unless firms cut waste early, a mild downturn can wipe out thin margins.",
+    "accepted_answers": [],
+    "explanation_md": "**Unless** va con verbo afirmativo (**cut**) y sujeto; *without* solo va seguido de sustantivo o gerundio, nunca de cláusula finita.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "downturn"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el nexo incorrecto delante de una cláusula con sujeto y verbo.",
+    "content": {
+      "incorrect_sentence": "Airlines usually hedge against fuel spikes without ticket surcharges are permitted.",
+      "hint": "'Without' es preposición y NO puede unir una cláusula con sujeto + verbo conjugado ('surcharges are')."
+    },
+    "answer": "Airlines usually hedge against fuel spikes unless ticket surcharges are permitted.",
+    "accepted_answers": [],
+    "explanation_md": "Delante de sujeto + verbo conjugado debes usar la conjunción **unless** (*a menos que*), nunca la preposición *without*.",
+    "grammar": "b2-conditional-conjunctions-advanced",
+    "vocab": "hedge"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: De no haber sido por ese fondo, nada habría amortiguado la caída.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "De no haber sido por ese fondo, nada habría amortiguado la caída."
+    },
+    "answer": "If it hadn't been for that fund, nothing would have cushioned the drop.",
+    "accepted_answers": [
+      "But for that fund, nothing would have cushioned the drop.",
+      "If it hadn't been for that fund, nothing would have cushioned the fall.",
+      "Without that fund, nothing would have cushioned the drop."
+    ],
+    "explanation_md": "'De no haber sido por...' en el pasado se traduce exactamente con **If it hadn't been for + sustantivo** o **But for + sustantivo**.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "cushion"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha el comentario sobre transporte público y escríbelo exactamente.",
+    "content": {
+      "audio_text": "Without steady ridership, rural rail routes are rarely financially viable.",
+      "audio_asset_id": null,
+      "hint": "'Without' + sustantivo + 'viable'"
+    },
+    "answer": "Without steady ridership, rural rail routes are rarely financially viable.",
+    "accepted_answers": [],
+    "explanation_md": "**Without steady ridership** condensa *Unless there is steady ridership* de forma natural y concisa.",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "viable"
+  },
+  {
+    "lesson_slug": "b2-u3-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis económico sobre resiliencia financiera y responde las preguntas.",
+    "content": {
+      "passage_md": "During last year's sudden **downturn**, several regional manufacturers stayed afloat **provided that** they had built an emergency **reserve** beforehand. Economists note that **if it hadn't been for** swift central bank **intervention** and a targeted energy **subsidy**, dozens of viable suppliers would have folded before winter. **Without** those buffers to **cushion** rising utility bills, single-market **vulnerability** would have forced immediate layoffs. Looking ahead, analysts warn that small exporters cannot stay **viable** **unless** they **hedge** against currency swings and maintain strict contingency plans **in case** credit tightens again.",
+      "questions": [
+        {
+          "prompt": "What saved dozens of suppliers before winter according to economists?",
+          "options": [
+            "Rapid central bank action and an energy subsidy.",
+            "Immediate layoffs and higher utility bills.",
+            "Closing down regional factories during the downturn."
+          ],
+          "answer": "Rapid central bank action and an energy subsidy."
+        },
+        {
+          "prompt": "What does 'if it hadn't been for swift central bank intervention' express?",
+          "options": [
+            "A decisive past factor without which suppliers would have failed.",
+            "A routine policy that occurs every single winter.",
+            "A future condition that depends on exporters."
+          ],
+          "answer": "A decisive past factor without which suppliers would have failed."
+        },
+        {
+          "prompt": "Why do analysts say exporters must maintain contingency plans 'in case credit tightens'?",
+          "options": [
+            "As a precaution beforehand in the event credit becomes harder to obtain.",
+            "Because credit is guaranteed to tighten every winter without exception.",
+            "Only after credit has already disappeared completely."
+          ],
+          "answer": "As a precaution beforehand in the event credit becomes harder to obtain."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra **if it hadn't been for**, **without** y **unless** (alternativas negativas a *if*) junto con **provided that** e **in case** (condición y precaución).",
+    "grammar": "b2-unless-without-if-not-for",
+    "vocab": "downturn"
   }
 ]

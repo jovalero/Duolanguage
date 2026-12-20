@@ -87,6 +87,183 @@
     "grammar": null,
     "vocab": "burnout"
   },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Nuestro equipo lleva todo el mes haciendo horas extra para cumplir con la fecha de lanzamiento.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nuestro equipo lleva todo el mes haciendo horas extra para cumplir con la fecha de lanzamiento."
+    },
+    "answer": "Our team has been working overtime all month to meet the launch date.",
+    "accepted_answers": [
+      "Our team have been working overtime all month to meet the launch date.",
+      "Our team has been working overtime all month to meet the release date."
+    ],
+    "explanation_md": "Para expresar 'llevar + tiempo + gerundio' hasta el presente, usamos **has been working overtime all month**, nunca el presente simple.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "overtime"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal usado para expresar una experiencia acumulada desde un punto pasado.",
+    "content": {
+      "incorrect_sentence": "She works as an independent freelancer for six agencies since leaving her office job.",
+      "hint": "Con 'since + evento pasado', debes conectar el pasado con el presente."
+    },
+    "answer": "She has worked as an independent freelancer for six agencies since leaving her office job.",
+    "accepted_answers": [
+      "She has been working as an independent freelancer for six agencies since leaving her office job.",
+      "She's worked as an independent freelancer for six agencies since leaving her office job."
+    ],
+    "explanation_md": "En español decimos 'trabaja desde...', pero en inglés **since leaving** exige **Present Perfect** (**has worked** o **has been working**) al destacar las seis agencias.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "freelancer"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el dato sobre rendimiento y escribe la oración exacta en inglés.",
+    "content": {
+      "audio_text": "Overall productivity has risen by twelve percent since we adopted shorter meetings.",
+      "audio_asset_id": null,
+      "hint": "Present Perfect Simple para un resultado medible + 'productivity'"
+    },
+    "answer": "Overall productivity has risen by twelve percent since we adopted shorter meetings.",
+    "accepted_answers": [
+      "Overall productivity has risen by 12 percent since we adopted shorter meetings.",
+      "Overall productivity has risen by 12% since we adopted shorter meetings."
+    ],
+    "explanation_md": "Al reportar una cifra exacta de avance (**by twelve percent**), usamos **Present Perfect Simple** (**has risen**) con **since + Past Simple**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "productivity"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración enfatizando una actividad improductiva prolongada durante toda la mañana.",
+    "content": {
+      "sentence": "I ___ on my quarterly report all morning instead of drafting the summary.",
+      "hint": "proceso continuo hasta ahora con 'all morning'",
+      "options": ["have been procrastinating", "procrastinated", "am procrastinating", "had procrastinated"]
+    },
+    "answer": "have been procrastinating",
+    "accepted_answers": [],
+    "explanation_md": "La expresión **all morning** (cuando la mañana aún no termina o sus efectos están presentes) favorece **have been procrastinating** para recalcar la duración.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "procrastinate"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar tres mejoras concretas completadas este trimestre.",
+    "content": {
+      "words": ["streamlined", "has", "approval", "steps", "three", "lead", "The", "quarter", "this"],
+      "translation": "El responsable ha agilizado tres pasos de aprobación este trimestre."
+    },
+    "answer": "The lead has streamlined three approval steps this quarter",
+    "accepted_answers": [],
+    "explanation_md": "Como se especifica la cantidad exacta lograda (**three approval steps**), corresponde **Present Perfect Simple** (**has streamlined**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "streamline"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la valoración sobre el puesto y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Managing client expectations has been the most demanding part of my role.",
+      "options": [
+        "Managing client expectations has been the most demanding part of my role.",
+        "Managing client expectations has been being the most demanding part of my role.",
+        "Managed client expectations had been the most demanding part of my role."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Managing client expectations has been the most demanding part of my role.",
+    "accepted_answers": [],
+    "explanation_md": "Con el verbo estático **be** para describir una valoración general hasta hoy, usamos **has been** (nunca *has been being*).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "demanding"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe la oración usando la palabra clave en mayúsculas para destacar el esfuerzo continuo (comienza con 'Lucas...'):",
+    "content": {
+      "original_sentence": "Lucas began working overtime on the audit two weeks ago, and he hasn't finished yet.",
+      "keyword": "WORKING"
+    },
+    "answer": "Lucas has been working overtime on the audit for two weeks.",
+    "accepted_answers": [
+      "Lucas's been working overtime on the audit for two weeks."
+    ],
+    "explanation_md": "Transformamos una acción iniciada hace dos semanas y aún abierta en **has been working overtime ... for two weeks**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "overtime"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error al combinar una cantidad exacta de correos con la forma continua.",
+    "content": {
+      "incorrect_sentence": "You have been procrastinating all day and you have only been answering two emails!",
+      "hint": "Con una cantidad cerrada ('two emails'), usa Present Perfect Simple en la segunda parte."
+    },
+    "answer": "You have been procrastinating all day and you have only answered two emails!",
+    "accepted_answers": [
+      "You've been procrastinating all day and you've only answered two emails!",
+      "You have been procrastinating all day and you've only answered two emails!"
+    ],
+    "explanation_md": "En la primera cláusula el proceso continuo (*have been procrastinating all day*) es natural, pero **two emails** exige **have only answered** (resultado cuantificable).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "procrastinate"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Hemos optimizado cuatro flujos de trabajo desde enero.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hemos optimizado cuatro flujos de trabajo desde enero."
+    },
+    "answer": "We have streamlined four workflows since January.",
+    "accepted_answers": [
+      "We've streamlined four workflows since January.",
+      "We have streamlined four work flows since January."
+    ],
+    "explanation_md": "Al incluir un logro numérico (**four workflows**) con **since January**, el tiempo obligatorio es **Present Perfect Simple** (**have streamlined**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "streamline"
+  },
+  {
+    "lesson_slug": "b2-u1-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa sobre el trabajo autónomo.",
+    "content": {
+      "audio_text": "How long has he been working as a full-time freelancer?",
+      "audio_asset_id": null,
+      "hint": "Pregunta con 'How long' + Present Perfect Continuous"
+    },
+    "answer": "How long has he been working as a full-time freelancer?",
+    "accepted_answers": [
+      "How long has he been working as a full time freelancer?"
+    ],
+    "explanation_md": "Las preguntas de duración iniciadas con **How long** suelen construirse con **has + sujeto + been + -ing**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "freelancer"
+  },
 
   {
     "lesson_slug": "b2-u1-l2",
@@ -176,6 +353,181 @@
     "explanation_md": "Cuando deducimos una actividad reciente a partir de un efecto visible inmediato (*Your eyes are really red*), usamos **have you been + -ing**.",
     "grammar": "b2-present-perfect-simple-vs-continuous",
     "vocab": "cope with"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra sobre energía y resistencia laboral con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "fatigue", "es": "fatiga o cansancio profundo" },
+        { "en": "stamina", "es": "resistencia física o mental" },
+        { "en": "cut back on", "es": "reducir el ritmo o consumo de" },
+        { "en": "resilient", "es": "resiliente o capaz de recuperarse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estos términos son frecuentes al describir hábitos saludables y recuperación frente al desgaste profesional.",
+    "grammar": null,
+    "vocab": "fatigue"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar cómo ha mejorado su resistencia.",
+    "content": {
+      "words": ["built", "months", "remarkable", "has", "over", "She", "stamina", "recent"],
+      "translation": "Ella ha desarrollado una resistencia notable en los últimos meses."
+    },
+    "answer": "She has built remarkable stamina over recent months",
+    "accepted_answers": [],
+    "explanation_md": "**Over recent months** marca un periodo abierto hasta el presente, por lo que **has built** conecta el esfuerzo pasado con la capacidad actual.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "stamina"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre un compañero cansado y elige la frase exacta.",
+    "content": {
+      "audio_text": "You look exhausted; have you been burning the midnight oil again?",
+      "options": [
+        "You look exhausted; have you been burning the midnight oil again?",
+        "You look exhausted; did you burn the midnight oil next week?",
+        "You looked exhausted; have you burned the midnight oil since tomorrow?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "You look exhausted; have you been burning the midnight oil again?",
+    "accepted_answers": [],
+    "explanation_md": "La señal visible (**You look exhausted**) lleva a preguntar con **have you been burning the midnight oil** (*trasnochar trabajando o estudiando*).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "burn the midnight oil"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la frase indicando un cambio sostenido desde principios de año.",
+    "content": {
+      "sentence": "Since January, Diego ___ caffeine so he can sleep more deeply.",
+      "hint": "reducción gradual en curso hasta hoy",
+      "options": ["has been cutting back on", "cut back on", "has been cut back on", "cuts back on"]
+    },
+    "answer": "has been cutting back on",
+    "accepted_answers": [],
+    "explanation_md": "Con **Since January** y énfasis en un proceso continuo de cambio de hábito, usamos **has been cutting back on**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "cut back on"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para reflejar un crecimiento continuo durante los últimos dos años.",
+    "content": {
+      "incorrect_sentence": "Our remote team is growing steadily over the past two years.",
+      "hint": "'Over the past two years' abarca pasado + presente, no solo el momento actual."
+    },
+    "answer": "Our remote team has been growing steadily over the past two years.",
+    "accepted_answers": [
+      "Our remote team has grown steadily over the past two years.",
+      "Our remote team's been growing steadily over the past two years."
+    ],
+    "explanation_md": "Expresiones como **over the past two years** requieren **Present Perfect (Continuous)** (**has been growing steadily**), no *Present Continuous*.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "steadily"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella se ha mantenido notablemente resiliente a pesar de la presión intensa.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella se ha mantenido notablemente resiliente a pesar de la presión intensa."
+    },
+    "answer": "She has remained remarkably resilient despite intense pressure.",
+    "accepted_answers": [
+      "She's remained remarkably resilient despite intense pressure.",
+      "She has remained remarkably resilient despite the intense pressure."
+    ],
+    "explanation_md": "Con verbos de estado como **remain** (*mantenerse*), usamos **Present Perfect Simple** (**has remained**), nunca la forma continua.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "resilient"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la expresión idiomática con la palabra clave en mayúsculas (comienza con 'Carla has...'):",
+    "content": {
+      "original_sentence": "Carla looks tired because she has been studying very late at night all week.",
+      "keyword": "MIDNIGHT"
+    },
+    "answer": "Carla has been burning the midnight oil all week, so she looks tired.",
+    "accepted_answers": [
+      "Carla has been burning the midnight oil all week and she looks tired.",
+      "Carla has been burning the midnight oil all week."
+    ],
+    "explanation_md": "**Burn the midnight oil** significa literalmente trabajar o estudiar hasta muy tarde por la noche; con **all week** va en **has been burning**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "burn the midnight oil"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha la explicación médica y escríbela en inglés.",
+    "content": {
+      "audio_text": "Screen fatigue explains why many workers have been rubbing their eyes after noon.",
+      "audio_asset_id": null,
+      "hint": "'Screen fatigue' + Present Perfect Continuous"
+    },
+    "answer": "Screen fatigue explains why many workers have been rubbing their eyes after noon.",
+    "accepted_answers": [],
+    "explanation_md": "**Have been rubbing** describe un comportamiento repetido recientemente cuyas señales se observan en el presente.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "fatigue"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una mejora constante de hábitos.",
+    "content": {
+      "words": ["steadily", "sleep", "improved", "has", "Her", "quality", "since", "April"],
+      "translation": "Su calidad de sueño ha mejorado de manera sostenida desde abril."
+    },
+    "answer": "Her sleep quality has improved steadily since April",
+    "accepted_answers": ["Her sleep quality has steadily improved since April"],
+    "explanation_md": "El adverbio **steadily** puede ir tras el participio (**has improved steadily**) o entre el auxiliar y el verbo principal.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "steadily"
+  },
+  {
+    "lesson_slug": "b2-u1-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre resistencia laboral y elige la opción exacta.",
+    "content": {
+      "audio_text": "Regular brisk walks have given him the stamina to handle back-to-back workshops.",
+      "options": [
+        "Regular brisk walks have given him the stamina to handle back-to-back workshops.",
+        "Regular brisk walks have been giving him the stamina handling back-to-back workshops.",
+        "Regular brisk walks had gave him the stamina to handle back-to-back workshops."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Regular brisk walks have given him the stamina to handle back-to-back workshops.",
+    "accepted_answers": [],
+    "explanation_md": "**Have given him the stamina** resalta el resultado positivo actual de un hábito sostenido.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "stamina"
   },
 
   {
@@ -275,24 +627,736 @@
   {
     "lesson_slug": "b2-u1-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un breve informe de bienestar laboral (80–140 palabras) para Recursos Humanos describiendo cómo ha evolucionado la carga de trabajo de tu área en los últimos meses y qué cambio de mentalidad propones para lograr un ritmo sostenible.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Creo que una mentalidad abierta es clave, pero ahora estoy considerando cambiar de área.",
     "content": {
-      "rubric_focus": [
-        "Contraste preciso entre Present Perfect Continuous (procesos) y Present Perfect Simple (logros)",
-        "Uso correcto de al menos un verbo con matiz estático/dinámico (think, see, have, be)",
-        "Inclusión natural de vocabulario B2 (workload, burnout, sustainable, mindset, cope with)",
-        "Tono profesional claro y cohesionado"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Over the last six months, our product team has been juggling an unusually heavy workload while launching three regional updates. Although we have consistently met every deadline so far, working late evenings has begun to take a toll on morale, and several colleagues are feeling overwhelmed. Frankly, I think our current pace is no longer sustainable, so leadership is thinking of restructuring weekly priorities. To prevent burnout, we need a genuine shift in mindset: instead of rewarding constant availability, managers should assess realistic capacity before assigning new tasks. Introducing quiet focus mornings would help everyone cope with complex projects far more effectively."
+      "direction": "es-en",
+      "source_text": "Creo que una mentalidad abierta es clave, pero ahora estoy considerando cambiar de área."
+    },
+    "answer": "I think an open mindset is key, but now I am thinking of changing departments.",
+    "accepted_answers": [
+      "I think that an open mindset is key, but now I'm thinking of changing departments.",
+      "I think an open mindset is key, but I am thinking about changing departments now.",
+      "I think that an open mindset is key, but now I am thinking of switching departments."
+    ],
+    "explanation_md": "Contrasta **I think** (opinión fija, estático) con **I am thinking of / about + -ing** (evaluar una posible decisión, dinámico).",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "mindset"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto clave sobre cambio laboral con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "mindset", "es": "mentalidad o enfoque mental" },
+        { "en": "shift", "es": "cambio o giro importante" },
+        { "en": "skeptical", "es": "escéptico ante algo" },
+        { "en": "adaptable", "es": "adaptable o flexible" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Un buen informe B2 alterna **has been juggling** (proceso sostenido), **have consistently met** (resultado concreto) e **I think / is thinking of** (contraste estático-dinámico).",
+    "explanation_md": "Este vocabulario te ayuda a analizar cambios de cultura organizacional y actitudes frente a nuevas ideas.",
+    "grammar": null,
+    "vocab": "shift"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la forma dinámica que indica estar evaluando pros y contras en este momento.",
+    "content": {
+      "sentence": "Elena ___ whether to accept the Berlin post or keep her current team.",
+      "hint": "acción mental deliberada en curso",
+      "options": ["is weighing up", "weighs up", "is weighed up", "has been weighed up"]
+    },
+    "answer": "is weighing up",
+    "accepted_answers": [],
+    "explanation_md": "**Weigh up** significa *sopesar opciones*; al describir una deliberación activa en curso, **is weighing up** resulta natural y preciso.",
     "grammar": "b2-stative-dynamic-meaning-shifts",
-    "vocab": "mindset"
+    "vocab": "weigh up"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre hábitos laborales y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Public perception of flexible schedules has changed dramatically in recent years.",
+      "options": [
+        "Public perception of flexible schedules has changed dramatically in recent years.",
+        "Public perception of flexible schedules is changing dramatically since recent years.",
+        "Public perception of flexible schedules had changed dramatically in recent years."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Public perception of flexible schedules has changed dramatically in recent years.",
+    "accepted_answers": [],
+    "explanation_md": "Con **in recent years**, **has changed** resalta la transformación consolidada hasta el momento actual.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "perception"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha el contraste de comportamiento y escribe la oración exacta.",
+    "content": {
+      "audio_text": "Why are you being so defensive today when you usually have a calm attitude?",
+      "audio_asset_id": null,
+      "hint": "'are you being' (puntual) vs. 'usually have' (rasgo habitual)"
+    },
+    "answer": "Why are you being so defensive today when you usually have a calm attitude?",
+    "accepted_answers": [],
+    "explanation_md": "**Are you being** señala una actitud temporal atípica hoy, mientras que **usually have** expresa una característica habitual.",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "attitude"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar dudas sostenidas sobre una nueva herramienta.",
+    "content": {
+      "words": ["editors", "have", "about", "automation", "remained", "Veteran", "skeptical"],
+      "translation": "Los editores veteranos han permanecido escépticos respecto a la automatización."
+    },
+    "answer": "Veteran editors have remained skeptical about automation",
+    "accepted_answers": [],
+    "explanation_md": "El verbo de estado **remain** (*permanecer*) no toma forma continua aquí; usamos **have remained skeptical**.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "skeptical"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de 'have' cuando significa posesión permanente.",
+    "content": {
+      "incorrect_sentence": "Our team is having a clear goal right now, and we are weighing up two options.",
+      "hint": "'Have' con significado de posesión ('tener una meta') es estático."
+    },
+    "answer": "Our team has a clear goal right now, and we are weighing up two options.",
+    "accepted_answers": [
+      "Our team have a clear goal right now, and we are weighing up two options."
+    ],
+    "explanation_md": "**Have** solo se usa en continuo cuando equivale a una vivencia o actividad (*having a tough week*), pero para posesión o atributo (*has a clear goal*) es estático.",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "weigh up"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ser adaptable ha resultado mucho más valioso este año.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ser adaptable ha resultado mucho más valioso este año."
+    },
+    "answer": "Being adaptable has proved far more valuable this year.",
+    "accepted_answers": [
+      "Being adaptable has proven far more valuable this year.",
+      "Being adaptable has proved much more valuable this year.",
+      "Being adaptable has been far more valuable this year."
+    ],
+    "explanation_md": "El sujeto en gerundio (**Being adaptable**) combinado con **this year** exige **Present Perfect Simple** (**has proved / has been**).",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "adaptable"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la oración diferenciando vivencia temporal de rasgo permanente.",
+    "content": {
+      "sentence": "We ___ a very productive week because everyone brought a constructive attitude.",
+      "hint": "'have' como experiencia en curso esta semana",
+      "options": ["are having", "have been had", "had", "has"]
+    },
+    "answer": "are having",
+    "accepted_answers": [],
+    "explanation_md": "En expresiones de vivencia temporal (**having a productive week / having trouble**), **have** funciona como verbo dinámico en **Present Continuous**.",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "attitude"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el balance trimestral y elige la opción exacta.",
+    "content": {
+      "audio_text": "There has been a noticeable shift in how our clients assess value.",
+      "options": [
+        "There has been a noticeable shift in how our clients assess value.",
+        "There has been being a noticeable shift in how our clients assess value.",
+        "There had been a noticeable shift in how our clients are assessing value since yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "There has been a noticeable shift in how our clients assess value.",
+    "accepted_answers": [],
+    "explanation_md": "**There has been a noticeable shift** presenta un cambio ya consolidado hasta hoy.",
+    "grammar": "b2-present-perfect-simple-vs-continuous",
+    "vocab": "shift"
+  },
+  {
+    "lesson_slug": "b2-u1-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con el verbo 'appear' en sentido estático.",
+    "content": {
+      "audio_text": "His perception of the conflict appears completely reasonable to me.",
+      "audio_asset_id": null,
+      "hint": "'appear' = parecer (estático, sin -ing)"
+    },
+    "answer": "His perception of the conflict appears completely reasonable to me.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **appear** significa *parecer* (cualidad o impresión), es estático y va en Present Simple (**appears**).",
+    "grammar": "b2-stative-dynamic-meaning-shifts",
+    "vocab": "perception"
+  },
+
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la queja sobre un hábito molesto y repetitivo en la oficina.",
+    "content": {
+      "sentence": "Our supervisor ___ minor emails instead of trusting the team to decide.",
+      "hint": "queja enfática con 'always' + Present Continuous",
+      "options": ["is always micromanaging", "always micromanaging", "is micromanaged always", "has always micromanage"]
+    },
+    "answer": "is always micromanaging",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar fastidio por una conducta reiterada, colocamos **always** entre **is** y el gerundio: **is always micromanaging**.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "micromanage"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la queja usando 'constantly' con Present Continuous (comienza con 'He is...'):",
+    "content": {
+      "original_sentence": "It annoys everyone that he interrupts speakers before they finish.",
+      "keyword": "CONSTANTLY"
+    },
+    "answer": "He is constantly interrupting speakers before they finish.",
+    "accepted_answers": [
+      "He's constantly interrupting speakers before they finish."
+    ],
+    "explanation_md": "La estructura **He is constantly + -ing** transmite irritación ante una interrupción que se repite con demasiada frecuencia.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "interrupt"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una tendencia tecnológica en curso.",
+    "content": {
+      "words": ["constantly", "Digital", "their", "platforms", "updating", "privacy", "are", "settings"],
+      "translation": "Las plataformas digitales están actualizando constantemente su configuración de privacidad."
+    },
+    "answer": "Digital platforms are constantly updating their privacy settings",
+    "accepted_answers": [],
+    "explanation_md": "**Are constantly updating** refleja tanto la frecuencia continua como la evolución constante del entorno digital.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "constantly"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre tendencias laborales y elige la opción exacta.",
+    "content": {
+      "audio_text": "Remote work is steadily reshaping how companies design smaller regional hubs.",
+      "options": [
+        "Remote work is steadily reshaping how companies design smaller regional hubs.",
+        "Remote work steadily reshaped how companies are designing smaller regional hubs tomorrow.",
+        "Remote work is always reshape how companies design smaller regional hubs."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Remote work is steadily reshaping how companies design smaller regional hubs.",
+    "accepted_answers": [],
+    "explanation_md": "El **Present Continuous** (**is steadily reshaping**) describe un cambio estructural en pleno desarrollo actual.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "remote work"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término sobre hábitos y modalidades laborales con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "micromanage", "es": "controlar en exceso cada detalle" },
+        { "en": "distraction", "es": "distracción" },
+        { "en": "remote work", "es": "trabajo remoto o teletrabajo" },
+        { "en": "work-life balance", "es": "equilibrio entre trabajo y vida personal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estas palabras aparecen constantemente al debatir sobre productividad, atención y cultura híbrida.",
+    "grammar": null,
+    "vocab": "micromanage"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el orden y la forma verbal al describir un hábito negativo común.",
+    "content": {
+      "incorrect_sentence": "Colleagues who checking habitually messages at midnight struggle to switch off.",
+      "hint": "Falta el verbo conjugado para describir una costumbre neutra habitual en plural."
+    },
+    "answer": "Colleagues who habitually check messages at midnight struggle to switch off.",
+    "accepted_answers": [
+      "Colleagues who check messages habitually at midnight struggle to switch off."
+    ],
+    "explanation_md": "Para rutinas neutras o hechos generales con **habitually** (sin tono de queja directa en Present Continuous), usamos **Present Simple** (**habitually check**).",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "habitually"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Cada vez más profesionales están priorizando el equilibrio entre trabajo y vida personal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cada vez más profesionales están priorizando el equilibrio entre trabajo y vida personal."
+    },
+    "answer": "More and more professionals are prioritizing work-life balance.",
+    "accepted_answers": [
+      "Increasingly, professionals are prioritizing work-life balance.",
+      "More and more professionals are prioritising work-life balance.",
+      "More professionals are prioritizing work-life balance."
+    ],
+    "explanation_md": "Para expresar una tendencia progresiva actual ('cada vez más... están + gerundio'), el inglés emplea **are prioritizing**.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "work-life balance"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha la observación sobre políticas internas y escríbela en inglés.",
+    "content": {
+      "audio_text": "Workplace habits are evolving faster than traditional HR policies.",
+      "audio_asset_id": null,
+      "hint": "Tendencia en curso con 'are evolving'"
+    },
+    "answer": "Workplace habits are evolving faster than traditional HR policies.",
+    "accepted_answers": [],
+    "explanation_md": "**Are evolving** capta un proceso vivo de transformación que ocurre en la actualidad.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "evolve"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la tendencia sobre concentración en oficinas abiertas.",
+    "content": {
+      "sentence": "Constant chat alerts ___ a major distraction for analysts.",
+      "hint": "cambio progresivo en curso en la actualidad",
+      "options": ["are becoming", "becomes", "were become", "are became"]
+    },
+    "answer": "are becoming",
+    "accepted_answers": [],
+    "explanation_md": "**Are becoming** indica que un fenómeno va cobrando fuerza progresivamente en el presente.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "distraction"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una tendencia actual de contratación.",
+    "content": {
+      "words": ["offering", "employers", "flexible", "core", "More", "are", "hours"],
+      "translation": "Más empleadores están ofreciendo horarios centrales flexibles."
+    },
+    "answer": "More employers are offering flexible core hours",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto **More employers** va seguido de **are offering** para presentar una tendencia del mercado laboral actual.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "flexible"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre las videollamadas y elige la oración correcta.",
+    "content": {
+      "audio_text": "People are forever trying to multitask during video calls, yet they miss key details.",
+      "options": [
+        "People are forever trying to multitask during video calls, yet they miss key details.",
+        "People forever tried to multitask during video calls, yet they miss key details.",
+        "People are forever try to multitask during video calls, yet they missing key details."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "People are forever trying to multitask during video calls, yet they miss key details.",
+    "accepted_answers": [],
+    "explanation_md": "**Are forever + -ing** funciona igual que *are always / constantly + -ing* para criticar una costumbre molesta.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "multitask"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe la crítica usando 'constantly' para expresar molestia (comienza con 'My manager...'):",
+    "content": {
+      "original_sentence": "It frustrates the team that my manager changes project priorities every single afternoon.",
+      "keyword": "CONSTANTLY"
+    },
+    "answer": "My manager is constantly changing project priorities every afternoon.",
+    "accepted_answers": [
+      "My manager is constantly changing project priorities every single afternoon.",
+      "My manager's constantly changing project priorities every afternoon."
+    ],
+    "explanation_md": "Con **is constantly changing**, expresamos impaciencia ante un hábito repetitivo que altera el trabajo diario.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "constantly"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la expresión de queja con 'always + Present Continuous'.",
+    "content": {
+      "incorrect_sentence": "Why you are always trying to multitask when we discuss client budgets?",
+      "hint": "En pregunta, el verbo 'be' va delante del sujeto."
+    },
+    "answer": "Why are you always trying to multitask when we discuss client budgets?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas de queja con Present Continuous mantenemos la inversión interrogativa: **Why are you always trying...?**",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "multitask"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La empresa está probando horarios más flexibles este semestre.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La empresa está probando horarios más flexibles este semestre."
+    },
+    "answer": "The company is testing more flexible schedules this semester.",
+    "accepted_answers": [
+      "The company is trying out more flexible schedules this semester.",
+      "The company is testing more flexible hours this semester."
+    ],
+    "explanation_md": "Usamos **is testing** en Present Continuous para iniciativas temporales o cambios que se están implementando ahora.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "flexible"
+  },
+  {
+    "lesson_slug": "b2-u1-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha la frase sobre hábitos digitales y escríbela exactamente.",
+    "content": {
+      "audio_text": "He is continually checking alerts even though he claims he works better offline.",
+      "audio_asset_id": null,
+      "hint": "'is continually checking' para hábito repetitivo"
+    },
+    "answer": "He is continually checking alerts even though he claims he works better offline.",
+    "accepted_answers": [
+      "He's continually checking alerts even though he claims he works better offline."
+    ],
+    "explanation_md": "**Continually** es otro adverbio clásico junto a *always* y *constantly* en Present Continuous para expresar crítica.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "habitually"
+  },
+
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa indicando que captaste la conversación en pleno desarrollo al pasar.",
+    "content": {
+      "sentence": "I overheard the finance director ___ budget cuts near the elevator.",
+      "hint": "acción percibida en progreso en ese instante",
+      "options": ["discussing", "to discuss", "discussed", "to discussing"]
+    },
+    "answer": "discussing",
+    "accepted_answers": [],
+    "explanation_md": "Tras **overhear + objeto**, usamos **-ing** (**discussing**) cuando escuchamos un fragmento de la conversación mientras estaba ocurriendo.",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "overhear"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el error tras un verbo de percepción en voz activa.",
+    "content": {
+      "incorrect_sentence": "The whole floor heard the frustrated intern to slam the heavy glass door.",
+      "hint": "Los verbos de percepción en activa NO llevan 'to' antes del infinitivo."
+    },
+    "answer": "The whole floor heard the frustrated intern slam the heavy glass door.",
+    "accepted_answers": [],
+    "explanation_md": "Al oír un golpe breve y completo de principio a fin, usamos **bare infinitive** sin *to* (**heard ... slam**).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "slam"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una escena vista mientras ocurría.",
+    "content": {
+      "words": ["past", "saw", "the", "latecomers", "tiptoeing", "two", "I", "partition"],
+      "translation": "Vi a dos personas que llegaban tarde caminando de puntillas frente a la mampara."
+    },
+    "answer": "I saw two latecomers tiptoeing past the partition",
+    "accepted_answers": [],
+    "explanation_md": "**Saw + objeto + tiptoeing** enfatiza que los viste en pleno movimiento sigiloso al pasar.",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "tiptoe"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la queja en la sala de reuniones y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "They are always whispering in the back row during quarterly briefings.",
+      "options": [
+        "They are always whispering in the back row during quarterly briefings.",
+        "They always whispered in the back row during quarterly briefings right now.",
+        "They are always whisper in the back row during quarterly briefings."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They are always whispering in the back row during quarterly briefings.",
+    "accepted_answers": [],
+    "explanation_md": "**Are always whispering** expresa molestia ante una conducta repetitiva en las reuniones.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "whisper"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo de percepción o sonido sutil con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "overhear", "es": "oír por casualidad sin querer" },
+        { "en": "glimpse", "es": "vislumbrar o ver de refilón" },
+        { "en": "mutter", "es": "murmurar o hablar entre dientes" },
+        { "en": "tiptoe", "es": "caminar de puntillas" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Estos verbos precisos enriquecen relatos y descripciones de escenas en B2.",
+    "grammar": null,
+    "vocab": "overhear"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 6,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el verbo de percepción 'heard' para indicar que oíste la acción completa (comienza con 'Everyone...'):",
+    "content": {
+      "original_sentence": "The project manager let out a complete sigh of relief, and everyone in the room heard it.",
+      "keyword": "SIGH"
+    },
+    "answer": "Everyone in the room heard the project manager sigh in relief.",
+    "accepted_answers": [
+      "Everyone in the room heard the project manager sigh with relief."
+    ],
+    "explanation_md": "Para un suspiro puntual percibido por completo, usamos **heard + objeto + bare infinitive** (**sigh**).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "sigh"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Sentí crujir las viejas tablas de madera bajo mi silla.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sentí crujir las viejas tablas de madera bajo mi silla."
+    },
+    "answer": "I felt the old wooden floorboards creak beneath my chair.",
+    "accepted_answers": [
+      "I felt the old wooden floorboards creak under my chair.",
+      "I felt the old wooden boards creak beneath my chair.",
+      "I felt the old wooden floorboards creaking beneath my chair."
+    ],
+    "explanation_md": "Con **felt + objeto**, puedes usar **creak** (crujido puntual completo) o **creaking** (crujido continuo).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "creak"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el detalle ambiental de la oficina y escríbelo exactamente.",
+    "content": {
+      "audio_text": "You could hear footsteps echoing through the empty lobby after seven.",
+      "audio_asset_id": null,
+      "hint": "'hear footsteps echoing' (sonido continuo)"
+    },
+    "answer": "You could hear footsteps echoing through the empty lobby after seven.",
+    "accepted_answers": [],
+    "explanation_md": "El sonido prolongado que resuena por el vestíbulo se expresa con **hear footsteps echoing** (**-ing**).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "echo"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la queja sobre una conducta molesta durante las presentaciones.",
+    "content": {
+      "sentence": "He ___ at his phone whenever someone presents quarterly data, which feels disrespectful.",
+      "hint": "hábito molesto repetitivo con 'constantly'",
+      "options": ["is constantly staring", "stares constantly being", "constantly staring", "is staring to"]
+    },
+    "answer": "is constantly staring",
+    "accepted_answers": [],
+    "explanation_md": "**Is constantly staring** transmite claramente el fastidio del hablante ante una conducta reiterada.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "stare"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar lo que viste de refilón en el pasillo.",
+    "content": {
+      "words": ["glimpsed", "down", "hurrying", "the", "courier", "We", "corridor", "the"],
+      "translation": "Vislumbramos al mensajero apresurándose por el pasillo."
+    },
+    "answer": "We glimpsed the courier hurrying down the corridor",
+    "accepted_answers": [],
+    "explanation_md": "Al vislumbrar brevemente una acción que ya estaba en marcha, empleamos **glimpsed + objeto + -ing** (**hurrying**).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "glimpse"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la queja sobre un colega y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Wait, why is your teammate always muttering complaints when the printer jams?",
+      "options": [
+        "Wait, why is your teammate always muttering complaints when the printer jams?",
+        "Wait, why your teammate is always mutter complaints when the printer jams?",
+        "Wait, why is your teammate always muttered complaints when the printer jams?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Wait, why is your teammate always muttering complaints when the printer jams?",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos pregunta con **why is + sujeto + always + -ing** para cuestionar un hábito molesto.",
+    "grammar": "b2-present-continuous-annoyance-trends",
+    "vocab": "mutter"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error con un verbo de percepción en voz pasiva.",
+    "content": {
+      "incorrect_sentence": "The consultant was noticed stare blankly at his spreadsheet for ten minutes.",
+      "hint": "En voz pasiva tras un verbo de percepción, el infinitivo recupera 'to' (o usa -ing si estaba en curso)."
+    },
+    "answer": "The consultant was noticed to stare blankly at his spreadsheet for ten minutes.",
+    "accepted_answers": [
+      "The consultant was noticed staring blankly at his spreadsheet for ten minutes."
+    ],
+    "explanation_md": "En pasiva (**was noticed**), el bare infinitive obligatorio en activa recupera **to** (**was noticed to stare**), o bien admite **-ing** (**staring**) para enfatizar la duración.",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "stare"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Lo oí suspirar antes de abrir el informe.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo oí suspirar antes de abrir el informe."
+    },
+    "answer": "I heard him sigh before opening the report.",
+    "accepted_answers": [
+      "I heard him sigh before he opened the report."
+    ],
+    "explanation_md": "Como el suspiro ocurrió completo antes de abrir el informe, usamos **heard him sigh** (infinitivo sin *to*).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "sigh"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha el testimonio de lo ocurrido en el pasillo y escríbelo en inglés.",
+    "content": {
+      "audio_text": "Nobody saw her slam the file cabinet, but everyone heard the noise.",
+      "audio_asset_id": null,
+      "hint": "'saw her slam' (acción completa) + 'slam'"
+    },
+    "answer": "Nobody saw her slam the file cabinet, but everyone heard the noise.",
+    "accepted_answers": [],
+    "explanation_md": "**Saw her slam** indica que nadie presenció esa acción puntual completa de golpear el archivador.",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "slam"
+  },
+  {
+    "lesson_slug": "b2-u1-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la escena nocturna en la redacción y responde las preguntas.",
+    "content": {
+      "passage_md": "At 8:15 p.m., most of the editorial floor had already emptied out, yet two junior designers **were still rushing** to finalize the layout. Passing the glass partition, Maya **overheard** the chief editor **discussing** tomorrow's cover changes on speakerphone. A minute later, she **watched** him **step** into the hallway, **sigh** deeply, and close his notebook. Even late at night, he **is constantly pushing** the team to refine headlines before press time. As Maya gathered her bag, she could hear distant footsteps **echoing** along the stairwell and old floorboards **creak** under the weight of the night guard's rounds.",
+      "questions": [
+        {
+          "prompt": "Why does the text use 'overheard the chief editor discussing' with '-ing'?",
+          "options": [
+            "Maya caught part of an ongoing phone conversation as she walked past.",
+            "Maya listened to the entire two-hour call from start to finish.",
+            "The chief editor refused to speak on speakerphone."
+          ],
+          "answer": "Maya caught part of an ongoing phone conversation as she walked past."
+        },
+        {
+          "prompt": "What does 'watched him step into the hallway, sigh deeply, and close his notebook' emphasize?",
+          "options": [
+            "Three completed actions observed from beginning to end.",
+            "Actions that never actually happened.",
+            "Habits the editor is constantly complaining about."
+          ],
+          "answer": "Three completed actions observed from beginning to end."
+        },
+        {
+          "prompt": "What attitude is implied by 'he is constantly pushing the team'?",
+          "options": [
+            "A repeated, slightly exhausting habit experienced by the staff.",
+            "A single mistake he made once last year.",
+            "A future schedule that has not started yet."
+          ],
+          "answer": "A repeated, slightly exhausting habit experienced by the staff."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra **overheard ... discussing / hear ... echoing** (acciones en desarrollo) con **watched ... step / sigh / close** (acciones completas percibidas) y **is constantly pushing** (hábito reiterado).",
+    "grammar": "b2-verbs-perception-bare-vs-ing",
+    "vocab": "echo"
   }
 ]

@@ -374,5 +374,320 @@
         "es": "En un memorando lleno de tacto, la asesoría letrada señaló que la postura actual se había vuelto jurídicamente insostenible."
       }
     ]
+  },
+  {
+    "slug": "c1-not-only-but-also-neither-nor-inversion",
+    "title": "Additive & Correlative Inversion ('Not only... but also', 'Neither/Nor', 'No more')",
+    "explanation_md": "Cuando **Not only** encabeza la oración, la primera cláusula invierte auxiliar y sujeto (**Not only did the audit expose...**), mientras que **but (it) also** mantiene orden normal.\n\nLo mismo ocurre con respuestas o adiciones negativas con **Neither / Nor / No more + auxiliar + sujeto** (*The ministry has not ratified the pact, nor does it intend to*).",
+    "examples": [
+      {
+        "en": "Not only did the merger curb redundancies, but it also widened profit margins.",
+        "es": "La fusión no solo redujo duplicidades, sino que también amplió los márgenes de beneficio."
+      },
+      {
+        "en": "The board would not endorse the buyout, nor would minority shareholders back it.",
+        "es": "El consejo no respaldaría la adquisición, ni los accionistas minoritarios la apoyarían."
+      }
+    ]
+  },
+  {
+    "slug": "c1-place-adverbial-locative-inversion",
+    "title": "Locative & Prepositional Fronting with Full Inversion ('Herein lies...', 'On the hill stood...')",
+    "explanation_md": "A diferencia de la inversión negativa (auxiliar + sujeto), cuando antepones un **adverbio de lugar o frase preposicional** (*At the heart of the debate lies..., Beyond the ridge stood..., Enclosed are...*) seguido de un verbo intransitivo o copulativo (**lie, stand, hang, sit, remain, come, be**), se invierte el **verbo completo** antes del sujeto (sin *do/did*), salvo que el sujeto sea pronombre (*Here it is*).",
+    "examples": [
+      {
+        "en": "At the core of the dispute lies a fundamental disagreement over jurisdiction.",
+        "es": "En el centro de la disputa yace un desacuerdo fundamental sobre la jurisdicción."
+      },
+      {
+        "en": "Behind the polished rhetoric lurked several unresolved fiscal liabilities.",
+        "es": "Detrás de la retórica pulida acechaban varios pasivos fiscales sin resolver."
+      }
+    ]
+  },
+  {
+    "slug": "c1-supposing-provided-assuming-ellipsis",
+    "title": "Conditional Ellipsis & Subtle Alternatives ('If so / If not', 'Even supposing', 'Without so much as')",
+    "explanation_md": "En prosa y debate C1, las condiciones se condensan mediante elipsis:\n- **If so / If not / If any / If anything / If ever**: sustituyen toda una proposición anterior.\n- **Assuming (that) / Given / Provided**: introducen premisas analíticas.\n- **Without + -ing / Without so much as + noun**: equivalen a condiciones contrafactuales rápidas (*Without a word of warning, they froze accounts*).",
+    "examples": [
+      {
+        "en": "The trial may uncover minor anomalies; if so, researchers must log every outlier.",
+        "es": "El ensayo puede destapar anomalías menores; de ser así, los investigadores deben registrar cada valor atípico."
+      },
+      {
+        "en": "Assuming the data holds up under scrutiny, the theorem stands intact.",
+        "es": "Suponiendo que los datos resistan el escrutinio, el teorema permanece intacto."
+      }
+    ]
+  },
+  {
+    "slug": "c1-mixed-temporal-hypotheticals-c1",
+    "title": "Polite, Stubborn & Advanced Modalized Conditionals ('If + will/would', 'If it hadn't been for')",
+    "explanation_md": "Aunque en B1 se enseña que *if* no lleva *will/would*, en **C1** sí aparecen con sentido modal específico:\n- **If you will/would + inf**: cortesía o ruego formal (*If you would kindly step aside...*).\n- **If + subject + will + inf**: obstinación o insistencia (*If you will keep ignoring warnings, failure is inevitable*).\n- **Happen to / Should happen to**: enfatiza pura casualidad en hipótesis (*If you should happen to spot an error...*).",
+    "examples": [
+      {
+        "en": "If you would be so kind as to forward the annex, I shall review it tonight.",
+        "es": "Si tuviera la amabilidad de reenviar el anexo, lo revisaré esta noche."
+      },
+      {
+        "en": "If investors will chase speculative bubbles, corrections remain unavoidable.",
+        "es": "Si los inversores se empeñan en perseguir burbujas especulativas, las correcciones siguen siendo inevitables."
+      }
+    ]
+  },
+  {
+    "slug": "c1-it-is-time-if-only-past-perfect-nuance",
+    "title": "Counterfactual Urgency & Emphatic 'Were to / Should' in Mandative Clauses",
+    "explanation_md": "Contraste fino entre subjuntivo institucional y pasado irreal en C1:\n- **It is high time / about time + subject + Past Simple**: urgencia crítica sobre algo retrasado (*It is high time regulators enforced transparency*).\n- **Subjuntivo / Should** en cláusulas mandativas británicas frente a estadounidenses: *The charter stipulates that funds be / should be audited* (en negativo siempre *that he not resign*, sin *do*).",
+    "examples": [
+      {
+        "en": "It is high time policymakers addressed structural underfunding in rural clinics.",
+        "es": "Ya va siendo hora de que los legisladores aborden la infrafinanciación estructural en clínicas rurales."
+      },
+      {
+        "en": "The protocol mandates that confidential records not be stored on personal drives.",
+        "es": "El protocolo exige que los registros confidenciales no se almacenen en unidades personales."
+      }
+    ]
+  },
+  {
+    "slug": "c1-may-it-be-whatever-concessive-subjunctive",
+    "title": "Universal & Formulaic Concession ('Come what may', 'Be it...', 'Whether it be...')",
+    "explanation_md": "Restos vivos del subjuntivo concesivo y enumerativo en inglés culto:\n- **Whether it be X or Y / Be it X or Y**: \"ya sea X o Y\" (*Be it fiscal policy or trade law...*).\n- **Come what may**: pase lo que pase.\n- **Whatever / Whoever + may/might**: concesión universal elegante (*Whatever obstacles may arise, integrity prevails*).",
+    "examples": [
+      {
+        "en": "Any breach, be it intentional or inadvertent, triggers an automatic review.",
+        "es": "Cualquier infracción, ya sea intencionada o inadvertida, activa una revisión automática."
+      },
+      {
+        "en": "Come what may, the tribunal intends to publish its full ruling by Friday.",
+        "es": "Pase lo que pase, el tribunal tiene intención de publicar su fallo íntegro antes del viernes."
+      }
+    ]
+  },
+  {
+    "slug": "c1-future-modal-assumptions-past-deduction",
+    "title": "Epistemic 'Will / Would' for Present & Past Assumptions",
+    "explanation_md": "En C1, **will** y **would** no solo expresan futuro o condicional, sino **deducción lógica y comportamiento habitual**:\n- **will + inf**: suposición muy segura sobre el presente (*That will be the courier at the gate*).\n- **will have + past participle**: suposición sobre algo ya ocurrido (*As readers will have noticed...*).\n- **would + inf**: comportamiento típico esperado (*Well, he would say that, wouldn't he?*).",
+    "examples": [
+      {
+        "en": "As delegates will have observed from table three, regional turnout surged.",
+        "es": "Como los delegados habrán observado en la tabla tres, la participación regional se disparó."
+      },
+      {
+        "en": "That constant humming will be the auxiliary cooling unit kicking in.",
+        "es": "Ese zumbido constante debe de ser la unidad auxiliar de refrigeración poniéndose en marcha."
+      }
+    ]
+  },
+  {
+    "slug": "c1-stative-modals-could-have-might-have-contrast",
+    "title": "Nuanced Epistemic Modals: 'Could Well Have', 'Might Not Have', 'May Yet'",
+    "explanation_md": "Modificadores adverbiales que calibran la fuerza epistémica de un modal en prosa académica:\n- **could well / might well (+ have done)**: probabilidad notable (\"bien podría ser / haber sido\").\n- **may / might just (+ inf)**: posibilidad remota pero real.\n- **may yet / could yet (+ inf)**: posibilidad abierta hacia el futuro a pesar de dudas actuales (*The compromise may yet succeed*).",
+    "examples": [
+      {
+        "en": "Early warning sensors could well have prevented the catastrophic turbine failure.",
+        "es": "Los sensores de alerta temprana bien podrían haber evitado el fallo catastrófico de la turbina."
+      },
+      {
+        "en": "Despite partisan deadlock, a bipartisan amendment may yet pass before recess.",
+        "es": "Pese al bloqueo partidista, una enmienda bipartidista aún podría aprobarse antes del receso."
+      }
+    ]
+  },
+  {
+    "slug": "c1-apposition-noun-complements",
+    "title": "Complex Noun Apposition & Shell Nouns ('The contention that...', 'A stance borne out by...')",
+    "explanation_md": "Los *shell nouns* (**claim, contention, assumption, premise, prospect, notion, caveat**) seguidos de **that + cláusula completa** o **of + -ing** condensan argumentos enteros en sintagmas nominales sujetos u objeto.\n\nAtención: en *The claim that prices fell*, **that** es conjunción completiva (no pronombre relativo: no puede sustituirse por *which*).",
+    "examples": [
+      {
+        "en": "The premise that deregulation automatically spurs innovation remains fiercely contested.",
+        "es": "La premisa de que la desregulación impulsa automáticamente la innovación sigue siendo muy debatida."
+      },
+      {
+        "en": "We dismissed the notion of outsourcing core diagnostics to unvetted vendors.",
+        "es": "Descartamos la idea de externalizar los diagnósticos centrales a proveedores sin verificar."
+      }
+    ]
+  },
+  {
+    "slug": "c1-discourse-anaphora-reference",
+    "title": "Anaphoric Shell Phrases & Precision Reference ('Such measures', 'The former... the latter')",
+    "explanation_md": "La cohesión C1 evita repetir sustantivos largos usando referentes precisos:\n- **Such + sustantivo (sin artículo si es plural/incontable)**: *Such discrepancies undermine trust*.\n- **The former ... the latter**: \"el primero ... el segundo\" entre dos elementos nombrados.\n- **In light of which / Beyond which**: enlaza retrospectivamente toda la cláusula previa en registro escrito.",
+    "examples": [
+      {
+        "en": "Fiscal austerity and targeted stimulus differ sharply; the former curbs deficits, whereas the latter boosts demand.",
+        "es": "La austeridad fiscal y el estímulo dirigido difieren mucho; la primera frena el déficit, mientras que el segundo impulsa la demanda."
+      },
+      {
+        "en": "Such methodological oversights cast doubt on the validity of the entire trial.",
+        "es": "Tales descuidos metodológicos arrojan dudas sobre la validez de todo el ensayo."
+      }
+    ]
+  },
+  {
+    "slug": "c1-object-complement-fronting",
+    "title": "Marked Object & Complement Fronting ('This specific flaw they overlooked')",
+    "explanation_md": "En el estilo ensayístico y oral enfático, el **objeto directo o complemento** puede adelantarse al inicio para contrastarlo con algo previo, manteniendo sujeto + verbo sin inversión (cuando no hay elemento negativo ni *so/such*):\n\n*This particular warning, senior staff chose to disregard.* Si hay inversión en contraste enfático, aparece con *Rarely, if ever* o *So acute was...*.",
+    "examples": [
+      {
+        "en": "That minor concession the opposition rejected out of hand; the broader pact, however, passed.",
+        "es": "Esa pequeña concesión la rechazó de plano la oposición; el pacto más amplio, sin embargo, salió adelante."
+      },
+      {
+        "en": "Technical feasibility we have already established; commercial scalability remains uncertain.",
+        "es": "La viabilidad técnica ya la hemos demostrado; la escalabilidad comercial sigue siendo incierta."
+      }
+    ]
+  },
+  {
+    "slug": "c1-preparatory-it-extraposition",
+    "title": "Extraposition & Formal Existential Frames ('It goes without saying', 'There remains...')",
+    "explanation_md": "Para posponer sujetos largos (cláusulas *that* o infinitivos) y dar fluidez elegante al texto:\n- **It + verbo + adj/noun + that / to-inf**: *It is worth noting that..., It remains to be seen whether...*.\n- **There + verbo formal (remain, exist, arise, appear) + sustantivo**: sustituye a *There is/are* en prosa académica (*There remains considerable ambiguity*).",
+    "examples": [
+      {
+        "en": "It remains to be seen whether decentralized grids can sustain peak winter loads.",
+        "es": "Queda por ver si las redes descentralizadas pueden sostener las cargas máximas de invierno."
+      },
+      {
+        "en": "There exists compelling evidence that early literacy predicts long-term civic engagement.",
+        "es": "Existen pruebas convincentes de que la alfabetización temprana predice la participación cívica a largo plazo."
+      }
+    ]
+  },
+  {
+    "slug": "c1-non-finite-prepositional-participles",
+    "title": "Conjunction + Participle Clauses ('Once finalized', 'While acknowledging', 'When pressed')",
+    "explanation_md": "En C1 se omiten sujeto y verbo *be* tras conjunciones (**when, while, once, although, unless, if**) conservando solo el participio (**-ing** para activa, **-ed / V3** para pasiva):\n- *Once ratified, the treaty takes effect immediately*.\n- *While conceding minor flaws, the author defends the core thesis*.\n\nCondición obligatoria: el sujeto tácito del participio debe coincidir con el sujeto de la cláusula principal.",
+    "examples": [
+      {
+        "en": "While acknowledging the complexity of the mandate, regulators demanded stricter timelines.",
+        "es": "Aunque reconocen la complejidad del mandato, los reguladores exigieron plazos más estrictos."
+      },
+      {
+        "en": "Once calibrated properly, the spectrometer detects trace isotopes effortlessly.",
+        "es": "Una vez calibrado adecuadamente, el espectrómetro detecta isótopos traza sin esfuerzo."
+      }
+    ]
+  },
+  {
+    "slug": "c1-dangling-participle-precision",
+    "title": "Subject Alignment & Avoiding Dangling Participles in Analytical Prose",
+    "explanation_md": "Un **dangling modifier** ocurre cuando el sujeto implícito de una cláusula de participio inicial NO coincide con el sujeto de la oración principal (*Having reviewed the brief, the proposal was rejected* -> error: la propuesta no revisó el dossier).\n\nEn C1 hay dos correcciones: ajustar el sujeto principal (*Having reviewed the brief, the committee rejected the proposal*) o transformar en cláusula absoluta nominativa o finita.",
+    "examples": [
+      {
+        "en": "Having scrutinized the ledger, the forensic team flagged three irregular transfers.",
+        "es": "Tras escudriñar el libro mayor, el equipo forense señaló tres transferencias irregulares."
+      },
+      {
+        "en": "Viewed through an anthropological lens, the ritual conveys clear social cohesion.",
+        "es": "Visto desde un prisma antropológico, el ritual transmite una clara cohesión social."
+      }
+    ]
+  },
+  {
+    "slug": "c1-gapping-auxiliary-stranding",
+    "title": "Gapping & Auxiliary Stranding After Modals and Auxiliaries",
+    "explanation_md": "Recursos avanzados de economía verbal:\n- **Auxiliary stranding**: dejar el auxiliar o modal colgando en lugar de repetir el verbo léxico (*She didn't apologize, though she really ought to have*).\n- **Gapping**: omitir un verbo ya citado en la segunda mitad de una coordinación paralela, marcando la pausa con coma (*One team prioritized speed; the other, accuracy*).",
+    "examples": [
+      {
+        "en": "Half the committee favored immediate sanctions; the other half, diplomatic dialogue.",
+        "es": "La mitad del comité favoreció sanciones inmediatas; la otra mitad, el diálogo diplomático."
+      },
+      {
+        "en": "Management never disclosed the risk assessment, though legally it ought to have.",
+        "es": "La dirección nunca reveló la evaluación de riesgos, aunque legalmente debería haberlo hecho."
+      }
+    ]
+  },
+  {
+    "slug": "c1-the-same-such-pro-forms",
+    "title": "Pro-Forms & Demonstrative Reference ('Those who...', 'That of', 'Such as to')",
+    "explanation_md": "Para evitar repetir sustantivos en comparaciones complejas:\n- **that of** (singular) / **those of** (plural): *Madrid's transit network rivals that of Tokyo*.\n- **those + participle / relative**: *those wishing to appeal...*.\n- **such ... as to + infinitivo**: grado que produce un efecto (*The backlash was such as to force a resignation*).",
+    "examples": [
+      {
+        "en": "The resilience of coastal mangroves far exceeds that of concrete seawalls.",
+        "es": "La resiliencia de los manglares costeros supera con creces la de los diques de hormigón."
+      },
+      {
+        "en": "Her fluency was such as to convince native editors she had studied in Oxford.",
+        "es": "Su fluidez era tal que convenció a editores nativos de que había estudiado en Oxford."
+      }
+    ]
+  },
+  {
+    "slug": "c1-however-no-matter-concession",
+    "title": "Wh-ever & 'No Matter' Concessive Clauses ('However compelling', 'No matter how intricate')",
+    "explanation_md": "Para expresar concesión abierta de grado o elección en C1:\n- **However + adjetivo/adverbio + sujeto + verbo** (\"por muy... que\"): *However persuasive the pitch may sound...* (recuerda que aquí *however* NO lleva coma detrás).\n- **No matter how/what/who/which + cláusula**.\n- **Whichever / Whatever + sustantivo**: *Whichever benchmark we apply...*.",
+    "examples": [
+      {
+        "en": "However compelling the correlation appears, causation has not yet been proven.",
+        "es": "Por muy convincente que parezca la correlación, aún no se ha demostrado causalidad."
+      },
+      {
+        "en": "No matter how stringent the safeguards, human oversight remains indispensable.",
+        "es": "Por estrictas que sean las salvaguardas, la supervisión humana sigue siendo indispensable."
+      }
+    ]
+  },
+  {
+    "slug": "c1-balancing-nuance-discourse-markers",
+    "title": "Refutation & Nuance Markers ('By the same token', 'Conversely', 'On the contrary' vs. 'In contrast')",
+    "explanation_md": "Distinción clave en redacción C1 que suele confundirse:\n- **On the contrary**: **refuta** la afirmación negativa anterior como falsa y ofrece lo opuesto (*The reform did not stall growth; on the contrary, output accelerated*).\n- **In contrast / Conversely**: simplemente **yuxtapone** dos realidades distintas sin negar la primera.\n- **By the same token**: aplica exactamente el mismo razonamiento al otro lado.",
+    "examples": [
+      {
+        "en": "Automation did not hollow out our workforce; on the contrary, it created specialized roles.",
+        "es": "La automatización no vació nuestra plantilla; al contrario, creó puestos especializados."
+      },
+      {
+        "en": "Northern ports expanded rapidly; conversely, inland rail hubs stagnated.",
+        "es": "Los puertos del norte se expandieron con rapidez; a la inversa, los nodos ferroviarios interiores se estancaron."
+      }
+    ]
+  },
+  {
+    "slug": "c1-formal-collocations-binomials",
+    "title": "Fixed Binomials, Collocations & Prepositional Idioms (by and large, in tandem with, at odds with)",
+    "explanation_md": "El inglés C1 se distingue por pares fijos (**binomials**: *by and large, trial and error, null and void, wear and tear*) y locuciones prepositivas de precisión (**in tandem with, at odds with, in keeping with, to no avail, on the pretext of**). Deben reproducirse con su preposición exacta y en el orden canónico.",
+    "examples": [
+      {
+        "en": "By and large, municipal pilots worked in tandem with neighborhood associations.",
+        "es": "En términos generales, los proyectos piloto municipales funcionaron en sintonía con las asociaciones vecinales."
+      },
+      {
+        "en": "Repeated appeals to the arbitration panel proved to no avail.",
+        "es": "Las repetidas apelaciones ante el panel de arbitraje resultaron en vano."
+      }
+    ]
+  },
+  {
+    "slug": "c1-stance-adverbials-parentheticals",
+    "title": "Sentence & Stance Adverbials (paradoxically, ostensibly, to all intents and purposes)",
+    "explanation_md": "Los adverbios de postura (*stance adverbials*) evalúan toda la proposición desde fuera de la estructura verbal:\n- **Actitudinales/Evaluativos**: *paradoxically, predictably, regrettably, tellingly*.\n- **Epistémicos / de alcance**: *ostensibly, arguably, nominally, to all intents and purposes* (\"a todos los efectos prácticos\").\n\nSuelen ir al inicio separados por coma o en posición parentética entre comas.",
+    "examples": [
+      {
+        "en": "Tellingly, none of the executives questioned the optimistic demand forecast.",
+        "es": "De forma reveladora, ninguno de los ejecutivos cuestionó la optimista previsión de demanda."
+      },
+      {
+        "en": "To all intents and purposes, the bilateral accord has ceased to function.",
+        "es": "A todos los efectos prácticos, el acuerdo bilateral ha dejado de funcionar."
+      }
+    ]
+  },
+  {
+    "slug": "c1-prepositional-relatives-quantifier-whom",
+    "title": "Formal Relatives with Quantifiers & Prepositions (most of whom, the extent to which, whereby)",
+    "explanation_md": "En oraciones relativas explicativas de nivel C1:\n- **Cuantificador + of + whom/which**: *all of whom, several of which, the majority of whom* (nunca *all of them* después de una coma si no hay conjunción; usar *all of them* ahí sería *comma splice*).\n- **the extent to which / the degree to which** (\"la medida en que\").\n- **whereby** (\"por el cual / mediante el cual\") y **whereupon** (\"tras lo cual\").",
+    "examples": [
+      {
+        "en": "They interviewed forty whistleblowers, the vast majority of whom requested anonymity.",
+        "es": "Entrevistaron a cuarenta denunciantes, la gran mayoría de los cuales solicitó anonimato."
+      },
+      {
+        "en": "The statute outlines a mechanism whereby small claimants can recover legal costs.",
+        "es": "El estatuto describe un mecanismo mediante el cual los pequeños demandantes pueden recuperar costas legales."
+      }
+    ]
   }
 ]

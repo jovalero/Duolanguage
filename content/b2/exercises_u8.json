@@ -84,7 +84,177 @@
     "grammar": "b2-gerund-infinitive-meaning-shifts",
     "vocab": "postpone"
   },
-
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la forma que expresa interrupción de una actividad en curso.",
+    "content": {
+      "sentence": "We stopped ___ the final monologue because the auditorium lights went out.",
+      "hint": "dejar de hacer una actividad que estaba en marcha",
+      "options": ["rehearsing", "to rehearse", "rehearse", "rehearsed"]
+    },
+    "answer": "rehearsing",
+    "accepted_answers": [],
+    "explanation_md": "**Stop + -ing** significa dejar o interrumpir la actividad indicada (*stop rehearsing*); *stop to rehearse* significaría detener otra tarea para ponerse a ensayar.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "rehearse"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el complemento de 'Don't forget' para indicar una obligación pendiente.",
+    "content": {
+      "incorrect_sentence": "Don't forget reviewing the updated curriculum before tomorrow's faculty vote.",
+      "hint": "Cuando hablamos de no olvidarse de cumplir una tarea pendiente, 'forget' lleva 'to + infinitivo'."
+    },
+    "answer": "Don't forget to review the updated curriculum before tomorrow's faculty vote.",
+    "accepted_answers": [
+      "Do not forget to review the updated curriculum before tomorrow's faculty vote."
+    ],
+    "explanation_md": "**Forget + to + verbo base** (**Don't forget to review**) recuerda una tarea futura; *forget + -ing* se refiere a recuerdos pasados.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "curriculum"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés evocando un recuerdo pasado: Nunca olvidaré haber tenido a un mentor tan generoso en mi primer año.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nunca olvidaré haber tenido a un mentor tan generoso en mi primer año."
+    },
+    "answer": "I will never forget having such a generous mentor in my first year.",
+    "accepted_answers": [
+      "I'll never forget having such a generous mentor in my first year.",
+      "I will never forget having had such a generous mentor in my first year.",
+      "I'll never forget having had such a generous mentor in my first year."
+    ],
+    "explanation_md": "Para recuerdos imborrables del pasado usamos **never forget + verbo-ing** (**never forget having**).",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "mentor"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración que contrasta ambos sentidos del verbo 'stop'.",
+    "content": {
+      "audio_text": "She stopped to catch her breath, but she never stopped practicing with discipline.",
+      "audio_asset_id": null,
+      "hint": "stopped to + propósito / stopped + -ing (hábito)"
+    },
+    "answer": "She stopped to catch her breath, but she never stopped practicing with discipline.",
+    "accepted_answers": [
+      "She stopped to catch her breath, but she never stopped practising with discipline."
+    ],
+    "explanation_md": "**Stopped to catch** indica la pausa con un propósito; **stopped practicing** indica abandonar la práctica habitual.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "discipline"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para sugerir una técnica experimental de estudio.",
+    "content": {
+      "words": ["cognitive", "sessions", "to", "boost", "study", "spacing", "Try", "retention"],
+      "translation": "Prueba espaciar las sesiones de estudio para potenciar la retención cognitiva."
+    },
+    "answer": "Try spacing study sessions to boost cognitive retention",
+    "accepted_answers": [],
+    "explanation_md": "**Try + verbo-ing** (**Try spacing**) propone probar un método para comprobar si mejora el aprendizaje.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "cognitive"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión pedagógica y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Great mentors don't just deliver facts; they try to spark intrinsic curiosity in every student.",
+      "options": [
+        "Great mentors don't just deliver facts; they try to spark intrinsic curiosity in every student.",
+        "Great mentors stopped delivering facts and forgot sparking intrinsic curiosity.",
+        "Great mentors regret to spark intrinsic curiosity in every student."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Great mentors don't just deliver facts; they try to spark intrinsic curiosity in every student.",
+    "accepted_answers": [],
+    "explanation_md": "**Try + to + infinitivo** (**try to spark**) expresa un esfuerzo intencional y constante hacia una meta valiosa.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "intrinsic"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe como recordatorio directo usando la palabra clave en mayúsculas (comienza con 'Don't...'):",
+    "content": {
+      "original_sentence": "Remember that you need to revise the science curriculum tonight.",
+      "keyword": "FORGET"
+    },
+    "answer": "Don't forget to revise the science curriculum tonight.",
+    "accepted_answers": [
+      "Do not forget to revise the science curriculum tonight."
+    ],
+    "explanation_md": "*Remember to + base* equivale en imperativo negativo a **Don't forget to + base** (**Don't forget to revise**).",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "curriculum"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el uso formal de 'regret' al comunicar una mala noticia.",
+    "content": {
+      "incorrect_sentence": "I regret informing you that your application to pursue the fellowship was declined.",
+      "hint": "Para anunciar formalmente una mala noticia ahora, 'regret' exige 'to + infinitivo'."
+    },
+    "answer": "I regret to inform you that your application to pursue the fellowship was declined.",
+    "accepted_answers": [],
+    "explanation_md": "**Regret + to inform** se usa en cartas y avisos oficiales; *regret informing* significaría arrepentirse después de haber dado la noticia.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "pursue"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés proponiendo un experimento práctico: Prueba ensayar tu discurso frente a un espejo para ganar confianza.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Prueba ensayar tu discurso frente a un espejo para ganar confianza."
+    },
+    "answer": "Try rehearsing your speech in front of a mirror to gain confidence.",
+    "accepted_answers": [
+      "Try rehearsing your speech before a mirror to gain confidence.",
+      "Try rehearsing your speech in front of a mirror to build confidence."
+    ],
+    "explanation_md": "Al sugerir una estrategia para ver si funciona usamos **try + -ing** (**Try rehearsing**).",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "rehearse"
+  },
+  {
+    "lesson_slug": "b2-u8-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Completa la oración para indicar con qué propósito hizo una pausa el mentor.",
+    "content": {
+      "sentence": "During the break, the senior mentor stopped ___ a quick question from a trainee.",
+      "hint": "se detuvo con la finalidad de responder",
+      "options": ["to answer", "answering", "answer", "answered"]
+    },
+    "answer": "to answer",
+    "accepted_answers": [],
+    "explanation_md": "**Stopped to answer** expresa propósito (*se detuvo para responder*); *stopped answering* querría decir que dejó de responder.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "mentor"
+  },
   {
     "lesson_slug": "b2-u8-l2",
     "position": 1,
@@ -168,7 +338,178 @@
     "grammar": "b2-gerund-infinitive-meaning-shifts",
     "vocab": "bring up"
   },
-
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada cualidad socioemocional y formativa con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "empathy", "es": "empatía" },
+        { "en": "resilience", "es": "resiliencia o capacidad de superación" },
+        { "en": "introspection", "es": "introspección" },
+        { "en": "perseverance", "es": "perseverancia" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos abstractos clave en ensayos educativos y textos de psicología.",
+    "grammar": null,
+    "vocab": "empathy"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para condensar la causa con un participio presente inicial.",
+    "content": {
+      "words": ["classes", "redesigned", "modern", "the", "pedagogy", "Embracing", "school"],
+      "translation": "Al adoptar una pedagogía moderna, la escuela rediseñó las clases."
+    },
+    "answer": "Embracing modern pedagogy the school redesigned classes",
+    "accepted_answers": ["Embracing modern pedagogy, the school redesigned classes"],
+    "explanation_md": "**Embracing modern pedagogy** sustituye a *Because it embraced...* compartiendo el sujeto **the school**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "pedagogy"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre mentoría y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "When mentors stop patronizing beginners, students stop hesitating to share bold ideas.",
+      "options": [
+        "When mentors stop patronizing beginners, students stop hesitating to share bold ideas.",
+        "When mentors stop to patronize beginners, students hesitate sharing bold ideas.",
+        "When mentors regret patronizing beginners, students forgot sharing bold ideas."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "When mentors stop patronizing beginners, students stop hesitating to share bold ideas.",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **stop patronizing** como **stop hesitating** emplean gerundio porque describen el abandono de conductas repetidas.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "patronize"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el participio perfecto para destacar un logro previo a la beca.",
+    "content": {
+      "sentence": "___ remarkable resilience after two setbacks, Mateo earned a full grant.",
+      "hint": "acción terminada antes de ganar la beca",
+      "options": ["Having shown", "To show", "Shown", "Being show"]
+    },
+    "answer": "Having shown",
+    "accepted_answers": [],
+    "explanation_md": "**Having shown** indica una acción activa completada antes de la oración principal (*earned a full grant*) con el mismo sujeto (**Mateo**).",
+    "grammar": "b2-participle-clauses",
+    "vocab": "resilience"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el participio colgante ('dangling participle') haciendo coincidir el sujeto tras la coma.",
+    "content": {
+      "incorrect_sentence": "Walking quietly through the garden, deep introspection helped Carla clarify her goals.",
+      "hint": "Quien caminaba por el jardín era Carla, no 'deep introspection'; empieza la segunda parte con 'Carla'."
+    },
+    "answer": "Walking quietly through the garden, Carla clarified her goals through deep introspection.",
+    "accepted_answers": [
+      "Walking quietly through the garden, Carla gained clarity through deep introspection."
+    ],
+    "explanation_md": "El sujeto después de la coma debe ser quien realiza el participio **Walking** (**Carla**), nunca un concepto abstracto como *introspection*.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "introspection"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés iniciando con un participio presente: Al ver su perseverancia, el jurado decidió otorgarle una mención especial.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Al ver su perseverancia, el jurado decidió otorgarle una mención especial."
+    },
+    "answer": "Seeing her perseverance, the jury decided to grant her a special mention.",
+    "accepted_answers": [
+      "Seeing his perseverance, the jury decided to grant him a special mention.",
+      "Seeing her perseverance, the jury decided to award her a special mention.",
+      "Seeing their perseverance, the jury decided to grant them a special mention."
+    ],
+    "explanation_md": "**Seeing her perseverance** condensa *When/Because they saw her perseverance* con concisión propia del nivel B2.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "perseverance"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir cómo actuó ella usando una cláusula de participio.",
+    "content": {
+      "words": ["calmed", "with", "Listening", "empathy", "the", "she", "genuine", "group"],
+      "translation": "Escuchando con empatía genuina, ella calmó al grupo."
+    },
+    "answer": "Listening with genuine empathy she calmed the group",
+    "accepted_answers": ["Listening with genuine empathy, she calmed the group"],
+    "explanation_md": "**Listening with genuine empathy** describe una acción simultánea de **she** antes del verbo principal *calmed*.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "empathy"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la palabra clave en mayúsculas para expresar el fin de un hábito (comienza con 'The tutor...'):",
+    "content": {
+      "original_sentence": "The tutor gave up his habit of patronizing new interns after the workshop.",
+      "keyword": "STOPPED"
+    },
+    "answer": "The tutor stopped patronizing new interns after the workshop.",
+    "accepted_answers": [],
+    "explanation_md": "**Stopped patronizing** sustituye a *gave up his habit of patronizing* aplicando la regla **stop + -ing**.",
+    "grammar": "b2-gerund-infinitive-meaning-shifts",
+    "vocab": "patronize"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la decisión académica y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Not wanting to overlook inclusive pedagogy, the dean invited classroom teachers into the review.",
+      "options": [
+        "Not wanting to overlook inclusive pedagogy, the dean invited classroom teachers into the review.",
+        "Wanting not to overlook inclusive pedagogy, classroom teachers dismissed the dean.",
+        "Not having overlooked inclusive pedagogy, the dean canceled the review."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Not wanting to overlook inclusive pedagogy, the dean invited classroom teachers into the review.",
+    "accepted_answers": [],
+    "explanation_md": "**Not wanting to overlook...** niega correctamente la cláusula de participio anteponiendo **Not**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "pedagogy"
+  },
+  {
+    "lesson_slug": "b2-u8-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración encabezada por 'Having built...'.",
+    "content": {
+      "audio_text": "Having built resilience through daily practice, the athletes faced finals calmly.",
+      "audio_asset_id": null,
+      "hint": "Having built + sustantivo..., the athletes..."
+    },
+    "answer": "Having built resilience through daily practice, the athletes faced finals calmly.",
+    "accepted_answers": [],
+    "explanation_md": "**Having built resilience...** subraya el trabajo previo acumulado antes de afrontar las finales.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "resilience"
+  },
   {
     "lesson_slug": "b2-u8-l3",
     "position": 1,
@@ -260,24 +601,729 @@
   {
     "lesson_slug": "b2-u8-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una breve semblanza o relato inspirador (80–140 palabras) sobre alguien que superó un desafío profesional, artístico o deportivo: utiliza al menos dos cláusulas de participio (activo, pasivo o perfecto) y dos verbos con cambio de sentido entre gerundio e infinitivo.",
+    "type": "rephrase",
+    "prompt": "Condensa la oración causal con una cláusula inicial usando la palabra clave en mayúsculas (comienza con 'Determined...'):",
     "content": {
-      "rubric_focus": [
-        "Uso correcto de al menos dos cláusulas de participio sin errores de sujeto colgante",
-        "Precisión en al menos dos contrastes gerundio/infinitivo (remember, forget, stop, try, go on, regret)",
-        "Vocabulario B2 (determined, struggle, commitment, pursue, exhausted, convince)",
-        "Fluidez narrativa y concisión sintáctica"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Born in a small coastal town, rower Mateo Silva still remembers training in icy waters before dawn. At nineteen, injured during a national qualifier, he struggled to stay optimistic and nearly stopped competing altogether. However, determined not to give up, he tried changing his recovery routine and slowly rebuilt his strength. Having regained top form two seasons later, he went on to pursue an Olympic medal on behalf of his country. Today he never forgets to thank the local coach who convinced him that true commitment shines brightest in hard times."
+      "original_sentence": "Because she was determined to finish the restoration, Clara worked through the weekend.",
+      "keyword": "DETERMINED"
+    },
+    "answer": "Determined to finish the restoration, Clara worked through the weekend.",
+    "accepted_answers": [
+      "Being determined to finish the restoration, Clara worked through the weekend."
+    ],
+    "explanation_md": "**Determined to finish...** reduce *Because she was determined to finish...* manteniendo a **Clara** como sujeto común.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "determined"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada palabra del ámbito artístico y expositivo con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "sculpture", "es": "escultura" },
+        { "en": "exhibition", "es": "exposición o muestra" },
+        { "en": "choreography", "es": "coreografía" },
+        { "en": "curator", "es": "curador o comisario de arte" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "La muestra entrelaza **Born in...**, **injured during...**, **determined not to...**, **Having regained...** junto con **remembers training**, **stopped competing**, **tried changing**, **went on to pursue** y **forgets to thank**.",
+    "explanation_md": "Vocabulario fundamental para reseñas culturales, museos y artes escénicas en B2.",
+    "grammar": null,
+    "vocab": "sculpture"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el participio pasado que introduce una cláusula pasiva al inicio de la reseña.",
+    "content": {
+      "sentence": "___ by the curator for six months, the textile exhibition drew record crowds.",
+      "hint": "sentido pasivo: habiendo sido preparada por el curador",
+      "options": ["Prepared", "Preparing", "To prepare", "Prepares"]
+    },
+    "answer": "Prepared",
+    "accepted_answers": [],
+    "explanation_md": "La exposición (*the textile exhibition*) recibió la acción, por eso encabezamos la cláusula con el participio pasado **Prepared**.",
     "grammar": "b2-participle-clauses",
-    "vocab": "determined"
+    "vocab": "exhibition"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con participio pasado inicial sobre danza.",
+    "content": {
+      "audio_text": "Built around minimalist choreography, the performance captivated the entire theater.",
+      "audio_asset_id": null,
+      "hint": "Built around + sustantivo..., the performance..."
+    },
+    "answer": "Built around minimalist choreography, the performance captivated the entire theater.",
+    "accepted_answers": [
+      "Built around minimalist choreography, the performance captivated the entire theatre."
+    ],
+    "explanation_md": "**Built around...** reduce *Because it was built around...* aportando ritmo y elegancia periodística.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "choreography"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el participio inicial para reflejar sentido pasivo.",
+    "content": {
+      "incorrect_sentence": "Appreciating for its bold aesthetic, the pavilion won an international prize.",
+      "hint": "El pabellón fue apreciado por el público; usa el participio pasado."
+    },
+    "answer": "Appreciated for its bold aesthetic, the pavilion won an international prize.",
+    "accepted_answers": [],
+    "explanation_md": "Como **the pavilion** es el sujeto que **recibió** el reconocimiento, corresponde el participio pasivo **Appreciated**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "aesthetic"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la crónica de museo y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Asked about the missing bronze piece, the curator pointed to a newly restored wing.",
+      "options": [
+        "Asked about the missing bronze piece, the curator pointed to a newly restored wing.",
+        "Asking about the missing bronze piece, the wing moved toward the curator.",
+        "Asked about the bronze piece, the curator had forgotten restoring the wing."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Asked about the missing bronze piece, the curator pointed to a newly restored wing.",
+    "accepted_answers": [],
+    "explanation_md": "**Asked about...** equivale a *When he/she was asked about...* y concuerda perfectamente con **the curator**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "curator"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una obra pública con participio pasivo inicial.",
+    "content": {
+      "words": ["from", "the", "steel", "dominates", "the", "sculpture", "Carved", "recycled", "plaza"],
+      "translation": "Esculpida en acero reciclado, la escultura domina la plaza."
+    },
+    "answer": "Carved from recycled steel the sculpture dominates the plaza",
+    "accepted_answers": ["Carved from recycled steel, the sculpture dominates the plaza"],
+    "explanation_md": "**Carved from recycled steel** funciona como cláusula pasiva reducida (*Which was carved from...*) que modifica a **the sculpture**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "sculpture"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando participio perfecto: Habiendo luchado por conseguir financiación, la galería abrió por fin sus puertas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Habiendo luchado por conseguir financiación, la galería abrió por fin sus puertas."
+    },
+    "answer": "Having struggled to secure funding, the gallery finally opened its doors.",
+    "accepted_answers": [
+      "Having struggled to get funding, the gallery finally opened its doors.",
+      "Having struggled to raise funding, the gallery finally opened its doors."
+    ],
+    "explanation_md": "**Having struggled to secure funding** enfatiza el esfuerzo previo completado antes de la apertura.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "struggle"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula reducida pasiva con el participio correcto.",
+    "content": {
+      "sentence": "___ in a clean Nordic aesthetic, the ceramic lamps sold out within hours.",
+      "hint": "sentido pasivo: diseñadas con una estética nórdica",
+      "options": ["Designed", "Designing", "Having design", "To design"]
+    },
+    "answer": "Designed",
+    "accepted_answers": [],
+    "explanation_md": "**Designed in...** resume *Because they were designed in...* describiendo directamente a **the ceramic lamps**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "aesthetic"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso cultural y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Forced to postpone the outdoor exhibition due to hail, organizers moved the sculptures indoors.",
+      "options": [
+        "Forced to postpone the outdoor exhibition due to hail, organizers moved the sculptures indoors.",
+        "Forcing to postpone the outdoor exhibition, hail moved the organizers indoors.",
+        "Forced postponing the outdoor exhibition, the sculptures stayed in the hail."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Forced to postpone the outdoor exhibition due to hail, organizers moved the sculptures indoors.",
+    "accepted_answers": [],
+    "explanation_md": "**Forced to postpone...** reduce la causa pasiva (*Because they were forced to...*) con **organizers** como sujeto lógico.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "exhibition"
+  },
+  {
+    "lesson_slug": "b2-u8-l3",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés iniciando con participio pasado: Seleccionadas por una curadora joven, las fotografías reflejan la vida urbana actual.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Seleccionadas por una curadora joven, las fotografías reflejan la vida urbana actual."
+    },
+    "answer": "Selected by a young curator, the photographs reflect modern urban life.",
+    "accepted_answers": [
+      "Chosen by a young curator, the photographs reflect modern urban life.",
+      "Selected by a young curator, the photos reflect current urban life.",
+      "Selected by a young curator, the photographs reflect current urban life."
+    ],
+    "explanation_md": "**Selected by a young curator** inicia la oración en participio pasado pasivo concordando con **the photographs**.",
+    "grammar": "b2-participle-clauses",
+    "vocab": "curator"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa con el gerundio pasivo tras el verbo 'resent'.",
+    "content": {
+      "sentence": "Experienced researchers resent ___ like careless beginners during peer review.",
+      "hint": "'resent' exige verbo-ing, y aquí el sentido es pasivo ('ser tratados')",
+      "options": ["being treated", "to be treated", "treating", "to treat"]
+    },
+    "answer": "being treated",
+    "accepted_answers": [],
+    "explanation_md": "**Resent** siempre va seguido de gerundio (*-ing*); al ser los investigadores quienes reciben el trato, usamos el gerundio pasivo **being treated**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "resent"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Condensa la cláusula con un gerundio perfecto usando la palabra clave en mayúsculas (comienza con 'The candidate...'):",
+    "content": {
+      "original_sentence": "The candidate denied that he had plagiarized two chapters of the thesis.",
+      "keyword": "HAVING"
+    },
+    "answer": "The candidate denied having plagiarized two chapters of the thesis.",
+    "accepted_answers": [
+      "The candidate denied having plagiarised two chapters of the thesis."
+    ],
+    "explanation_md": "**Denied having plagiarized** reemplaza *denied that he had plagiarized* para marcar anterioridad temporal respecto de *denied*.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "plagiarize"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una expectativa en infinitivo pasivo.",
+    "content": {
+      "words": ["expects", "spring", "be", "to", "accredited", "The", "next", "institute"],
+      "translation": "El instituto espera ser acreditado la próxima primavera."
+    },
+    "answer": "The institute expects to be accredited next spring",
+    "accepted_answers": [],
+    "explanation_md": "Tras **expect**, usamos infinitivo; al recibir el instituto la acreditación, corresponde **to be accredited**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "accredit"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso de beca y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Every grant proposal is bound to be scrutinized before funding is approved.",
+      "options": [
+        "Every grant proposal is bound to be scrutinized before funding is approved.",
+        "Every grant proposal is bound scrutinizing before funding approves.",
+        "Every grant proposal expects to scrutinize funding before approval."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every grant proposal is bound to be scrutinized before funding is approved.",
+    "accepted_answers": [],
+    "explanation_md": "**Is bound to be scrutinized** combina certeza futura (*be bound to*) con infinitivo pasivo (*to be scrutinized*).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "scrutinize"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo del ámbito académico con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "expel", "es": "expulsar" },
+        { "en": "evaluate", "es": "evaluar" },
+        { "en": "reprimand", "es": "reprender o amonestar" },
+        { "en": "enroll", "es": "inscribirse o matricularse" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico habitual en reglamentos universitarios, evaluaciones y juntas de disciplina.",
+    "grammar": null,
+    "vocab": "expel"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el infinitivo para que tenga sentido pasivo ('ser calificados').",
+    "content": {
+      "incorrect_sentence": "Students prefer to grade anonymously so feedback remains fair.",
+      "hint": "Los alumnos no califican; quieren SER calificados ('to be graded')."
+    },
+    "answer": "Students prefer to be graded anonymously so feedback remains fair.",
+    "accepted_answers": [
+      "Students prefer being graded anonymously so feedback remains fair."
+    ],
+    "explanation_md": "Usar *to grade* activamente implica que los alumnos ponen notas; para expresar que reciben la calificación usamos **to be graded** (o **being graded**).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "grade"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando infinitivo pasivo: Nadie quiere ser subestimado cuando presenta un proyecto innovador.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nadie quiere ser subestimado cuando presenta un proyecto innovador."
+    },
+    "answer": "Nobody wants to be underestimated when presenting an innovative project.",
+    "accepted_answers": [
+      "No one wants to be underestimated when presenting an innovative project.",
+      "Nobody wants to be underestimated when they present an innovative project."
+    ],
+    "explanation_md": "**Want** rige **to + infinitivo**; en voz pasiva se transforma en **to be underestimated**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "underestimate"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con gerundio perfecto pasivo.",
+    "content": {
+      "audio_text": "The assistant admitted having been reprimanded for sharing unverified scores.",
+      "audio_asset_id": null,
+      "hint": "admitted + having been + participio"
+    },
+    "answer": "The assistant admitted having been reprimanded for sharing unverified scores.",
+    "accepted_answers": [],
+    "explanation_md": "**Having been reprimanded** combina gerundio perfecto (*anterior a admitted*) y voz pasiva (*recibió la amonestación*).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "reprimand"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasiva correcta tras 'are scheduled'.",
+    "content": {
+      "sentence": "Applicants are scheduled ___ by a three-member panel on Thursday morning.",
+      "hint": "infinitivo pasivo para los postulantes que serán evaluados",
+      "options": ["to be evaluated", "evaluating", "to evaluate", "being evaluated"]
+    },
+    "answer": "to be evaluated",
+    "accepted_answers": [],
+    "explanation_md": "**Be scheduled to + infinitivo** en pasiva adopta **to be evaluated** cuando el sujeto (*Applicants*) es evaluado por el panel.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "evaluate"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe usando un infinitivo perfecto con la palabra clave en mayúsculas (comienza con 'She claimed...'):",
+    "content": {
+      "original_sentence": "She claimed that she had enrolled in the seminar before the cutoff date.",
+      "keyword": "TO"
+    },
+    "answer": "She claimed to have enrolled in the seminar before the cutoff date.",
+    "accepted_answers": [],
+    "explanation_md": "*Claim that one had done* se condensa formalmente con **claim + to have + participio** (**claimed to have enrolled**).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "enroll"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar el riesgo usando un gerundio pasivo.",
+    "content": {
+      "words": ["falsifying", "expelled", "risked", "for", "He", "lab", "being", "data"],
+      "translation": "Él se arriesgó a ser expulsado por falsificar datos de laboratorio."
+    },
+    "answer": "He risked being expelled for falsifying lab data",
+    "accepted_answers": [],
+    "explanation_md": "**Risk** exige gerundio; al recibir la expulsión, el sujeto usa **risked being expelled**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "expel"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comunicado universitario y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "After months of audits, the nursing program is proud to have been accredited nationally.",
+      "options": [
+        "After months of audits, the nursing program is proud to have been accredited nationally.",
+        "After months of audits, the nursing program is proud to accredit nationally.",
+        "After months of audits, the nursing program resented being accredited."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "After months of audits, the nursing program is proud to have been accredited nationally.",
+    "accepted_answers": [],
+    "explanation_md": "**To have been accredited** expresa orgullo en el presente por una acreditación pasiva ya obtenida en el pasado.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "accredit"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el gerundio para que refleje que el comité es observado, no quien observa.",
+    "content": {
+      "incorrect_sentence": "The committee dislikes scrutinizing by outside observers without prior notice.",
+      "hint": "'by outside observers' indica voz pasiva: 'being scrutinized'."
+    },
+    "answer": "The committee dislikes being scrutinized by outside observers without prior notice.",
+    "accepted_answers": [
+      "The committee dislikes being scrutinised by outside observers without prior notice."
+    ],
+    "explanation_md": "Tras **dislike** usamos gerundio, y la presencia del agente *by outside observers* exige el pasivo **being scrutinized**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "scrutinize"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando gerundio perfecto: El autor negó haber plagiado el artículo de una revista extranjera.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El autor negó haber plagiado el artículo de una revista extranjera."
+    },
+    "answer": "The author denied having plagiarized the article from a foreign journal.",
+    "accepted_answers": [
+      "The author denied plagiarizing the article from a foreign journal.",
+      "The author denied having plagiarised the article from a foreign journal."
+    ],
+    "explanation_md": "**Denied having plagiarized** (o *denied plagiarizing*) marca con nitidez que el presunto plagio es anterior a la negativa.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "plagiarize"
+  },
+  {
+    "lesson_slug": "b2-u8-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la norma académica con infinitivo pasivo.",
+    "content": {
+      "audio_text": "All final portfolios need to be evaluated before certificates are issued.",
+      "audio_asset_id": null,
+      "hint": "need to be + participio pasado"
+    },
+    "answer": "All final portfolios need to be evaluated before certificates are issued.",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto inanimado (*portfolios*), **need to be evaluated** expresa necesidad pasiva formal.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "evaluate"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta tras la preposición 'to' en 'look forward to'.",
+    "content": {
+      "sentence": "Young violinists look forward to ___ for the national youth orchestra.",
+      "hint": "En 'look forward to', 'to' es preposición y exige '-ing'",
+      "options": ["auditioning", "audition", "auditioned", "be audition"]
+    },
+    "answer": "auditioning",
+    "accepted_answers": [],
+    "explanation_md": "Una trampa clásica B2: en **look forward to**, **to** es preposición, por lo que el verbo siguiente va obligatoriamente en **-ing** (**auditioning**).",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "audition"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal tras la locución preposicional 'In addition to'.",
+    "content": {
+      "incorrect_sentence": "In addition to attend the morning workshop, participants submit a reflection.",
+      "hint": "'In addition to' termina en preposición ('to'), así que exige gerundio."
+    },
+    "answer": "In addition to attending the morning workshop, participants submit a reflection.",
+    "accepted_answers": [],
+    "explanation_md": "Al igual que *object to* o *prior to*, **In addition to** siempre rige **verbo-ing** (**attending**).",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "workshop"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para explicar el método con 'by + gerundio'.",
+    "content": {
+      "words": ["calmly", "under", "excelled", "by", "pressure", "improvising", "She"],
+      "translation": "Ella sobresalió improvisando con calma bajo presión."
+    },
+    "answer": "She excelled by improvising calmly under pressure",
+    "accepted_answers": [],
+    "explanation_md": "**By + verbo-ing** (**by improvising**) explica el medio o la manera en que se logró el resultado.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "improvise"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe usando un gerundio pasivo con la palabra clave en mayúsculas (comienza con 'Novice writers...'):",
+    "content": {
+      "original_sentence": "Novice writers hate it when editors critique their drafts harshly.",
+      "keyword": "BEING"
+    },
+    "answer": "Novice writers hate being critiqued harshly by editors.",
+    "accepted_answers": [
+      "Novice writers hate having their drafts critiqued harshly by editors."
+    ],
+    "explanation_md": "Sustituimos *hate it when editors critique...* por el gerundio pasivo **hate being critiqued**.",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "critique"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término formativo y terapéutico con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "aptitude", "es": "aptitud o capacidad natural" },
+        { "en": "comprehension", "es": "comprensión" },
+        { "en": "therapy", "es": "terapia" },
+        { "en": "well-being", "es": "bienestar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave en textos sobre cognición, arte terapéutico y desarrollo personal.",
+    "grammar": null,
+    "vocab": "aptitude"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de aprendizaje y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Instead of memorizing isolated rules, learners improve comprehension by reading authentic essays.",
+      "options": [
+        "Instead of memorizing isolated rules, learners improve comprehension by reading authentic essays.",
+        "Instead to memorize isolated rules, learners avoid comprehension for reading essays.",
+        "In addition to memorize rules, learners stop reading authentic essays."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Instead of memorizing isolated rules, learners improve comprehension by reading authentic essays.",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **Instead of** como **by** son preposiciones y exigen **-ing** (**memorizing**, **reading**).",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "memorize"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'In addition to + -ing': Además de cuidar el bienestar emocional, el programa estimula la creatividad.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Además de cuidar el bienestar emocional, el programa estimula la creatividad."
+    },
+    "answer": "In addition to supporting emotional well-being, the program stimulates creativity.",
+    "accepted_answers": [
+      "In addition to caring for emotional well-being, the program stimulates creativity.",
+      "In addition to nurturing emotional well-being, the program stimulates creativity.",
+      "In addition to supporting emotional well-being, the programme stimulates creativity."
+    ],
+    "explanation_md": "**In addition to + -ing** (**supporting**) enlaza dos beneficios paralelos sin repetir cláusulas pesadas.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "well-being"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'contribute to + -ing'.",
+    "content": {
+      "audio_text": "Music therapy contributes to stimulating memory and reducing anxiety in clinics.",
+      "audio_asset_id": null,
+      "hint": "contributes to + verbo-ing and verbo-ing"
+    },
+    "answer": "Music therapy contributes to stimulating memory and reducing anxiety in clinics.",
+    "accepted_answers": [],
+    "explanation_md": "En **contribute to**, *to* es preposición; por ello tanto **stimulating** como **reducing** van en gerundio.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "stimulate"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura pasiva adecuada tras el verbo 'deserve'.",
+    "content": {
+      "sentence": "The arts center deserves ___ for making art therapy accessible to seniors.",
+      "hint": "'deserve' + infinitivo pasivo ('ser elogiado')",
+      "options": ["to be praised", "to praise", "praising", "been praised"]
+    },
+    "answer": "to be praised",
+    "accepted_answers": [],
+    "explanation_md": "**Deserve + to be + participio** (**to be praised**) expresa que alguien merece recibir reconocimiento (también admite *praising* en sentido pasivo, aunque *to be praised* es la opción más nítida).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "therapy"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo que sigue a 'objected to'.",
+    "content": {
+      "incorrect_sentence": "Several teachers objected to cut reading comprehension hours from the schedule.",
+      "hint": "En 'object to', 'to' es preposición, así que necesita '-ing'."
+    },
+    "answer": "Several teachers objected to cutting reading comprehension hours from the schedule.",
+    "accepted_answers": [],
+    "explanation_md": "**Object to** (*oponerse a*) lleva siempre gerundio (**objected to cutting**), jamás infinitivo simple.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "comprehension"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Condensa la razón usando la preposición clave en mayúsculas (comienza con 'They praised her...'):",
+    "content": {
+      "original_sentence": "They praised her because she showed strong aptitude for visual design.",
+      "keyword": "FOR"
+    },
+    "answer": "They praised her for showing strong aptitude for visual design.",
+    "accepted_answers": [],
+    "explanation_md": "**Praise someone for + -ing** (**for showing**) sustituye limpiamente a *because she showed*.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "aptitude"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para dar un consejo sobre evaluación artística.",
+    "content": {
+      "words": ["piece", "context", "its", "Before", "critiquing", "consider", "the"],
+      "translation": "Antes de hacer una crítica de la obra, considera su contexto."
+    },
+    "answer": "Before critiquing the piece consider its context",
+    "accepted_answers": ["Before critiquing the piece, consider its context"],
+    "explanation_md": "**Before + gerundio** (**Before critiquing**) funciona como cláusula preposicional temporal muy concisa.",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "critique"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el anuncio de formación y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Every trainee expects to be invited to the improvisation workshop after completing stage one.",
+      "options": [
+        "Every trainee expects to be invited to the improvisation workshop after completing stage one.",
+        "Every trainee expects inviting the improvisation workshop before stage one.",
+        "Every trainee objected to be invited to the workshop after completing stage one."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every trainee expects to be invited to the improvisation workshop after completing stage one.",
+    "accepted_answers": [],
+    "explanation_md": "Combina infinitivo pasivo (**expects to be invited**) y preposición + gerundio (**after completing**).",
+    "grammar": "b2-passive-gerunds-infinitives",
+    "vocab": "workshop"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'look forward to + -ing': Esperamos con entusiasmo memorizar menos listas y practicar más diálogos reales.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Esperamos con entusiasmo memorizar menos listas y practicar más diálogos reales."
+    },
+    "answer": "We look forward to memorizing fewer lists and practicing more real dialogues.",
+    "accepted_answers": [
+      "We are looking forward to memorizing fewer lists and practicing more real dialogues.",
+      "We're looking forward to memorizing fewer lists and practicing more real dialogues.",
+      "We look forward to memorising fewer lists and practising more real dialogues."
+    ],
+    "explanation_md": "Tras **look forward to**, ambos verbos coordinados conservan la forma en **-ing** (**memorizing ... and practicing**).",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "memorize"
+  },
+  {
+    "lesson_slug": "b2-u8-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el artículo sobre talleres de artes expresivas y bienestar, y responde.",
+    "content": {
+      "passage_md": "For years, community conservatories focused strictly on technical **aptitude**, forcing teenagers to **memorize** long pieces before **auditioning** for regional ensembles. Today, many directors **look forward to** integrating creative **therapy** into every weekend **workshop**. **In addition to** **stimulating** verbal **comprehension**, guided drama exercises encourage adults to **improvise** without fearing harsh judgment. Participants rarely mind **being critiqued** when facilitators model respectful dialogue first; in fact, most report **having gained** confidence and emotional **well-being** **by** **collaborating** openly across generations.",
+      "questions": [
+        {
+          "prompt": "What shift in approach is taking place at community conservatories?",
+          "options": [
+            "They are adding creative therapy and improvisation to workshops alongside technical training.",
+            "They are eliminating all auditions and verbal comprehension exercises.",
+            "They are requiring adults to memorize pieces under harsh judgment."
+          ],
+          "answer": "They are adding creative therapy and improvisation to workshops alongside technical training."
+        },
+        {
+          "prompt": "Why does the text use '-ing' in 'look forward to integrating' and 'In addition to stimulating'?",
+          "options": [
+            "Because 'to' acts as a preposition in both phrases and requires a gerund.",
+            "Because both phrases describe completed actions from childhood.",
+            "Because passive infinitives cannot follow prepositions."
+          ],
+          "answer": "Because 'to' acts as a preposition in both phrases and requires a gerund."
+        },
+        {
+          "prompt": "What does 'rarely mind being critiqued' tell us about workshop participants?",
+          "options": [
+            "They do not object to receiving constructive feedback when the tone is respectful.",
+            "They prefer critiquing facilitators harshly during auditions.",
+            "They refuse to attend workshops that include dialogue."
+          ],
+          "answer": "They do not object to receiving constructive feedback when the tone is respectful."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje reúne **preposición + -ing** (**before auditioning, look forward to integrating, in addition to stimulating, by collaborating**) y gerundio pasivo/perfecto (**being critiqued, having gained**).",
+    "grammar": "b2-preposition-plus-gerund-clauses",
+    "vocab": "stimulate"
   }
 ]

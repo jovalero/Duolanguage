@@ -86,6 +86,171 @@
     "grammar": "c1-inverted-third-mixed-conditionals",
     "vocab": "insolvency"
   },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la forma auxiliar correcta para encabezar este tercer condicional invertido.",
+    "content": {
+      "sentence": "___ regulators refused an emergency bailout, regional lenders would have collapsed overnight.",
+      "hint": "tercer condicional afirmativo sin 'if'",
+      "options": ["Had", "Were", "Should", "Would"]
+    },
+    "answer": "Had",
+    "accepted_answers": [],
+    "explanation_md": "Para omitir *if* en un tercer condicional afirmativo anteponemos **Had** directamente al sujeto (**Had regulators refused**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "bailout"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar un condicional invertido negativo sobre cesación de pagos.",
+    "content": {
+      "words": ["Had", "creditors", "intervened", "would", "defaulted", "have", "the", "not", "airline"],
+      "translation": "Si los acreedores no hubieran intervenido, la aerolínea habría caído en cesación de pagos."
+    },
+    "answer": "Had creditors not intervened, the airline would have defaulted.",
+    "accepted_answers": ["Had creditors not intervened the airline would have defaulted"],
+    "explanation_md": "En la prótasis negativa invertida, **not** se ubica entre el sujeto (**creditors**) y el participio (**intervened**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "default"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la cláusula principal del condicional contrafactual.",
+    "content": {
+      "incorrect_sentence": "Had it not been for coordinated fiscal relief, the downturn would deepened into a prolonged recession.",
+      "hint": "Falta el auxiliar 'have' entre 'would' y el participio 'deepened'."
+    },
+    "answer": "Had it not been for coordinated fiscal relief, the downturn would have deepened into a prolonged recession.",
+    "accepted_answers": [],
+    "explanation_md": "La apódosis de tercer condicional exige **would have + participio** (**would have deepened**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "recession"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud el análisis sobre liquidez bancaria.",
+    "content": {
+      "audio_text": "Had it not been for central bank liquidity injections, interbank lending would have frozen.",
+      "audio_asset_id": null,
+      "hint": "Had it not been for... , ... would have frozen."
+    },
+    "answer": "Had it not been for central bank liquidity injections, interbank lending would have frozen.",
+    "accepted_answers": ["Had it not been for central bank liquidity injections interbank lending would have frozen"],
+    "explanation_md": "**Had it not been for** introduce la causa contrafactual pasada que evitó la congelación del crédito interbancario.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "liquidity"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando un condicional mixto invertido (pasado -> presente).",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si los legisladores hubieran flexibilizado la austeridad antes, la demanda interna sería más fuerte hoy."
+    },
+    "answer": "Had lawmakers eased austerity earlier, domestic demand would be stronger today.",
+    "accepted_answers": [
+      "Had legislators eased austerity earlier, domestic demand would be stronger today.",
+      "Had policymakers eased austerity earlier, domestic demand would be stronger today."
+    ],
+    "explanation_md": "El condicional mixto invertido combina **Had + sujeto + participio** (causa pasada) con **would + infinitivo** (efecto presente).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "austerity"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto macroeconómico de nivel C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "bailout", "es": "rescate financiero" },
+        { "en": "recession", "es": "recesión económica" },
+        { "en": "liquidity", "es": "liquidez financiera" },
+        { "en": "austerity", "es": "austeridad fiscal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Terminología central de análisis financiero y política fiscal avanzada.",
+    "grammar": null,
+    "vocab": "bailout"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe el tercer condicional eliminando 'if' mediante la palabra clave indicada.",
+    "content": {
+      "original_sentence": "If the conglomerate had hedged against a cyclical downturn, it would have avoided layoffs.",
+      "keyword": "HAD"
+    },
+    "answer": "Had the conglomerate hedged against a cyclical downturn, it would have avoided layoffs.",
+    "accepted_answers": [],
+    "explanation_md": "Suprimir *If* y anteponer **Had** al sujeto eleva inmediatamente el registro de la prosa analítica.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "downturn"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe municipal y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "Had the treasury not secured bridge financing, the municipality would have defaulted on its bonds.",
+      "options": [
+        "Had the treasury not secured bridge financing, the municipality would have defaulted on its bonds.",
+        "Hadn't the treasury secured bridge financing, the municipality would have defaulted on its bonds.",
+        "Had the treasury not secured bridge financing, the municipality would defaulted on its bonds."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Had the treasury not secured bridge financing, the municipality would have defaulted on its bonds.",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que la forma invertida negativa jamás usa *Hadn't* al principio: siempre es **Had + sujeto + not + participio**.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "default"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una hipótesis contrafactual concisa con 'But for'.",
+    "content": {
+      "words": ["for", "But", "stimulus", "downturn", "deepened", "the", "would", "have"],
+      "translation": "De no haber sido por el estímulo, la desaceleración se habría profundizado."
+    },
+    "answer": "But for stimulus, the downturn would have deepened.",
+    "accepted_answers": ["But for stimulus the downturn would have deepened"],
+    "explanation_md": "**But for + sustantivo** reemplaza toda una cláusula con *Had it not been for* con gran economía verbal.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "downturn"
+  },
+  {
+    "lesson_slug": "c1-u2-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración contrafactual mixta encabezada por 'But for'.",
+    "content": {
+      "audio_text": "But for emergency fiscal relief, the economy would still be trapped in a severe recession.",
+      "audio_asset_id": null,
+      "hint": "But for... , ... would still be trapped..."
+    },
+    "answer": "But for emergency fiscal relief, the economy would still be trapped in a severe recession.",
+    "accepted_answers": ["But for emergency fiscal relief the economy would still be trapped in a severe recession"],
+    "explanation_md": "**But for** también funciona en condicionales mixtos con consecuencia presente (**would still be trapped**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "recession"
+  },
 
   {
     "lesson_slug": "c1-u2-l2",
@@ -167,6 +332,173 @@
     "explanation_md": "Colocaciones habituales: *unforeseen contingency, expedite approval, detrimental impact, foreseeable future*.",
     "grammar": null,
     "vocab": "foreseeable"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura hipotética con 'Were + sujeto + ...'.",
+    "content": {
+      "sentence": "Were trading blocs ___ retaliatory tariffs, manufacturing margins would shrink rapidly.",
+      "hint": "infinitivo con 'to' requerido tras 'Were + sujeto'",
+      "options": ["to impose", "impose", "imposed", "imposing"]
+    },
+    "answer": "to impose",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos léxicos en segundo condicional invertido es obligatorio el patrón **Were + sujeto + to + infinitivo**.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "tariff"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha la cláusula financiera y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Should currency volatility intensify this quarter, exporters will activate protective hedging clauses.",
+      "options": [
+        "Should currency volatility intensify this quarter, exporters will activate protective hedging clauses.",
+        "Should currency volatility intensifies this quarter, exporters will activate protective hedging clauses.",
+        "Were currency volatility intensify this quarter, exporters will activate protective hedging clauses."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Should currency volatility intensify this quarter, exporters will activate protective hedging clauses.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Should**, el verbo principal va en infinitivo sin *-s* (**intensify**) y la apódosis usa futuro real (**will activate**).",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "volatility"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 8,
+    "type": "rephrase",
+    "prompt": "Eleva el registro de la hipótesis usando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "If pension funds hedged against inflation shocks, long-term returns would stabilize.",
+      "keyword": "WERE"
+    },
+    "answer": "Were pension funds to hedge against inflation shocks, long-term returns would stabilize.",
+    "accepted_answers": [],
+    "explanation_md": "Sustituimos *If pension funds hedged* por **Were pension funds to hedge** para expresar cautela analítica.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "hedge"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal del verbo que sigue a 'Should' en la prótasis.",
+    "content": {
+      "incorrect_sentence": "Should supply hubs failed to diversify, single-region disruptions will remain detrimental.",
+      "hint": "Después de 'Should + sujeto', usa el verbo en forma base."
+    },
+    "answer": "Should supply hubs fail to diversify, single-region disruptions will remain detrimental.",
+    "accepted_answers": [],
+    "explanation_md": "**Should** funciona como auxiliar modal en el primer condicional formal, por lo que exige infinitivo base (**fail**).",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "diversify"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés redactando una cláusula contractual con 'Should'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En caso de que alguna disputa retrase el cierre, los fondos permanecerán en depósito en garantía."
+    },
+    "answer": "Should any dispute delay closing, the funds will remain in escrow.",
+    "accepted_answers": [
+      "Should any dispute delay the closing, the funds will remain in escrow.",
+      "Should any dispute delay closing, funds will remain held in escrow."
+    ],
+    "explanation_md": "**Should any dispute delay** expresa una contingencia posible con el tono jurídico propio de los contratos en inglés.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "escrow"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar una hipótesis invertida sobre aranceles.",
+    "content": {
+      "words": ["to", "tariffs", "exporters", "Were", "surge", "would", "suffer"],
+      "translation": "Si los aranceles llegaran a dispararse, los exportadores sufrirían."
+    },
+    "answer": "Were tariffs to surge, exporters would suffer.",
+    "accepted_answers": ["Were tariffs to surge exporters would suffer"],
+    "explanation_md": "El patrón **Were + sujeto + to + verbo** introduce una eventualidad hipotética en el presente o futuro.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "tariff"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha con atención y transcribe la hipótesis financiera.",
+    "content": {
+      "audio_text": "Were institutional investors to hedge currency exposure, quarterly returns would remain predictable.",
+      "audio_asset_id": null,
+      "hint": "Were institutional investors to hedge..."
+    },
+    "answer": "Were institutional investors to hedge currency exposure, quarterly returns would remain predictable.",
+    "accepted_answers": ["Were institutional investors to hedge currency exposure quarterly returns would remain predictable"],
+    "explanation_md": "Observa la simetría entre **Were... to hedge** en la condición y **would remain** en la consecuencia.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "hedge"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando la fórmula presente 'Were it not for'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "De no ser por los topes regulatorios, la volatilidad cambiaria sería perjudicial para las exportaciones."
+    },
+    "answer": "Were it not for regulatory caps, currency volatility would be detrimental to exports.",
+    "accepted_answers": [
+      "Were it not for the regulatory caps, currency volatility would be detrimental to exports."
+    ],
+    "explanation_md": "**Were it not for + sustantivo** equivale a *If it were not for* para circunstancias vigentes en el presente.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "volatility"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura faltante en el segundo condicional invertido.",
+    "content": {
+      "incorrect_sentence": "Were the buyer fail to fund the escrow account on time, the merger agreement would lapse.",
+      "hint": "Inserta 'to' antes del verbo 'fail'."
+    },
+    "answer": "Were the buyer to fail to fund the escrow account on time, the merger agreement would lapse.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de *Should + sujeto + infinitivo sin 'to'*, la inversión con **Were** exige **to** antes del verbo léxico (**Were the buyer to fail**).",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "escrow"
+  },
+  {
+    "lesson_slug": "c1-u2-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación estratégica y elige la opción correcta.",
+    "content": {
+      "audio_text": "Should regional suppliers diversify early, sudden border delays will prove far less detrimental.",
+      "options": [
+        "Should regional suppliers diversify early, sudden border delays will prove far less detrimental.",
+        "Should regional suppliers to diversify early, sudden border delays will prove far less detrimental.",
+        "Were regional suppliers diversify early, sudden border delays will prove far less detrimental."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Should regional suppliers diversify early, sudden border delays will prove far less detrimental.",
+    "accepted_answers": [],
+    "explanation_md": "**Should + sujeto** nunca lleva *to* delante del infinitivo (**diversify**).",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "diversify"
   },
 
   {
@@ -264,23 +596,714 @@
   {
     "lesson_slug": "c1-u2-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una nota de evaluación de riesgos (120-200 palabras) para un comité de inversiones sobre la expansión de una red ferroviaria de carga. Emplea inversiones con 'Should', 'Were... to' y 'Had... (not)'.",
+    "type": "rephrase",
+    "prompt": "Transforma este tercer condicional en registro ejecutivo utilizando la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Dominio contrastivo de Should (futuro posible), Were... to (segundo condicional) y Had... (tercer condicional)",
-        "Precisión léxica en vocabulario financiero y operativo (viability, mitigate, contingency, contingent on)",
-        "Cohesión lógica entre lecciones pasadas y proyecciones futuras"
+      "original_sentence": "If regulators had intervened earlier, they could have forestalled severe liquidity bottlenecks.",
+      "keyword": "HAD"
+    },
+    "answer": "Had regulators intervened earlier, they could have forestalled severe liquidity bottlenecks.",
+    "accepted_answers": [],
+    "explanation_md": "Al suprimir *If*, anteponemos **Had** a **regulators** para construir el tercer condicional invertido con estilo formal.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "forestall"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la hipótesis formal sobre disciplina presupuestaria.",
+    "content": {
+      "sentence": "Were parliament ___ stricter fiscal rules, sovereign borrowing costs would ease.",
+      "hint": "infinitivo con 'to' tras 'Were + sujeto'",
+      "options": ["to pass", "pass", "passed", "passing"]
+    },
+    "answer": "to pass",
+    "accepted_answers": [],
+    "explanation_md": "Con un verbo dinámico como *pass*, el segundo condicional invertido requiere **Were + sujeto + to + infinitivo**.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "fiscal"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la negación del tercer condicional invertido.",
+    "content": {
+      "incorrect_sentence": "Hadn't monetary tightening begun sooner, inflationary pressures might not have persisted.",
+      "hint": "Separa 'Had' y 'not' colocando el sujeto en medio."
+    },
+    "answer": "Had monetary tightening not begun sooner, inflationary pressures might not have persisted.",
+    "accepted_answers": [],
+    "explanation_md": "En la inversión contrafactual negativa nunca se contrae *Hadn't*; la negación **not** va siempre después del sujeto.",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "inflationary"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis bancario y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Were it not for stress-test mandates, bank solvency ratios would remain dangerously untested.",
+      "options": [
+        "Were it not for stress-test mandates, bank solvency ratios would remain dangerously untested.",
+        "Were not it for stress-test mandates, bank solvency ratios would remain dangerously untested.",
+        "Had it not for stress-test mandates, bank solvency ratios would remain dangerously untested."
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "RISK ASSESSMENT BRIEF: NORTHERN FREIGHT CORRIDOR\n\nCommercial viability of Phase II remains strictly contingent on timely customs harmonization across border terminals. Should steel prices surge above current projections in the foreseeable future, our dedicated contingency reserve will absorb initial capital overruns without jeopardizing senior debt service.\n\nNevertheless, regulatory governance risks warrant heightened caution. Were the transport ministry to postpone electrification subsidies beyond next spring, operating margins would narrow to precarious levels within two quarters. Conversely, were regional authorities to expedite environmental permitting, institutional co-investors could mitigate refinancing costs and forestall liquidity bottlenecks significantly.\n\nExperience from Phase I underscores the value of early hedging: had our procurement team not locked in fixed-rate locomotive contracts two years ago, inflationary pressures would have proved detrimental to the entire consortium and triggered potential insolvency among smaller subcontractors. We therefore recommend conditional approval subject to binding quarterly liquidity reviews."
+      "audio_asset_id": null
+    },
+    "answer": "Were it not for stress-test mandates, bank solvency ratios would remain dangerously untested.",
+    "accepted_answers": [],
+    "explanation_md": "El orden invariable de la locución presente es **Were it not for** + sintagma nominal.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "solvency"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar un condicional mixto invertido sobre apalancamiento.",
+    "content": {
+      "words": ["Had", "banks", "curbed", "excessive", "leverage", "fewer", "borrowers", "would", "suffer", "today"],
+      "translation": "Si los bancos hubieran frenado el apalancamiento excesivo, menos prestatarios sufrirían hoy."
+    },
+    "answer": "Had banks curbed excessive leverage, fewer borrowers would suffer today.",
+    "accepted_answers": ["Had banks curbed excessive leverage fewer borrowers would suffer today"],
+    "explanation_md": "La prótasis en pasado invertido (**Had banks curbed**) se combina con una consecuencia presente (**would suffer today**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "leverage"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando 'Should' para expresar una contingencia de gasto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En caso de que el gasto de capital supere las previsiones, será obligatoria la aprobación del consejo."
+    },
+    "answer": "Should capital expenditure exceed forecasts, board approval will be mandatory.",
+    "accepted_answers": [
+      "Should capital expenditure exceed the forecasts, board approval will be mandatory.",
+      "Should capital expenditure surpass forecasts, board approval will be mandatory."
+    ],
+    "explanation_md": "**Should + capital expenditure + exceed** formula una condición presupuestaria formal con total concisión.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "expenditure"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término financiero y presupuestario con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "fiscal", "es": "fiscal / presupuestario" },
+        { "en": "solvency", "es": "solvencia financiera" },
+        { "en": "leverage", "es": "apalancamiento financiero" },
+        { "en": "expenditure", "es": "gasto corporativo o público" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Combinar los tres planos temporales de la inversión condicional demuestra control sintáctico pleno de nivel C1.",
+    "explanation_md": "Vocabulario técnico indispensable para informes ejecutivos y dictámenes de inversión.",
+    "grammar": null,
+    "vocab": "fiscal"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la hipótesis histórica invertida sobre estanflación.",
+    "content": {
+      "audio_text": "Had energy shocks coincided with stagnant wages, stagflation would have returned rapidly.",
+      "audio_asset_id": null,
+      "hint": "Had + sujeto + participio... , ... would have returned"
+    },
+    "answer": "Had energy shocks coincided with stagnant wages, stagflation would have returned rapidly.",
+    "accepted_answers": ["Had energy shocks coincided with stagnant wages stagflation would have returned rapidly"],
+    "explanation_md": "La inversión con **Had** sustituye a *If energy shocks had coincided* en textos macroeconómicos.",
     "grammar": "c1-inverted-third-mixed-conditionals",
-    "vocab": "forestall"
+    "vocab": "stagflation"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Selecciona la preposición condicional que completa la oración contrafactual.",
+    "content": {
+      "sentence": "___ for emergency recapitalization, two regional lenders would have lost solvency.",
+      "hint": "equivale a 'De no haber sido por'",
+      "options": ["But", "Were", "Should", "Unless"]
+    },
+    "answer": "But",
+    "accepted_answers": [],
+    "explanation_md": "**But for + sintagma nominal** equivale a *Had it not been for* seguido de una apódosis en pasado (*would have lost*).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "solvency"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 14,
+    "type": "rephrase",
+    "prompt": "Reescribe en segundo condicional invertido usando la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "If policymakers ignored supply shocks, stagflation would become a serious threat.",
+      "keyword": "WERE"
+    },
+    "answer": "Were policymakers to ignore supply shocks, stagflation would become a serious threat.",
+    "accepted_answers": [],
+    "explanation_md": "**Were policymakers to ignore** proyecta un escenario hipotético con tono cauteloso y formal.",
+    "grammar": "c1-inverted-first-second-conditionals",
+    "vocab": "stagflation"
+  },
+  {
+    "lesson_slug": "c1-u2-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud el análisis retrospectivo sobre inflación.",
+    "content": {
+      "audio_text": "Had subsidies been withdrawn abruptly, inflationary expectations would have surged.",
+      "audio_asset_id": null,
+      "hint": "Inversión pasiva con 'Had + sujeto + been + participio'"
+    },
+    "answer": "Had subsidies been withdrawn abruptly, inflationary expectations would have surged.",
+    "accepted_answers": ["Had subsidies been withdrawn abruptly inflationary expectations would have surged"],
+    "explanation_md": "En voz pasiva invertida del tercer condicional, colocamos **Had** antes del sujeto y mantenemos **been + participio** (**been withdrawn**).",
+    "grammar": "c1-inverted-third-mixed-conditionals",
+    "vocab": "inflationary"
+  },
+
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la conjunción condicional analítica que introduce una premisa razonable.",
+    "content": {
+      "sentence": "___ the stimulus reaches small manufacturers, regional employment should rebound.",
+      "hint": "significa 'Suponiendo que'",
+      "options": ["Assuming", "Unless", "Without", "Whether"]
+    },
+    "answer": "Assuming",
+    "accepted_answers": [],
+    "explanation_md": "**Assuming (that)** introduce una hipótesis operativa de partida en análisis económicos.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "stimulus"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Condensa la segunda oración mediante elipsis condicional usando la palabra clave.",
+    "content": {
+      "original_sentence": "The trade deficit may widen this autumn; if it widens, policymakers will revisit export credits.",
+      "keyword": "SO"
+    },
+    "answer": "The trade deficit may widen this autumn; if so, policymakers will revisit export credits.",
+    "accepted_answers": [],
+    "explanation_md": "**if so** sustituye toda la proposición afirmativa previa (*if it widens*) evitando repeticiones innecesarias.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "deficit"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal de la cláusula introducida por 'Provided'.",
+    "content": {
+      "incorrect_sentence": "Provided the budget will post a primary surplus, sovereign ratings could be upgraded.",
+      "hint": "Tras 'Provided (that)' no se usa futuro 'will', sino presente simple."
+    },
+    "answer": "Provided the budget posts a primary surplus, sovereign ratings could be upgraded.",
+    "accepted_answers": [],
+    "explanation_md": "Al igual que *if*, **Provided (that)** rige presente simple (**posts**) con referencia futura.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "surplus"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una condición contrafactual concisa con 'Without'.",
+    "content": {
+      "words": ["subsidies", "rural", "Without", "cooperatives", "would", "struggle", "targeted"],
+      "translation": "Sin subsidios focalizados, las cooperativas rurales pasarían apuros."
+    },
+    "answer": "Without targeted subsidies, rural cooperatives would struggle.",
+    "accepted_answers": ["Without targeted subsidies rural cooperatives would struggle"],
+    "explanation_md": "**Without + sintagma nominal** condensa una prótasis negativa (*If there were no targeted subsidies*).",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "subsidy"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario cambiario y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Even supposing currency depreciation boosts exports, imported industrial machinery grows markedly costlier.",
+      "options": [
+        "Even supposing currency depreciation boosts exports, imported industrial machinery grows markedly costlier.",
+        "Even suppose currency depreciation boosts exports, imported industrial machinery grows markedly costlier.",
+        "Even supposing currency depreciation to boost exports, imported industrial machinery grows markedly costlier."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Even supposing currency depreciation boosts exports, imported industrial machinery grows markedly costlier.",
+    "accepted_answers": [],
+    "explanation_md": "**Even supposing (that)** admite verbo finito en presente (**boosts**) para conceder una premisa hipotética antes de matizarla.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "depreciation"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando la locución enfática 'without so much as'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los inspectores congelaron la asignación de capital sin siquiera emitir un memorando preliminar."
+    },
+    "answer": "Inspectors froze capital allocation without so much as issuing a preliminary memo.",
+    "accepted_answers": [
+      "The inspectors froze capital allocation without so much as issuing a preliminary memo.",
+      "Inspectors froze the capital allocation without so much as issuing a preliminary memorandum."
+    ],
+    "explanation_md": "**without so much as + -ing / sustantivo** (*sin siquiera...*) enfatiza la ausencia total de una acción esperada.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "allocation"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha con atención y transcribe la oración introducida por 'Given'.",
+    "content": {
+      "audio_text": "Given a stricter productivity benchmark, lagging divisions must modernize their workflows.",
+      "audio_asset_id": null,
+      "hint": "Given + sintagma nominal"
+    },
+    "answer": "Given a stricter productivity benchmark, lagging divisions must modernize their workflows.",
+    "accepted_answers": ["Given a stricter productivity benchmark lagging divisions must modernize their workflows"],
+    "explanation_md": "**Given + sintagma nominal** condensa una premisa fáctica o condicional (*Teniendo en cuenta / Dado un criterio más estricto...*).",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "benchmark"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término macroeconómico con su traducción precisa.",
+    "content": {
+      "pairs": [
+        { "en": "stimulus", "es": "estímulo económico" },
+        { "en": "deficit", "es": "déficit" },
+        { "en": "surplus", "es": "superávit" },
+        { "en": "stagnation", "es": "estancamiento económico" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Pares conceptuales frecuentes en análisis presupuestarios y reseñas de coyuntura.",
+    "grammar": null,
+    "vocab": "stimulus"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la partícula que introduce la condición analítica correcta.",
+    "content": {
+      "sentence": "___ the licensing tier remains lucrative, institutional investors will retain their stakes.",
+      "hint": "significa 'Suponiendo que'",
+      "options": ["Assuming", "Without", "If not", "Despite"]
+    },
+    "answer": "Assuming",
+    "accepted_answers": [],
+    "explanation_md": "**Assuming (that) + cláusula** introduce el supuesto necesario para que se mantengan las participaciones.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "lucrative"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el participio en la elipsis condicional 'if not...'.",
+    "content": {
+      "incorrect_sentence": "Productivity growth has slowed; if not reversing, prolonged stagnation threatens living standards.",
+      "hint": "Usa el participio pasivo 'reversed' tras 'if not'."
+    },
+    "answer": "Productivity growth has slowed; if not reversed, prolonged stagnation threatens living standards.",
+    "accepted_answers": [],
+    "explanation_md": "La elipsis **if not reversed** equivale a *if this slowdown is not reversed*, por lo que requiere participio pasivo (**reversed**).",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "stagnation"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando una conjunción condicional formal al inicio con la palabra clave.",
+    "content": {
+      "original_sentence": "Bond markets absorb debt smoothly as long as monetary policy stays predictable.",
+      "keyword": "PROVIDED"
+    },
+    "answer": "Provided monetary policy stays predictable, bond markets absorb debt smoothly.",
+    "accepted_answers": [
+      "Provided that monetary policy stays predictable, bond markets absorb debt smoothly."
+    ],
+    "explanation_md": "**Provided (that)** reemplaza a *as long as* con un matiz más formal y contractual.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "monetary"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una oración con 'Without so much as'.",
+    "content": {
+      "words": ["Without", "so", "much", "warning", "they", "froze", "as", "a", "allocation"],
+      "translation": "Sin siquiera una advertencia, congelaron la asignación."
+    },
+    "answer": "Without so much as a warning, they froze allocation.",
+    "accepted_answers": ["Without so much as a warning they froze allocation"],
+    "explanation_md": "La locución **Without so much as a + sustantivo** equivale a una condición extrema negada (*sin ni siquiera...*).",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "allocation"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe fiscal y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "The treasury expects a fiscal surplus next year; if not, discretionary grants will pause.",
+      "options": [
+        "The treasury expects a fiscal surplus next year; if not, discretionary grants will pause.",
+        "The treasury expects a fiscal surplus next year; if no, discretionary grants will pause.",
+        "The treasury expects a fiscal surplus next year; if so not, discretionary grants will pause."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The treasury expects a fiscal surplus next year; if not, discretionary grants will pause.",
+    "accepted_answers": [],
+    "explanation_md": "La elipsis condicional negativa fija es **if not** (nunca *if no* ni *if so not*).",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "surplus"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la condición sobre política monetaria.",
+    "content": {
+      "audio_text": "Provided monetary tightening remains gradual, corporate borrowers can refinance without acute distress.",
+      "audio_asset_id": null,
+      "hint": "Provided + cláusula en presente"
+    },
+    "answer": "Provided monetary tightening remains gradual, corporate borrowers can refinance without acute distress.",
+    "accepted_answers": ["Provided monetary tightening remains gradual corporate borrowers can refinance without acute distress"],
+    "explanation_md": "**Provided** introduce una condición indispensable para que los prestatarios refinancien sin estrés financiero.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "monetary"
+  },
+  {
+    "lesson_slug": "c1-u2-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés iniciando la oración con 'Assuming'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Suponiendo que la depreciación sea temporal, los márgenes minoristas deberían recuperarse."
+    },
+    "answer": "Assuming depreciation proves temporary, retail margins should recover.",
+    "accepted_answers": [
+      "Assuming that depreciation is temporary, retail margins should recover.",
+      "Assuming depreciation is temporary, retail margins should recover."
+    ],
+    "explanation_md": "Tras **Assuming (that)** empleamos presente simple (**proves / is**) aunque la evolución sea incierta.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "depreciation"
+  },
+
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar modal que expresa obstinación o insistencia dentro de la cláusula con 'If'.",
+    "content": {
+      "sentence": "If traders ___ chase speculative bubbles without reserves, sharp corrections remain inevitable.",
+      "hint": "matiz de obstinación o empeño en presente",
+      "options": ["will", "would have", "are to be", "had"]
+    },
+    "answer": "will",
+    "accepted_answers": [],
+    "explanation_md": "En nivel C1, **If + sujeto + will + infinitivo** expresa insistencia u obstinación (*si se empeñan en...*).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "speculative"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la hipótesis eventual destacando pura casualidad con la palabra clave.",
+    "content": {
+      "original_sentence": "If borrowers by chance pledge illiquid collateral, underwriters demand higher haircuts.",
+      "keyword": "HAPPEN"
+    },
+    "answer": "Should borrowers happen to pledge illiquid collateral, underwriters demand higher haircuts.",
+    "accepted_answers": [
+      "If borrowers should happen to pledge illiquid collateral, underwriters demand higher haircuts."
+    ],
+    "explanation_md": "**Should + sujeto + happen to + infinitivo** enfatiza que la situación es poco probable o puramente fortuita.",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "collateral"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar modal en esta hipótesis cautelar sobre rendimientos de bonos.",
+    "content": {
+      "incorrect_sentence": "If bond yields would climb above five percent tomorrow, equity valuations may recalibrate.",
+      "hint": "Sustituye 'would' por el modal de eventualidad 'should'."
+    },
+    "answer": "If bond yields should climb above five percent tomorrow, equity valuations may recalibrate.",
+    "accepted_answers": [],
+    "explanation_md": "**would** no se usa en la cláusula de *if* para mera eventualidad; allí corresponde **should** (*If bond yields should climb...*).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "yield"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para redactar una petición cortés con 'If + would'.",
+    "content": {
+      "words": ["If", "you", "would", "kindly", "review", "the", "procurement", "annex", "we", "can", "finalize"],
+      "translation": "Si tuviera la amabilidad de revisar el anexo de contratación, podemos finalizar."
+    },
+    "answer": "If you would kindly review the procurement annex, we can finalize.",
+    "accepted_answers": ["If you would kindly review the procurement annex we can finalize"],
+    "explanation_md": "**If you would (kindly) + infinitivo** es una fórmula epistolar de cortesía completamente gramatical en inglés C1.",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "procurement"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el escenario de reestructuración y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Assuming creditors agree to restructure maturities, the utility avoids liquidation; if not, receivership looms.",
+      "options": [
+        "Assuming creditors agree to restructure maturities, the utility avoids liquidation; if not, receivership looms.",
+        "Assuming creditors will agree to restructure maturities, the utility avoids liquidation; if not, receivership looms.",
+        "Assuming creditors agree to restructure maturities, the utility avoids liquidation; if no, receivership looms."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Assuming creditors agree to restructure maturities, the utility avoids liquidation; if not, receivership looms.",
+    "accepted_answers": [],
+    "explanation_md": "Combinamos **Assuming + presente simple** (*agree*) con la elipsis negativa **if not**.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "restructure"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'If + will not' con matiz de negativa u obstinación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si los sindicatos bancarios se niegan a suscribir la infraestructura costera, los bonos municipales se estancan."
+    },
+    "answer": "If banking syndicates will not underwrite coastal infrastructure, municipal bonds stall.",
+    "accepted_answers": [
+      "If banking syndicates won't underwrite coastal infrastructure, municipal bonds stall.",
+      "If bank syndicates will not underwrite coastal infrastructure, municipal bonds stall."
+    ],
+    "explanation_md": "**If + sujeto + will not + infinitivo** expresa negativa deliberada (*si rehúsan suscribir...*).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "underwrite"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la condición financiera sobre amortización.",
+    "content": {
+      "audio_text": "Provided the firm can amortize tooling costs over eight years, unit economics improve.",
+      "audio_asset_id": null,
+      "hint": "Provided + sujeto + can + amortize"
+    },
+    "answer": "Provided the firm can amortize tooling costs over eight years, unit economics improve.",
+    "accepted_answers": ["Provided the firm can amortize tooling costs over eight years unit economics improve"],
+    "explanation_md": "**Provided** delimita el supuesto contable bajo el cual mejora la rentabilidad unitaria.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "amortize"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Vincula cada término financiero avanzado con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "speculative", "es": "especulativo" },
+        { "en": "collateral", "es": "garantía prendaria" },
+        { "en": "yield", "es": "rendimiento financiero" },
+        { "en": "procurement", "es": "contratación pública o corporativa" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos de uso diario en mercados de capitales, tesorería y licitaciones.",
+    "grammar": null,
+    "vocab": "speculative"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la fórmula cortés en un memorando dirigido al comité de crédito.",
+    "content": {
+      "sentence": "If you ___ be so kind as to adopt a prudent reserve buffer, analysts would concur.",
+      "hint": "modal de cortesía dentro de 'If you...'",
+      "options": ["would", "will have", "were to", "had"]
+    },
+    "answer": "would",
+    "accepted_answers": [],
+    "explanation_md": "**If you would be so kind as to + infinitivo** combina cortesía diplomática con una apódosis en condicional (**would concur**).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "prudent"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal tras 'will' en esta advertencia sobre insostenibilidad fiscal.",
+    "content": {
+      "incorrect_sentence": "If subsidies will kept expanding unchecked, debt service becomes unsustainable.",
+      "hint": "Después del modal 'will' el verbo va en infinitivo sin '-ed'."
+    },
+    "answer": "If subsidies will keep expanding unchecked, debt service becomes unsustainable.",
+    "accepted_answers": [],
+    "explanation_md": "En el uso modal insistente **If + sujeto + will + infinitivo**, el verbo principal va en forma base (**keep**).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "unsustainable"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formular una eventualidad fortuita con 'Should... happen to'.",
+    "content": {
+      "words": ["happen", "Should", "growth", "to", "accelerate", "the", "trajectory", "brightens"],
+      "translation": "Si por casualidad el crecimiento llegara a acelerarse, la trayectoria mejora."
+    },
+    "answer": "Should growth happen to accelerate, the trajectory brightens.",
+    "accepted_answers": ["Should growth happen to accelerate the trajectory brightens"],
+    "explanation_md": "**Should + sujeto + happen to + infinitivo** atenúa aún más la probabilidad de la hipótesis.",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "trajectory"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Condensa la condición usando la preposición participial indicada.",
+    "content": {
+      "original_sentence": "Because regulators enforce prudent capital ratios, regional banks can absorb moderate shocks.",
+      "keyword": "GIVEN"
+    },
+    "answer": "Given prudent capital ratios, regional banks can absorb moderate shocks.",
+    "accepted_answers": [
+      "Given that regulators enforce prudent capital ratios, regional banks can absorb moderate shocks."
+    ],
+    "explanation_md": "**Given + sintagma nominal** sintetiza una premisa fáctica con elegancia ejecutiva.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "prudent"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia de tesorería y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "If executives will disregard liquidity warnings, debt service soon becomes unsustainable.",
+      "options": [
+        "If executives will disregard liquidity warnings, debt service soon becomes unsustainable.",
+        "If executives will disregarding liquidity warnings, debt service soon becomes unsustainable.",
+        "If executives would to disregard liquidity warnings, debt service soon becomes unsustainable."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If executives will disregard liquidity warnings, debt service soon becomes unsustainable.",
+    "accepted_answers": [],
+    "explanation_md": "**will disregard** en la cláusula con *if* transmite obstinación o persistencia imprudente.",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "unsustainable"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando 'Assuming' en la premisa inicial.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Suponiendo que la trayectoria fiscal se estabilice, la deuda soberana atraerá capital a largo plazo."
+    },
+    "answer": "Assuming the fiscal trajectory stabilizes, sovereign debt will attract long-term capital.",
+    "accepted_answers": [
+      "Assuming that the fiscal trajectory stabilizes, sovereign debt will attract long-term capital."
+    ],
+    "explanation_md": "**Assuming + presente simple** (*stabilizes*) proyecta una condición macroeconómica realista.",
+    "grammar": "c1-supposing-provided-assuming-ellipsis",
+    "vocab": "trajectory"
+  },
+  {
+    "lesson_slug": "c1-u2-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis de estrategia financiera y responde las preguntas de comprensión.",
+    "content": {
+      "passage_md": "If municipal issuers will chase speculative yields without collateral buffers, refinancing cycles remain unsustainable. Should quarterly tax receipts happen to fall short of targets, underwriters demand immediate liquidity covenants; if so, infrastructure procurement stalls. Assuming regional utilities agree to restructure maturities and amortize capital upgrades over a decade, credit ratings stabilize. If not, prudent lenders withhold long-term credit lines until the fiscal trajectory improves. If you would review the revised tender schedule, the syndicate can finalize terms by Friday.",
+      "questions": [
+        {
+          "prompt": "What triggers immediate liquidity covenants from underwriters?",
+          "options": [
+            "Quarterly tax receipts falling short of targets",
+            "Utilities amortizing capital upgrades over a decade",
+            "Syndicates finalizing terms by Friday"
+          ],
+          "answer": "Quarterly tax receipts falling short of targets"
+        },
+        {
+          "prompt": "Under what condition do credit ratings stabilize?",
+          "options": [
+            "If regional utilities restructure maturities and amortize upgrades over ten years",
+            "If municipal issuers pursue speculative yields without collateral",
+            "If prudent lenders immediately cancel all infrastructure procurement"
+          ],
+          "answer": "If regional utilities restructure maturities and amortize upgrades over ten years"
+        },
+        {
+          "prompt": "What does the phrase 'If not' refer to in the passage?",
+          "options": [
+            "If regional utilities fail to restructure maturities and amortize upgrades",
+            "If underwriters refuse to impose liquidity covenants",
+            "If quarterly tax receipts exceed fiscal targets"
+          ],
+          "answer": "If regional utilities fail to restructure maturities and amortize upgrades"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje combina **If... will** (obstinación), **Should... happen to** (eventualidad), **Assuming** (premisa), **if so / if not** (elipsis) y **If you would** (cortesía formal).",
+    "grammar": "c1-mixed-temporal-hypotheticals-c1",
+    "vocab": "collateral"
   }
 ]

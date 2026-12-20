@@ -56,7 +56,19 @@
   {
     "slug": "b2-u10-concession-linkers-exam",
     "position": 10,
-    "title": "Argumentación, Concesión y Examen Final B2",
-    "description": "Construye ensayos equilibrados con conectores de contraste y concesión ('despite', 'whereas', 'nevertheless') y supera la evaluación certificadora MCER B2."
+    "title": "Argumentación, Concesión, Causa y Propósito",
+    "description": "Conecta ideas opuestas, explica causas formales, expresa propósito y sintetiza argumentos sólidos en ensayos y debates B2."
+  },
+  {
+    "slug": "b2-u11-noun-phrases-quantifiers-phrasals",
+    "position": 11,
+    "title": "Precisión Nominal, Cuantificación y Phrasal Verbs",
+    "description": "Evita falsos plurales en incontables abstractos, domina la concordancia con cuantificadores y maneja phrasal verbs de tres palabras."
+  },
+  {
+    "slug": "b2-u12-articles-comparison-pragmatics-exam",
+    "position": 12,
+    "title": "Registro Académico, Cortesía y Examen Final B2",
+    "description": "Perfecciona el artículo cero en referencia genérica, usa comparativos proporcionales y supera el Examen Final B2."
   }
 ]

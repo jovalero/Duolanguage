@@ -7,7 +7,12 @@
     "content": {
       "sentence": "While the 1997 summit failed to bind all emitters, it ___ establish a historic diplomatic watershed.",
       "hint": "auxiliar enfático afirmativo de Past Simple",
-      "options": ["did", "was", "had", "would"]
+      "options": [
+        "did",
+        "was",
+        "had",
+        "would"
+      ]
     },
     "answer": "did",
     "accepted_answers": [],
@@ -76,10 +81,22 @@
     "prompt": "Vincula cada concepto retórico de nivel C1 con su equivalente en español.",
     "content": {
       "pairs": [
-        { "en": "eloquence", "es": "elocuencia" },
-        { "en": "antithesis", "es": "antítesis" },
-        { "en": "candor", "es": "franqueza" },
-        { "en": "watershed", "es": "punto de inflexión" }
+        {
+          "en": "eloquence",
+          "es": "elocuencia"
+        },
+        {
+          "en": "antithesis",
+          "es": "antítesis"
+        },
+        {
+          "en": "candor",
+          "es": "franqueza"
+        },
+        {
+          "en": "watershed",
+          "es": "punto de inflexión"
+        }
       ]
     },
     "answer": null,
@@ -88,7 +105,208 @@
     "grammar": null,
     "vocab": "candor"
   },
-
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar el ritmo oratorio y el paralelismo en un discurso inaugural.",
+    "content": {
+      "words": [
+        "address",
+        "force",
+        "cadence",
+        "gave",
+        "Measured",
+        "her",
+        "unforgettable",
+        "clauses",
+        "parallel",
+        "and"
+      ],
+      "translation": "La cadencia mesurada y las cláusulas paralelas dieron a su discurso una fuerza inolvidable."
+    },
+    "answer": "Measured cadence and parallel clauses gave her address unforgettable force.",
+    "accepted_answers": [
+      "Measured cadence and parallel clauses gave her address unforgettable force"
+    ],
+    "explanation_md": "**Measured cadence** (*cadencia mesurada*) combina con *parallel clauses* para describir el ritmo clásico de la oratoria C1.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "cadence"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando antítesis paralela y el sustantivo \"eulogy\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En su elogio fúnebre, no alabó sus títulos, sino su firme humanidad."
+    },
+    "answer": "In his eulogy, he praised not her titles, but her steadfast humanity.",
+    "accepted_answers": [
+      "In her eulogy, she praised not her titles, but her steadfast humanity.",
+      "In his eulogy, he praised not his titles, but his steadfast humanity."
+    ],
+    "explanation_md": "La estructura antitética **praised not X, but Y** produce simetría rítmica sin perder concisión.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "eulogy"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con \"do\" enfático y \"peroration\".",
+    "content": {
+      "audio_text": "Her stirring peroration did summon citizens to defend open inquiry.",
+      "audio_asset_id": null,
+      "hint": "Usa el auxiliar enfático 'did' y el sustantivo 'peroration'"
+    },
+    "answer": "Her stirring peroration did summon citizens to defend open inquiry.",
+    "accepted_answers": [
+      "Her stirring peroration did summon citizens to defend open inquiry"
+    ],
+    "explanation_md": "**Peroration** designa el cierre solemne de un discurso, reforzado aquí por **did summon**.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "peroration"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el sustantivo que nombra el arte de la persuasión estructurada y la simetría verbal.",
+    "content": {
+      "sentence": "Classical ___ balances reasoned proof with rhythmic symmetry and moral clarity.",
+      "hint": "'retórica'",
+      "options": [
+        "rhetoric",
+        "candor",
+        "watershed",
+        "antithesis"
+      ]
+    },
+    "answer": "rhetoric",
+    "accepted_answers": [],
+    "explanation_md": "**Classical rhetoric** alude a la disciplina argumentativa que une prueba lógica (*logos*), credibilidad (*ethos*) y ritmo.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "rhetoric"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe destacando el recurso retórico de tres miembros mediante la palabra clave.",
+    "content": {
+      "original_sentence": "Experienced speakers use a three-part series of infinitives—to listen, to learn, and to lead—to anchor their message.",
+      "keyword": "TRIAD"
+    },
+    "answer": "Experienced speakers use a memorable triad—to listen, to learn, and to lead—to anchor their message.",
+    "accepted_answers": [
+      "Experienced speakers rely on a triad—to listen, to learn, and to lead—to anchor their message."
+    ],
+    "explanation_md": "Una **triad** (*tríada retórica*) agrupa tres miembros paralelos de idéntica categoría gramatical.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "triad"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre ritmo oratorio y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Without deliberate cadence, even noble arguments lose persuasive momentum in a crowded hall.",
+      "options": [
+        "Without deliberate cadence, even noble arguments lose persuasive momentum in a crowded hall.",
+        "Without deliberate eulogy, even noble arguments lose persuasive momentum in a crowded hall.",
+        "Without deliberate triad, even noble arguments lose persuasive momentum in a crowded hall."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Without deliberate cadence, even noble arguments lose persuasive momentum in a crowded hall.",
+    "accepted_answers": [],
+    "explanation_md": "**Deliberate cadence** (*cadencia deliberada*) regula las pausas y acentos de la exposición oral.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "cadence"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la asimetría gramatical en esta tríada de elogio fúnebre.",
+    "content": {
+      "incorrect_sentence": "The eulogy honored her quiet generosity, tireless curiosity, and how courageous she remained.",
+      "hint": "El tercer miembro debe mantener la forma nominal: 'unwavering courage' o 'quiet courage'."
+    },
+    "answer": "The eulogy honored her quiet generosity, tireless curiosity, and unwavering courage.",
+    "accepted_answers": [
+      "The eulogy honored her quiet generosity, tireless curiosity, and steadfast courage."
+    ],
+    "explanation_md": "Romper una serie de sintagmas nominales con una cláusula en *how* destruye el paralelismo de la tríada.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "eulogy"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para contrastar la retórica vacía con el análisis sustantivo.",
+    "content": {
+      "words": [
+        "substance",
+        "requires",
+        "Empty",
+        "civic",
+        "whereas",
+        "persuades",
+        "rhetoric",
+        "analysis",
+        "briefly"
+      ],
+      "translation": "La retórica vacía persuade brevemente, mientras que el análisis cívico requiere sustancia."
+    },
+    "answer": "Empty rhetoric persuades briefly, whereas civic analysis requires substance.",
+    "accepted_answers": [
+      "Empty rhetoric persuades briefly whereas civic analysis requires substance"
+    ],
+    "explanation_md": "La oposición entre **empty rhetoric** y **civic analysis** se refuerza con el conector simétrico *whereas*.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "rhetoric"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"did\" enfático y \"peroration\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aunque breve, su peroración sí unió a una asamblea dividida."
+    },
+    "answer": "Though brief, her peroration did unite a divided assembly.",
+    "accepted_answers": [
+      "Although brief, her peroration did unite a divided assembly.",
+      "Though brief, his peroration did unite a divided assembly."
+    ],
+    "explanation_md": "**Did unite** subraya la eficacia real del cierre frente a su brevedad.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "peroration"
+  },
+  {
+    "lesson_slug": "c1-u12-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre el uso de tríadas en oratoria.",
+    "content": {
+      "audio_text": "A balanced triad anchors complex policy proposals in public memory.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'triad'"
+    },
+    "answer": "A balanced triad anchors complex policy proposals in public memory.",
+    "accepted_answers": [
+      "A balanced triad anchors complex policy proposals in public memory"
+    ],
+    "explanation_md": "**A balanced triad** resume la regla de tres aplicada a la comunicación pública.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "triad"
+  },
   {
     "lesson_slug": "c1-u12-l2",
     "position": 1,
@@ -110,11 +328,23 @@
     "type": "word_order",
     "prompt": "Ordena los fragmentos para formular una crítica jurídica firme pero diplomática.",
     "content": {
-      "words": ["position", "become", "counsel", "that", "noted", "Tactful", "their", "had", "untenable"],
+      "words": [
+        "position",
+        "become",
+        "counsel",
+        "that",
+        "noted",
+        "Tactful",
+        "their",
+        "had",
+        "untenable"
+      ],
       "translation": "Una asesoría letrada llena de tacto señaló que su postura se había vuelto insostenible."
     },
     "answer": "Tactful counsel noted that their position had become untenable.",
-    "accepted_answers": ["Tactful counsel noted that their position had become untenable"],
+    "accepted_answers": [
+      "Tactful counsel noted that their position had become untenable"
+    ],
     "explanation_md": "Reemplazar *totally wrong* por **had become untenable** permite objetar con máxima autoridad profesional.",
     "grammar": "c1-register-modulation-pragmatics",
     "vocab": "untenable"
@@ -127,7 +357,12 @@
     "content": {
       "sentence": "Describing a forty-percent market plunge as 'a mild correction' was the ___ of the year.",
       "hint": "'atenuación irónica / quedarse corto'",
-      "options": ["understatement", "antithesis", "obsolescence", "retraction"]
+      "options": [
+        "understatement",
+        "antithesis",
+        "obsolescence",
+        "retraction"
+      ]
     },
     "answer": "understatement",
     "accepted_answers": [],
@@ -146,7 +381,9 @@
       "hint": "Contrasta 'colloquial phrasing' y 'tactful understatement'"
     },
     "answer": "Replace colloquial phrasing with tactful understatement in diplomatic cables.",
-    "accepted_answers": ["Replace colloquial phrasing with tactful understatement in diplomatic cables"],
+    "accepted_answers": [
+      "Replace colloquial phrasing with tactful understatement in diplomatic cables"
+    ],
     "explanation_md": "El dominio C1 consiste en elegir conscientemente entre expresividad coloquial y contención diplomática según el género textual.",
     "grammar": "c1-register-modulation-pragmatics",
     "vocab": "colloquial"
@@ -169,7 +406,212 @@
     "grammar": "c1-register-modulation-pragmatics",
     "vocab": "tactful"
   },
-
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha la observación sobre prudencia diplomática y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Seasoned envoys remain circumspect, framing blunt rejections as areas needing further reflection.",
+      "options": [
+        "Seasoned envoys remain circumspect, framing blunt rejections as areas needing further reflection.",
+        "Seasoned envoys remain colloquial, framing blunt rejections as areas needing further reflection.",
+        "Seasoned envoys remain untenable, framing blunt rejections as areas needing further reflection."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Seasoned envoys remain circumspect, framing blunt rejections as areas needing further reflection.",
+    "accepted_answers": [],
+    "explanation_md": "**Circumspect** (*circunspecto / sumamente prudente al expresarse*) describe el tacto calculado en negociaciones sensibles.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "circumspect"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la palabra coloquial inapropiada para el decoro parlamentario.",
+    "content": {
+      "incorrect_sentence": "Parliamentary decorum requires addressing sharp disagreements without trash-talking opponents.",
+      "hint": "Sustituye el giro coloquial 'trash-talking' por un sustantivo culto como 'personal invective'."
+    },
+    "answer": "Parliamentary decorum requires addressing sharp disagreements without personal invective.",
+    "accepted_answers": [
+      "Parliamentary decorum requires addressing sharp disagreements without insulting opponents."
+    ],
+    "explanation_md": "**Personal invective** preserva el registro institucional que exige el concepto de *parliamentary decorum*.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "decorum"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Elige el término que nombra una expresión suavizada para encubrir una realidad dura.",
+    "content": {
+      "sentence": "Analysts noted that workforce optimization functioned as a polite ___ for mass layoffs.",
+      "hint": "'eufemismo'",
+      "options": [
+        "euphemism",
+        "litotes",
+        "decorum",
+        "register"
+      ]
+    },
+    "answer": "euphemism",
+    "accepted_answers": [],
+    "explanation_md": "Un **euphemism** suaviza términos incómodos mediante fórmulas neutras o técnicas.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "euphemism"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Reformula mencionando explícitamente la figura retórica de la palabra clave.",
+    "content": {
+      "original_sentence": "Using understated double negatives like \"not insignificant\" lends quiet authority to academic prose.",
+      "keyword": "LITOTES"
+    },
+    "answer": "Using litotes such as \"not insignificant\" lends quiet authority to academic prose.",
+    "accepted_answers": [
+      "Using litotes such as 'not insignificant' lends quiet authority to academic prose."
+    ],
+    "explanation_md": "**Litotes** es un término singular en su uso retórico (*litotes is / using litotes*) que designa la afirmación atenuada mediante negación.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "litotes"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para explicar qué distingue al hablante C1 al modular el tono.",
+    "content": {
+      "words": [
+        "smoothly",
+        "register",
+        "proficient",
+        "Adapting",
+        "separates",
+        "speakers",
+        "from",
+        "translators",
+        "literal"
+      ],
+      "translation": "Adaptar el registro con fluidez separa a los hablantes competentes de los traductores literales."
+    },
+    "answer": "Adapting register smoothly separates proficient speakers from literal translators.",
+    "accepted_answers": [
+      "Adapting register smoothly separates proficient speakers from literal translators"
+    ],
+    "explanation_md": "**Adapt register** (*adaptar el registro lingüístico*) se construye sin artículo cuando *register* tiene sentido genérico.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "register"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"circumspect\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ante mercados volátiles, el gobernador fue sumamente circunspecto al comentar las tasas."
+    },
+    "answer": "Facing volatile markets, the governor was highly circumspect when commenting on rates.",
+    "accepted_answers": [
+      "Given volatile markets, the governor remained circumspect when commenting on rates.",
+      "Facing volatile markets, the governor remained highly circumspect in commenting on rates."
+    ],
+    "explanation_md": "**Be / remain circumspect** expresa cautela deliberada para no provocar reacciones bruscas.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "circumspect"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 12,
+    "type": "match_pairs",
+    "prompt": "Empareja cada concepto de pragmática y modulación de registro con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "circumspect",
+          "es": "circunspecto / prudente"
+        },
+        {
+          "en": "decorum",
+          "es": "decoro institucional"
+        },
+        {
+          "en": "euphemism",
+          "es": "eufemismo"
+        },
+        {
+          "en": "litotes",
+          "es": "lítote"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Categorías clave para dominar la cortesía estratégica y el estilo formal en inglés C1.",
+    "grammar": null,
+    "vocab": "decorum"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la observación lingüística sobre lenguaje corporativo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Consultants often cloak unpopular cuts in bureaucratic euphemism rather than plain speech.",
+      "options": [
+        "Consultants often cloak unpopular cuts in bureaucratic euphemism rather than plain speech.",
+        "Consultants often cloak unpopular cuts in bureaucratic decorum rather than plain speech.",
+        "Consultants often cloak unpopular cuts in bureaucratic litotes rather than plain speech."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Consultants often cloak unpopular cuts in bureaucratic euphemism rather than plain speech.",
+    "accepted_answers": [],
+    "explanation_md": "**Cloak ... in euphemism** (*envolver en eufemismos*) critica con elegancia la jerga corporativa evasiva.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "euphemism"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el desajuste de registro dentro de esta recomendación sobre estilo académico.",
+    "content": {
+      "incorrect_sentence": "Switching to a formal register means ditching stuff like slang in peer-reviewed abstracts.",
+      "hint": "Sustituye 'ditching stuff like' por un verbo y sustantivo formales como 'avoiding expressions such as'."
+    },
+    "answer": "Switching to a formal register means avoiding expressions such as slang in peer-reviewed abstracts.",
+    "accepted_answers": [
+      "Switching to a formal register means dispensing with colloquialisms such as slang in peer-reviewed abstracts."
+    ],
+    "explanation_md": "Un enunciado sobre **formal register** debe evitar términos vagos e informales como *ditching* o *stuff*.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "register"
+  },
+  {
+    "lesson_slug": "c1-u12-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la explicación sobre el uso de la lítote.",
+    "content": {
+      "audio_text": "Diplomatic litotes conveys firm dissent without sounding overtly confrontational.",
+      "audio_asset_id": null,
+      "hint": "Contiene 'litotes' y termina en 'confrontational'"
+    },
+    "answer": "Diplomatic litotes conveys firm dissent without sounding overtly confrontational.",
+    "accepted_answers": [
+      "Diplomatic litotes conveys firm dissent without sounding overtly confrontational"
+    ],
+    "explanation_md": "**Litotes** concuerda en singular (*conveys*) cuando designa la figura retórica en abstracto.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "litotes"
+  },
   {
     "lesson_slug": "c1-u12-l3",
     "position": 1,
@@ -266,23 +708,879 @@
   {
     "lesson_slug": "c1-u12-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Tarea integradora pre-examen C1 (120-200 palabras): redacta un discurso de apertura o artículo de fondo sobre cómo las universidades o empresas deben equilibrar innovación tecnológica y responsabilidad ética. Integra al menos tres estructuras distintivas del curso (inversión, subjuntivo mandativo, hendida, concesiva avanzada o lítote) junto con paralelismo retórico.",
+    "type": "rephrase",
+    "prompt": "Reformula con mayor fuerza retórica usando paralelismo y la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Despliegue natural de múltiples estructuras C1 (inversión, hendidas, concesión con 'albeit/though', subjuntivo o cláusulas absolutas)",
-        "Arquitectura retórica persuasiva (paralelismo, antítesis, lítote 'far from straightforward' o 'do' enfático)",
-        "Precisión léxica y control sostenido del registro formal"
+      "original_sentence": "Universities should express clearly an ethical framework that balances rapid discovery with civic trust.",
+      "keyword": "ARTICULATE"
+    },
+    "answer": "Universities must articulate an ethical framework that balances rapid discovery with civic trust.",
+    "accepted_answers": [
+      "Universities should articulate an ethical framework that balances rapid discovery with civic trust."
+    ],
+    "explanation_md": "**Articulate an ethical framework** aporta precisión ejecutiva y ritmo formal a propuestas institucionales.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "articulate"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adjetivo que expresa elevación estética o moral sin caer en lugares comunes.",
+    "content": {
+      "sentence": "Restrained yet ___ imagery elevated her commemorative address above partisan cliches.",
+      "hint": "'sublime / de gran altura estética o moral'",
+      "options": [
+        "sublime",
+        "colloquial",
+        "untenable",
+        "unverified"
+      ]
+    },
+    "answer": "sublime",
+    "accepted_answers": [],
+    "explanation_md": "**Restrained yet sublime** une contención formal con profundidad expresiva en discursos conmemorativos.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "sublime"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir el propósito de una retórica orientada al bien común.",
+    "content": {
+      "words": [
+        "rhetoric",
+        "invites",
+        "weigh",
+        "Public-spirited",
+        "citizens",
+        "long-term",
+        "goods",
+        "to",
+        "common"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "Seldom have research institutions confronted a more consequential watershed than today's convergence of biotechnology and artificial intelligence. Compelling though calls for unrestricted experimentation may appear to venture investors, history warns that innovation devoid of ethical guardrails is a double-edged sword.\n\nIt is not scientific ambition that warrants restraint, but the temptation to cut corners on transparency. Reconciling rapid discovery with public trust remains far from straightforward; nevertheless, universities must articulate a pragmatic framework whereby independent oversight accompanies every clinical deployment. In particular, it is imperative that proprietary algorithms not be exempted from peer scrutiny lest unsubstantiated claims erode civic confidence.\n\nWhile ethical governance does entail modest compliance costs, doing so bolsters long-term legitimacy. Progress worthy of the name demands intellectual candor, institutional humility, and unwavering accountability."
+      "translation": "La retórica cívica invita a los ciudadanos a ponderar bienes comunes a largo plazo."
+    },
+    "answer": "Public-spirited rhetoric invites citizens to weigh long-term common goods.",
+    "accepted_answers": [
+      "Public-spirited rhetoric invites citizens to weigh long-term common goods"
+    ],
+    "explanation_md": "**Public-spirited** (*orientado al bien público*) califica discursos o reformas que anteponen el interés general al partidismo.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "public-spirited"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la evaluación de un cierre argumentativo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "A cogent closing statement distills complex evidence into memorable civic principles.",
+      "options": [
+        "A cogent closing statement distills complex evidence into memorable civic principles.",
+        "A colloquial closing statement distills complex evidence into memorable civic principles.",
+        "A cogent closing statement distorts complex evidence into memorable civic principles."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "A cogent closing statement distills complex evidence into memorable civic principles.",
+    "accepted_answers": [],
+    "explanation_md": "**Cogent** (*convincente, lúcido y lógicamente sólido*) es uno de los elogios más precisos para ensayos y alegatos C1.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "cogent"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre una conferencia erudita pero accesible.",
+    "content": {
+      "audio_text": "Though deeply erudite, her lecture welcomed non-specialists with vivid analogies.",
+      "audio_asset_id": null,
+      "hint": "Comienza con concesiva reducida 'Though deeply erudite'"
+    },
+    "answer": "Though deeply erudite, her lecture welcomed non-specialists with vivid analogies.",
+    "accepted_answers": [
+      "Though deeply erudite, her lecture welcomed non-specialists with vivid analogies"
+    ],
+    "explanation_md": "**Erudite** (*erudito / docto*) se contrapone aquí al tono accesible gracias al giro concesivo inicial.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "erudite"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el sustantivo plural que nombra las disciplinas centradas en historia, ética y literatura.",
+    "content": {
+      "sentence": "Sustained funding for the ___ cultivates historical judgment and ethical imagination.",
+      "hint": "'humanidades'",
+      "options": [
+        "humanities",
+        "polemics",
+        "triads",
+        "euphemisms"
+      ]
+    },
+    "answer": "humanities",
+    "accepted_answers": [],
+    "explanation_md": "**The humanities** lleva artículo definido *the* y suele concertar en singular o plural según el enfoque (*the humanities cultivate / are*).",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "humanities"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la ruptura de paralelismo en esta definición sobre oratoria cívica.",
+    "content": {
+      "incorrect_sentence": "Civic oratory flourishes when speakers respect evidence, welcome dissent, and avoiding cheap slogans.",
+      "hint": "El tercer verbo debe ir en presente simple como 'respect' y 'welcome': 'avoid'."
+    },
+    "answer": "Civic oratory flourishes when speakers respect evidence, welcome dissent, and avoid cheap slogans.",
+    "accepted_answers": [],
+    "explanation_md": "En una serie coordinada (*respect..., welcome..., and avoid...*), todos los verbos deben compartir la misma forma flexiva.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "oratory"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una antítesis sobre persuasión democrática.",
+    "content": {
+      "words": [
+        "debate",
+        "Democratic",
+        "rather",
+        "relies",
+        "persuasion",
+        "reasoned",
+        "than",
+        "on",
+        "outrage"
+      ],
+      "translation": "La persuasión democrática se apoya en el debate razonado más que en la indignación."
+    },
+    "answer": "Democratic persuasion relies on reasoned debate rather than outrage.",
+    "accepted_answers": [
+      "Democratic persuasion relies on reasoned debate rather than outrage"
+    ],
+    "explanation_md": "**Rely on X rather than Y** construye una antítesis nítida y equilibrada.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "persuasion"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando el sustantivo \"polemic\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo que comenzó como una polémica de panfleto evolucionó hacia un debate constitucional."
+    },
+    "answer": "What began as a pamphlet polemic evolved into a constitutional debate.",
+    "accepted_answers": [
+      "What started as a pamphlet polemic evolved into a constitutional debate."
+    ],
+    "explanation_md": "Una pseudo-hendida con **What began as...** realza la transformación de una *polemic* en discusión institucional.",
+    "grammar": "c1-rhetorical-parallelism-antithesis",
+    "vocab": "polemic"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la reseña académica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Far from seeming pedantic, an erudite historical perspective clarifies modern regulatory dilemmas.",
+      "options": [
+        "Far from seeming pedantic, an erudite historical perspective clarifies modern regulatory dilemmas.",
+        "Far from seeming pragmatic, an erudite historical perspective clarifies modern regulatory dilemmas.",
+        "Far from seeming erudite, a pedantic historical perspective clarifies modern regulatory dilemmas."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Far from seeming pedantic, an erudite historical perspective clarifies modern regulatory dilemmas.",
+    "accepted_answers": [],
+    "explanation_md": "**Far from + -ing** permite refutar de antemano una objeción probable antes de elogiar la erudición analítica.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "erudite"
+  },
+  {
+    "lesson_slug": "c1-u12-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Vincula cada término de ensayo y oratoria C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "cogent",
+          "es": "convincente y lúcido"
+        },
+        {
+          "en": "erudite",
+          "es": "erudito / docto"
+        },
+        {
+          "en": "oratory",
+          "es": "oratoria"
+        },
+        {
+          "en": "polemic",
+          "es": "polémica combativa"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Esta pieza final sintetiza el repertorio completo del nivel MCER C1 con fluidez, cohesión y fuerza retórica.",
-    "grammar": "c1-rhetorical-parallelism-antithesis",
-    "vocab": "articulate"
+    "explanation_md": "Léxico de alta precisión para reseñas literarias, humanidades y argumentación cívica.",
+    "grammar": null,
+    "vocab": "cogent"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración relativa formal con cuantificador y pronombre relativo.",
+    "content": {
+      "sentence": "The museum honored twenty benefactors, several of ___ funded the manuscript wing.",
+      "hint": "pronombre relativo tras preposición para personas ('whom')",
+      "options": [
+        "whom",
+        "who",
+        "them",
+        "which"
+      ]
+    },
+    "answer": "whom",
+    "accepted_answers": [],
+    "explanation_md": "Tras una preposición (*several of...*), para personas es obligatorio **whom** (nunca *them* si no hay punto o conjunción).",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "benefactor"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una relativa explicativa con \"the majority of whom\".",
+    "content": {
+      "words": [
+        "of",
+        "curators,",
+        "eighteen",
+        "The",
+        "whom",
+        "majority",
+        "the",
+        "appointed",
+        "archival",
+        "specialize",
+        "in",
+        "museum",
+        "conservation"
+      ],
+      "translation": "El museo nombró a dieciocho curadores, la mayoría de los cuales se especializa en conservación de archivos."
+    },
+    "answer": "The museum appointed eighteen curators, the majority of whom specialize in archival conservation.",
+    "accepted_answers": [
+      "The museum appointed eighteen curators the majority of whom specialize in archival conservation"
+    ],
+    "explanation_md": "**The majority of whom** concuerda en plural (*specialize*) cuando el antecedente (*curators*) es contable plural.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "curator"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la cláusula usando el giro relativo formal con la palabra clave.",
+    "content": {
+      "original_sentence": "It remains uncertain how far the cultural delegation will shape the final accord.",
+      "keyword": "EXTENT"
+    },
+    "answer": "The extent to which the cultural delegation shapes the final accord remains uncertain.",
+    "accepted_answers": [
+      "The extent to which the cultural delegation will shape the final accord remains uncertain."
+    ],
+    "explanation_md": "**The extent to which** (*la medida en que*) antepone la preposición *to* al relativo *which* en prosa académica.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "delegation"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comunicado académico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Twelve laureates signed the open letter, many of whom teach moral philosophy.",
+      "options": [
+        "Twelve laureates signed the open letter, many of whom teach moral philosophy.",
+        "Twelve laureates signed the open letter, many of them teach moral philosophy.",
+        "Twelve laureates signed the open letter, many of which teach moral philosophy."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Twelve laureates signed the open letter, many of whom teach moral philosophy.",
+    "accepted_answers": [],
+    "explanation_md": "Usar *many of them* tras una coma crearía un error de *comma splice*; la forma culta exige **many of whom**.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "laureate"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada figura o institución del ámbito cultural con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "patronage",
+          "es": "mecenazgo cultural"
+        },
+        {
+          "en": "trustee",
+          "es": "miembro del patronato"
+        },
+        {
+          "en": "laureate",
+          "es": "galardonado / laureado"
+        },
+        {
+          "en": "curator",
+          "es": "conservador / curador"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos frecuentes en humanidades, museografía y fundaciones culturales.",
+    "grammar": null,
+    "vocab": "patronage"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la forma relativa incorrecta tras preposición.",
+    "content": {
+      "incorrect_sentence": "Proponents of open archives, among who librarians lead, advocate universal access.",
+      "hint": "Después de la preposición 'among' debe usarse 'whom', no 'who'."
+    },
+    "answer": "Proponents of open archives, among whom librarians lead, advocate universal access.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la preposición precede inmediatamente al relativo de persona (*among, by, to, with*), la forma obligatoria es **whom**.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "proponent"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"each of which\" y \"recipient\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las becas fueron a doce coros, cada destinatario de los cuales prometió conciertos gratuitos."
+    },
+    "answer": "Grants went to twelve choirs, each recipient of which promised free concerts.",
+    "accepted_answers": [
+      "The grants went to twelve choirs, each recipient of which promised free concerts.",
+      "Grants went to twelve choirs, each of which promised free concerts."
+    ],
+    "explanation_md": "**Each recipient of which** enlaza un antecedente plural de instituciones (*choirs*) con precisión formal.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "recipient"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre un festival de oradores.",
+    "content": {
+      "audio_text": "The festival featured twelve orators, half of whom spoke without written notes.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'half of whom'"
+    },
+    "answer": "The festival featured twelve orators, half of whom spoke without written notes.",
+    "accepted_answers": [
+      "The festival featured twelve orators, half of whom spoke without written notes"
+    ],
+    "explanation_md": "**Half of whom** actúa como sujeto plural de *spoke* dentro de la cláusula explicativa.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "orator"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona la combinación correcta de preposición y relativo para un foro intelectual.",
+    "content": {
+      "sentence": "The annual symposium provides a forum ___ humanists and scientists debate bioethics.",
+      "hint": "'en el cual'",
+      "options": [
+        "in which",
+        "in whom",
+        "which in",
+        "whereby in"
+      ]
+    },
+    "answer": "in which",
+    "accepted_answers": [],
+    "explanation_md": "Con sustantivos como *forum, context, framework*, la anteposición **in which** evita dejar preposiciones al final en prosa académica.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "symposium"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir el mandato de los fideicomisarios de una fundación.",
+    "content": {
+      "words": [
+        "of",
+        "overseen",
+        "nine",
+        "is",
+        "whom",
+        "each",
+        "trustees,",
+        "The",
+        "serves",
+        "endowment",
+        "staggered",
+        "by",
+        "terms"
+      ],
+      "translation": "La dotación es supervisada por nueve fideicomisarios, cada uno de los cuales cumple mandatos escalonados."
+    },
+    "answer": "The endowment is overseen by nine trustees, each of whom serves staggered terms.",
+    "accepted_answers": [
+      "The endowment is overseen by nine trustees each of whom serves staggered terms"
+    ],
+    "explanation_md": "**Each of whom** rige verbo en tercera persona singular (*serves*), a diferencia de *all of whom* o *most of whom*.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "trustee"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Evita el error de comma splice uniendo ambas cláusulas con la palabra clave.",
+    "content": {
+      "original_sentence": "The foundation thanked thirty benefactors. None of them sought public naming rights.",
+      "keyword": "WHOM"
+    },
+    "answer": "The foundation thanked thirty benefactors, none of whom sought public naming rights.",
+    "accepted_answers": [
+      "The foundation thanked thirty benefactors, none of whom sought naming rights."
+    ],
+    "explanation_md": "Sustituir *. None of them* por **, none of whom** cohesiona la oración en registro C1 impecable.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "benefactor"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis histórico sobre mecenazgo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Civic patronage established transparent rules whereby public commissions reached emerging sculptors.",
+      "options": [
+        "Civic patronage established transparent rules whereby public commissions reached emerging sculptors.",
+        "Civic patronage established transparent rules whom public commissions reached emerging sculptors.",
+        "Civic patronage established transparent rules whereof public commissions reached emerging sculptors."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Civic patronage established transparent rules whereby public commissions reached emerging sculptors.",
+    "accepted_answers": [],
+    "explanation_md": "**Whereby** (*mediante el/la cual*) reemplaza con concisión a *by which* tras sustantivos como *rules, mechanism, system*.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "patronage"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error de coma empalmada (comma splice) sustituyendo el pronombre personal por relativo.",
+    "content": {
+      "incorrect_sentence": "Six Nobel laureates attended the gala, two of them delivered keynote lectures.",
+      "hint": "Cambia 'two of them' por 'two of whom' para subordinar correctamente tras la coma."
+    },
+    "answer": "Six Nobel laureates attended the gala, two of whom delivered keynote lectures.",
+    "accepted_answers": [],
+    "explanation_md": "Unir dos oraciones independientes solo con coma y *two of them* es un error gramatical clásico; debe usarse **two of whom**.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "laureate"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"in which\" y \"symposium\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El simposio creó un espacio en el cual historiadores y juristas debatieron la memoria cívica."
+    },
+    "answer": "The symposium created a space in which historians and jurists debated civic memory.",
+    "accepted_answers": [
+      "The symposium created a forum in which historians and jurists debated civic memory.",
+      "The symposium created a space in which historians and lawyers debated civic memory."
+    ],
+    "explanation_md": "**A space / forum in which** mantiene la preposición delante del relativo en escritura formal.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "symposium"
+  },
+  {
+    "lesson_slug": "c1-u12-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre el patronato cultural.",
+    "content": {
+      "audio_text": "Seven trustees oversee the archive, none of whom receives any stipend.",
+      "audio_asset_id": null,
+      "hint": "Observa la concordancia singular tras 'none of whom'"
+    },
+    "answer": "Seven trustees oversee the archive, none of whom receives any stipend.",
+    "accepted_answers": [
+      "Seven trustees oversee the archive, none of whom receives any stipend"
+    ],
+    "explanation_md": "En registro formal estricto, **none of whom** suele concordar en singular (*receives*) cuando significa *ni uno solo de ellos*.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "trustee"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la inversión negativa inicial para defender la razón pública frente a la demagogia.",
+    "content": {
+      "sentence": "Never ___ a republic surrender public reason to a charismatic demagogue.",
+      "hint": "modal tras adverbio negativo inicial",
+      "options": [
+        "should",
+        "it should",
+        "does it",
+        "ought"
+      ]
+    },
+    "answer": "should",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Never** en posición inicial, el auxiliar modal **should** se invierte delante del sujeto *a republic*.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "demagogue"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para construir una cláusula nominalizada sobre difusión académica.",
+    "content": {
+      "words": [
+        "of",
+        "disseminate",
+        "scholarship",
+        "helps",
+        "University",
+        "rigorous",
+        "presses",
+        "the",
+        "publication"
+      ],
+      "translation": "La publicación de editoriales universitarias ayuda a difundir la investigación rigurosa."
+    },
+    "answer": "The publication of university presses helps disseminate rigorous scholarship.",
+    "accepted_answers": [
+      "The publication of university presses helps disseminate rigorous scholarship"
+    ],
+    "explanation_md": "El sintagma nominal denso **The publication of university presses** condensa sujeto e institución antes de *helps disseminate*.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "disseminate"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Eleva el tono a registro formal C1 utilizando el término retórico de la palabra clave.",
+    "content": {
+      "original_sentence": "Aristotle argued that how trustworthy a speaker seems matters just as much as logical proof.",
+      "keyword": "ETHOS"
+    },
+    "answer": "Aristotle argued that a speaker's ethos matters just as much as logical proof.",
+    "accepted_answers": [
+      "Aristotle argued that a speaker's ethos matters as much as logical proof."
+    ],
+    "explanation_md": "**Ethos** sintetiza la autoridad moral y credibilidad de quien habla sin recurrir a paráfrasis coloquiales.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "ethos"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la cláusula mandativa sobre preservación cultural y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It is imperative that public archives preserve the artistic legacy of marginalized voices.",
+      "options": [
+        "It is imperative that public archives preserve the artistic legacy of marginalized voices.",
+        "It is imperative that public archives preserves the artistic legacy of marginalized voices.",
+        "It is imperative that public archives to preserve the artistic legacy of marginalized voices."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is imperative that public archives preserve the artistic legacy of marginalized voices.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **It is imperative that**, el subjuntivo mandativo exige verbo en forma base (*preserve*).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "legacy"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada concepto maestro de humanidades y retórica C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "empathy",
+          "es": "empatía cívica"
+        },
+        {
+          "en": "prowess",
+          "es": "maestría sobresaliente"
+        },
+        {
+          "en": "statesmanship",
+          "es": "estadismo / altura de miras"
+        },
+        {
+          "en": "zeitgeist",
+          "es": "espíritu de la época"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario integrador propio de ensayos de cultura, política e historia intelectual.",
+    "grammar": null,
+    "vocab": "empathy"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la negación del subjuntivo mandativo sobre apelación emotiva.",
+    "content": {
+      "incorrect_sentence": "It is paramount that restrained pathos does not degenerate into cheap manipulation.",
+      "hint": "En subjuntivo mandativo negativo se omite 'does' y se usa 'not + verbo base': 'not degenerate'."
+    },
+    "answer": "It is paramount that restrained pathos not degenerate into cheap manipulation.",
+    "accepted_answers": [
+      "It is paramount that restrained pathos should not degenerate into cheap manipulation."
+    ],
+    "explanation_md": "El subjuntivo mandativo negativo nunca usa *do/does/did*: la forma culta es **that ... not + verbo base** (*not degenerate*).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "pathos"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando relativo con preposición (\"within which\") y \"humanism\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El humanismo cívico crea marcos dentro de los cuales las tradiciones divergen con respeto."
+    },
+    "answer": "Civic humanism creates frameworks within which traditions diverge respectfully.",
+    "accepted_answers": [
+      "Civic humanism creates frameworks within which divergent traditions converse respectfully."
+    ],
+    "explanation_md": "**Frameworks within which** coloca la preposición *within* antes de *which* para lograr cohesión académica.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "humanism"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con inversión restrictiva sobre destreza retórica.",
+    "content": {
+      "audio_text": "Seldom has rhetorical prowess shone brighter than during that parliamentary cross-examination.",
+      "audio_asset_id": null,
+      "hint": "Inversión con 'Seldom has...'"
+    },
+    "answer": "Seldom has rhetorical prowess shone brighter than during that parliamentary cross-examination.",
+    "accepted_answers": [
+      "Seldom has rhetorical prowess shone brighter than during that parliamentary cross-examination"
+    ],
+    "explanation_md": "**Seldom has + sujeto + participio** (*shone*) realza la excepcionalidad de la destreza oratoria.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "prowess"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona la estructura relativa adecuada para analizar la altura de estadista.",
+    "content": {
+      "sentence": "The degree ___ true statesmanship outlives electoral cycles distinguishes enduring leaders.",
+      "hint": "'en que / hasta qué punto'",
+      "options": [
+        "to which",
+        "of whom",
+        "at which",
+        "whereby to"
+      ]
+    },
+    "answer": "to which",
+    "accepted_answers": [],
+    "explanation_md": "**The degree to which** (*el grado en que*) rige siempre la preposición *to*.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "statesmanship"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para construir una inversión negativa con \"zeitgeist\".",
+    "content": {
+      "words": [
+        "cultural",
+        "does",
+        "capture",
+        "Rarely",
+        "the",
+        "essay",
+        "a",
+        "single",
+        "zeitgeist",
+        "so",
+        "vividly"
+      ],
+      "translation": "Rara vez un solo ensayo capta el espíritu cultural de la época tan vívidamente."
+    },
+    "answer": "Rarely does a single essay capture the cultural zeitgeist so vividly.",
+    "accepted_answers": [
+      "Rarely does a single essay capture the cultural zeitgeist so vividly"
+    ],
+    "explanation_md": "Tras **Rarely**, el presente simple obliga a insertar el auxiliar **does** antes del sujeto singular *a single essay*.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "zeitgeist"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Nominaliza la cláusula verbal manteniendo el sustantivo de la palabra clave.",
+    "content": {
+      "original_sentence": "Because leaders cultivated civic empathy, polarized neighborhoods reconciled peacefully.",
+      "keyword": "EMPATHY"
+    },
+    "answer": "The cultivation of civic empathy enabled peaceful reconciliation across polarized neighborhoods.",
+    "accepted_answers": [
+      "Cultivating civic empathy enabled peaceful reconciliation across polarized neighborhoods."
+    ],
+    "explanation_md": "Convertir *Because leaders cultivated...* en **The cultivation of civic empathy** incrementa la densidad conceptual propia del C1.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "empathy"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión sobre estadismo y lítote y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Practicing principled statesmanship amid polarization is far from straightforward, yet it remains indispensable.",
+      "options": [
+        "Practicing principled statesmanship amid polarization is far from straightforward, yet it remains indispensable.",
+        "Practicing principled statesmanship amid polarization is far from colloquial, yet it remains indispensable.",
+        "Practicing principled statesmanship amid polarization is not straightforwardly, yet it remains indispensable."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Practicing principled statesmanship amid polarization is far from straightforward, yet it remains indispensable.",
+    "accepted_answers": [],
+    "explanation_md": "La lítote **far from straightforward** modula el juicio con elegancia ante problemas complejos.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "statesmanship"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el relativo incorrecto referido a un legado intelectual.",
+    "content": {
+      "incorrect_sentence": "The civic legacy for whom those scholars labored endures in every municipal library.",
+      "hint": "El antecedente es 'legacy' (cosa/concepto), por lo que tras 'for' debe usarse 'which', no 'whom'."
+    },
+    "answer": "The civic legacy for which those scholars labored endures in every municipal library.",
+    "accepted_answers": [
+      "The civic legacy for which those scholars laboured endures in every municipal library."
+    ],
+    "explanation_md": "**Whom** se reserva exclusivamente para personas; ante conceptos o cosas como *legacy*, debe usarse **for which**.",
+    "grammar": "c1-prepositional-relatives-quantifier-whom",
+    "vocab": "legacy"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando lítote (\"not inconsiderable\") y \"zeitgeist\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Interpretar el espíritu de la época sin caer en clichés exige un discernimiento nada desdeñable."
+    },
+    "answer": "Interpreting the zeitgeist without cliches requires not inconsiderable discernment.",
+    "accepted_answers": [
+      "Interpreting the zeitgeist without resorting to cliches requires a not inconsiderable discernment.",
+      "Reading the zeitgeist without cliches requires not inconsiderable discernment."
+    ],
+    "explanation_md": "**Not inconsiderable** es una lítote de doble negación muy valorada en ensayos críticos de nivel C1.",
+    "grammar": "c1-register-modulation-pragmatics",
+    "vocab": "zeitgeist"
+  },
+  {
+    "lesson_slug": "c1-u12-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo integrador final sobre humanismo cívico y oratoria pública y responde las preguntas.",
+    "content": {
+      "passage_md": "Seldom does a single generation confront so sharp a test of democratic statesmanship as our own. Across polarised societies, the temptation to surrender public discourse to a charismatic demagogue grows whenever civic empathy erodes. Yet history suggests that enduring persuasion relies neither on hollow pathos nor on aloof technocracy, but on a humane synthesis: the cultivation of speaker ethos, intellectual prowess, and civic humanism. It is therefore imperative that public universities disseminate classical and modern humanities broadly, preserving a cultural legacy within which citizens debate competing visions without caricature. Translating lofty principles into daily governance remains far from straightforward; nevertheless, educators and archivists—many of whom steward fragile community collections—quietly anchor the zeitgeist against amnesia.",
+      "questions": [
+        {
+          "prompt": "According to the essay, when does the temptation of demagoguery grow stronger?",
+          "options": [
+            "Whenever civic empathy erodes across polarized societies",
+            "Whenever universities disseminate the humanities too broadly",
+            "Whenever archivists preserve fragile community collections"
+          ],
+          "answer": "Whenever civic empathy erodes across polarized societies"
+        },
+        {
+          "prompt": "What three-part synthesis does enduring persuasion depend on?",
+          "options": [
+            "Speaker ethos, intellectual prowess, and civic humanism",
+            "Hollow pathos, aloof technocracy, and partisan caricature",
+            "Electoral speed, simplified slogans, and media outrage"
+          ],
+          "answer": "Speaker ethos, intellectual prowess, and civic humanism"
+        },
+        {
+          "prompt": "Why does the author insist that universities disseminate the humanities broadly?",
+          "options": [
+            "To preserve a legacy within which citizens debate competing visions respectfully",
+            "To replace democratic governance with technocratic committees",
+            "To ensure that daily governance becomes completely straightforward"
+          ],
+          "answer": "To preserve a legacy within which citizens debate competing visions respectfully"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Ensayo de síntesis integral C1: reúne inversión negativa (*Seldom does*), nominalización (*the cultivation of...*), subjuntivo mandativo (*imperative that... disseminate*), relativo formal (*within which*, *many of whom*) y lítote (*far from straightforward*).",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "ethos"
   }
 ]

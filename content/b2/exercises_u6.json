@@ -86,6 +86,179 @@
     "grammar": null,
     "vocab": "rumor"
   },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Se especula que la empresa trasladará su sede el próximo año.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se especula que la empresa trasladará su sede el próximo año."
+    },
+    "answer": "It is speculated that the company will move its headquarters next year.",
+    "accepted_answers": [
+      "It's speculated that the company will move its headquarters next year.",
+      "It is speculated that the firm will relocate its headquarters next year.",
+      "It is speculated that the company will relocate its headquarters next year."
+    ],
+    "explanation_md": "La pasiva impersonal **It is speculated that...** evita atribuir un rumor a una persona específica.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "speculate"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la posición del adverbio 'widely' en esta pasiva impersonal.",
+    "content": {
+      "incorrect_sentence": "It widely is believed that clean energy investment will double this decade.",
+      "hint": "El adverbio de frecuencia o alcance ('widely') va entre el auxiliar 'is' y el participio."
+    },
+    "answer": "It is widely believed that clean energy investment will double this decade.",
+    "accepted_answers": [
+      "It's widely believed that clean energy investment will double this decade."
+    ],
+    "explanation_md": "En colocaciones formales como **It is widely believed / assumed / reported**, el adverbio va después de **is** y antes del participio.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "widely"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el reporte atribuido a una fuente oficial.",
+    "content": {
+      "audio_text": "According to a senior source, it is thought that talks have stalled.",
+      "audio_asset_id": null,
+      "hint": "According to a senior source, it is thought that..."
+    },
+    "answer": "According to a senior source, it is thought that talks have stalled.",
+    "accepted_answers": [],
+    "explanation_md": "Combinar **According to a senior source** con **it is thought that...** aporta máxima cautela informativa.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "source"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma pasiva impersonal correcta para confirmar un anuncio oficial.",
+    "content": {
+      "sentence": "It ___ by the ministry's spokesperson that emergency aid is already on the way.",
+      "hint": "pasiva impersonal en pasado ('se confirmó')",
+      "options": ["was confirmed", "confirmed", "has confirming", "is confirm"]
+    },
+    "answer": "was confirmed",
+    "accepted_answers": [],
+    "explanation_md": "Cuando mencionamos el agente tras *by* en una estructura impersonal, mantenemos **It + was + participio + by... + that...**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "spokesperson"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para presentar cifras preliminares con distancia editorial.",
+    "content": {
+      "words": ["those", "is", "that", "unconfirmed", "reported", "figures", "It", "incomplete", "remain"],
+      "translation": "Se informa que esas cifras sin confirmar siguen incompletas."
+    },
+    "answer": "It is reported that those unconfirmed figures remain incomplete",
+    "accepted_answers": [],
+    "explanation_md": "**It is reported that...** introduce datos preliminares sin darlos por definitivos.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "unconfirmed"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe en voz pasiva impersonal usando la palabra clave en mayúsculas (comienza con 'It...'):",
+    "content": {
+      "original_sentence": "Networks expect that the live broadcast will reach forty million viewers.",
+      "keyword": "EXPECTED"
+    },
+    "answer": "It is expected that the live broadcast will reach forty million viewers.",
+    "accepted_answers": [
+      "It's expected that the live broadcast will reach forty million viewers."
+    ],
+    "explanation_md": "Transformamos *Networks expect that...* en **It is expected that...** para lograr un tono noticioso objetivo.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "broadcast"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre periodismo y elige la oración exacta.",
+    "content": {
+      "audio_text": "It is widely assumed that automated translation tools will reshape newsrooms.",
+      "options": [
+        "It is widely assumed that automated translation tools will reshape newsrooms.",
+        "There is widely assumed that automated translation tools will reshape newsrooms.",
+        "It widely assumes that automated translation tools will reshape newsrooms."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is widely assumed that automated translation tools will reshape newsrooms.",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto formal obligatorio en la pasiva impersonal es **It**, nunca *There*.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "widely"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Se teme que las cifras sin confirmar subestimen el daño real.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se teme que las cifras sin confirmar subestimen el daño real."
+    },
+    "answer": "It is feared that the unconfirmed figures underestimate the real damage.",
+    "accepted_answers": [
+      "It's feared that the unconfirmed figures underestimate the real damage.",
+      "It is feared that unconfirmed figures underestimate the real damage."
+    ],
+    "explanation_md": "**It is feared that...** traduce con precisión periodística *Se teme que...*.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "unconfirmed"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre sujeto en esta pasiva impersonal.",
+    "content": {
+      "incorrect_sentence": "There is reported by anonymous sources that the stadium project faces delays.",
+      "hint": "Para la pasiva impersonal con 'that...', el sujeto introductorio es 'It', no 'There'."
+    },
+    "answer": "It is reported by anonymous sources that the stadium project faces delays.",
+    "accepted_answers": [
+      "It's reported by anonymous sources that the stadium project faces delays."
+    ],
+    "explanation_md": "En la pasiva impersonal siempre usamos **It is reported / said / believed that...**, jamás *There is reported that...*.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "source"
+  },
+  {
+    "lesson_slug": "b2-u6-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la declaración de un portavoz.",
+    "content": {
+      "audio_text": "A spokesperson noted it is understood that both parties still want an agreement.",
+      "audio_asset_id": null,
+      "hint": "A spokesperson noted it is understood that..."
+    },
+    "answer": "A spokesperson noted it is understood that both parties still want an agreement.",
+    "accepted_answers": [
+      "A spokesperson noted that it is understood that both parties still want an agreement."
+    ],
+    "explanation_md": "**It is understood that...** es una fórmula diplomática habitual para señalar consenso tácito.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "spokesperson"
+  },
 
   {
     "lesson_slug": "b2-u6-l2",
@@ -167,6 +340,177 @@
     "explanation_md": "Para acciones **en progreso ahora mismo** en pasiva personal usamos el infinitivo continuo: **to be + verbo-ing** (**to be holding**).",
     "grammar": "b2-impersonal-personal-passive",
     "vocab": "coverage"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término sobre prensa y veracidad informativa con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "editorial", "es": "artículo de opinión" },
+        { "en": "libel", "es": "difamación escrita" },
+        { "en": "retract", "es": "retractarse de una afirmación" },
+        { "en": "authentic", "es": "auténtico o fidedigno" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico esencial para analizar medios de comunicación y ética periodística.",
+    "grammar": null,
+    "vocab": "libel"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una pasiva personal sobre una columna de opinión.",
+    "content": {
+      "words": ["thought", "is", "sparked", "editorial", "weekend", "have", "debate", "That", "to"],
+      "translation": "Se cree que ese editorial del fin de semana desató el debate."
+    },
+    "answer": "That weekend editorial is thought to have sparked debate",
+    "accepted_answers": [],
+    "explanation_md": "Como el editorial desató el debate antes de este comentario, usamos **is thought to have sparked**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "editorial"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte judicial sobre prensa y elige la oración exacta.",
+    "content": {
+      "audio_text": "The tabloid is alleged to have committed libel in its front-page feature.",
+      "options": [
+        "The tabloid is alleged to have committed libel in its front-page feature.",
+        "The tabloid is alleged committing libel in its front-page feature.",
+        "The tabloid allegedly to commit libel in its front-page feature."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The tabloid is alleged to have committed libel in its front-page feature.",
+    "accepted_answers": [],
+    "explanation_md": "**Is alleged to have committed** atribuye una supuesta infracción pasada usando el infinitivo perfecto.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "libel"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la pasiva personal sobre una rectificación esperada.",
+    "content": {
+      "sentence": "The magazine is expected ___ its inaccurate chart before Friday's print run.",
+      "hint": "infinitivo simple tras 'is expected'",
+      "options": ["to retract", "retracting", "that retracts", "to have retract"]
+    },
+    "answer": "to retract",
+    "accepted_answers": [],
+    "explanation_md": "Con proyección futura o presente tras pasiva personal (**is expected**), corresponde el infinitivo simple **to retract**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "retract"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando pasiva personal: Se cree que las cartas encontradas en el archivo son auténticas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se cree que las cartas encontradas en el archivo son auténticas."
+    },
+    "answer": "The letters found in the archive are believed to be authentic.",
+    "accepted_answers": [
+      "The letters discovered in the archive are believed to be authentic.",
+      "The letters found in the archive are thought to be authentic."
+    ],
+    "explanation_md": "Al adelantar el sujeto plural (**The letters...**), el verbo va en plural (**are believed**) seguido de **to be authentic**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "authentic"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe con pasiva personal usando la palabra clave en mayúsculas (comienza con 'The witness's testimony...'):",
+    "content": {
+      "original_sentence": "Analysts consider that the witness's testimony is completely credible.",
+      "keyword": "CONSIDERED"
+    },
+    "answer": "The witness's testimony is considered to be completely credible.",
+    "accepted_answers": [
+      "The witness's testimony is considered completely credible."
+    ],
+    "explanation_md": "Transformamos *Analysts consider that X is...* en **X is considered to be...**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "credible"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el infinitivo perfecto en esta pasiva personal sobre una campaña pasada.",
+    "content": {
+      "incorrect_sentence": "The ad campaign is alleged to misled thousands of subscribers last autumn.",
+      "hint": "Tras 'to', el infinitivo perfecto es 'to have + participio', no 'to + pasado simple'."
+    },
+    "answer": "The ad campaign is alleged to have misled thousands of subscribers last autumn.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca uses *to + pasado* (*to misled*); para hechos pasados anteriores al reporte usa **to have misled**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "mislead"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre documentos filtrados.",
+    "content": {
+      "audio_text": "Both leaked memos are said to have come from credible insiders.",
+      "audio_asset_id": null,
+      "hint": "Both leaked memos are said to have come..."
+    },
+    "answer": "Both leaked memos are said to have come from credible insiders.",
+    "accepted_answers": [],
+    "explanation_md": "**Are said to have come from** señala el supuesto origen pasado de los documentos.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "credible"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reportar un engaño previo en redes.",
+    "content": {
+      "words": ["followers", "Two", "are", "misled", "to", "rumored", "their", "have", "influencers"],
+      "translation": "Se rumorea que dos creadores de contenido engañaron a sus seguidores."
+    },
+    "answer": "Two influencers are rumored to have misled their followers",
+    "accepted_answers": [],
+    "explanation_md": "**Are rumored to have misled** sitúa el engaño antes del rumor actual.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "mislead"
+  },
+  {
+    "lesson_slug": "b2-u6-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la nota sobre rectificaciones periodísticas y elige la oración exacta.",
+    "content": {
+      "audio_text": "Several columnists are known to have retracted unverified claims after the audit.",
+      "options": [
+        "Several columnists are known to have retracted unverified claims after the audit.",
+        "Several columnists are known retracting unverified claims after the audit.",
+        "Several columnists know to have retracted unverified claims after the audit."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Several columnists are known to have retracted unverified claims after the audit.",
+    "accepted_answers": [],
+    "explanation_md": "**Are known to have retracted** expresa un hecho pasado ampliamente conocido.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "retract"
   },
 
   {
@@ -264,24 +608,729 @@
   {
     "lesson_slug": "b2-u6-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una nota informativa breve (80–140 palabras) sobre la remodelación o modernización de un espacio público, teatro, biblioteca o empresa local: incluye rumores o estimaciones de prensa en pasiva y servicios profesionales encargados mediante estructuras causativas.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mandamos a renovar todo el taller antes de tercerizar la logística.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de pasiva impersonal y/o personal (It is estimated that..., is said to...)",
-        "Al menos dos estructuras causativas correctas (have/get something done, have someone do)",
-        "Vocabulario B2 (renovate, inspect, valuation, reliable, rumor, estimate, outsource)",
-        "Estilo periodístico o institucional fluido"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Our neighborhood's historic library is finally reopening next month after a major transformation. It is estimated that the city invested over half a million dollars in the project, and the building is said to have kept its original stained-glass dome intact. Before construction started, directors had the roof beams inspected by heritage specialists and got the acoustic panels replaced throughout the reading hall. Rather than managing online catalogs internally, the board decided to outsource cloud hosting and had local designers create tailor-made study booths. Despite early rumors of delays, reliable sources confirm everything is ready."
+      "direction": "es-en",
+      "source_text": "Mandamos a renovar todo el taller antes de tercerizar la logística."
+    },
+    "answer": "We had the entire workshop renovated before outsourcing logistics.",
+    "accepted_answers": [
+      "We got the entire workshop renovated before outsourcing logistics.",
+      "We had the whole workshop renovated before outsourcing logistics.",
+      "We got the whole workshop renovated before outsourcing logistics."
+    ],
+    "explanation_md": "Para expresar que encargamos la reforma a terceros usamos **had / got the entire workshop renovated**.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "outsource"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Asocia cada palabra de gestiones y servicios profesionales con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "notarize", "es": "certificar ante notario" },
+        { "en": "draft", "es": "redactar un contrato" },
+        { "en": "translate", "es": "traducir" },
+        { "en": "warranty", "es": "garantía de servicio" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El modelo combina **It is estimated that...**, **is said to have kept**, **had the roof beams inspected**, **got the acoustic panels replaced** y **had local designers create**.",
+    "explanation_md": "Acciones frecuentes al delegar trámites legales, técnicos o lingüísticos.",
+    "grammar": null,
+    "vocab": "notarize"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura causativa para un trámite legal obligatorio.",
+    "content": {
+      "sentence": "Before the embassy appointment, applicants must ___ their academic transcripts notarized.",
+      "hint": "causativa estándar 'have/get + objeto + participio'",
+      "options": ["have", "do", "make", "let"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "La estructura estándar para encargar un servicio profesional es **have + objeto + participio pasado** (**have ... notarized**).",
     "grammar": "b2-causative-have-get",
-    "vocab": "outsource"
+    "vocab": "notarize"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el encargo legal y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "We got a specialized attorney to draft the partnership agreement.",
+      "options": [
+        "We got a specialized attorney to draft the partnership agreement.",
+        "We got a specialized attorney draft the partnership agreement.",
+        "We had a specialized attorney to draft the partnership agreement."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We got a specialized attorney to draft the partnership agreement.",
+    "accepted_answers": [],
+    "explanation_md": "Recuerda el contraste: **get + persona + to + verbo** (*got an attorney to draft*) frente a **have + persona + verbo sin to** (*had an attorney draft*).",
+    "grammar": "b2-causative-have-get",
+    "vocab": "draft"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el encargo lingüístico del museo.",
+    "content": {
+      "audio_text": "The museum is having its audio guides translated into six languages.",
+      "audio_asset_id": null,
+      "hint": "The museum is having + objeto + participio"
+    },
+    "answer": "The museum is having its audio guides translated into six languages.",
+    "accepted_answers": [],
+    "explanation_md": "La causativa también admite tiempos continuos: **is having its audio guides translated**.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "translate"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón verbal tras 'got + persona'.",
+    "content": {
+      "incorrect_sentence": "We got the solar technician install the backup battery yesterday morning.",
+      "hint": "A diferencia de 'have someone do', 'get someone...' exige 'to' antes del verbo."
+    },
+    "answer": "We got the solar technician to install the backup battery yesterday morning.",
+    "accepted_answers": [
+      "We had the solar technician install the backup battery yesterday morning."
+    ],
+    "explanation_md": "Con agente explícito, **get + alguien** siempre requiere **to + infinitivo** (**to install**).",
+    "grammar": "b2-causative-have-get",
+    "vocab": "install"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reportar la reputación de un fabricante.",
+    "content": {
+      "words": ["every", "manufacturer", "is", "extended", "to", "honor", "That", "said", "warranty"],
+      "translation": "Se dice que ese fabricante cumple cada garantía extendida."
+    },
+    "answer": "That manufacturer is said to honor every extended warranty",
+    "accepted_answers": [],
+    "explanation_md": "**Is said to honor** repasa la pasiva personal para afirmaciones habituales.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "warranty"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Necesito hacer certificar ante notario esta escritura antes del viernes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Necesito hacer certificar ante notario esta escritura antes del viernes."
+    },
+    "answer": "I need to get this deed notarized before Friday.",
+    "accepted_answers": [
+      "I need to have this deed notarized before Friday.",
+      "I need to have this document notarized before Friday.",
+      "I need to get this document notarized before Friday."
+    ],
+    "explanation_md": "El objeto (**this deed**) se coloca entre **get / have** y el participio **notarized**.",
+    "grammar": "b2-causative-have-get",
+    "vocab": "notarize"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige la forma de pasiva personal correcta para una instalación pasada.",
+    "content": {
+      "sentence": "The museum is reported ___ a new alarm system last spring.",
+      "hint": "infinitivo perfecto tras 'is reported'",
+      "options": ["to have installed", "to install", "having installed", "installed"]
+    },
+    "answer": "to have installed",
+    "accepted_answers": [],
+    "explanation_md": "Como la instalación ocurrió antes (*last spring*), tras **is reported** usamos **to have installed**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "install"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de consumo y elige la oración exacta.",
+    "content": {
+      "audio_text": "Always check the warranty terms before having an appliance repaired locally.",
+      "options": [
+        "Always check the warranty terms before having an appliance repaired locally.",
+        "Always check the warranty terms before having repaired an appliance locally.",
+        "Always check the warranty terms before to have an appliance repaired locally."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Always check the warranty terms before having an appliance repaired locally.",
+    "accepted_answers": [],
+    "explanation_md": "Después de la preposición *before*, usamos **having + objeto + participio** (**having an appliance repaired**).",
+    "grammar": "b2-causative-have-get",
+    "vocab": "warranty"
+  },
+  {
+    "lesson_slug": "b2-u6-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con pasiva reportada sobre un borrador.",
+    "content": {
+      "audio_text": "The new safety policy is believed to have been drafted by external advisors.",
+      "audio_asset_id": null,
+      "hint": "is believed to have been + participio"
+    },
+    "answer": "The new safety policy is believed to have been drafted by external advisors.",
+    "accepted_answers": [],
+    "explanation_md": "El infinitivo perfecto pasivo (**to have been drafted**) indica una acción previa recibida por el sujeto.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "draft"
+  },
+
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración manteniendo la partícula del phrasal verb pegada al verbo en pasiva.",
+    "content": {
+      "sentence": "Residents were assured that every complaint about noise would be ___ promptly.",
+      "hint": "pasiva de 'look into' (investigar)",
+      "options": ["looked into", "looked", "looking into", "look into"]
+    },
+    "answer": "looked into",
+    "accepted_answers": [],
+    "explanation_md": "Al pasar a pasiva un verbo preposicional o *phrasal verb*, **la partícula nunca se elimina**: **would be looked into**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "look into"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe en voz pasiva usando la palabra clave en mayúsculas (comienza con 'Sharing client spreadsheets...'):",
+    "content": {
+      "original_sentence": "Senior partners strongly frown upon sharing client spreadsheets on personal devices.",
+      "keyword": "FROWNED"
+    },
+    "answer": "Sharing client spreadsheets on personal devices is strongly frowned upon by senior partners.",
+    "accepted_answers": [
+      "Sharing client spreadsheets on personal devices is frowned upon strongly by senior partners."
+    ],
+    "explanation_md": "**Frown upon** conserva la preposición **upon** inmediatamente después del participio (**is strongly frowned upon by...**).",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "frown upon"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para exigir justificación contable en voz pasiva.",
+    "content": {
+      "words": ["euro", "for", "be", "missing", "accounted", "must", "Every", "immediately"],
+      "translation": "Cada euro faltante debe ser justificado de inmediato."
+    },
+    "answer": "Every missing euro must be accounted for immediately",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **account for** (*explicar o justificar una cifra*) mantiene **for** al final del bloque verbal pasivo: **must be accounted for**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "account for"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el reclamo público en voz pasiva y elige la oración exacta.",
+    "content": {
+      "audio_text": "Stricter transparency rules have been called for by consumer advocacy groups.",
+      "options": [
+        "Stricter transparency rules have been called for by consumer advocacy groups.",
+        "Stricter transparency rules have been called by consumer advocacy groups.",
+        "Stricter transparency rules have called for by consumer advocacy groups."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Stricter transparency rules have been called for by consumer advocacy groups.",
+    "accepted_answers": [],
+    "explanation_md": "**Call for** (*exigir / reclamar*) necesita **for** incluso antes de *by...*: **have been called for by...**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "call for"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada expresión legal o phrasal verb formal con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "look into", "es": "investigar un asunto" },
+        { "en": "frown upon", "es": "ver con malos ojos" },
+        { "en": "do away with", "es": "suprimir o abolir" },
+        { "en": "amendment", "es": "enmienda o reforma legal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos compuestos y términos jurídicos frecuentes en prensa institucional y leyes.",
+    "grammar": null,
+    "vocab": "amendment"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el phrasal verb incompleto en voz pasiva.",
+    "content": {
+      "incorrect_sentence": "All confidential laptops had to be handed to the security desk before six.",
+      "hint": "El phrasal verb para entregar algo formalmente es 'hand over', no 'hand' solo."
+    },
+    "answer": "All confidential laptops had to be handed over to the security desk before six.",
+    "accepted_answers": [],
+    "explanation_md": "No separes ni omitas la partícula de **hand over** en pasiva: **had to be handed over to...**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "hand over"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Se llevaron a cabo tres inspecciones independientes tras la reforma.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se llevaron a cabo tres inspecciones independientes tras la reforma."
+    },
+    "answer": "Three independent inspections were carried out after the reform.",
+    "accepted_answers": [
+      "Three independent inspections were carried out following the reform."
+    ],
+    "explanation_md": "**Carry out** (*llevar a cabo*) forma la pasiva manteniendo **out** pegado al participio: **were carried out**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "carry out"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre propuestas presentadas.",
+    "content": {
+      "audio_text": "Two realistic proposals were put forward at the morning hearing.",
+      "audio_asset_id": null,
+      "hint": "Two realistic proposals were put forward..."
+    },
+    "answer": "Two realistic proposals were put forward at the morning hearing.",
+    "accepted_answers": [],
+    "explanation_md": "**Were put forward** (*fueron presentadas/propuestas*) conserva intacta la partícula **forward**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "put forward"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la pasiva completa del phrasal verb de tres palabras 'do away with'.",
+    "content": {
+      "sentence": "That outdated paper permit was finally ___ when the digital portal launched.",
+      "hint": "suprimido o abolido en voz pasiva",
+      "options": ["done away with", "done away", "doing away with", "did away with"]
+    },
+    "answer": "done away with",
+    "accepted_answers": [],
+    "explanation_md": "Incluso en phrasal verbs de tres palabras como **do away with**, ambas partículas permanecen unidas en pasiva: **was finally done away with**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "do away with"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe en pasiva usando 'do away with' y la palabra clave en mayúsculas (comienza con 'The nineteenth-century statute...'):",
+    "content": {
+      "original_sentence": "Parliament passed an amendment that abolished the nineteenth-century statute.",
+      "keyword": "WAS"
+    },
+    "answer": "The nineteenth-century statute was done away with when Parliament passed an amendment.",
+    "accepted_answers": [
+      "The nineteenth-century statute was done away with by a parliamentary amendment."
+    ],
+    "explanation_md": "Convertimos *abolished* en el phrasal verb pasivo **was done away with**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "statute"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para informar sobre una reforma presentada en voz pasiva.",
+    "content": {
+      "words": ["forward", "constitutional", "Tuesday", "put", "last", "amendment", "A", "was"],
+      "translation": "El martes pasado se presentó una enmienda constitucional."
+    },
+    "answer": "A constitutional amendment was put forward last Tuesday",
+    "accepted_answers": [],
+    "explanation_md": "**Was put forward** sitúa el foco en la **enmienda constitucional** (*amendment*).",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "amendment"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario legislativo y elige la oración exacta.",
+    "content": {
+      "audio_text": "Outdated municipal statutes are gradually being done away with across the region.",
+      "options": [
+        "Outdated municipal statutes are gradually being done away with across the region.",
+        "Outdated municipal statutes are gradually being done away across the region.",
+        "Outdated municipal statutes are gradually doing away with across the region."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Outdated municipal statutes are gradually being done away with across the region.",
+    "accepted_answers": [],
+    "explanation_md": "Pasiva en presente continuo con phrasal verb completo: **are gradually being done away with**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "statute"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición faltante en esta pregunta en voz pasiva.",
+    "content": {
+      "incorrect_sentence": "How can such a massive delay be accounted in the annual report?",
+      "hint": "El verbo es 'account for'; la preposición 'for' debe quedar después de 'accounted'."
+    },
+    "answer": "How can such a massive delay be accounted for in the annual report?",
+    "accepted_answers": [],
+    "explanation_md": "Nunca suprimas **for** tras **accounted** en pasiva: **be accounted for**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "account for"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los archivos originales fueron entregados a los investigadores ayer.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los archivos originales fueron entregados a los investigadores ayer."
+    },
+    "answer": "The original files were handed over to the investigators yesterday.",
+    "accepted_answers": [
+      "The original files were handed over to investigators yesterday.",
+      "Yesterday the original files were handed over to the investigators."
+    ],
+    "explanation_md": "**Were handed over to** conserva tanto la partícula **over** como la preposición del destinatario **to**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "hand over"
+  },
+  {
+    "lesson_slug": "b2-u6-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre controles de cumplimiento.",
+    "content": {
+      "audio_text": "Every routine check was carried out according to the updated statute.",
+      "audio_asset_id": null,
+      "hint": "Every routine check was carried out..."
+    },
+    "answer": "Every routine check was carried out according to the updated statute.",
+    "accepted_answers": [],
+    "explanation_md": "**Was carried out** mantiene unido el phrasal verb antes del complemento de modo (*according to...*).",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "carry out"
+  },
+
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la acusación formal respetando la preposición del verbo de reporte.",
+    "content": {
+      "sentence": "The prosecutor accused the executive ___ internal safety warnings.",
+      "hint": "patrón de 'accuse someone + preposición + -ing'",
+      "options": ["of concealing", "to conceal", "for conceal", "concealing"]
+    },
+    "answer": "of concealing",
+    "accepted_answers": [],
+    "explanation_md": "El patrón obligatorio es **accuse someone of + -ing** (**accused the executive of concealing**).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "accuse"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el verbo de reporte y la palabra clave en mayúsculas (comienza con 'The accountant...'):",
+    "content": {
+      "original_sentence": "'I did not alter a single invoice,' the accountant told the court.",
+      "keyword": "DENIED"
+    },
+    "answer": "The accountant denied altering a single invoice.",
+    "accepted_answers": [
+      "The accountant denied having altered a single invoice."
+    ],
+    "explanation_md": "**Deny** va seguido de **gerundio** (**denied altering / having altered**), nunca de *to + infinitivo* ni con *not* extra.",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "deny"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para reportar una recomendación firme ante un litigio.",
+    "content": {
+      "words": ["board", "advisors", "early", "urged", "settle", "Legal", "to", "the"],
+      "translation": "Los asesores legales instaron a la junta a llegar a un acuerdo temprano."
+    },
+    "answer": "Legal advisors urged the board to settle early",
+    "accepted_answers": [],
+    "explanation_md": "**Urge** sigue el patrón **urge + objeto + to + infinitivo** (**urged the board to settle**).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "urge"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte de audiencia judicial y elige la oración exacta.",
+    "content": {
+      "audio_text": "The defense lawyer insisted on calling two additional engineers as witnesses.",
+      "options": [
+        "The defense lawyer insisted on calling two additional engineers as witnesses.",
+        "The defense lawyer insisted to call two additional engineers as witnesses.",
+        "The defense lawyer insisted in calling two additional engineers as witnesses."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The defense lawyer insisted on calling two additional engineers as witnesses.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo **insist** exige la preposición **on** seguida de **-ing** (**insisted on calling**).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "insist"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término judicial y de reporte con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "accuse", "es": "acusar formalmente" },
+        { "en": "testify", "es": "declarar como testigo" },
+        { "en": "verdict", "es": "veredicto o fallo" },
+        { "en": "lawsuit", "es": "demanda judicial" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario imprescindible en crónicas de tribunales y noticias corporativas.",
+    "grammar": null,
+    "vocab": "verdict"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón preposicional del verbo 'apologize'.",
+    "content": {
+      "incorrect_sentence": "The firm apologized their customers for delaying the safety recall.",
+      "hint": "'Apologize' no admite objeto directo sin preposición; debes decir 'apologize TO someone'."
+    },
+    "answer": "The firm apologized to their customers for delaying the safety recall.",
+    "accepted_answers": [
+      "The firm apologized to its customers for delaying the safety recall."
+    ],
+    "explanation_md": "La estructura exacta es **apologize to someone for + -ing**; en español *disculparse a* se omite o cambia, pero en inglés **to** es obligatorio.",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "apologize"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El exdirector confesó haber aprobado el pago sin permiso.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El exdirector confesó haber aprobado el pago sin permiso."
+    },
+    "answer": "The former director confessed to approving the payment without permission.",
+    "accepted_answers": [
+      "The former director confessed to having approved the payment without permission.",
+      "The ex-director confessed to approving the payment without permission."
+    ],
+    "explanation_md": "¡Ojo! En **confess to + -ing**, la palabra **to** es una **preposición** y por eso va seguida de gerundio (**approving / having approved**).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "confess"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre testigos en el juicio.",
+    "content": {
+      "audio_text": "Three former employees agreed to testify under oath about the breach.",
+      "audio_asset_id": null,
+      "hint": "agreed to testify under oath..."
+    },
+    "answer": "Three former employees agreed to testify under oath about the breach.",
+    "accepted_answers": [],
+    "explanation_md": "**Agree + to + infinitivo** (*acordar hacer algo*) combinado con la expresión **testify under oath** (*declarar bajo juramento*).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "testify"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la pasiva con phrasal verb adecuada para anunciar un fallo judicial.",
+    "content": {
+      "sentence": "Once the final verdict ___, reporters outside the courthouse began broadcasting live.",
+      "hint": "pasiva de 'hand down' (dictar sentencia)",
+      "options": ["was handed down", "handed down", "was handing down", "has handed down"]
+    },
+    "answer": "was handed down",
+    "accepted_answers": [],
+    "explanation_md": "El phrasal verb **hand down** (*dictar un veredicto*) conserva **down** en pasiva: **was handed down**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "verdict"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un acuerdo extrajudicial en voz pasiva.",
+    "content": {
+      "words": ["court", "lawsuit", "settled", "out", "A", "of", "was", "civil", "quietly"],
+      "translation": "Una demanda civil fue resuelta discretamente fuera de los tribunales."
+    },
+    "answer": "A civil lawsuit was quietly settled out of court",
+    "accepted_answers": [],
+    "explanation_md": "**Was quietly settled out of court** es una colocación pasiva muy natural para acuerdos extrajudiciales.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "lawsuit"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la norma regulatoria en voz pasiva y elige la oración exacta.",
+    "content": {
+      "audio_text": "Strict banking regulations must be complied with regardless of company size.",
+      "options": [
+        "Strict banking regulations must be complied with regardless of company size.",
+        "Strict banking regulations must be complied regardless of company size.",
+        "Strict banking regulations must comply with regardless of company size."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Strict banking regulations must be complied with regardless of company size.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo preposicional **comply with** (*cumplir con*) mantiene **with** al transformarse en pasiva: **must be complied with**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "regulation"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el complemento que sigue al verbo 'insisted'.",
+    "content": {
+      "incorrect_sentence": "She insisted to review every clause before the lawsuit was filed.",
+      "hint": "'Insist' no lleva 'to + infinitivo'; requiere 'on + -ing'."
+    },
+    "answer": "She insisted on reviewing every clause before the lawsuit was filed.",
+    "accepted_answers": [],
+    "explanation_md": "Sustituye *to review* por **on reviewing** tras **insisted**.",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "insist"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés en voz pasiva: Las normativas estrictas deben cumplirse en todo momento.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las normativas estrictas deben cumplirse en todo momento."
+    },
+    "answer": "Strict regulations must be complied with at all times.",
+    "accepted_answers": [
+      "Strict regulations have to be complied with at all times.",
+      "The strict regulations must be complied with at all times."
+    ],
+    "explanation_md": "Al pasar **comply with strict regulations** a voz pasiva, la preposición **with** queda pegada al participio: **must be complied with**.",
+    "grammar": "b2-passive-prepositions-phrasal-verbs",
+    "vocab": "regulation"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe las palabras del juez tras el fallo.",
+    "content": {
+      "audio_text": "The judge urged both teams to respect the jury's unanimous verdict.",
+      "audio_asset_id": null,
+      "hint": "The judge urged both teams to respect..."
+    },
+    "answer": "The judge urged both teams to respect the jury's unanimous verdict.",
+    "accepted_answers": [],
+    "explanation_md": "**Urged + objeto + to + infinitivo** (**urged both teams to respect**) reporta una exhortación oficial.",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "verdict"
+  },
+  {
+    "lesson_slug": "b2-u6-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica judicial y responde las preguntas.",
+    "content": {
+      "passage_md": "After a three-week civil **lawsuit** over toxic waste disposal, the regional court finally handed down its **verdict** this morning. During hearings, regulators **accused** the chemical plant **of concealing** inspection reports, though company executives initially **denied** hiding any files. Once lab analysts **testified** under oath, however, the chief engineer **confessed to** altering water-quality logs and **apologized** to nearby residents **for** putting public health at risk. In her closing remarks, the judge **urged** municipal agencies **to** enforce environmental **regulations** strictly, adding that safety standards must always **be complied with** and future complaints **looked into** without delay.",
+      "questions": [
+        {
+          "prompt": "How did company executives initially respond to the regulators' accusation?",
+          "options": [
+            "They denied hiding any inspection files.",
+            "They immediately confessed to altering water-quality logs.",
+            "They urged municipal agencies to cancel the lawsuit."
+          ],
+          "answer": "They denied hiding any inspection files."
+        },
+        {
+          "prompt": "What happened after lab analysts testified under oath?",
+          "options": [
+            "The chief engineer admitted altering logs and apologized to residents.",
+            "The regional court dismissed the lawsuit without a verdict.",
+            "Regulators apologized to the chemical plant for the delay."
+          ],
+          "answer": "The chief engineer admitted altering logs and apologized to residents."
+        },
+        {
+          "prompt": "What grammatical point do 'be complied with' and 'looked into' illustrate at the end of the text?",
+          "options": [
+            "Prepositions and particles stay attached to verbs in the passive voice.",
+            "Reporting verbs always take 'to + infinitive' in passive clauses.",
+            "Prepositions must be deleted before modal verbs like 'must'."
+          ],
+          "answer": "Prepositions and particles stay attached to verbs in the passive voice."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje reúne patrones de reporte (**accused ... of concealing**, **denied hiding**, **confessed to altering**, **apologized ... for putting**, **urged ... to enforce**) junto con pasivas preposicionales (**be complied with**, **looked into**).",
+    "grammar": "b2-reporting-verbs-patterns-b2",
+    "vocab": "lawsuit"
   }
 ]

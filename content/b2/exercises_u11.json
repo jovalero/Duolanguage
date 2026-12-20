@@ -1,0 +1,1485 @@
+[
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la combinación correcta para el sustantivo incontable \"equipment\".",
+    "content": {
+      "sentence": "All clinical ___ inspected before shipment to the northern port.",
+      "hint": "'equipment' es incontable en inglés y exige verbo en singular",
+      "options": [
+        "equipment is",
+        "equipments are",
+        "equipment are",
+        "equipments is"
+      ]
+    },
+    "answer": "equipment is",
+    "accepted_answers": [],
+    "explanation_md": "**Equipment** es un sustantivo incontable en inglés: nunca lleva `-s` (*equipments* es incorrecto) y concuerda con verbo en **singular**.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "equipment"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo el plural españolizado por el sustantivo incontable correcto usando la palabra clave en mayúsculas (comienza con \"Heavy...\"):",
+    "content": {
+      "original_sentence": "Heavy industrial machines undergo weekly safety checks on the assembly floor.",
+      "keyword": "MACHINERY"
+    },
+    "answer": "Heavy industrial machinery undergoes weekly safety checks on the assembly floor.",
+    "accepted_answers": [
+      "Heavy machinery undergoes weekly safety checks on the assembly floor."
+    ],
+    "explanation_md": "**Machinery** es un nombre incontable colectivo (sin plural) que exige verbo en tercera persona del singular (**undergoes**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "machinery"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar cuántas piezas de equipaje facturó el pasajero.",
+    "content": {
+      "words": [
+        "pieces",
+        "three",
+        "checked",
+        "of",
+        "luggage",
+        "She",
+        "early"
+      ],
+      "translation": "Ella facturó tres piezas de equipaje temprano."
+    },
+    "answer": "She checked three pieces of luggage early",
+    "accepted_answers": [],
+    "explanation_md": "Como **luggage** es incontable, para contar maletas individuales usamos el partitivo **pieces of luggage** (jamás *three luggages*).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la instrucción de embarque y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Fragile merchandise requires cushioned crates during long sea transit.",
+      "options": [
+        "Fragile merchandise requires cushioned crates during long sea transit.",
+        "Fragile merchandises require cushioned crates during long sea transit.",
+        "Fragile merchandise require open crates during short air transit."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Fragile merchandise requires cushioned crates during long sea transit.",
+    "accepted_answers": [],
+    "explanation_md": "**Merchandise** es siempre incontable y lleva verbo en singular (**requires**), incluso cuando alude a muchos productos.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "merchandise"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada sustantivo logístico o técnico con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "inventory",
+          "es": "inventario o existencias"
+        },
+        {
+          "en": "freight",
+          "es": "flete o transporte de carga"
+        },
+        {
+          "en": "warehousing",
+          "es": "almacenamiento logístico"
+        },
+        {
+          "en": "counsel",
+          "es": "asesoramiento legal (incontable)"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos abstractos e incontables de uso habitual en cadenas de suministro y contratos B2.",
+    "grammar": null,
+    "vocab": "inventory"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el falso plural en el sustantivo incontable \"software\".",
+    "content": {
+      "incorrect_sentence": "Our dispatchers rely on two new tracking softwares to monitor every pallet.",
+      "hint": "'software' nunca se pluraliza con '-s'; usa un partitivo como 'programs' o 'pieces of software', o déjalo en singular."
+    },
+    "answer": "Our dispatchers rely on new tracking software to monitor every pallet.",
+    "accepted_answers": [
+      "Our dispatchers rely on two new tracking software programs to monitor every pallet.",
+      "Our dispatchers rely on two new pieces of tracking software to monitor every pallet."
+    ],
+    "explanation_md": "**Software** es incontable en inglés: evita *softwares*. Para pluralizar puedes decir *software programs* o *pieces of software*.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "software"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés sin usar artículo indefinido: Buscamos asesoramiento legal antes de firmar el contrato.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Buscamos asesoramiento legal antes de firmar el contrato."
+    },
+    "answer": "We sought legal counsel before signing the contract.",
+    "accepted_answers": [
+      "We looked for legal counsel before signing the contract.",
+      "We sought legal advice before signing the contract."
+    ],
+    "explanation_md": "**Counsel** (como *advice*) es incontable cuando significa *asesoramiento*: nunca va precedido de *a* (*a legal counsel* significa un abogado en contextos concretos, no asesoría).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "counsel"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el empaque de un aparato científico.",
+    "content": {
+      "audio_text": "The optical apparatus was packed in anti-static foam before dispatch.",
+      "audio_asset_id": null,
+      "hint": "sustantivo técnico singular + 'was packed in anti-static foam'"
+    },
+    "answer": "The optical apparatus was packed in anti-static foam before dispatch.",
+    "accepted_answers": [],
+    "explanation_md": "**Apparatus** designa un conjunto de instrumentos técnicos y en singular concuerda con **was** (su plural culto es *apparatus* o *apparatuses*).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "apparatus"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción adecuada para un sustantivo incontable de carga.",
+    "content": {
+      "sentence": "Rail ___ a growing share of domestic shipping across the corridor.",
+      "hint": "'freight' como transporte de carga es incontable singular",
+      "options": [
+        "freight accounts for",
+        "freights account for",
+        "freight account for",
+        "a freight accounts for"
+      ]
+    },
+    "answer": "freight accounts for",
+    "accepted_answers": [],
+    "explanation_md": "**Freight** (carga o flete) funciona como incontable singular, por lo que el verbo en presente lleva `-s` (**accounts for**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "freight"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el sustantivo incontable en mayúsculas (comienza con \"Automated...\"):",
+    "content": {
+      "original_sentence": "Storing goods automatically speeds up overnight order fulfillment.",
+      "keyword": "WAREHOUSING"
+    },
+    "answer": "Automated warehousing speeds up overnight order fulfillment.",
+    "accepted_answers": [
+      "Automatic warehousing speeds up overnight order fulfillment."
+    ],
+    "explanation_md": "**Warehousing** (almacenamiento) es un sustantivo verbal incontable que toma verbo en singular (**speeds up**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "warehousing"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un requisito de actualización informática.",
+    "content": {
+      "words": [
+        "requires",
+        "Latest",
+        "software",
+        "much",
+        "memory",
+        "this",
+        "less"
+      ],
+      "translation": "Este software más reciente requiere mucha menos memoria."
+    },
+    "answer": "This latest software requires much less memory",
+    "accepted_answers": [],
+    "explanation_md": "Con el incontable **software** usamos **much less** (nunca *many fewer*) y verbo en singular (**requires**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "software"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso de laboratorio y selecciona la oración gramaticalmente correcta.",
+    "content": {
+      "audio_text": "They bought a new piece of equipment after the old sensor failed.",
+      "options": [
+        "They bought a new piece of equipment after the old sensor failed.",
+        "They bought a new equipment after the old sensor failed.",
+        "They bought two new equipments after the old sensor failed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They bought a new piece of equipment after the old sensor failed.",
+    "accepted_answers": [],
+    "explanation_md": "Para referirnos a un solo aparato dentro de la categoría incontable *equipment*, recurrimos a **a piece of equipment**.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "equipment"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el cuantificador incompatible con un sustantivo incontable.",
+    "content": {
+      "incorrect_sentence": "How many luggage were routed to the wrong terminal?",
+      "hint": "'luggage' es incontable: cambia 'many' por 'much' y ajusta el verbo a singular."
+    },
+    "answer": "How much luggage was routed to the wrong terminal?",
+    "accepted_answers": [],
+    "explanation_md": "Con incontables como **luggage** usamos **How much** y verbo en singular (**was routed**), jamás *How many ... were*.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "luggage"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés cuidando la concordancia: La mercancía dañada fue devuelta al puerto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La mercancía dañada fue devuelta al puerto."
+    },
+    "answer": "The damaged merchandise was returned to the port.",
+    "accepted_answers": [
+      "Damaged merchandise was returned to the port.",
+      "The damaged merchandise was sent back to the port."
+    ],
+    "explanation_md": "**Merchandise** es incontable y exige el auxiliar singular **was** (*was returned*).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "merchandise"
+  },
+  {
+    "lesson_slug": "b2-u11-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre control de inventario.",
+    "content": {
+      "audio_text": "Real-time inventory prevents shortages across regional distribution hubs.",
+      "audio_asset_id": null,
+      "hint": "sujeto singular + 'prevents shortages across regional distribution hubs'"
+    },
+    "answer": "Real-time inventory prevents shortages across regional distribution hubs.",
+    "accepted_answers": [],
+    "explanation_md": "**Inventory** (en sentido colectivo de existencias) concuerda con el verbo singular **prevents**.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "inventory"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona el verbo correcto tras la expresión \"A number of...\".",
+    "content": {
+      "sentence": "A number of urgent shipments ___ clearing customs ahead of schedule.",
+      "hint": "'A number of + plural' equivale a 'varios' y lleva verbo plural",
+      "options": [
+        "are",
+        "is",
+        "has",
+        "was"
+      ]
+    },
+    "answer": "are",
+    "accepted_answers": [],
+    "explanation_md": "**A number of + sustantivo plural** significa *varios/un grupo de* y exige verbo en **plural** (**are clearing**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "shipment"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe iniciando con \"The number of...\" y cuidando la concordancia verbal con la palabra clave en mayúsculas:",
+    "content": {
+      "original_sentence": "Certified local suppliers have grown to forty-five since January.",
+      "keyword": "HAS"
+    },
+    "answer": "The number of certified local suppliers has grown to forty-five since January.",
+    "accepted_answers": [
+      "The number of certified local suppliers has risen to forty-five since January."
+    ],
+    "explanation_md": "A diferencia de *a number of*, **The number of + plural** tiene como núcleo *number* (la cifra) y exige verbo en **singular** (**has grown**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "supplier"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una concordancia formal con \"Neither of\".",
+    "content": {
+      "words": [
+        "consignments",
+        "was",
+        "delayed",
+        "the",
+        "of",
+        "Neither",
+        "today"
+      ],
+      "translation": "Ninguna de las dos partidas fue retrasada hoy."
+    },
+    "answer": "Neither of the consignments was delayed today",
+    "accepted_answers": [],
+    "explanation_md": "En registro formal B2, **Neither of + sustantivo plural** concuerda con verbo en **singular** (**was delayed**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "consignment"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte de laboratorio y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "A large number of blood samples were analyzed within two hours.",
+      "options": [
+        "A large number of blood samples were analyzed within two hours.",
+        "The large number of blood samples were analyzed within two hours.",
+        "A large number of blood sample was analyzed within two hours."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "A large number of blood samples were analyzed within two hours.",
+    "accepted_answers": [],
+    "explanation_md": "**A large number of + plural** (*blood samples*) rige verbo en **plural** (**were analyzed**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "sample"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de investigación y auditoría con su traducción.",
+    "content": {
+      "pairs": [
+        {
+          "en": "questionnaire",
+          "es": "cuestionario de encuesta"
+        },
+        {
+          "en": "specimen",
+          "es": "espécimen o muestra biológica"
+        },
+        {
+          "en": "hypothesis",
+          "es": "hipótesis científica"
+        },
+        {
+          "en": "criterion",
+          "es": "criterio (singular)"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Recuerda que *criterion* (singular) y *hypothesis* (singular) tienen plurales irregulares de origen griego: **criteria** y **hypotheses**.",
+    "grammar": null,
+    "vocab": "criterion"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error de concordancia sujeto-verbo tras \"The number of\".",
+    "content": {
+      "incorrect_sentence": "The number of peer-reviewed citations indicate strong academic impact.",
+      "hint": "El núcleo del sujeto es 'The number', por lo tanto es tercera persona singular."
+    },
+    "answer": "The number of peer-reviewed citations indicates strong academic impact.",
+    "accepted_answers": [],
+    "explanation_md": "**The number of + plural** exige siempre verbo en **singular** (**indicates**), nunca *indicate*.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "citation"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"Every\": Cada cuestionario se revisa antes de ingresar los datos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cada cuestionario se revisa antes de ingresar los datos."
+    },
+    "answer": "Every questionnaire is checked before entering the data.",
+    "accepted_answers": [
+      "Every questionnaire is checked before data entry.",
+      "Every questionnaire is reviewed before entering the data."
+    ],
+    "explanation_md": "**Every** siempre va seguido de sustantivo en singular (*questionnaire*) y verbo en singular (**is checked**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "questionnaire"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre metodologías de estudio.",
+    "content": {
+      "audio_text": "Neither methodology is flawless, yet both yield consistent trends.",
+      "audio_asset_id": null,
+      "hint": "'Neither' + sustantivo singular + 'is' ..., 'yet both' + verbo plural"
+    },
+    "answer": "Neither methodology is flawless, yet both yield consistent trends.",
+    "accepted_answers": [],
+    "explanation_md": "**Neither + sustantivo singular** toma verbo singular (**is**), mientras que **both** siempre toma verbo plural (**yield**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "methodology"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta tras el cuantificador distributivo \"Each\".",
+    "content": {
+      "sentence": "Each refrigerated specimen ___ a tamper-evident barcode before storage.",
+      "hint": "'Each' siempre rige tercera persona singular",
+      "options": [
+        "requires",
+        "require",
+        "are requiring",
+        "have required"
+      ]
+    },
+    "answer": "requires",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **each** como **every** individualizan elementos uno por uno y exigen verbo en **singular** (**requires**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "specimen"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe enfocando la totalidad individual con la palabra clave en mayúsculas (comienza con \"Every...\"):",
+    "content": {
+      "original_sentence": "All testable hypotheses apply strict controls before data collection.",
+      "keyword": "APPLIES"
+    },
+    "answer": "Every testable hypothesis applies strict controls before data collection.",
+    "accepted_answers": [],
+    "explanation_md": "Al pasar de *All + plural* a **Every + singular** (*hypothesis*), el verbo cambia a singular (**applies**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "hypothesis"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar igualdad de peso en una auditoría.",
+    "content": {
+      "words": [
+        "criterion",
+        "carries",
+        "weight",
+        "in",
+        "audit",
+        "Each",
+        "equal",
+        "the"
+      ],
+      "translation": "Cada criterio tiene el mismo peso en la auditoría."
+    },
+    "answer": "Each criterion carries equal weight in the audit",
+    "accepted_answers": [],
+    "explanation_md": "**Each + sustantivo singular (`criterion`)** concuerda con **carries**.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "criterion"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la afirmación sobre proveedores y elige la opción correcta.",
+    "content": {
+      "audio_text": "Either of the regional suppliers is able to deliver frozen reagents overnight.",
+      "options": [
+        "Either of the regional suppliers is able to deliver frozen reagents overnight.",
+        "Either of the regional suppliers are able to deliver frozen reagents smoothly.",
+        "Neither of the regional supplier are able to deliver frozen reagents overnight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Either of the regional suppliers is able to deliver frozen reagents overnight.",
+    "accepted_answers": [],
+    "explanation_md": "En estilo formal, **Either of + sustantivo plural** (*suppliers*) concuerda con verbo en singular (**is**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "supplier"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal con \"A number of\".",
+    "content": {
+      "incorrect_sentence": "A growing number of water samples shows elevated nitrate levels this summer.",
+      "hint": "'A growing number of + plural' funciona como sujeto plural."
+    },
+    "answer": "A growing number of water samples show elevated nitrate levels this summer.",
+    "accepted_answers": [],
+    "explanation_md": "Incluso con un adjetivo intermedio (*growing*), **A growing number of + plural** equivale a *many* y rige verbo plural (**show**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "sample"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés cuidando el verbo: El número de envíos atrasados ha bajado este mes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El número de envíos atrasados ha bajado este mes."
+    },
+    "answer": "The number of delayed shipments has fallen this month.",
+    "accepted_answers": [
+      "The number of delayed shipments has dropped this month.",
+      "The number of late shipments has dropped this month.",
+      "The number of overdue shipments has fallen this month."
+    ],
+    "explanation_md": "**The number of delayed shipments** requiere el auxiliar singular **has** (*has fallen / dropped*).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "shipment"
+  },
+  {
+    "lesson_slug": "b2-u11-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con \"None of\".",
+    "content": {
+      "audio_text": "None of the fragile consignments was damaged during unloading.",
+      "audio_asset_id": null,
+      "hint": "None of + plural + 'was damaged during unloading'"
+    },
+    "answer": "None of the fragile consignments was damaged during unloading.",
+    "accepted_answers": [
+      "None of the fragile consignments were damaged during unloading."
+    ],
+    "explanation_md": "En registro formal B2, **None of + plural** prefiere verbo singular (**was**), aunque en uso cotidiano también se acepta plural.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "consignment"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el phrasal verb de tres palabras que significa \"idear o proponer una solución\".",
+    "content": {
+      "sentence": "Our logistics engineers finally ___ a cleaner route across the mountain pass.",
+      "hint": "verbo frasal inseparable: 'idear'",
+      "options": [
+        "came up with",
+        "put up with",
+        "looked down on",
+        "ran out of"
+      ]
+    },
+    "answer": "came up with",
+    "accepted_answers": [],
+    "explanation_md": "**Come up with** significa *idear o proponer* (un plan, una solución) y lleva siempre el objeto al final.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "come up with"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"reduce\" por el phrasal verb de tres palabras con la palabra clave en mayúsculas (comienza con \"Consolidating...\"):",
+    "content": {
+      "original_sentence": "Consolidating deliveries helped us reduce packaging waste significantly.",
+      "keyword": "DOWN"
+    },
+    "answer": "Consolidating deliveries helped us cut down on packaging waste significantly.",
+    "accepted_answers": [],
+    "explanation_md": "**Cut down on** equivale a *reducir el consumo o gasto de* y mantiene sus tres partículas juntas antes del objeto.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "cut down on"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar que un vehículo cumplió las expectativas.",
+    "content": {
+      "words": [
+        "vans",
+        "The",
+        "lived",
+        "up",
+        "to",
+        "range",
+        "claims",
+        "electric",
+        "their"
+      ],
+      "translation": "Las camionetas eléctricas estuvieron a la altura de sus promesas de autonomía."
+    },
+    "answer": "The electric vans lived up to their range claims",
+    "accepted_answers": [],
+    "explanation_md": "**Live up to** (*estar a la altura de*) es inseparable: el objeto *their range claims* va siempre después de *to*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "live up to"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia regulatoria y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Vendors can no longer get away with submitting incomplete safety disclosures.",
+      "options": [
+        "Vendors can no longer get away with submitting incomplete safety disclosures.",
+        "Vendors can no longer get away with submit incomplete safety disclosures.",
+        "Vendors can easily get round to submitting incomplete safety disclosures."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Vendors can no longer get away with submitting incomplete safety disclosures.",
+    "accepted_answers": [],
+    "explanation_md": "Como **with** es una preposición al final de *get away with*, el verbo siguiente debe ir en gerundio (**submitting**).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "get away with"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada phrasal verb de tres palabras con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "put up with",
+          "es": "tolerar o aguantar"
+        },
+        {
+          "en": "look down on",
+          "es": "menospreciar"
+        },
+        {
+          "en": "run out of",
+          "es": "quedarse sin existencias"
+        },
+        {
+          "en": "face up to",
+          "es": "afrontar con valentía"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro verbos frasales inseparables imprescindibles en contextos laborales y exámenes Cambridge B2.",
+    "grammar": null,
+    "vocab": "put up with"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal después de la preposición \"to\" en \"get round to\".",
+    "content": {
+      "incorrect_sentence": "Did the lab manager finally get round to order the spare filters?",
+      "hint": "En 'get round to', 'to' es preposición, así que el verbo siguiente va en -ing."
+    },
+    "answer": "Did the lab manager finally get round to ordering the spare filters?",
+    "accepted_answers": [],
+    "explanation_md": "Error clásico B2: en **get round to + -ing**, la palabra *to* es preposición y exige gerundio (**ordering**), nunca infinitivo.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "get round to"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"catch up on\": Después de la feria, los analistas se quedaron hasta tarde para ponerse al día con los informes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Después de la feria, los analistas se quedaron hasta tarde para ponerse al día con los informes."
+    },
+    "answer": "After the fair, analysts stayed late to catch up on reports.",
+    "accepted_answers": [
+      "After the trade fair, analysts stayed late to catch up on reports.",
+      "After the fair, the analysts stayed late to catch up on the reports."
+    ],
+    "explanation_md": "**Catch up on** (*ponerse al día con trabajo o lecturas atrasadas*) es inseparable y precede directamente al sustantivo *reports*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "catch up on"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre escasez de suministros.",
+    "content": {
+      "audio_text": "The rural clinic nearly ran out of sterile vials before the morning resupply.",
+      "audio_asset_id": null,
+      "hint": "verbo en pasado: 'ran out of' + sustantivo plural"
+    },
+    "answer": "The rural clinic nearly ran out of sterile vials before the morning resupply.",
+    "accepted_answers": [],
+    "explanation_md": "**Run out of** significa *quedarse sin* un insumo o recurso (*ran out of sterile vials*).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "run out of"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la recomendación directiva con el phrasal verb adecuado.",
+    "content": {
+      "sentence": "Senior managers must ___ chronic bottlenecks at the regional sorting hub.",
+      "hint": "significa 'afrontar / hacer frente a una realidad difícil'",
+      "options": [
+        "face up to",
+        "get away with",
+        "run out of",
+        "look down on"
+      ]
+    },
+    "answer": "face up to",
+    "accepted_answers": [],
+    "explanation_md": "**Face up to** implica reconocer y afrontar un problema difícil sin evadirlo.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "face up to"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"tolerate\" por el phrasal verb equivalente con la palabra clave en mayúsculas (comienza con \"Warehouse...\"):",
+    "content": {
+      "original_sentence": "Warehouse crews refused to tolerate poorly lit loading bays.",
+      "keyword": "PUT"
+    },
+    "answer": "Warehouse crews refused to put up with poorly lit loading bays.",
+    "accepted_answers": [],
+    "explanation_md": "**Put up with** es el equivalente idiomático B2 de *tolerate* o *endure* en situaciones molestas.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "put up with"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para advertir contra el trato despectivo en el equipo.",
+    "content": {
+      "words": [
+        "should",
+        "never",
+        "look",
+        "down",
+        "on",
+        "Senior",
+        "staff",
+        "interns"
+      ],
+      "translation": "El personal sénior nunca debería menospreciar a los pasantes."
+    },
+    "answer": "Senior staff should never look down on interns",
+    "accepted_answers": [],
+    "explanation_md": "**Look down on someone** (*menospreciar a alguien*) mantiene juntas las tres palabras antes del complemento (*interns*).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "look down on"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la promesa de oficina y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "I will get round to reviewing the shipment manifests right after lunch.",
+      "options": [
+        "I will get round to reviewing the shipment manifests right after lunch.",
+        "I will get round to review the shipment manifests right after lunch.",
+        "I will get away with reviewing the shipment manifests right after lunch."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I will get round to reviewing the shipment manifests right after lunch.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **get round to**, usamos siempre **-ing** (**reviewing**) porque *to* es preposición.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "get round to"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la separación errónea de un phrasal verb de tres palabras.",
+    "content": {
+      "incorrect_sentence": "The operations team came up a clever plan with to shorten overnight queues.",
+      "hint": "Los phrasal verbs de tres palabras son inseparables; el objeto va al final."
+    },
+    "answer": "The operations team came up with a clever plan to shorten overnight queues.",
+    "accepted_answers": [],
+    "explanation_md": "Todos los phrasal verbs de tres partículas (**come up with**) son **inseparables**: jamás intercales el objeto (*a clever plan*) antes de la última preposición.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "come up with"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"live up to\": El nuevo proveedor no estuvo a la altura de nuestras expectativas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El nuevo proveedor no estuvo a la altura de nuestras expectativas."
+    },
+    "answer": "The new supplier did not live up to our expectations.",
+    "accepted_answers": [
+      "The new supplier didn't live up to our expectations."
+    ],
+    "explanation_md": "**Live up to + expectations / standards** traduce *estar a la altura de las expectativas*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "live up to"
+  },
+  {
+    "lesson_slug": "b2-u11-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre responsabilidad en auditorías.",
+    "content": {
+      "audio_text": "No contractor should get away with falsifying inspection logs.",
+      "audio_asset_id": null,
+      "hint": "'get away with' + verbo-ing ('falsifying inspection logs')"
+    },
+    "answer": "No contractor should get away with falsifying inspection logs.",
+    "accepted_answers": [],
+    "explanation_md": "**Get away with + -ing** expresa salir impune de una falta (*falsifying inspection logs*).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "get away with"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma correcta para el sustantivo plural invariable \"customs\" (aduana).",
+    "content": {
+      "sentence": "Airport ___ every incoming crate of biological reagents.",
+      "hint": "'customs' (aduana) siempre lleva '-s', pero como institución puede ir en singular o plural; aquí observa la concordancia del verbo",
+      "options": [
+        "customs inspects",
+        "custom inspect",
+        "a custom inspects",
+        "customs inspecting"
+      ]
+    },
+    "answer": "customs inspects",
+    "accepted_answers": [],
+    "explanation_md": "**Customs** (en el sentido de *aduana*) siempre termina en `-s` (*custom* en singular significa *costumbre*), y sin artículo se construye habitualmente con verbo singular (**inspects**) o plural según la variedad.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "customs"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando \"The number of...\" con el verbo en singular y la palabra clave en mayúsculas:",
+    "content": {
+      "original_sentence": "Twelve regional offices report directly to the company headquarters.",
+      "keyword": "REPORTS"
+    },
+    "answer": "The number of regional offices that reports to the company headquarters is twelve.",
+    "accepted_answers": [
+      "The number of regional offices that reports directly to the company headquarters is twelve."
+    ],
+    "explanation_md": "**The number of...** toma verbo singular (**is twelve**), y *headquarters* conserva la misma forma con `-s` tanto en singular como en plural.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "headquarters"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras cuidando el uso plural fijo de \"premises\".",
+    "content": {
+      "words": [
+        "storage",
+        "All",
+        "premises",
+        "are",
+        "monitored",
+        "by",
+        "cameras"
+      ],
+      "translation": "Todas las instalaciones de almacenamiento son vigiladas por cámaras."
+    },
+    "answer": "All storage premises are monitored by cameras",
+    "accepted_answers": [],
+    "explanation_md": "**Premises** (instalaciones/local) tiene forma plural fija y siempre concuerda con verbo en **plural** (**are monitored**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "premises"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste de significado en \"statistics\" y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Applied statistics shows why sample size matters, and these statistics confirm our trend.",
+      "options": [
+        "Applied statistics shows why sample size matters, and these statistics confirm our trend.",
+        "Applied statistic show why sample size matters, and this statistics confirms our trend.",
+        "Applied statistics show why sample size matters, and these statistic confirms our trend."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Applied statistics shows why sample size matters, and these statistics confirm our trend.",
+    "accepted_answers": [],
+    "explanation_md": "Como disciplina académica (**Applied statistics**), rige verbo singular (**shows**); como cifras concretas (**these statistics**), rige plural (**confirm**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "statistics"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término aduanero y de investigación con su significado.",
+    "content": {
+      "pairs": [
+        {
+          "en": "procurement",
+          "es": "compras corporativas o adquisiciones"
+        },
+        {
+          "en": "tariff",
+          "es": "arancel aduanero"
+        },
+        {
+          "en": "cargo",
+          "es": "cargamento o carga"
+        },
+        {
+          "en": "findings",
+          "es": "hallazgos de investigación"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial de comercio exterior e informes técnicos con particularidades de número.",
+    "grammar": null,
+    "vocab": "procurement"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error con el sustantivo invariable \"means\".",
+    "content": {
+      "incorrect_sentence": "Rail remains an efficient mean of moving bulk grain nationwide.",
+      "hint": "'means' (medio o método) mantiene la '-s' incluso en singular."
+    },
+    "answer": "Rail remains an efficient means of moving bulk grain nationwide.",
+    "accepted_answers": [],
+    "explanation_md": "**Means** (*medio / recurso*) se escribe siempre con `-s` tanto en singular (**a means of**) como en plural (**several means of**); *mean* como sustantivo significa promedio.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "means"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"A number of\": Varios paquetes urgentes se despachan antes de las seis.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Varios paquetes urgentes se despachan antes de las seis."
+    },
+    "answer": "A number of urgent parcels are dispatched before six.",
+    "accepted_answers": [
+      "A number of urgent parcels are dispatched before six o'clock.",
+      "A number of urgent packages are dispatched before six."
+    ],
+    "explanation_md": "**A number of urgent parcels** exige verbo en plural (**are dispatched**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "dispatch"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre aranceles aduaneros.",
+    "content": {
+      "audio_text": "Each import tariff depends on accurate digital manifests.",
+      "audio_asset_id": null,
+      "hint": "'Each import tariff' + verbo en singular ('depends on...')"
+    },
+    "answer": "Each import tariff depends on accurate digital manifests.",
+    "accepted_answers": [],
+    "explanation_md": "**Each** acompaña al sustantivo singular *import tariff* y exige el verbo en singular **depends**.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "tariff"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la concordancia adecuada tras \"Neither of\".",
+    "content": {
+      "sentence": "Neither of the preliminary findings ___ verified by an external lab yet.",
+      "hint": "en inglés formal B2, 'neither of' concuerda en singular",
+      "options": [
+        "has been",
+        "have been",
+        "were being",
+        "are"
+      ]
+    },
+    "answer": "has been",
+    "accepted_answers": [],
+    "explanation_md": "Aunque *findings* es plural, en escritura formal **Neither of the findings** concuerda con **has been**.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "findings"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"shipments of goods\" por el incontable en mayúsculas (comienza con \"Perishable...\"):",
+    "content": {
+      "original_sentence": "Perishable goods require temperature-controlled holds during flights.",
+      "keyword": "CARGO"
+    },
+    "answer": "Perishable cargo requires temperature-controlled holds during flights.",
+    "accepted_answers": [],
+    "explanation_md": "**Cargo** (mercancía transportada) suele funcionar como incontable singular, por lo que cambia el verbo a **requires**.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "cargo"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar una regla universal de compras.",
+    "content": {
+      "words": [
+        "procurement",
+        "contract",
+        "Every",
+        "public",
+        "follows",
+        "transparency",
+        "rules"
+      ],
+      "translation": "Todo contrato de compras públicas sigue reglas de transparencia."
+    },
+    "answer": "Every public procurement contract follows transparency rules",
+    "accepted_answers": [],
+    "explanation_md": "**Every** modifica al núcleo singular *contract*, rigiendo el verbo singular **follows**.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "procurement"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la norma de seguridad de planta y selecciona la frase correcta.",
+    "content": {
+      "audio_text": "Visitors are not permitted on company premises without protective eyewear.",
+      "options": [
+        "Visitors are not permitted on company premises without protective eyewear.",
+        "Visitors are not permitted on a company premise without protective eyewear.",
+        "Visitors is not permitted on company premises without protective eyewear."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Visitors are not permitted on company premises without protective eyewear.",
+    "accepted_answers": [],
+    "explanation_md": "En el sentido de *instalaciones / recinto*, se usa siempre **premises** en plural (*premise* significa *premisa lógica*).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "premises"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia con \"The number of\" en una oración sobre sedes centrales.",
+    "content": {
+      "incorrect_sentence": "The number of regional branches reporting to headquarters have doubled since 2022.",
+      "hint": "El núcleo del sujeto es 'The number', que es singular."
+    },
+    "answer": "The number of regional branches reporting to headquarters has doubled since 2022.",
+    "accepted_answers": [],
+    "explanation_md": "**The number of...** exige verbo auxiliar en singular (**has doubled**), sin importar que *branches* sea plural.",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "headquarters"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"a means of\": El correo cifrado es un medio seguro de comunicación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El correo cifrado es un medio seguro de comunicación."
+    },
+    "answer": "Encrypted email is a secure means of communication.",
+    "accepted_answers": [
+      "Encrypted email is a safe means of communication."
+    ],
+    "explanation_md": "Incluso precedido por *a*, el sustantivo invariable **means** mantiene su `-s` final (**a secure means of**).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "means"
+  },
+  {
+    "lesson_slug": "b2-u11-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre hallazgos de auditoría.",
+    "content": {
+      "audio_text": "Every single one of the clinical findings supports our initial hypothesis.",
+      "audio_asset_id": null,
+      "hint": "'Every single one of the...' + verbo en singular ('supports')"
+    },
+    "answer": "Every single one of the clinical findings supports our initial hypothesis.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura enfática **Every single one of + plural** toma siempre verbo en **singular** (**supports**).",
+    "grammar": "b2-distributive-quantifiers-agreement",
+    "vocab": "findings"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta tras la locución \"look forward to\".",
+    "content": {
+      "sentence": "We look forward to ___ the calibrated equipment manual next Monday.",
+      "hint": "en 'look forward to', 'to' es preposición y exige gerundio (-ing)",
+      "options": [
+        "receiving",
+        "receive",
+        "received",
+        "be receive"
+      ]
+    },
+    "answer": "receiving",
+    "accepted_answers": [],
+    "explanation_md": "Uno de los puntos más evaluados en B2: **look forward to + verbo-ing** (**receiving**), jamás infinitivo.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "look forward to"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"withdraw from\" por el phrasal verb con la palabra clave en mayúsculas (comienza con \"One carrier...\"):",
+    "content": {
+      "original_sentence": "One carrier tried to withdraw from the winter freight agreement.",
+      "keyword": "BACK"
+    },
+    "answer": "One carrier tried to back out of the winter freight agreement.",
+    "accepted_answers": [],
+    "explanation_md": "**Back out of** significa *echarse atrás o retirarse de un compromiso firmado o acordado*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "back out of"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar defensa de los estándares de calidad.",
+    "content": {
+      "words": [
+        "inspectors",
+        "must",
+        "stand",
+        "up",
+        "for",
+        "strict",
+        "standards",
+        "Safety"
+      ],
+      "translation": "Los inspectores de seguridad deben defender estándares estrictos."
+    },
+    "answer": "Safety inspectors must stand up for strict standards",
+    "accepted_answers": [],
+    "explanation_md": "**Stand up for** (*defender o respaldar firmemente*) mantiene sus tres partículas seguidas antes del complemento.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "stand up for"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comunicado regulatorio y selecciona la oración gramaticalmente correcta.",
+    "content": {
+      "audio_text": "Customs will crack down on carriers that falsify cargo weight.",
+      "options": [
+        "Customs will crack down on carriers that falsify cargo weight.",
+        "Customs will crack down on carriers that falsifies cargoes weight.",
+        "Custom will crack down on carrier that falsifying cargo weight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Customs will crack down on carriers that falsify cargo weight.",
+    "accepted_answers": [],
+    "explanation_md": "Combina el phrasal verb **crack down on** (*tomar medidas estrictas contra*) con el sustantivo invariable **customs** y el incontable **cargo**.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "crack down on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada phrasal verb operativo con su traducción natural al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "look up to",
+          "es": "admirar o respetar a alguien"
+        },
+        {
+          "en": "fall back on",
+          "es": "recurrir a algo como respaldo"
+        },
+        {
+          "en": "make up for",
+          "es": "compensar por algo"
+        },
+        {
+          "en": "zero in on",
+          "es": "centrarse de lleno en"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Cuatro verbos frasales de tres palabras frecuentes en contextos de liderazgo, contingencias y diagnóstico.",
+    "grammar": null,
+    "vocab": "fall back on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error clásico tras \"look forward to\".",
+    "content": {
+      "incorrect_sentence": "Our procurement team looks forward to collaborate with certified local suppliers.",
+      "hint": "Tras 'to' preposicional, el verbo debe terminar en '-ing'."
+    },
+    "answer": "Our procurement team looks forward to collaborating with certified local suppliers.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **look forward to**, el verbo siempre va en gerundio (**collaborating**), nunca en infinitivo sin `-ing`.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "look forward to"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés integrando el incontable \"equipment\": Los supervisores revisan el equipamiento cada cuatro horas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los supervisores revisan el equipamiento cada cuatro horas."
+    },
+    "answer": "Supervisors check up on the equipment every four hours.",
+    "accepted_answers": [
+      "The supervisors check up on the equipment every four hours.",
+      "Supervisors check up on equipment every four hours."
+    ],
+    "explanation_md": "**Check up on** (*comprobar el estado de*) precede directamente al sustantivo incontable **equipment** (sin `-s`).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "check up on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración combinando \"read up on\" y un incontable.",
+    "content": {
+      "audio_text": "Inspectors read up on recent research before auditing the lab.",
+      "audio_asset_id": null,
+      "hint": "'read up on' (pasado) + 'recent research' (incontable sin -s)"
+    },
+    "answer": "Inspectors read up on recent research before auditing the lab.",
+    "accepted_answers": [],
+    "explanation_md": "**Read up on** significa *documentarse leyendo a fondo sobre un tema*, y **research** es incontable (nunca *researches*).",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "read up on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración combinando diagnóstico técnico y sustantivo incontable.",
+    "content": {
+      "sentence": "Diagnostic ___ engineers zero in on the faulty valve within minutes.",
+      "hint": "'software' es incontable singular y 'zero in on' significa localizar con precisión",
+      "options": [
+        "software helped",
+        "softwares helped",
+        "software were helping",
+        "a software helped"
+      ]
+    },
+    "answer": "software helped",
+    "accepted_answers": [],
+    "explanation_md": "**Software** no admite plural ni artículo *a*; **zero in on** significa *enfocar o localizar con precisión*.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "zero in on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"compensate for\" por el phrasal verb con la palabra clave en mayúsculas (comienza con \"Overnight...\"):",
+    "content": {
+      "original_sentence": "Overnight air cargo helped compensate for the three-day factory shutdown.",
+      "keyword": "MAKE"
+    },
+    "answer": "Overnight air cargo helped make up for the three-day factory shutdown.",
+    "accepted_answers": [],
+    "explanation_md": "**Make up for** equivale a *compensar o resarcir* una pérdida o demora.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "make up for"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un plan de respaldo logístico.",
+    "content": {
+      "words": [
+        "shippers",
+        "fall",
+        "back",
+        "on",
+        "rail",
+        "When",
+        "congest",
+        "ports",
+        "lines"
+      ],
+      "translation": "Cuando los puertos se congestionan, los transportistas recurren a las líneas ferroviarias."
+    },
+    "answer": "When ports congest shippers fall back on rail lines",
+    "accepted_answers": [],
+    "explanation_md": "**Fall back on** significa *recurrir a una alternativa de respaldo* cuando falla la opción principal.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "fall back on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre mentoría técnica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Apprentices truly look up to master machinists who share practical advice.",
+      "options": [
+        "Apprentices truly look up to master machinists who share practical advice.",
+        "Apprentices truly look down on master machinists who share practical advices.",
+        "Apprentices truly look forward to master machinists who share practical advice."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Apprentices truly look up to master machinists who share practical advice.",
+    "accepted_answers": [],
+    "explanation_md": "**Look up to** (*admirar o respetar*) es lo opuesto de *look down on*; además *advice* es incontable.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "look up to"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error con el sustantivo incontable \"information\" después de \"read up on\".",
+    "content": {
+      "incorrect_sentence": "Auditors read up on all customs informations before inspecting the warehouse.",
+      "hint": "'information' es incontable en inglés y jamás lleva '-s'."
+    },
+    "answer": "Auditors read up on all customs information before inspecting the warehouse.",
+    "accepted_answers": [
+      "Auditors read up on all the customs information before inspecting the warehouse."
+    ],
+    "explanation_md": "**Information** es estrictamente incontable en inglés: nunca se escribe *informations*.",
+    "grammar": "b2-countable-uncountable-nuances",
+    "vocab": "read up on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"crack down on\": Los reguladores tomarán medidas estrictas contra las empresas que incumplan las normas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los reguladores tomarán medidas estrictas contra las empresas que incumplan las normas."
+    },
+    "answer": "Regulators will crack down on companies that break the rules.",
+    "accepted_answers": [
+      "Regulators will crack down on firms that break the rules.",
+      "The regulators will crack down on companies that violate the rules."
+    ],
+    "explanation_md": "**Crack down on** traduce *tomar medidas severas contra / reprimir infracciones*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "crack down on"
+  },
+  {
+    "lesson_slug": "b2-u11-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el reporte de auditoría en la cadena de suministros y responde.",
+    "content": {
+      "passage_md": "When a regional shipping hub suffered a software outage, one logistics firm tried to **back out of** its cold-chain contract. Fortunately, warehouse supervisors **stood up for** quality protocols and **fell back on** backup rail routes to **make up for** lost highway hours. Before the emergency review, safety auditors **read up on** revised **customs** regulations and **checked up on** refrigerated **equipment** at every depot. By combining clear **statistics** with field logs, engineers **zeroed in on** a faulty dispatch sensor. Regulators praised staff who **looked up to** veteran coordinators and warned they will **crack down on** any carrier neglecting maintenance.",
+      "questions": [
+        {
+          "prompt": "How did the warehouse team compensate for lost highway hours?",
+          "options": [
+            "They relied on backup rail routes.",
+            "They backed out of their cold-chain contract.",
+            "They shut down every depot until the next week."
+          ],
+          "answer": "They relied on backup rail routes."
+        },
+        {
+          "prompt": "What did engineers manage to identify using statistics and field logs?",
+          "options": [
+            "A faulty dispatch sensor.",
+            "Missing customs luggage.",
+            "An outdated software manual."
+          ],
+          "answer": "A faulty dispatch sensor."
+        },
+        {
+          "prompt": "What warning did regulators issue at the end of the report?",
+          "options": [
+            "They will take strict action against carriers that neglect maintenance.",
+            "They will stop checking refrigerated equipment at depots.",
+            "They will eliminate backup rail routes."
+          ],
+          "answer": "They will take strict action against carriers that neglect maintenance."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra phrasal verbs de tres palabras (**back out of, stand up for, fall back on, make up for, read up on, check up on, zero in on, crack down on**) junto con sustantivos incontables e invariables (**equipment, customs, statistics, software**).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "zero in on"
+  }
+]

@@ -24,7 +24,12 @@
     "content": {
       "sentence": "Accelerating technological ___ forces hospitals to replace diagnostic scanners every five years.",
       "hint": "sustantivo derivado de 'obsolete'",
-      "options": ["obsolescence", "attrition", "reciprocity", "brevity"]
+      "options": [
+        "obsolescence",
+        "attrition",
+        "reciprocity",
+        "brevity"
+      ]
     },
     "answer": "obsolescence",
     "accepted_answers": [],
@@ -77,10 +82,22 @@
     "prompt": "Conecta cada sustantivo abstracto de alto registro con su equivalente en español.",
     "content": {
       "pairs": [
-        { "en": "proliferation", "es": "proliferación" },
-        { "en": "disparity", "es": "disparidad" },
-        { "en": "obsolescence", "es": "obsolescencia" },
-        { "en": "attrition", "es": "desgaste de personal" }
+        {
+          "en": "proliferation",
+          "es": "proliferación"
+        },
+        {
+          "en": "disparity",
+          "es": "disparidad"
+        },
+        {
+          "en": "obsolescence",
+          "es": "obsolescencia"
+        },
+        {
+          "en": "attrition",
+          "es": "desgaste de personal"
+        }
       ]
     },
     "answer": null,
@@ -89,7 +106,201 @@
     "grammar": null,
     "vocab": "disparity"
   },
-
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la nominalización que describe la jerarquización desigual entre grupos sociales.",
+    "content": {
+      "sentence": "Decades of uneven school funding deepened socioeconomic ___ across metropolitan districts.",
+      "hint": "estratificación social",
+      "options": [
+        "stratification",
+        "obsolescence",
+        "cohesion",
+        "consensus"
+      ]
+    },
+    "answer": "stratification",
+    "accepted_answers": [],
+    "explanation_md": "**Socioeconomic stratification** condensa en un solo sintagma nominal la división jerárquica de oportunidades.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "stratification"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración analítica con sujetos nominalizados.",
+    "content": {
+      "words": [
+        "longtime",
+        "marginalization",
+        "Rapid",
+        "of",
+        "accelerated",
+        "tenants",
+        "gentrification",
+        "the"
+      ],
+      "translation": "La rápida gentrificación aceleró la marginación de los inquilinos de larga trayectoria."
+    },
+    "answer": "Rapid gentrification accelerated the marginalization of longtime tenants.",
+    "accepted_answers": [
+      "Rapid gentrification accelerated the marginalization of longtime tenants"
+    ],
+    "explanation_md": "Empaquetar procesos en **Rapid gentrification** y **the marginalization of...** elimina cláusulas subordinadas largas.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "marginalization"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal en este sintagma nominal complejo.",
+    "content": {
+      "incorrect_sentence": "The rapid gentrification of historic quarters have triggered severe housing affordability concerns.",
+      "hint": "El núcleo del sujeto es \"gentrification\" (singular), no \"quarters\"."
+    },
+    "answer": "The rapid gentrification of historic quarters has triggered severe housing affordability concerns.",
+    "accepted_answers": [],
+    "explanation_md": "En nominalizaciones largas (*The X of Y*), el verbo concuerda siempre con el núcleo **gentrification** (**has triggered**).",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "gentrification"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre cambios poblacionales.",
+    "content": {
+      "audio_text": "Sustained demographic shifts complicate long-term municipal pension planning.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"demographic shifts\""
+    },
+    "answer": "Sustained demographic shifts complicate long-term municipal pension planning.",
+    "accepted_answers": [
+      "Sustained demographic shifts complicate long-term municipal pension planning"
+    ],
+    "explanation_md": "**Sustained demographic shifts** resume en tres palabras una tendencia poblacional compleja.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "demographic"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Nominaliza la cláusula causal transformándola en sujeto abstracto con la palabra clave.",
+    "content": {
+      "original_sentence": "Because coastal cities urbanized rapidly, drainage networks were overwhelmed.",
+      "keyword": "URBANIZATION"
+    },
+    "answer": "The rapid urbanization of coastal cities overwhelmed drainage networks.",
+    "accepted_answers": [
+      "Rapid urbanization of coastal cities overwhelmed drainage networks."
+    ],
+    "explanation_md": "Convertimos *coastal cities urbanized rapidly* en **The rapid urbanization of coastal cities** como agente directo.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "urbanization"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando un sintagma nominal abstracto como sujeto.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La marginación persistente de las comunas rurales agudizó las disparidades educativas."
+    },
+    "answer": "The persistent marginalization of rural districts exacerbated educational disparities.",
+    "accepted_answers": [
+      "Persistent marginalization of rural districts exacerbated educational disparities.",
+      "The persistent marginalization of rural municipalities exacerbated educational disparities.",
+      "The persistent marginalization of rural districts deepened educational disparities."
+    ],
+    "explanation_md": "**The persistent marginalization of...** y **exacerbated** reproducen el registro sociológico propio de C1.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "marginalization"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el diagnóstico sociourbano y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Accelerated urbanization has reshaped demographic stratification throughout the corridor.",
+      "options": [
+        "Accelerated urbanization has reshaped demographic stratification throughout the corridor.",
+        "Accelerated gentrification has reshaped demographic obsolescence throughout the corridor.",
+        "Accelerated urbanization has reshaped demographic attrition throughout the corridor."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Accelerated urbanization has reshaped demographic stratification throughout the corridor.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la densidad conceptual al enlazar **accelerated urbanization** con **demographic stratification**.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "demographic"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena los términos para expresar una consecuencia urbana en estilo nominalizado.",
+    "content": {
+      "words": [
+        "spatial",
+        "Unplanned",
+        "deepens",
+        "stratification",
+        "often",
+        "urbanization",
+        "and",
+        "disparity"
+      ],
+      "translation": "La urbanización no planificada suele profundizar la estratificación espacial y la disparidad."
+    },
+    "answer": "Unplanned urbanization often deepens spatial stratification and disparity.",
+    "accepted_answers": [
+      "Unplanned urbanization often deepens spatial stratification and disparity"
+    ],
+    "explanation_md": "Dos sustantivos abstractos coordinados (**stratification and disparity**) condensan múltiples efectos sociales.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "urbanization"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia entre el sujeto nominalizado singular y el verbo.",
+    "content": {
+      "incorrect_sentence": "The prolonged stratification of local labor markets pose stark long-term ramifications.",
+      "hint": "El núcleo del sujeto es \"stratification\" (singular)."
+    },
+    "answer": "The prolonged stratification of local labor markets poses stark long-term ramifications.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque *markets* esté en plural, el núcleo sujeto es **stratification**, por lo que exige **poses**.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "stratification"
+  },
+  {
+    "lesson_slug": "c1-u5-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la oración sobre transformación de barrios.",
+    "content": {
+      "audio_text": "Unchecked gentrification frequently accelerates demographic displacement and cultural attrition.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a \"gentrification\", \"displacement\" y \"attrition\""
+    },
+    "answer": "Unchecked gentrification frequently accelerates demographic displacement and cultural attrition.",
+    "accepted_answers": [
+      "Unchecked gentrification frequently accelerates demographic displacement and cultural attrition"
+    ],
+    "explanation_md": "Ejemplo paradigmático de prosa C1: verbo único (*accelerates*) flanqueado por sintagmas nominales densos.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "gentrification"
+  },
   {
     "lesson_slug": "c1-u5-l2",
     "position": 1,
@@ -98,7 +309,12 @@
     "content": {
       "sentence": "Both ministries signed an accord ___ academic credentials will be mutually recognized.",
       "hint": "significa 'mediante el cual'",
-      "options": ["whereby", "thereby", "hitherto", "whereas"]
+      "options": [
+        "whereby",
+        "thereby",
+        "hitherto",
+        "whereas"
+      ]
     },
     "answer": "whereby",
     "accepted_answers": [],
@@ -144,11 +360,21 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para redactar una disposición administrativa formal.",
     "content": {
-      "words": ["exemptions", "apply", "shall", "aforementioned", "Henceforth", "to", "charities"],
+      "words": [
+        "exemptions",
+        "apply",
+        "shall",
+        "aforementioned",
+        "Henceforth",
+        "to",
+        "charities"
+      ],
       "translation": "En lo sucesivo, las exenciones se aplicarán a las entidades benéficas antes mencionadas."
     },
     "answer": "Henceforth, exemptions shall apply to aforementioned charities.",
-    "accepted_answers": ["Henceforth exemptions shall apply to aforementioned charities"],
+    "accepted_answers": [
+      "Henceforth exemptions shall apply to aforementioned charities"
+    ],
     "explanation_md": "**Henceforth** abre disposiciones prospectivas, mientras **aforementioned** remite con precisión anafórica a entidades ya citadas.",
     "grammar": "c1-formal-cohesive-adverbials",
     "vocab": "henceforth"
@@ -172,7 +398,214 @@
     "grammar": "c1-formal-cohesive-adverbials",
     "vocab": "aforementioned"
   },
-
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la norma técnica con el verbo adecuado para proteger la identidad.",
+    "content": {
+      "sentence": "Researchers must ___ clinical metadata prior to sharing records across external networks.",
+      "hint": "eliminar datos identificatorios",
+      "options": [
+        "anonymize",
+        "exacerbate",
+        "extrapolate",
+        "disprove"
+      ]
+    },
+    "answer": "anonymize",
+    "accepted_answers": [],
+    "explanation_md": "**Anonymize clinical metadata** es la colocación estándar en protocolos de privacidad y gobernanza de datos.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "anonymize"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando \"thereby + -ing\" para expresar la consecuencia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El portal incorporó auditorías algorítmicas, logrando así reducir los sesgos en la selección."
+    },
+    "answer": "The portal introduced algorithmic audits, thereby reducing selection bias.",
+    "accepted_answers": [
+      "The portal incorporated algorithmic audits, thereby reducing selection bias.",
+      "The portal introduced algorithmic audits, thereby reducing bias in selection.",
+      "The portal incorporated algorithmic audits, thereby reducing bias in selection."
+    ],
+    "explanation_md": "**Thereby reducing** enlaza con fluidez la medida técnica con su consecuencia directa sin abrir nueva cláusula.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "algorithmic"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción de arquitectura de datos y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Big data pipelines aggregate anonymized metadata, thereby preserving individual privacy.",
+      "options": [
+        "Big data pipelines aggregate anonymized metadata, thereby preserving individual privacy.",
+        "Big data pipelines aggregate anonymized metadata, whereby preserving individual privacy.",
+        "Big data pipelines anonymize aggregated metadata, thereby exposing individual privacy."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Big data pipelines aggregate anonymized metadata, thereby preserving individual privacy.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby preserving** es la única opción gramatical ante participio presente; *whereby* requeriría sujeto y verbo finito.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "big data"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre los adverbios cohesivos \"thereby\" y \"whereby\".",
+    "content": {
+      "incorrect_sentence": "The registry deploys a protocol thereby external vendors cannot inspect raw metadata.",
+      "hint": "Para introducir una cláusula finita tras un sustantivo como \"protocol\" (\"mediante el cual\"), usa \"whereby\"."
+    },
+    "answer": "The registry deploys a protocol whereby external vendors cannot inspect raw metadata.",
+    "accepted_answers": [],
+    "explanation_md": "Después de *protocol, scheme* o *system*, **whereby** introduce la cláusula completa que detalla el mecanismo.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "metadata"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reformula al registro ejecutivo y normativo utilizando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Analysts will merge district figures into one dashboard, which will eliminate duplicate reporting from now on.",
+      "keyword": "HENCEFORTH"
+    },
+    "answer": "Analysts will aggregate district figures into one dashboard, thereby eliminating duplicate reporting henceforth.",
+    "accepted_answers": [
+      "Henceforth, analysts will aggregate district figures into one dashboard, thereby eliminating duplicate reporting."
+    ],
+    "explanation_md": "Combinar **aggregate**, **thereby eliminating** y **henceforth** eleva una explicación operativa a prosa reglamentaria.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "aggregate"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar una oración precisa sobre regulación de macrodatos.",
+    "content": {
+      "words": [
+        "firms",
+        "metadata",
+        "big",
+        "how",
+        "data",
+        "govern",
+        "user",
+        "aggregate",
+        "Strict",
+        "rules"
+      ],
+      "translation": "Normas estrictas rigen cómo las empresas de macrodatos consolidan los metadatos de usuario."
+    },
+    "answer": "Strict rules govern how big data firms aggregate user metadata.",
+    "accepted_answers": [
+      "Strict rules govern how big data firms aggregate user metadata"
+    ],
+    "explanation_md": "**Aggregate user metadata** significa reunir y consolidar registros dispersos en conjuntos estadísticos.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "big data"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés integrando \"aforementioned\", \"anonymize\" y \"aggregate\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La nueva normativa exige anonimizar los metadatos antedichos antes de consolidar los archivos."
+    },
+    "answer": "The new regulation requires anonymizing the aforementioned metadata before aggregating the files.",
+    "accepted_answers": [
+      "The new regulation requires that the aforementioned metadata be anonymized before aggregating the files.",
+      "The new rule requires anonymizing the aforementioned metadata prior to aggregating the files.",
+      "The new regulation requires anonymizing the aforementioned metadata prior to aggregating the files."
+    ],
+    "explanation_md": "**The aforementioned metadata** remite anafóricamente a datos citados previamente en un contrato o reglamento.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "anonymize"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la frase sobre auditoría algorítmica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Hitherto unexamined metadata exposed hidden flaws in the algorithmic scoring framework.",
+      "options": [
+        "Hitherto unexamined metadata exposed hidden flaws in the algorithmic scoring framework.",
+        "Henceforth unexamined metadata exposed hidden flaws in the algorithmic scoring framework.",
+        "Hitherto unexamined metadata exposing hidden flaws in the algorithmic scoring framework."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Hitherto unexamined metadata exposed hidden flaws in the algorithmic scoring framework.",
+    "accepted_answers": [],
+    "explanation_md": "**Hitherto + participio** (*hitherto unexamined*, hasta entonces no examinados) aporta máxima concisión.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "algorithmic"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe con precisión la disposición institucional.",
+    "content": {
+      "audio_text": "Hospitals will henceforth aggregate anonymized records, thereby accelerating epidemiological modeling.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"henceforth\" y \"thereby accelerating\""
+    },
+    "answer": "Hospitals will henceforth aggregate anonymized records, thereby accelerating epidemiological modeling.",
+    "accepted_answers": [
+      "Hospitals will henceforth aggregate anonymized records thereby accelerating epidemiological modeling"
+    ],
+    "explanation_md": "**Will henceforth aggregate** marca la entrada en vigor permanente de la nueva práctica estadística.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "aggregate"
+  },
+  {
+    "lesson_slug": "c1-u5-l2",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de análisis de datos con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "algorithmic",
+          "es": "algorítmico"
+        },
+        {
+          "en": "big data",
+          "es": "macrodatos"
+        },
+        {
+          "en": "anonymize",
+          "es": "anonimizar datos"
+        },
+        {
+          "en": "metadata",
+          "es": "metadatos"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario técnico esencial en informes jurídicos y regulatorios sobre gobernanza digital.",
+    "grammar": null,
+    "vocab": "metadata"
+  },
   {
     "lesson_slug": "c1-u5-l3",
     "position": 1,
@@ -269,23 +702,875 @@
   {
     "lesson_slug": "c1-u5-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un informe diagnóstico formal (120-200 palabras) sobre las causas de la alta rotación de jóvenes profesionales en un hospital o empresa tecnológica y el nuevo marco propuesto para revertirla. Emplea nominalización densa y al menos dos adverbios cohesivos ('whereby', 'thereby', 'hitherto', 'henceforth').",
+    "type": "rephrase",
+    "prompt": "Nominaliza la cláusula causal y emplea la palabra clave para condensar el diagnóstico.",
     "content": {
-      "rubric_focus": [
-        "Sustitución de cláusulas conversacionales por sintagmas nominales densos (proliferation, attrition, disparity, ramifications)",
-        "Uso sintácticamente exacto de al menos dos adverbios cohesivos formales (whereby, thereby, hitherto, henceforth)",
-        "Objetividad e impersonalidad propias de un informe CAE C1"
+      "original_sentence": "Because junior nurses were overworked, many of them quit, which hurt hospital continuity.",
+      "keyword": "ATTRITION"
+    },
+    "answer": "Overwork among junior nurses accelerated staff attrition, thereby undermining hospital continuity.",
+    "accepted_answers": [
+      "Excessive workload among junior nurses accelerated staff attrition, thereby hurting hospital continuity.",
+      "The overworking of junior nurses accelerated staff attrition, thereby undermining hospital continuity."
+    ],
+    "explanation_md": "**Staff attrition** (*desgaste y rotación de personal*) junto con **thereby + -ing** sustituye cláusulas coloquiales por prosa ejecutiva densa.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "attrition"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa el diagnóstico social con el sustantivo que expresa unidad comunitaria.",
+    "content": {
+      "sentence": "Sustained investment in public libraries strengthens civic ___ across fragmented neighborhoods.",
+      "hint": "cohesión / vínculo social",
+      "options": [
+        "cohesion",
+        "deprivation",
+        "alienation",
+        "obsolescence"
+      ]
+    },
+    "answer": "cohesion",
+    "accepted_answers": [],
+    "explanation_md": "**Civic / social cohesion** describe el grado de integración y confianza mutua dentro de una comunidad.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "cohesion"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para condensar el efecto de una reforma urbanística.",
+    "content": {
+      "words": [
+        "thereby",
+        "spatial",
+        "reforms",
+        "fostering",
+        "cohesion",
+        "reduced",
+        "Zoning",
+        "segregation",
+        "social"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "DIAGNOSTIC REPORT ON JUNIOR CLINICAL STAFF RETENTION\n\nOver the past three years, the rapid proliferation of unpaid administrative duties has accelerated junior staff attrition across surgical and emergency wards, thereby jeopardizing long-term continuity of patient care. Anonymized exit interviews indicate that regional compensation disparities alone do not account for these departures; equally consequential has been the absence of structured clinical mentorship hitherto overlooked by senior hospital leadership, alongside the technological obsolescence of legacy charting software.\n\nTo ameliorate these operational pressures and forestall further talent loss, human resources has drafted an integrated career framework whereby newly qualified clinicians will henceforth receive six protected research hours weekly alongside automated transcription tools. Implementing the aforementioned scheduling and software reforms will cut clerical overload by thirty-five percent, thereby restoring bedside clinical focus without exacerbating long-term payroll ramifications."
+      "translation": "Las reformas de zonificación redujeron la segregación espacial, fomentando así la cohesión social."
+    },
+    "answer": "Zoning reforms reduced spatial segregation thereby fostering social cohesion.",
+    "accepted_answers": [
+      "Zoning reforms reduced spatial segregation, thereby fostering social cohesion."
+    ],
+    "explanation_md": "**Thereby fostering** enlaza directamente el efecto de reducir la **spatial segregation** con la cohesión resultante.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "segregation"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre desigualdad educativa y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "Chronic educational deprivation severely constrains upward mobility among displaced families.",
+      "options": [
+        "Chronic educational deprivation severely constrains upward mobility among displaced families.",
+        "Chronic educational assimilation severely constrains upward mobility among displaced families.",
+        "Chronic educational deprivation severely constrains spatial cohesion among displaced families."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Chronic educational deprivation severely constrains upward mobility among displaced families.",
+    "accepted_answers": [],
+    "explanation_md": "**Educational deprivation** y **upward mobility** son pares conceptuales frecuentes en sociología política.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "upward mobility"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre desarraigo industrial.",
+    "content": {
+      "audio_text": "Rapid industrial displacement bred civic alienation hitherto overlooked by policymakers.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"alienation\" y \"hitherto overlooked\""
+    },
+    "answer": "Rapid industrial displacement bred civic alienation hitherto overlooked by policymakers.",
+    "accepted_answers": [
+      "Rapid industrial displacement bred civic alienation hitherto overlooked by policymakers"
+    ],
+    "explanation_md": "**Hitherto overlooked** modifica de forma concisa a *civic alienation* sin necesidad de cláusula relativa completa.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "alienation"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal consecutiva tras el adverbio \"thereby\".",
+    "content": {
+      "incorrect_sentence": "They launched a housing grant whereby low-income families henceforth receive rental vouchers, thereby alleviate acute deprivation.",
+      "hint": "Tras \"thereby\" para indicar resultado directo se usa gerundio (\"-ing\")."
+    },
+    "answer": "They launched a housing grant whereby low-income families henceforth receive rental vouchers, thereby alleviating acute deprivation.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby alleviating** exige participio presente (*-ing*) cuando depende sintácticamente de la cláusula principal.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "deprivation"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Selecciona el término que describe la absorción cultural forzada de un grupo.",
+    "content": {
+      "sentence": "Forced linguistic ___ often erodes community cohesion rather than accelerating integration.",
+      "hint": "asimilación cultural",
+      "options": [
+        "assimilation",
+        "ramification",
+        "calibration",
+        "inference"
+      ]
+    },
+    "answer": "assimilation",
+    "accepted_answers": [],
+    "explanation_md": "**Linguistic assimilation** contrasta en sociología con modelos plurales de integración y **cohesion**.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "assimilation"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para redactar una oración nominalizada sobre vivienda.",
+    "content": {
+      "words": [
+        "renters",
+        "of",
+        "the",
+        "development",
+        "rapid",
+        "triggered",
+        "Unregulated",
+        "displacement",
+        "speculative"
+      ],
+      "translation": "El desarrollo especulativo no regulado desencadenó el rápido desplazamiento de los inquilinos."
+    },
+    "answer": "Unregulated speculative development triggered the rapid displacement of renters.",
+    "accepted_answers": [
+      "Unregulated speculative development triggered the rapid displacement of renters"
+    ],
+    "explanation_md": "El verbo causal **triggered** vincula dos sintagmas nominales de alta densidad conceptual.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "displacement"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación sobre transporte metropolitano y elige la opción exacta.",
+    "content": {
+      "audio_text": "Affordable transit networks widen upward mobility, thereby ameliorating entrenched residential segregation.",
+      "options": [
+        "Affordable transit networks widen upward mobility, thereby ameliorating entrenched residential segregation.",
+        "Affordable transit networks widen upward mobility, thereby exacerbating entrenched residential segregation.",
+        "Affordable transit networks widen upward mobility, whereby ameliorating entrenched residential segregation."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Affordable transit networks widen upward mobility, thereby ameliorating entrenched residential segregation.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby ameliorating** conecta el acceso al transporte con la reducción de la **residential segregation**.",
+    "grammar": "c1-formal-cohesive-adverbials",
+    "vocab": "upward mobility"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la tesis sociopolítica completa.",
+    "content": {
+      "audio_text": "Prolonged economic deprivation deepens political alienation and undermines institutional cohesion.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"deprivation\", \"alienation\" y \"cohesion\""
+    },
+    "answer": "Prolonged economic deprivation deepens political alienation and undermines institutional cohesion.",
+    "accepted_answers": [
+      "Prolonged economic deprivation deepens political alienation and undermines institutional cohesion"
+    ],
+    "explanation_md": "Observa el paralelismo entre dos verbos analíticos (*deepens... and undermines...*) con sujetos y objetos nominalizados.",
+    "grammar": "c1-nominalization-dense-noun-phrases",
+    "vocab": "alienation"
+  },
+  {
+    "lesson_slug": "c1-u5-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada concepto de sociología urbana con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "segregation",
+          "es": "segregación espacial o social"
+        },
+        {
+          "en": "upward mobility",
+          "es": "movilidad social ascendente"
+        },
+        {
+          "en": "deprivation",
+          "es": "privación / carencia social"
+        },
+        {
+          "en": "displacement",
+          "es": "desplazamiento poblacional"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El informe modelo exhibe alta densidad léxica nominalizada y encadena causas y soluciones mediante *thereby*, *hitherto*, *whereby* y *henceforth*.",
-    "grammar": "c1-nominalization-dense-noun-phrases",
-    "vocab": "attrition"
+    "explanation_md": "Sustantivos esenciales para redactar informes sociales y análisis demográficos de nivel C1.",
+    "grammar": null,
+    "vocab": "segregation"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la conjunción que introduce la cláusula completiva tras el shell noun \"premise\".",
+    "content": {
+      "sentence": "The central premise ___ deregulation always lowers consumer tariffs lacks empirical support.",
+      "hint": "conjunción completiva (no pronombre relativo)",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "whose"
+      ]
+    },
+    "answer": "that",
+    "accepted_answers": [],
+    "explanation_md": "Tras sustantivos encapsuladores como **premise, claim** o **notion**, la cláusula que define su contenido exige **that**, jamás *which*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "premise"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Eleva el registro del sustantivo encapsulador manteniendo el complemento con \"that\".",
+    "content": {
+      "original_sentence": "Sociologists challenged the idea that automated scoring ensures fair hiring.",
+      "keyword": "NOTION"
+    },
+    "answer": "Sociologists challenged the notion that automated scoring ensures fair hiring.",
+    "accepted_answers": [
+      "The notion that automated scoring ensures fair hiring was challenged by sociologists."
+    ],
+    "explanation_md": "**The notion that...** reemplaza a *the idea that...* con mayor precisión conceptual en prosa académica.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "notion"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el nexo erróneo en la cláusula apositiva tras \"assumption\".",
+    "content": {
+      "incorrect_sentence": "The assumption which predictive algorithms eliminate bias has been repeatedly refuted.",
+      "hint": "Con un sustantivo encapsulador como \"assumption\", la cláusula completiva exige \"that\", no \"which\"."
+    },
+    "answer": "The assumption that predictive algorithms eliminate bias has been repeatedly refuted.",
+    "accepted_answers": [],
+    "explanation_md": "Como la cláusula *predictive algorithms eliminate bias* está sintácticamente completa, *which* es incorrecto; debe usarse **that**.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "assumption"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir un sujeto nominal encapsulador sobre conectividad.",
+    "content": {
+      "words": [
+        "narrow",
+        "claim",
+        "the",
+        "that",
+        "holds",
+        "digital",
+        "broadband",
+        "The",
+        "subsidies",
+        "divide"
+      ],
+      "translation": "La afirmación de que los subsidios a la banda ancha reducen la brecha digital se sostiene."
+    },
+    "answer": "The claim that broadband subsidies narrow the digital divide holds.",
+    "accepted_answers": [
+      "The claim that broadband subsidies narrow the digital divide holds"
+    ],
+    "explanation_md": "Todo el grupo **The claim that broadband subsidies narrow the digital divide** funciona como sujeto del verbo *holds*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "digital divide"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"The assumption that...\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La suposición de que las métricas predictivas reflejan a cada cohorte resulta errónea."
+    },
+    "answer": "The assumption that predictive metrics reflect every cohort proves flawed.",
+    "accepted_answers": [
+      "The assumption that predictive metrics reflect every cohort is flawed.",
+      "The assumption that predictive metrics reflect each cohort proves flawed.",
+      "The assumption that predictive metrics reflect every cohort is wrong."
+    ],
+    "explanation_md": "**The assumption that...** equivale exactamente a *La suposición de que...* sin preposición *of* delante de *that*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "predictive"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el resultado demográfico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The recent census challenged the notion that suburban cohorts face no digital divide.",
+      "options": [
+        "The recent census challenged the notion that suburban cohorts face no digital divide.",
+        "The recent census challenged the notion which suburban cohorts face no digital divide.",
+        "The recent metric challenged the notion that suburban cohorts face no digital divide."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The recent census challenged the notion that suburban cohorts face no digital divide.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la combinación entre **challenged the notion that** y el léxico demográfico **census / cohorts**.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "census"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con complemento preposicional nominal.",
+    "content": {
+      "audio_text": "We rejected the notion of sacrificing civic inclusivity for faster automated processing.",
+      "audio_asset_id": null,
+      "hint": "Usa \"the notion of + -ing\" e \"inclusivity\""
+    },
+    "answer": "We rejected the notion of sacrificing civic inclusivity for faster automated processing.",
+    "accepted_answers": [
+      "We rejected the notion of sacrificing civic inclusivity for faster automated processing"
+    ],
+    "explanation_md": "Cuando no hay sujeto nuevo en la subordinada, *the notion* admite **of + gerundio** (*of sacrificing*).",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "inclusivity"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Selecciona el nexo correcto tras el sustantivo \"risk\".",
+    "content": {
+      "sentence": "Auditors warned of the risk ___ flawed training metrics might perpetuate historical inequities.",
+      "hint": "conjunción que introduce el contenido del riesgo",
+      "options": [
+        "that",
+        "which",
+        "whereby",
+        "whom"
+      ]
+    },
+    "answer": "that",
+    "accepted_answers": [],
+    "explanation_md": "**The risk that + cláusula completa** explica en qué consiste el peligro sin funcionar como pronombre relativo.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "perpetuate"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Condensa la pregunta indirecta en un shell noun encapsulador con la palabra clave.",
+    "content": {
+      "original_sentence": "Educators questioned whether tracking a single age cohort yields universal metrics.",
+      "keyword": "PREMISE"
+    },
+    "answer": "Educators questioned the premise that tracking a single age cohort yields universal metrics.",
+    "accepted_answers": [
+      "Educators questioned the premise that following a single age cohort yields universal metrics."
+    ],
+    "explanation_md": "**The premise that...** transforma una duda general en un supuesto teórico susceptible de refutación.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "cohort"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"The notion that...\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La idea de que unas métricas opacas pueden garantizar la inclusividad carece de sustento."
+    },
+    "answer": "The notion that opaque metrics can guarantee inclusivity lacks substantiation.",
+    "accepted_answers": [
+      "The notion that opaque metrics can guarantee inclusivity lacks support.",
+      "The idea that opaque metrics can guarantee inclusivity lacks substantiation.",
+      "The notion that opaque metrics can guarantee inclusivity lacks backing."
+    ],
+    "explanation_md": "En inglés no se escribe *of that* después de *notion*: directamente **The notion that opaque metrics...**.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "metrics"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura verbal tras \"the premise\" cuando va sin cláusula con \"that\".",
+    "content": {
+      "incorrect_sentence": "They dismissed the premise to outsource census verification without auditing how legacy biases perpetuate.",
+      "hint": "Con \"premise\" (al igual que \"notion\" o \"idea\"), la forma no finita usa \"of + gerundio\", no \"to + infinitivo\"."
+    },
+    "answer": "They dismissed the premise of outsourcing census verification without auditing how legacy biases perpetuate.",
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos como *premise, notion* y *possibility* se enlazan con **of + -ing** (*the premise of outsourcing*), no con *to-infinitivo*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "perpetuate"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para criticar una generalización demográfica.",
+    "content": {
+      "words": [
+        "equally",
+        "that",
+        "every",
+        "expose",
+        "prospers",
+        "flaw",
+        "figures",
+        "Census",
+        "the",
+        "cohort"
+      ],
+      "translation": "Las cifras del censo exponen el fallo de que cada cohorte prospere por igual."
+    },
+    "answer": "Census figures expose the flaw that every cohort prospers equally.",
+    "accepted_answers": [
+      "Census figures expose the flaw that every cohort prospers equally"
+    ],
+    "explanation_md": "**The flaw that...** encapsula un error lógico dentro del objeto directo de *expose*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "cohort"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la crítica sobre modelos predictivos y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "The contention that predictive policing reduces crime ignores how biased metrics perpetuate distrust.",
+      "options": [
+        "The contention that predictive policing reduces crime ignores how biased metrics perpetuate distrust.",
+        "The contention which predictive policing reduces crime ignores how biased metrics perpetuate distrust.",
+        "The contention that predictive policing reduces crime ignores how biased cohorts perpetuate distrust."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The contention that predictive policing reduces crime ignores how biased metrics perpetuate distrust.",
+    "accepted_answers": [],
+    "explanation_md": "**The contention that...** introduce una tesis polémica ajena antes de refutarla con el verbo *ignores*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "predictive"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre exclusión tecnológica.",
+    "content": {
+      "audio_text": "Policymakers must confront the reality that an enduring digital divide excludes elderly cohorts.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"the reality that\" y \"digital divide\""
+    },
+    "answer": "Policymakers must confront the reality that an enduring digital divide excludes elderly cohorts.",
+    "accepted_answers": [
+      "Policymakers must confront the reality that an enduring digital divide excludes elderly cohorts"
+    ],
+    "explanation_md": "**Confront the reality that...** aporta contundencia ejecutiva frente a **digital divide**.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "digital divide"
+  },
+  {
+    "lesson_slug": "c1-u5-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de análisis poblacional y tecnológico con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "census",
+          "es": "censo poblacional"
+        },
+        {
+          "en": "cohort",
+          "es": "cohorte demográfica o generacional"
+        },
+        {
+          "en": "digital divide",
+          "es": "brecha digital"
+        },
+        {
+          "en": "perpetuate",
+          "es": "perpetuar"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave para analizar brechas generacionales y datos censales.",
+    "grammar": null,
+    "vocab": "census"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la referencia anafórica que remite al primero de los dos enfoques citados.",
+    "content": {
+      "sentence": "Central zoning and grassroots assemblies offer distinct remedies; ___ imposes uniform rules, whereas the latter fosters local consent.",
+      "hint": "el primero de dos elementos ya nombrados",
+      "options": [
+        "the former",
+        "such",
+        "in light of",
+        "the aforementioned"
+      ]
+    },
+    "answer": "the former",
+    "accepted_answers": [],
+    "explanation_md": "**The former** remite al primer miembro de la pareja (*central zoning*), en simetría con **the latter** (*grassroots assemblies*).",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "the former"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Evita repetir los dos sustantivos previos empleando anáfora contrastiva con la palabra clave.",
+    "content": {
+      "original_sentence": "Transit investment and highway expansion compete for funds; transit cuts emissions, while highway expansion increases sprawl.",
+      "keyword": "LATTER"
+    },
+    "answer": "Transit investment and highway expansion compete for funds; the former cuts emissions, whereas the latter increases sprawl.",
+    "accepted_answers": [
+      "Transit investment and highway expansion compete for funds; the former cuts emissions, while the latter increases sprawl."
+    ],
+    "explanation_md": "**The former... whereas the latter...** evita la repetición pesada de sintagmas nominales complejos.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "the latter"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error de artículo con el determinante anafórico \"such\" ante sustantivo plural.",
+    "content": {
+      "incorrect_sentence": "Municipal budgets neglected peripheral districts, in light of which civic participation collapsed, and such an outcomes bred polarization.",
+      "hint": "Con sustantivos plurales o incontables (\"outcomes\"), \"such\" no lleva artículo \"a/an\"."
+    },
+    "answer": "Municipal budgets neglected peripheral districts, in light of which civic participation collapsed, and such outcomes bred polarization.",
+    "accepted_answers": [],
+    "explanation_md": "Se dice *such an outcome* (singular contable) pero **such outcomes** (plural sin artículo).",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "peripheral"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una limitación analítica a la luz de datos dispersos.",
+    "content": {
+      "words": [
+        "quantify",
+        "fragmented",
+        "polarization",
+        "officials",
+        "records",
+        "light",
+        "of",
+        "scarcely",
+        "In",
+        "could"
+      ],
+      "translation": "A la luz de registros fragmentados, los funcionarios apenas podían cuantificar la polarización."
+    },
+    "answer": "In light of fragmented records officials could scarcely quantify polarization.",
+    "accepted_answers": [
+      "In light of fragmented records, officials could scarcely quantify polarization."
+    ],
+    "explanation_md": "**In light of + sintagma nominal** introduce el contexto o la evidencia que condiciona la afirmación principal.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "in light of"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando un shell noun con \"that\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La afirmación de que las redes comunitarias mitigan la polarización socioeconómica merece estudio."
+    },
+    "answer": "The claim that grassroots networks mitigate socioeconomic polarization merits study.",
+    "accepted_answers": [
+      "The contention that grassroots networks mitigate socioeconomic polarization deserves study.",
+      "The claim that grassroots networks mitigate socioeconomic polarization warrants study.",
+      "The claim that grassroots networks mitigate socioeconomic polarization deserves study."
+    ],
+    "explanation_md": "**The claim / contention that...** encapsula una hipótesis comunitaria antes de evaluarla con *merits / warrants study*.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "grassroots"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el enlace discursivo retrospectivo y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Fragmented transit lines isolate peripheral wards, in light of which grassroots coalitions demanded reform.",
+      "options": [
+        "Fragmented transit lines isolate peripheral wards, in light of which grassroots coalitions demanded reform.",
+        "Fragmented transit lines isolate peripheral wards, in light of what grassroots coalitions demanded reform.",
+        "Fragmented transit lines isolate socioeconomic wards, in light of which grassroots coalitions demanded reform."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Fragmented transit lines isolate peripheral wards, in light of which grassroots coalitions demanded reform.",
+    "accepted_answers": [],
+    "explanation_md": "**In light of which** remite a toda la proposición anterior (*Fragmented transit lines isolate peripheral wards*).",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "fragmented"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre medición de polarización.",
+    "content": {
+      "audio_text": "Researchers questioned the assumption that simple indices can quantify socioeconomic polarization.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"the assumption that\" y \"quantify\""
+    },
+    "answer": "Researchers questioned the assumption that simple indices can quantify socioeconomic polarization.",
+    "accepted_answers": [
+      "Researchers questioned the assumption that simple indices can quantify socioeconomic polarization"
+    ],
+    "explanation_md": "**The assumption that...** condensa la premisa metodológica cuestionada por los investigadores.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "quantify"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Selecciona la anáfora nominal correcta ante un sustantivo incontable.",
+    "content": {
+      "sentence": "___ entrenched polarization undermines civic trust across both urban cores and peripheral suburbs.",
+      "hint": "determinante anafórico sin artículo ante sustantivo incontable",
+      "options": [
+        "Such",
+        "The latter",
+        "Whereby",
+        "Such a"
+      ]
+    },
+    "answer": "Such",
+    "accepted_answers": [],
+    "explanation_md": "Con sustantivos abstractos incontables como *polarization*, usamos **Such + adjetivo + sustantivo** sin *a*.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "polarization"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Conecta la causa y el efecto en una sola oración usando la frase relativa con la palabra clave.",
+    "content": {
+      "original_sentence": "Local libraries closed early, and because of that fact, civic engagement among youth declined.",
+      "keyword": "LIGHT"
+    },
+    "answer": "Local libraries closed early, in light of which civic engagement among youth declined.",
+    "accepted_answers": [
+      "Local libraries closed early, in light of which youth civic engagement declined."
+    ],
+    "explanation_md": "**In light of which** sustituye nexos coordinantes informales como *and because of that fact*.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "civic"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre incorrecto dentro de la aposición nominal.",
+    "content": {
+      "incorrect_sentence": "The premise which socioeconomic mobility depends solely on college degrees ignores structural barriers.",
+      "hint": "Tras el sustantivo \"premise\", la cláusula completiva exige \"that\", no \"which\"."
+    },
+    "answer": "The premise that socioeconomic mobility depends solely on college degrees ignores structural barriers.",
+    "accepted_answers": [],
+    "explanation_md": "Como la subordinada tiene sujeto, verbo y complementos completos, exige la conjunción **that** en aposición.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "socioeconomic"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una tesis mediante aposición nominal.",
+    "content": {
+      "words": [
+        "polarization",
+        "held",
+        "dialogue",
+        "civic",
+        "widely",
+        "The",
+        "heals",
+        "belief",
+        "that",
+        "remains"
+      ],
+      "translation": "La creencia de que el diálogo cívico sana la polarización sigue estando muy extendida."
+    },
+    "answer": "The belief that civic dialogue heals polarization remains widely held.",
+    "accepted_answers": [
+      "The belief that civic dialogue heals polarization remains widely held"
+    ],
+    "explanation_md": "**The belief that...** actúa como sujeto sintáctico de **remains widely held**.",
+    "grammar": "c1-apposition-noun-complements",
+    "vocab": "civic"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"Such...\" para remitir a desigualdades mencionadas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tales disparidades socioeconómicas aíslan a los barrios periféricos y fragmentan la vida cívica."
+    },
+    "answer": "Such socioeconomic disparities isolate peripheral neighborhoods and fragment civic life.",
+    "accepted_answers": [
+      "Such socioeconomic disparities isolate peripheral districts and fragment civic life.",
+      "Such socioeconomic disparities isolate peripheral wards and fragment civic life."
+    ],
+    "explanation_md": "**Such socioeconomic disparities** enlaza de inmediato con el párrafo o argumento previo sin repetir detalles.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "peripheral"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la comparación anafórica y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Economic stagnation and housing scarcity reinforce polarization; the former depresses wages, whereas the latter displaces residents.",
+      "options": [
+        "Economic stagnation and housing scarcity reinforce polarization; the former depresses wages, whereas the latter displaces residents.",
+        "Economic stagnation and housing scarcity reinforce polarization; the latter depresses wages, whereas the former displaces residents.",
+        "Economic stagnation and housing scarcity reinforce polarization; the former depresses wages, whereas the later displaces residents."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Economic stagnation and housing scarcity reinforce polarization; the former depresses wages, whereas the latter displaces residents.",
+    "accepted_answers": [],
+    "explanation_md": "Atención a la ortografía de **the latter** (con doble *t*, segundo elemento) frente a *later* (más tarde).",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "the former"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 14,
+    "type": "match_pairs",
+    "prompt": "Conecta cada expresión anafórica o sociológica con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "the former",
+          "es": "el primero de dos elementos"
+        },
+        {
+          "en": "the latter",
+          "es": "el segundo de dos elementos"
+        },
+        {
+          "en": "grassroots",
+          "es": "de base / comunitario"
+        },
+        {
+          "en": "quantify",
+          "es": "cuantificar"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Herramientas esenciales de cohesión referencial y análisis comunitario.",
+    "grammar": null,
+    "vocab": "grassroots"
+  },
+  {
+    "lesson_slug": "c1-u5-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo sobre fragmentación urbana y participación comunitaria y responde las preguntas.",
+    "content": {
+      "passage_md": "Urban sociologists have long challenged the assumption that rapid metropolitan growth automatically benefits every district equally. On the contrary, fragmented transport networks often isolate peripheral neighborhoods from downtown employment hubs, in light of which socioeconomic polarization has widened sharply. In response, municipal planners and grassroots coalitions have pursued contrasting strategies: the former rely on centralized statistical audits to quantify transit deprivation, whereas the latter organize neighborhood assemblies to rebuild civic trust. Such grassroots initiatives rarely resolve structural funding gaps alone; yet, when integrated with targeted public investment, they measurably strengthen urban cohesion.",
+      "questions": [
+        {
+          "prompt": "What consequence has followed the isolation of peripheral neighborhoods by fragmented transport?",
+          "options": [
+            "Socioeconomic polarization has widened sharply",
+            "Downtown employment hubs lost all municipal funding",
+            "Urban sociologists stopped conducting statistical audits"
+          ],
+          "answer": "Socioeconomic polarization has widened sharply"
+        },
+        {
+          "prompt": "In the passage, what does \"the former\" refer to?",
+          "options": [
+            "Municipal planners relying on centralized statistical audits",
+            "Grassroots coalitions organizing neighborhood assemblies",
+            "Peripheral neighborhoods isolated from downtown hubs"
+          ],
+          "answer": "Municipal planners relying on centralized statistical audits"
+        },
+        {
+          "prompt": "According to the author, when do grassroots initiatives strengthen urban cohesion most effectively?",
+          "options": [
+            "When integrated with targeted public investment",
+            "When they completely replace municipal planning budgets",
+            "When metropolitan growth slows down across every district"
+          ],
+          "answer": "When integrated with targeted public investment"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Observa la combinación de *challenged the assumption that*, *in light of which*, *the former... whereas the latter* y *Such grassroots initiatives*.",
+    "grammar": "c1-discourse-anaphora-reference",
+    "vocab": "polarization"
   }
 ]

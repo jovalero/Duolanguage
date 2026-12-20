@@ -37,7 +37,12 @@
     "content": {
       "sentence": "___ of sensationalist spin, the white paper appears devoid of fresh fiscal proposals.",
       "hint": "participio pasado pasivo ('Despojado de...')",
-      "options": ["Stripped", "Stripping", "Having stripping", "To strip"]
+      "options": [
+        "Stripped",
+        "Stripping",
+        "Having stripping",
+        "To strip"
+      ]
     },
     "answer": "Stripped",
     "accepted_answers": [],
@@ -72,10 +77,22 @@
     "prompt": "Vincula cada término analítico de la unidad con su significado en español.",
     "content": {
       "pairs": [
-        { "en": "spearhead", "es": "encabezar" },
-        { "en": "stalemate", "es": "punto muerto" },
-        { "en": "devoid of", "es": "carente por completo de" },
-        { "en": "unscathed", "es": "indemne" }
+        {
+          "en": "spearhead",
+          "es": "encabezar"
+        },
+        {
+          "en": "stalemate",
+          "es": "punto muerto"
+        },
+        {
+          "en": "devoid of",
+          "es": "carente por completo de"
+        },
+        {
+          "en": "unscathed",
+          "es": "indemne"
+        }
       ]
     },
     "answer": null,
@@ -84,7 +101,206 @@
     "grammar": null,
     "vocab": "culminate"
   },
-
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con participio perfecto sobre una anexión.",
+    "content": {
+      "words": [
+        "sanctions",
+        "illegal",
+        "Having",
+        "states",
+        "the",
+        "imposed",
+        "condemned",
+        "neighboring",
+        "annexation",
+        "strict"
+      ],
+      "translation": "Tras haber condenado la anexión ilegal, los estados vecinos impusieron sanciones estrictas."
+    },
+    "answer": "Having condemned the illegal annexation, neighboring states imposed strict sanctions.",
+    "accepted_answers": [
+      "Having condemned the illegal annexation neighboring states imposed strict sanctions"
+    ],
+    "explanation_md": "**Having condemned** indica una acción completada por **neighboring states** antes de imponer sanciones.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "annexation"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando un participio perfecto activo ('Having brokered...').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tras haber negociado un acuerdo provisional, los mediadores informaron al consejo."
+    },
+    "answer": "Having brokered an interim accord, the mediators briefed the council.",
+    "accepted_answers": [
+      "Having brokered an interim agreement, the mediators briefed the council.",
+      "Having brokered a provisional accord, the mediators informed the council."
+    ],
+    "explanation_md": "**Having brokered** sustituye a una subordinada temporal (*After they had brokered*) manteniendo el mismo sujeto (**the mediators**).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "broker"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha con atención y escribe la cláusula de participio pasivo sobre la ratificación.",
+    "content": {
+      "audio_text": "Ratified by every chamber, the charter enters into force on Monday.",
+      "audio_asset_id": null,
+      "hint": "Participio pasado inicial + coma + sujeto pasivo ('the charter')"
+    },
+    "answer": "Ratified by every chamber, the charter enters into force on Monday.",
+    "accepted_answers": [
+      "Ratified by every chamber the charter enters into force on Monday"
+    ],
+    "explanation_md": "**Ratified by every chamber** equivale a *Once it has been ratified by every chamber*, con **the charter** como sujeto receptor.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "ratify"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona el participio pasivo que encabeza correctamente esta biografía histórica.",
+    "content": {
+      "sentence": "___ into the reserve corps at nineteen, he chronicled life along the northern frontier.",
+      "hint": "participio pasado pasivo ('Reclutado en...')",
+      "options": [
+        "Conscripted",
+        "Conscripting",
+        "Having conscript",
+        "To conscript"
+      ]
+    },
+    "answer": "Conscripted",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto (**he**) recibió la acción de ser reclutado por leva, por lo que corresponde el participio pasado **Conscripted**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "conscript"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la cláusula causal usando un participio perfecto y la palabra clave.",
+    "content": {
+      "original_sentence": "Because she had chronicled the siege firsthand, Maya was invited to testify.",
+      "keyword": "CHRONICLED"
+    },
+    "answer": "Having chronicled the siege firsthand, Maya was invited to testify.",
+    "accepted_answers": [],
+    "explanation_md": "**Having chronicled** comprime la causa anterior en una estructura elegante sin conjunción subordinante.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "chronicle"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una cláusula de participio perfecto negativo.",
+    "content": {
+      "words": [
+        "excluded",
+        "delegation",
+        "Not",
+        "remained",
+        "having",
+        "the",
+        "ratified",
+        "accord",
+        "the"
+      ],
+      "translation": "Al no haber ratificado el acuerdo, la delegación quedó excluida."
+    },
+    "answer": "Not having ratified the accord, the delegation remained excluded.",
+    "accepted_answers": [
+      "Not having ratified the accord the delegation remained excluded"
+    ],
+    "explanation_md": "La partícula **Not** precede siempre a **having + participio** en cláusulas participiales negativas.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "ratify"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la voz del participio inicial para que concuerde con el sujeto 'the peace deal'.",
+    "content": {
+      "incorrect_sentence": "Brokering in secret for six months, the peace deal stunned opposition leaders.",
+      "hint": "Un acuerdo no negocia por sí solo; usa participio pasivo o perfecto pasivo."
+    },
+    "answer": "Brokered in secret for six months, the peace deal stunned opposition leaders.",
+    "accepted_answers": [
+      "Having been brokered in secret for six months, the peace deal stunned opposition leaders."
+    ],
+    "explanation_md": "**the peace deal** es el objeto paciente de *broker*, por lo que requiere el participio pasivo **Brokered** (o **Having been brokered**).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "broker"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el boletín histórico y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Fearing an imminent annexation, coastal municipalities fortified their ports.",
+      "options": [
+        "Fearing an imminent annexation, coastal municipalities fortified their ports.",
+        "Feared an imminent annexation, coastal municipalities fortified their ports.",
+        "Having feared of an imminent annexation, coastal municipalities fortified their ports."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Fearing an imminent annexation, coastal municipalities fortified their ports.",
+    "accepted_answers": [],
+    "explanation_md": "**Fearing** expresa causa simultánea activa con el mismo sujeto (**coastal municipalities**).",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "annexation"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con participio perfecto pasivo.",
+    "content": {
+      "audio_text": "Having been conscripted during the crisis, young engineers rebuilt the railway.",
+      "audio_asset_id": null,
+      "hint": "Having been + participio pasado"
+    },
+    "answer": "Having been conscripted during the crisis, young engineers rebuilt the railway.",
+    "accepted_answers": [
+      "Having been conscripted during the crisis young engineers rebuilt the railway"
+    ],
+    "explanation_md": "**Having been conscripted** destaca tanto el sentido pasivo como la anterioridad temporal respecto de **rebuilt**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "conscript"
+  },
+  {
+    "lesson_slug": "c1-u7-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando un participio perfecto activo ('Having chronicled...').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Habiendo relatado el conflicto en detalle, el historiador publicó su estudio definitivo."
+    },
+    "answer": "Having chronicled the conflict in detail, the historian published his definitive study.",
+    "accepted_answers": [
+      "Having chronicled the conflict in detail, the historian published her definitive study.",
+      "Having chronicled the conflict in detail, the historian published the definitive study."
+    ],
+    "explanation_md": "**Having chronicled** condensa la acción previa del historiador antes de la publicación del estudio.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "chronicle"
+  },
   {
     "lesson_slug": "c1-u7-l2",
     "position": 1,
@@ -108,11 +324,21 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para formar una oración con construcción absoluta evaluativa inicial.",
     "content": {
-      "words": ["considered", "smoothly", "things", "transition", "All", "the", "proceeded"],
+      "words": [
+        "considered",
+        "smoothly",
+        "things",
+        "transition",
+        "All",
+        "the",
+        "proceeded"
+      ],
       "translation": "Considerándolo todo, la transición transcurrió sin contratiempos."
     },
     "answer": "All things considered, the transition proceeded smoothly.",
-    "accepted_answers": ["All things considered the transition proceeded smoothly"],
+    "accepted_answers": [
+      "All things considered the transition proceeded smoothly"
+    ],
     "explanation_md": "**All things considered** es una cláusula absoluta nominativa fosilizada que introduce un balance global.",
     "grammar": "c1-nominative-with-absolute-clauses",
     "vocab": "all things considered"
@@ -125,7 +351,12 @@
     "content": {
       "sentence": "Funding ___, field excavations in Patagonia will resume in November.",
       "hint": "equivalente formal de 'si la financiación lo permite'",
-      "options": ["permitting", "permitted", "permits", "to permit"]
+      "options": [
+        "permitting",
+        "permitted",
+        "permits",
+        "to permit"
+      ]
     },
     "answer": "permitting",
     "accepted_answers": [],
@@ -144,7 +375,9 @@
       "hint": "With + objeto + participio pasado"
     },
     "answer": "With freight routes hampered by the ensuing storm, exports stalled.",
-    "accepted_answers": ["With freight routes hampered by the ensuing storm exports stalled"],
+    "accepted_answers": [
+      "With freight routes hampered by the ensuing storm exports stalled"
+    ],
     "explanation_md": "**With freight routes hampered...** expresa la circunstancia causal concurrente con concisión periodística.",
     "grammar": "c1-nominative-with-absolute-clauses",
     "vocab": "ensuing"
@@ -167,7 +400,205 @@
     "grammar": "c1-nominative-with-absolute-clauses",
     "vocab": "bolster"
   },
-
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término diplomático o bélico de la lección con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "armistice",
+          "es": "armisticio"
+        },
+        {
+          "en": "ceasefire",
+          "es": "cese al fuego"
+        },
+        {
+          "en": "blockade",
+          "es": "bloqueo naval o militar"
+        },
+        {
+          "en": "truce",
+          "es": "tregua"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario de precisión para redactar crónicas sobre conflictos, treguas y acuerdos internacionales.",
+    "grammar": null,
+    "vocab": "armistice"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo finito dentro de la construcción absoluta con 'With'.",
+    "content": {
+      "incorrect_sentence": "With the beleaguered garrison ran out of supplies, commanders opened negotiations.",
+      "hint": "Después de 'With + sustantivo', usa participio (-ing), no pasado finito."
+    },
+    "answer": "With the beleaguered garrison running out of supplies, commanders opened negotiations.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura absoluta con **With** exige una forma no finita (**running out**), nunca un verbo conjugado (*ran*).",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "beleaguered"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento histórico y elige la construcción absoluta exacta.",
+    "content": {
+      "audio_text": "Both belligerent powers exhausted, envoys drafted a preliminary armistice.",
+      "options": [
+        "Both belligerent powers exhausted, envoys drafted a preliminary armistice.",
+        "Both belligerent powers exhausting, envoys drafted a preliminary armistice.",
+        "Were both belligerent powers exhausted, envoys drafted a preliminary armistice."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Both belligerent powers exhausted, envoys drafted a preliminary armistice.",
+    "accepted_answers": [],
+    "explanation_md": "**Both belligerent powers exhausted** es una cláusula absoluta nominativa con sujeto propio y participio pasivo (*exhausted*).",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "belligerent"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la construcción absoluta con 'With' seleccionando el participio adecuado.",
+    "content": {
+      "sentence": "With the naval blockade ___, grain shipments resumed along the southern corridor.",
+      "hint": "participio pasado pasivo ('levantado')",
+      "options": [
+        "lifted",
+        "lifting",
+        "lifts",
+        "to lift"
+      ]
+    },
+    "answer": "lifted",
+    "accepted_answers": [],
+    "explanation_md": "El bloqueo fue levantado por una autoridad externa, por lo que **With the naval blockade lifted** requiere participio pasado pasivo.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "blockade"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Transforma la cláusula causal en una construcción absoluta con 'With' usando la palabra clave.",
+    "content": {
+      "original_sentence": "Because a fragile ceasefire was holding along the border, displaced families returned.",
+      "keyword": "HOLDING"
+    },
+    "answer": "With a fragile ceasefire holding along the border, displaced families returned.",
+    "accepted_answers": [],
+    "explanation_md": "**With + sintagma nominal + participio presente** expresa una condición activa simultánea con sujeto distinto al principal.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "ceasefire"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una cláusula absoluta nominativa breve.",
+    "content": {
+      "words": [
+        "dawn",
+        "reopened",
+        "The",
+        "checkpoints",
+        "signed",
+        "at",
+        "truce",
+        "border"
+      ],
+      "translation": "Firmada la tregua, los puestos fronterizos reabrieron al amanecer."
+    },
+    "answer": "The truce signed, border checkpoints reopened at dawn.",
+    "accepted_answers": [
+      "The truce signed border checkpoints reopened at dawn"
+    ],
+    "explanation_md": "**The truce signed** condensa *Once the truce was signed* mediante sustantivo + participio pasivo.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "truce"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con cláusula absoluta de anterioridad.",
+    "content": {
+      "audio_text": "Negotiations having produced an armistice, artillery fire ceased across the valley.",
+      "audio_asset_id": null,
+      "hint": "Sujeto propio + having + participio"
+    },
+    "answer": "Negotiations having produced an armistice, artillery fire ceased across the valley.",
+    "accepted_answers": [
+      "Negotiations having produced an armistice artillery fire ceased across the valley"
+    ],
+    "explanation_md": "Cuando la cláusula anterior tiene sujeto distinto (**Negotiations** frente a **artillery fire**), el sujeto precede a **having produced**.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "armistice"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la forma del participio en la construcción absoluta nominativa.",
+    "content": {
+      "incorrect_sentence": "All belligerent factions having agreeing to talks, the summit convened in Geneva.",
+      "hint": "Tras 'having', el verbo debe ir en participio pasado."
+    },
+    "answer": "All belligerent factions having agreed to talks, the summit convened in Geneva.",
+    "accepted_answers": [],
+    "explanation_md": "La forma perfecta de la cláusula absoluta es **having + participio pasado** (**having agreed**), nunca *having + -ing*.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "belligerent"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la crónica humanitaria y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "With the beleaguered port cut off by winter ice, airlifts became vital.",
+      "options": [
+        "With the beleaguered port cut off by winter ice, airlifts became vital.",
+        "With the beleaguered port cutting off by winter ice, airlifts became vital.",
+        "The beleaguered port was cut off by winter ice, airlifts became vital."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "With the beleaguered port cut off by winter ice, airlifts became vital.",
+    "accepted_answers": [],
+    "explanation_md": "**cut** es participio pasado invariable (*cut off*), adecuado aquí para el sentido pasivo tras **With the beleaguered port**.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "beleaguered"
+  },
+  {
+    "lesson_slug": "c1-u7-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés mediante una construcción absoluta con 'With' y doble complemento.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Con las arcas agotadas y el bloqueo intacto, el gabinete buscó una tregua."
+    },
+    "answer": "With coffers depleted and the blockade intact, the cabinet sought a truce.",
+    "accepted_answers": [
+      "With its coffers depleted and the blockade intact, the cabinet sought a truce.",
+      "With treasury coffers depleted and the blockade intact, the cabinet sought a truce."
+    ],
+    "explanation_md": "**With** puede introducir dos sintagmas absolutos coordinados: uno con participio (**coffers depleted**) y otro con adjetivo (**the blockade intact**).",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "deplete"
+  },
   {
     "lesson_slug": "c1-u7-l3",
     "position": 1,
@@ -263,23 +694,862 @@
   {
     "lesson_slug": "c1-u7-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un informe retrospectivo (120-200 palabras) evaluando cómo una ciudad o institución gestionó una crisis climática o logística reciente y qué reformas quedaron vigentes después. Incluye al menos dos cláusulas de participio y dos construcciones absolutas.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una construcción absoluta con 'With' y el verbo 'hamper'.",
     "content": {
-      "rubric_focus": [
-        "Concordancia estricta de sujeto en cláusulas de participio (cero 'dangling participles')",
-        "Uso fluido de construcciones absolutas nominativas o con 'With' (p. ej. With reserves depleted, All things considered)",
-        "Precisión léxica (spearhead, hamper, aftermath, bolster, unscathed)"
-      ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "POST-INCIDENT REVIEW: METROPOLITAN HEATWAVE RESPONSE\n\nHaving endured three consecutive weeks above forty degrees last July, our metropolitan transit network confronted unprecedented thermal and mechanical strain. With ageing substation transformers overheating and peak electricity reserves rapidly depleted, daytime commuter rail services were severely hampered across densely populated southern districts.\n\nNot wishing to risk a cascading regional grid blackout, municipal engineers spearheaded a staggered industrial load-shedding protocol within twelve hours of the alert. Stripped of non-essential commercial signage and decorative lighting, hospital corridors, emergency shelters, and water pumping stations remained fully operational throughout the ensuing seventy-two-hour crisis.\n\nAll things considered, although suburban freight timetables did not emerge entirely unscathed from the stalemate, decisive cross-agency coordination averted a far graver breakdown. Parliamentary funding permitting, the underground ventilation retrofits enacted in the aftermath of July's heatwave will substantially bolster infrastructure resilience against impending summer extremes."
+      "direction": "es-en",
+      "source_text": "Con las líneas férreas obstaculizadas por las inundaciones, los equipos de rescate dependieron de helicópteros."
+    },
+    "answer": "With rail lines hampered by floods, rescue teams relied on helicopters.",
+    "accepted_answers": [
+      "With rail lines hampered by the floods, rescue teams relied on helicopters.",
+      "With railway lines hampered by floods, rescue teams relied on helicopters."
+    ],
+    "explanation_md": "**With rail lines hampered by floods** evita el *dangling participle* al separar el sujeto afectado (*rail lines*) del sujeto agente (*rescue teams*).",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "hamper"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto de investigación histórica y posguerra con su traducción.",
+    "content": {
+      "pairs": [
+        {
+          "en": "archival",
+          "es": "archivístico"
+        },
+        {
+          "en": "historiography",
+          "es": "historiografía"
+        },
+        {
+          "en": "treatise",
+          "es": "tratado expositivo"
+        },
+        {
+          "en": "reparations",
+          "es": "reparaciones de guerra"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Observa la variedad estructural: *Having endured*, *With... overheating and... depleted*, *Not wishing*, *Stripped of*, *All things considered* y *approval permitting*.",
+    "explanation_md": "Términos clave de la crónica historiográfica y el análisis de posconflicto.",
+    "grammar": null,
+    "vocab": "archival"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la construcción absoluta que expresa una causa concurrente con sujeto propio.",
+    "content": {
+      "sentence": "___ across the northern provinces, the government convened an emergency security council.",
+      "hint": "construcción absoluta con 'With' (el sujeto distinto es 'an insurgency')",
+      "options": [
+        "With an insurgency spreading",
+        "Spreading an insurgency",
+        "Having spread an insurgency",
+        "To spread an insurgency"
+      ]
+    },
+    "answer": "With an insurgency spreading",
+    "accepted_answers": [],
+    "explanation_md": "El gobierno no propaga la insurgencia; como los sujetos difieren, se necesita **With an insurgency spreading**.",
     "grammar": "c1-nominative-with-absolute-clauses",
-    "vocab": "hamper"
+    "vocab": "insurgency"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con participio perfecto sobre la partición.",
+    "content": {
+      "words": [
+        "accounts",
+        "historians",
+        "Having",
+        "maps",
+        "earlier",
+        "the",
+        "examined",
+        "revised",
+        "partition"
+      ],
+      "translation": "Habiendo examinado los mapas de la partición, los historiadores revisaron relatos previos."
+    },
+    "answer": "Having examined the partition maps, historians revised earlier accounts.",
+    "accepted_answers": [
+      "Having examined the partition maps historians revised earlier accounts"
+    ],
+    "explanation_md": "**Having examined** mantiene la concordancia con el sujeto agente **historians**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "partition"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el proceso de paz y selecciona la versión exacta.",
+    "content": {
+      "audio_text": "Reconciliation having stalled, civic leaders drafted a joint charter.",
+      "options": [
+        "Reconciliation having stalled, civic leaders drafted a joint charter.",
+        "Having stalled reconciliation, civic leaders drafted a joint charter.",
+        "With reconciliation was stalled, civic leaders drafted a joint charter."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Reconciliation having stalled, civic leaders drafted a joint charter.",
+    "accepted_answers": [],
+    "explanation_md": "**Reconciliation having stalled** antepone su propio sujeto al participio perfecto en una cláusula absoluta nominativa.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "reconciliation"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con construcción absoluta sobre reparaciones.",
+    "content": {
+      "audio_text": "With war reparations finally settled, bilateral commerce rebounded.",
+      "audio_asset_id": null,
+      "hint": "With + war reparations + adverbio + participio"
+    },
+    "answer": "With war reparations finally settled, bilateral commerce rebounded.",
+    "accepted_answers": [
+      "With war reparations finally settled bilateral commerce rebounded"
+    ],
+    "explanation_md": "**With war reparations finally settled** sitúa el adverbio **finally** antes del participio pasivo.",
+    "grammar": "c1-nominative-with-absolute-clauses",
+    "vocab": "reparations"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la reseña académica con el participio activo correcto.",
+    "content": {
+      "sentence": "___ on archival letters, the treatise challenges conventional historiography.",
+      "hint": "participio presente activo ('Basándose en...')",
+      "options": [
+        "Drawing",
+        "Drawn",
+        "Having been drawn",
+        "To draw"
+      ]
+    },
+    "answer": "Drawing",
+    "accepted_answers": [],
+    "explanation_md": "El tratado (*the treatise*) toma o extrae argumentos de las cartas (*draws on*), por lo que requiere el participio activo **Drawing on**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "treatise"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con participio pasivo inicial.",
+    "content": {
+      "words": [
+        "asymmetries",
+        "those",
+        "Viewed",
+        "stark",
+        "modern",
+        "through",
+        "treaties",
+        "reveal",
+        "historiography"
+      ],
+      "translation": "Vistos a través de la historiografía moderna, esos tratados revelan marcadas asimetrías."
+    },
+    "answer": "Viewed through modern historiography, those treaties reveal stark asymmetries.",
+    "accepted_answers": [
+      "Viewed through modern historiography those treaties reveal stark asymmetries"
+    ],
+    "explanation_md": "**Viewed through...** toma como sujeto pasivo implícito a **those treaties**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "historiography"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Elimina el participio colgante ajustando el sujeto de la cláusula principal.",
+    "content": {
+      "incorrect_sentence": "Having uncovered fresh archival records, the official narrative was rewritten by scholars.",
+      "hint": "Haz que 'scholars' sea el sujeto directo de la oración principal."
+    },
+    "answer": "Having uncovered fresh archival records, scholars rewrote the official narrative.",
+    "accepted_answers": [],
+    "explanation_md": "Quienes descubrieron los registros fueron **scholars**, no *the official narrative*.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "archival"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la síntesis institucional y marca la oración exacta.",
+    "content": {
+      "audio_text": "Having fostered truth and reconciliation, the commission published its final report.",
+      "options": [
+        "Having fostered truth and reconciliation, the commission published its final report.",
+        "Having foster truth and reconciliation, the commission published its final report.",
+        "Fostered truth and reconciliation, the commission published its final report."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Having fostered truth and reconciliation, the commission published its final report.",
+    "accepted_answers": [],
+    "explanation_md": "**Having fostered** concuerda en voz activa y anterioridad con **the commission**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "reconciliation"
+  },
+  {
+    "lesson_slug": "c1-u7-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con participio pasivo inicial.",
+    "content": {
+      "audio_text": "Suppressed after a decade of insurgency, the rebellion reshaped constitutional law.",
+      "audio_asset_id": null,
+      "hint": "Participio pasado inicial ('Reprimida tras...') + the rebellion"
+    },
+    "answer": "Suppressed after a decade of insurgency, the rebellion reshaped constitutional law.",
+    "accepted_answers": [
+      "Suppressed after a decade of insurgency the rebellion reshaped constitutional law"
+    ],
+    "explanation_md": "**Suppressed after a decade of insurgency** califica directamente al sujeto **the rebellion**.",
+    "grammar": "c1-perfect-passive-participle-clauses",
+    "vocab": "insurgency"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula reducida tras 'Once' con el participio adecuado.",
+    "content": {
+      "sentence": "Once ___ as the neutral arbiter, Switzerland hosted three rounds of talks.",
+      "hint": "participio pasado pasivo ('designada como...')",
+      "options": [
+        "appointed",
+        "appointing",
+        "to appoint",
+        "appoints"
+      ]
+    },
+    "answer": "appointed",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Once**, se omiten sujeto y verbo *be* (*Once it was appointed*) y queda solo el participio pasivo **appointed**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "arbiter"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Condensa la subordinada temporal tras la preposición usando la palabra clave.",
+    "content": {
+      "original_sentence": "After the province ceded coastal rights, it regained tariff access.",
+      "keyword": "CEDING"
+    },
+    "answer": "After ceding coastal rights, the province regained tariff access.",
+    "accepted_answers": [
+      "Upon ceding coastal rights, the province regained tariff access."
+    ],
+    "explanation_md": "**After + -ing** omite el sujeto repetido (*the province*) y expresa la secuencia de forma más concisa.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "cede"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una cláusula concesiva con 'While + -ing'.",
+    "content": {
+      "words": [
+        "border",
+        "While",
+        "ministries",
+        "patrols",
+        "both",
+        "conciliation",
+        "advocating",
+        "maintained"
+      ],
+      "translation": "Aunque abogaban por la conciliación, ambos ministerios mantuvieron patrullas fronterizas."
+    },
+    "answer": "While advocating conciliation, both ministries maintained border patrols.",
+    "accepted_answers": [
+      "While advocating conciliation both ministries maintained border patrols"
+    ],
+    "explanation_md": "**While advocating** condensa *While they advocated*, manteniendo a **both ministries** como sujeto común.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "conciliation"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre desarme y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Unless verified by inspectors, disarmament pledges carry little credibility.",
+      "options": [
+        "Unless verified by inspectors, disarmament pledges carry little credibility.",
+        "Unless verifying by inspectors, disarmament pledges carry little credibility.",
+        "Unless are verified by inspectors, disarmament pledges carry little credibility."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Unless verified by inspectors, disarmament pledges carry little credibility.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Unless**, elidimos *they are* y conservamos el participio pasivo **verified**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "disarmament"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada rol o figura de mediación con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "emissary",
+          "es": "emisario diplomático"
+        },
+        {
+          "en": "arbiter",
+          "es": "árbitro decisivo"
+        },
+        {
+          "en": "intermediary",
+          "es": "intermediario"
+        },
+        {
+          "en": "vanguard",
+          "es": "vanguardia"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Sustantivos esenciales en crónicas diplomáticas, negociaciones y operaciones de paz.",
+    "grammar": null,
+    "vocab": "emissary"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la voz del participio tras 'When' para que exprese sentido pasivo.",
+    "content": {
+      "incorrect_sentence": "When pressing about concessions, the rival faction walked out of the chamber.",
+      "hint": "La facción fue presionada por la prensa o los mediadores ('When pressed')."
+    },
+    "answer": "When pressed about concessions, the rival faction walked out of the chamber.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el sujeto sufre la acción (*was pressed*), tras **When** usamos el participio pasado **pressed**, no *pressing*.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "faction"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando la cláusula reducida 'When asked...'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Al ser consultado sobre el pulso diplomático, el emisario pidió moderación."
+    },
+    "answer": "When asked about the diplomatic standoff, the emissary urged restraint.",
+    "accepted_answers": [
+      "When asked about the diplomatic standoff, the emissary called for restraint.",
+      "When questioned about the diplomatic standoff, the emissary urged restraint."
+    ],
+    "explanation_md": "**When asked** (*Cuando le preguntaron*) es una cláusula pasiva reducida de uso continuo en periodismo político.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "standoff"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre el papel del intermediario.",
+    "content": {
+      "audio_text": "Acting as an honest intermediary, the envoy narrowed differences between both blocs.",
+      "audio_asset_id": null,
+      "hint": "Acting as + an honest intermediary"
+    },
+    "answer": "Acting as an honest intermediary, the envoy narrowed differences between both blocs.",
+    "accepted_answers": [
+      "Acting as an honest intermediary the envoy narrowed differences between both blocs"
+    ],
+    "explanation_md": "**Acting as...** introduce la función desempeñada por **the envoy** en la cláusula principal.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "intermediary"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el participio pasivo tras 'Although' para expresar concesión.",
+    "content": {
+      "sentence": "Although ___ by winter skirmishes, the ceasefire corridor remained open.",
+      "hint": "participio pasado pasivo ('amenazado')",
+      "options": [
+        "threatened",
+        "threatening",
+        "threatens",
+        "to threaten"
+      ]
+    },
+    "answer": "threatened",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Although**, omitimos *it was* y dejamos el participio pasivo **threatened** referido a **the ceasefire corridor**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "skirmish"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reduce la cláusula temporal manteniendo la conjunción y la palabra clave.",
+    "content": {
+      "original_sentence": "When they were deployed at the vanguard, observers documented every violation.",
+      "keyword": "DEPLOYED"
+    },
+    "answer": "When deployed at the vanguard, observers documented every violation.",
+    "accepted_answers": [],
+    "explanation_md": "**When deployed** suprime *they were* sin alterar el sujeto compartido (**observers**).",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "vanguard"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una cláusula reducida con 'Once'.",
+    "content": {
+      "words": [
+        "talks",
+        "resumed",
+        "the",
+        "Once",
+        "by",
+        "delegates",
+        "emissary",
+        "formal",
+        "briefed"
+      ],
+      "translation": "Una vez informados por el emisario, los delegados reanudaron las conversaciones formales."
+    },
+    "answer": "Once briefed by the emissary, delegates resumed formal talks.",
+    "accepted_answers": [
+      "Once briefed by the emissary delegates resumed formal talks"
+    ],
+    "explanation_md": "**Once briefed** condensa *Once they had been briefed* antes de **delegates resumed...**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "emissary"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis diplomático y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "While reluctant to cede sovereignty, the council endorsed joint patrols.",
+      "options": [
+        "While reluctant to cede sovereignty, the council endorsed joint patrols.",
+        "While reluctantly to cede sovereignty, the council endorsed joint patrols.",
+        "While was reluctant to cede sovereignty, the council endorsed joint patrols."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "While reluctant to cede sovereignty, the council endorsed joint patrols.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **While**, también puede omitirse *sujeto + be* delante de un adjetivo (**While reluctant to cede...**).",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "cede"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el participio tras 'Once' para que concuerde con 'the conciliation protocol'.",
+    "content": {
+      "incorrect_sentence": "Once signing, the conciliation protocol will bind all provincial governors.",
+      "hint": "El protocolo es firmado, no firma."
+    },
+    "answer": "Once signed, the conciliation protocol will bind all provincial governors.",
+    "accepted_answers": [],
+    "explanation_md": "**the conciliation protocol** recibe la acción de firmar, por lo que requiere **Once signed**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "conciliation"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'While + -ing' y 'disarmament'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mientras supervisaban el desarme, los observadores evitaron nuevas escaramuzas."
+    },
+    "answer": "While overseeing disarmament, observers prevented fresh skirmishes.",
+    "accepted_answers": [
+      "While monitoring disarmament, observers prevented new skirmishes.",
+      "While supervising disarmament, observers prevented fresh skirmishes."
+    ],
+    "explanation_md": "**While overseeing** reduce *While they were overseeing* con total naturalidad.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "disarmament"
+  },
+  {
+    "lesson_slug": "c1-u7-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la advertencia diplomática con 'Unless + participio'.",
+    "content": {
+      "audio_text": "Unless resolved through conciliation, the border standoff risks wider escalation.",
+      "audio_asset_id": null,
+      "hint": "Unless + participio pasado + standoff"
+    },
+    "answer": "Unless resolved through conciliation, the border standoff risks wider escalation.",
+    "accepted_answers": [
+      "Unless resolved through conciliation the border standoff risks wider escalation"
+    ],
+    "explanation_md": "**Unless resolved** equivale a *Unless it is resolved*, referido directamente a **the border standoff**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "standoff"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 1,
+    "type": "error_correction",
+    "prompt": "Elimina el falso sujeto (*dangling participle*) corrigiendo la cláusula principal.",
+    "content": {
+      "incorrect_sentence": "Refusing to capitulate under siege, the fortress walls were shelled for weeks.",
+      "hint": "Los muros no se niegan a capitular; usa 'the defenders' como sujeto principal."
+    },
+    "answer": "Refusing to capitulate under siege, the defenders endured weeks of shelling.",
+    "accepted_answers": [
+      "Refusing to capitulate under siege, the garrison endured weeks of shelling."
+    ],
+    "explanation_md": "Solo una entidad agente (**the defenders**) puede ser el sujeto tácito de **Refusing to capitulate**.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "capitulate"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 2,
+    "type": "fill_blank",
+    "prompt": "Selecciona el participio que encaja tras 'Once' para describir la delimitación fronteriza.",
+    "content": {
+      "sentence": "Once ___ by joint surveyors, the boundary demarcation prevented further disputes.",
+      "hint": "participio pasado pasivo ('trazada / cartografiada')",
+      "options": [
+        "mapped",
+        "mapping",
+        "maps",
+        "to map"
+      ]
+    },
+    "answer": "mapped",
+    "accepted_answers": [],
+    "explanation_md": "**the boundary demarcation** fue trazada por agrimensores (*by joint surveyors*), lo que exige el participio pasivo **mapped**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "demarcation"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Condensa la cláusula temporal-instrumental manteniendo la palabra clave.",
+    "content": {
+      "original_sentence": "When the ministry de-escalated border patrols, it signaled goodwill.",
+      "keyword": "DE-ESCALATING"
+    },
+    "answer": "When de-escalating border patrols, the ministry signaled goodwill.",
+    "accepted_answers": [
+      "By de-escalating border patrols, the ministry signaled goodwill."
+    ],
+    "explanation_md": "**When de-escalating** suprime el sujeto repetido y deja **the ministry** como sujeto de ambas acciones.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "de-escalate"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras asegurando la alineación estricta de sujeto.",
+    "content": {
+      "words": [
+        "purge",
+        "prominent",
+        "reconstructed",
+        "Having",
+        "the",
+        "journalists",
+        "interviewed",
+        "dissidents"
+      ],
+      "translation": "Tras haber entrevistado a disidentes destacados, los periodistas reconstruyeron la purga."
+    },
+    "answer": "Having interviewed prominent dissidents, journalists reconstructed the purge.",
+    "accepted_answers": [
+      "Having interviewed prominent dissidents journalists reconstructed the purge"
+    ],
+    "explanation_md": "**journalists** es el sujeto que realizó la acción previa de **Having interviewed**.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "dissident"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término jurídico-político con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "plebiscite",
+          "es": "plebiscito"
+        },
+        {
+          "en": "secession",
+          "es": "secesión"
+        },
+        {
+          "en": "indemnity",
+          "es": "indemnización"
+        },
+        {
+          "en": "dominion",
+          "es": "dominio territorial"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario fundamental para tratados de soberanía y reconstrucción histórica.",
+    "grammar": null,
+    "vocab": "dominion"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario histórico y elige la versión sin error de sujeto.",
+    "content": {
+      "audio_text": "Calculated after lengthy hearings, the war indemnity burdened three generations.",
+      "options": [
+        "Calculated after lengthy hearings, the war indemnity burdened three generations.",
+        "Calculating after lengthy hearings, the war indemnity burdened three generations.",
+        "Having calculated after lengthy hearings, the war indemnity burdened three generations."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Calculated after lengthy hearings, the war indemnity burdened three generations.",
+    "accepted_answers": [],
+    "explanation_md": "La indemnización fue calculada (*Calculated*), no calculó ella misma; así el sujeto **the war indemnity** queda alineado.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "indemnity"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'Once + participio pasado' y 'pacify'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Una vez pacificada, la región recuperó el gobierno civil."
+    },
+    "answer": "Once pacified, the region regained civilian governance.",
+    "accepted_answers": [
+      "Once pacified, the region recovered civilian rule.",
+      "Once pacified, the region restored civilian governance."
+    ],
+    "explanation_md": "**Once pacified** modifica correctamente a **the region**, que fue la entidad pacificada.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "pacify"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre legitimidad electoral.",
+    "content": {
+      "audio_text": "When held under international oversight, a plebiscite confers enduring legitimacy.",
+      "audio_asset_id": null,
+      "hint": "When held + under international oversight"
+    },
+    "answer": "When held under international oversight, a plebiscite confers enduring legitimacy.",
+    "accepted_answers": [
+      "When held under international oversight a plebiscite confers enduring legitimacy"
+    ],
+    "explanation_md": "**When held** (*Cuando se celebra*) tiene como sujeto implícito y expreso a **a plebiscite**.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "plebiscite"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el participio colgante para que concuerde con el sujeto agente.",
+    "content": {
+      "incorrect_sentence": "Having voted for secession, a new currency was immediately demanded by lawmakers.",
+      "hint": "Quienes votaron fueron 'lawmakers', no 'a new currency'."
+    },
+    "answer": "Having voted for secession, lawmakers immediately demanded a new currency.",
+    "accepted_answers": [],
+    "explanation_md": "Al pasar la cláusula principal a voz activa, **lawmakers** actúa como sujeto coherente de **Having voted**.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "secession"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige la forma participial alineada con el sujeto 'the maritime claim'.",
+    "content": {
+      "sentence": "___ by an impartial bench, the maritime claim set a lasting precedent.",
+      "hint": "participio pasado pasivo ('Dirimida por...')",
+      "options": [
+        "Adjudicated",
+        "Adjudicating",
+        "Having adjudicated",
+        "To adjudicate"
+      ]
+    },
+    "answer": "Adjudicated",
+    "accepted_answers": [],
+    "explanation_md": "La reclamación (*the maritime claim*) fue juzgada o dirimida (*Adjudicated*) por el tribunal.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "adjudicate"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la cláusula concesiva usando 'While' + participio y la palabra clave.",
+    "content": {
+      "original_sentence": "Although the empire claimed dominion over the strait, it lacked local pilots.",
+      "keyword": "CLAIMING"
+    },
+    "answer": "While claiming dominion over the strait, the empire lacked local pilots.",
+    "accepted_answers": [],
+    "explanation_md": "**While claiming** mantiene a **the empire** como sujeto explícito de la oración principal.",
+    "grammar": "c1-non-finite-prepositional-participles",
+    "vocab": "dominion"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos formando una regla jurídica con 'When + -ing'.",
+    "content": {
+      "words": [
+        "treaties",
+        "judges",
+        "When",
+        "archival",
+        "territorial",
+        "adjudicating",
+        "weigh",
+        "claims"
+      ],
+      "translation": "Al dirimir reclamaciones territoriales, los jueces ponderan tratados de archivo."
+    },
+    "answer": "When adjudicating territorial claims, judges weigh archival treaties.",
+    "accepted_answers": [
+      "When adjudicating territorial claims judges weigh archival treaties"
+    ],
+    "explanation_md": "Al abrir con la cláusula reducida **When adjudicating territorial claims**, el sujeto tras la coma debe ser **judges** (quienes dirimen), evitando un *dangling modifier*.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "adjudicate"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario cartográfico y elige la oración correcta.",
+    "content": {
+      "audio_text": "Drawn hastily without local input, the demarcation line divided coastal villages.",
+      "options": [
+        "Drawn hastily without local input, the demarcation line divided coastal villages.",
+        "Drawing hastily without local input, the demarcation line divided coastal villages.",
+        "Having drawn hastily without local input, the demarcation line divided coastal villages."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Drawn hastily without local input, the demarcation line divided coastal villages.",
+    "accepted_answers": [],
+    "explanation_md": "**Drawn** alinea correctamente el participio pasivo con **the demarcation line**.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "demarcation"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés manteniendo concordancia estricta de sujeto con 'Refusing to capitulate'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Al negarse a capitular, la guarnición obligó a los invasores a negociar."
+    },
+    "answer": "Refusing to capitulate, the garrison forced the invaders to negotiate.",
+    "accepted_answers": [
+      "Refusing to capitulate, the garrison compelled the invaders to negotiate."
+    ],
+    "explanation_md": "**the garrison** es quien se niega a rendirse y quien obliga a negociar: alineación impecable sin *dangling modifier*.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "capitulate"
+  },
+  {
+    "lesson_slug": "c1-u7-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo historiográfico sobre la paz fronteriza de 1923 y responde las preguntas.",
+    "content": {
+      "passage_md": "Viewed through modern historiography, the 1923 frontier settlement illustrates how fragile post-conflict treaties can be when drafted without local consultation. Having refused to capitulate during the autumn standoff, regional dissidents initially rejected external dominion and campaigned for outright secession. Only when diplomats agreed to de-escalate patrols and hold a supervised plebiscite did the borderlands gradually pacify. Adjudicated by a neutral panel in Geneva, final demarcation lines respected historic grazing corridors, while an agreed indemnity compensated displaced townships without crippling municipal budgets.",
+      "questions": [
+        {
+          "prompt": "Why did regional dissidents initially oppose the external authority?",
+          "options": [
+            "They rejected external dominion after refusing to capitulate during the standoff",
+            "They objected to the size of the municipal indemnity payments",
+            "They wanted Geneva judges to cancel historic grazing corridors"
+          ],
+          "answer": "They rejected external dominion after refusing to capitulate during the standoff"
+        },
+        {
+          "prompt": "What measure helped pacify the borderlands?",
+          "options": [
+            "De-escalating patrols and organizing a supervised plebiscite",
+            "Imposing heavier military patrols across grazing corridors",
+            "Rejecting every municipal compensation claim"
+          ],
+          "answer": "De-escalating patrols and organizing a supervised plebiscite"
+        },
+        {
+          "prompt": "How did the Geneva panel resolve boundary and financial tensions?",
+          "options": [
+            "By preserving historic grazing corridors and setting a sustainable indemnity",
+            "By ordering immediate secession without a plebiscite",
+            "By placing all townships under permanent military dominion"
+          ],
+          "answer": "By preserving historic grazing corridors and setting a sustainable indemnity"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra *Viewed through*, *Having refused*, *when drafted*, *Adjudicated by* manteniendo una estricta alineación de sujeto en cada cláusula.",
+    "grammar": "c1-dangling-participle-precision",
+    "vocab": "plebiscite"
   }
 ]

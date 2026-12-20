@@ -83,7 +83,171 @@
     "grammar": "c1-clausal-verbal-substitution",
     "vocab": "reiterate"
   },
-
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada verbo de edición crítica con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "abridge", "es": "abreviar un texto" },
+        { "en": "annotate", "es": "anotar o glosar" },
+        { "en": "collate", "es": "cotejar manuscritos" },
+        { "en": "redact", "es": "suprimir partes de un texto" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Verbos especializados para describir procesos editoriales, archivísticos y jurídicos.",
+    "grammar": null,
+    "vocab": "abridge"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con sustitución verbal mediante 'do likewise'.",
+    "content": {
+      "words": ["historians", "Should", "do", "emend", "the", "likewise", "editors", "manuscript", "will"],
+      "translation": "Si los editores llegaran a enmendar el manuscrito, los historiadores harán lo propio."
+    },
+    "answer": "Should editors emend the manuscript, historians will do likewise.",
+    "accepted_answers": ["Should editors emend the manuscript historians will do likewise"],
+    "explanation_md": "**do likewise** sustituye al predicado *emend the manuscript* evitando repetirlo en la cláusula principal.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "emend"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha con atención y transcribe la oración con sustitución verbal 'did so'.",
+    "content": {
+      "audio_text": "Legal counsel advised the board to excise sensitive clauses, and it did so promptly.",
+      "audio_asset_id": null,
+      "hint": "and it did so promptly"
+    },
+    "answer": "Legal counsel advised the board to excise sensitive clauses, and it did so promptly.",
+    "accepted_answers": ["Legal counsel advised the board to excise sensitive clauses and it did so promptly"],
+    "explanation_md": "**it did so** retoma con exactitud formal la acción de suprimir las cláusulas sensibles (*excise sensitive clauses*).",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "excise"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula formal eligiendo la forma sustitutiva adecuada tras 'declined'.",
+    "content": {
+      "sentence": "The publisher asked her to abridge the monograph, yet she declined ___.",
+      "hint": "infinitivo sustitutivo formal ('hacerlo')",
+      "options": ["to do so", "doing it so", "so to do it", "making so"]
+    },
+    "answer": "to do so",
+    "accepted_answers": [],
+    "explanation_md": "Tras verbos que rigen infinitivo (*decline, refuse, agree*), el sustituto verbal formal es **to do so**.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "abridge"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la segunda oración usando sustitución clausal con la palabra clave.",
+    "content": {
+      "original_sentence": "Did the archivists collate all surviving folios? We assume they collated all surviving folios.",
+      "keyword": "SO"
+    },
+    "answer": "Did the archivists collate all surviving folios? We assume so.",
+    "accepted_answers": [],
+    "explanation_md": "Tras verbos de creencia o suposición (*assume, suppose, expect, believe*), **so** sustituye toda la proposición afirmativa previa.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "collate"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el sustituto clausal negativo tras el verbo epistémico 'suggest'.",
+    "content": {
+      "incorrect_sentence": "Will the curator annotate the folio before Friday? Early schedules suggest no.",
+      "hint": "Sustituye 'no' por la proforma clausal negativa correcta."
+    },
+    "answer": "Will the curator annotate the folio before Friday? Early schedules suggest not.",
+    "accepted_answers": [],
+    "explanation_md": "Para negar una cláusula sustituida tras *suggest, believe, appear*, se utiliza **not** (**suggest not**), nunca *no*.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "annotate"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'if so' y el verbo 'redact'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Comprueba si suprimieron los nombres; de ser así, publica la versión abreviada."
+    },
+    "answer": "Check whether they redacted the names; if so, publish the abridged version.",
+    "accepted_answers": [
+      "Check if they redacted the names; if so, publish the abridged version.",
+      "Verify whether they redacted the names; if so, publish the abridged version."
+    ],
+    "explanation_md": "**if so** condensa la condición afirmativa completa (*if they redacted the names*).",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "redact"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe editorial y elige la oración exacta.",
+    "content": {
+      "audio_text": "Scholars expected the committee to emend the footnote, and it did so unanimously.",
+      "options": [
+        "Scholars expected the committee to emend the footnote, and it did so unanimously.",
+        "Scholars expected the committee to emend the footnote, and it made so unanimously.",
+        "Scholars expected the committee to emend the footnote, and so did it unanimously."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Scholars expected the committee to emend the footnote, and it did so unanimously.",
+    "accepted_answers": [],
+    "explanation_md": "**it did so** sustituye al predicado previo en orden normal sujeto + auxiliar + *so*.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "emend"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con auxiliar sustitutivo final.",
+    "content": {
+      "words": ["every", "did", "us", "collate", "They", "so", "to", "draft", "urged", "we"],
+      "translation": "Nos instaron a cotejar cada borrador, así que lo hicimos."
+    },
+    "answer": "They urged us to collate every draft, so we did.",
+    "accepted_answers": ["They urged us to collate every draft so we did"],
+    "explanation_md": "Cuando **so** introduce consecuencia (*así que*), el verbo repetido se elide dejando solo **we did**.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "collate"
+  },
+  {
+    "lesson_slug": "c1-u8-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración combinando cláusula reducida y 'to do so'.",
+    "content": {
+      "audio_text": "The editor refused to excise the preface, though urged to do so.",
+      "audio_asset_id": null,
+      "hint": "though urged to do so"
+    },
+    "answer": "The editor refused to excise the preface, though urged to do so.",
+    "accepted_answers": ["The editor refused to excise the preface though urged to do so"],
+    "explanation_md": "La combinación de **though urged** (elipsis de *he/she was*) y **to do so** logra máxima concisión académica.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "excise"
+  },
   {
     "lesson_slug": "c1-u8-l2",
     "position": 1,
@@ -165,7 +329,177 @@
     "grammar": null,
     "vocab": "succinct"
   },
-
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 6,
+    "type": "rephrase",
+    "prompt": "Reescribe aplicando infinitivo reducido con 'to be' y la palabra clave.",
+    "content": {
+      "original_sentence": "Her closing statement was more concise than earlier briefs were in the past.",
+      "keyword": "TENDED"
+    },
+    "answer": "Her closing statement was more concise than earlier briefs had tended to be.",
+    "accepted_answers": [
+      "Her closing statement was more concise than earlier briefs tended to be."
+    ],
+    "explanation_md": "Al omitir el adjetivo *concise* tras el verbo copulativo, debe retenerse **to be** tras **tended**.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "concise"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una cláusula reducida sin verbo ('wherever possible') y 'circumlocution'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Elimina los circunloquios siempre que sea posible."
+    },
+    "answer": "Eliminate circumlocution wherever possible.",
+    "accepted_answers": [
+      "Remove circumlocution wherever possible.",
+      "Eliminate circumlocution whenever possible.",
+      "Cut circumlocution where possible."
+    ],
+    "explanation_md": "**wherever possible** (*wherever it is possible*) es una elipsis situacional habitual en manuales de estilo.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "circumlocution"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario periodístico y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "His answer was terse, if not outright dismissive, during the press briefing.",
+      "options": [
+        "His answer was terse, if not outright dismissive, during the press briefing.",
+        "His answer was terse, if no outright dismissive, during the press briefing.",
+        "His answer was terse, whether not outright dismissive, during the press briefing."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "His answer was terse, if not outright dismissive, during the press briefing.",
+    "accepted_answers": [],
+    "explanation_md": "**if not** en posición parentética introduce una calificación aún más intensa (*cuando no directamente...*).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "terse"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la conjunción que introduce correctamente la cláusula reducida sin sujeto.",
+    "content": {
+      "sentence": "Strip out empty verbiage ___ necessary to sharpen the abstract.",
+      "hint": "donde / cuando sea necesario",
+      "options": ["where", "which", "that", "thereby"]
+    },
+    "answer": "where",
+    "accepted_answers": [],
+    "explanation_md": "**where necessary** comprime *where it is necessary* mediante elipsis de sujeto y cópula.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "verbiage"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el inciso elíptico que acompaña a 'Rarely'.",
+    "content": {
+      "incorrect_sentence": "Rarely, if never, does a single epigram capture an entire constitutional debate.",
+      "hint": "La locución fija correcta es 'if ever', nunca 'if never'."
+    },
+    "answer": "Rarely, if ever, does a single epigram capture an entire constitutional debate.",
+    "accepted_answers": [],
+    "explanation_md": "Con adverbios negativos como *seldom* o *rarely*, la forma idiomática es **if ever** (*si es que alguna vez*), evitando la doble negación.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "epigram"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con cláusula reducida con 'when'.",
+    "content": {
+      "words": ["care", "lends", "handled", "Ellipsis", "with", "when", "brevity", "prose"],
+      "translation": "La elipsis aporta brevedad a la prosa cuando se maneja con cuidado."
+    },
+    "answer": "Ellipsis lends prose brevity when handled with care.",
+    "accepted_answers": ["Ellipsis lends prose brevity when it is handled with care"],
+    "explanation_md": "**when handled with care** suprime *it is* manteniendo a **Ellipsis** como sujeto común.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "ellipsis"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con elipsis cuantitativa para sustantivos contables.",
+    "content": {
+      "audio_text": "Few, if any, jurists tolerate circumlocution when concise phrasing suffices.",
+      "audio_asset_id": null,
+      "hint": "Few, if any, jurists..."
+    },
+    "answer": "Few, if any, jurists tolerate circumlocution when concise phrasing suffices.",
+    "accepted_answers": ["Few if any jurists tolerate circumlocution when concise phrasing suffices"],
+    "explanation_md": "Con sustantivos contables en plural (**jurists**), el equivalente de *little, if any* es **Few, if any**.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "circumlocution"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Evita repetir el sintagma verbal aplicando un infinitivo reducido con la palabra clave.",
+    "content": {
+      "original_sentence": "The dean promised to send a terse reply, even though nobody expected him to send a terse reply.",
+      "keyword": "TO"
+    },
+    "answer": "The dean promised to send a terse reply, even though nobody expected him to.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el verbo elidido es léxico (*send a terse reply*), basta cerrar la oración con la partícula **to**.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "terse"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la nota de edición y marca la opción gramaticalmente exacta.",
+    "content": {
+      "audio_text": "The committee trimmed excess verbiage, though reluctant to at first.",
+      "options": [
+        "The committee trimmed excess verbiage, though reluctant to at first.",
+        "The committee trimmed excess verbiage, though reluctantly to at first.",
+        "The committee trimmed excess verbiage, though reluctant it at first."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The committee trimmed excess verbiage, though reluctant to at first.",
+    "accepted_answers": [],
+    "explanation_md": "**though reluctant to** combina elipsis concesiva (*though it was reluctant*) con infinitivo reducido (*reluctant to trim it*).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "verbiage"
+  },
+  {
+    "lesson_slug": "c1-u8-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'little, if any' y el vocabulario de la lección.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Un epigrama conciso deja escaso, por no decir nulo, margen para la palabrería."
+    },
+    "answer": "A concise epigram leaves little, if any, room for verbiage.",
+    "accepted_answers": [
+      "A concise epigram leaves little if any room for verbiage.",
+      "A concise epigram leaves little, if any, space for verbiage."
+    ],
+    "explanation_md": "**little, if any, room** se combina con el sustantivo incontable *room* (*margen / espacio*).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "epigram"
+  },
   {
     "lesson_slug": "c1-u8-l3",
     "position": 1,
@@ -264,23 +598,713 @@
   {
     "lesson_slug": "c1-u8-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una guía interna de estilo ejecutivo (120-200 palabras) aconsejando a analistas recién incorporados cómo redactar informes claros y concisos. Incluye al menos tres recursos de sustitución o elipsis ('do so / likewise', 'if so / if not', 'seldom, if ever', infinitivo reducido o 'where necessary').",
+    "type": "rephrase",
+    "prompt": "Reescribe evitando repetir el predicado con la palabra clave y un infinitivo reducido negativo.",
     "content": {
-      "rubric_focus": [
-        "Aplicación deliberada y natural de sustitución ('do so', 'likewise', 'if so / if not') y elipsis ('where necessary', 'seldom, if ever')",
-        "Coherencia entre la recomendación de concisión y la propia prosa del texto",
-        "Uso preciso del vocabulario de la unidad (brevity, succinct, redundant, verbose, streamline)"
-      ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "EXECUTIVE BRIEFING STYLE GUIDELINES\n\nSenior decision-makers read dozens of policy briefs weekly; seldom, if ever, do verbose drafts receive their undivided attention. For the sake of brevity, every memorandum should state its core recommendation in the opening paragraph, and supporting appendices must do likewise.\n\nBefore submitting a draft, ask whether any background section merely repeats public data; if so, excise it immediately, and if not, streamline its phrasing where possible. Many junior analysts hesitate to cut technical jargon even when urged to, fearing that succinct prose may appear superficial. Experience suggests not: precision stems from structural clarity rather than redundant qualifiers.\n\nBy the same token, avoid leaving risk thresholds implicit. State assumptions plainly, quantify trade-offs, and omit ornamental filler wherever applicable."
+      "original_sentence": "The ambassador offered full reciprocity, though her aides had expected her not to offer full reciprocity.",
+      "keyword": "NOT"
+    },
+    "answer": "The ambassador offered full reciprocity, though her aides had expected her not to.",
+    "accepted_answers": [],
+    "explanation_md": "En infinitivos reducidos negativos, **not** precede directamente a **to** (*expected her not to*), evitando repetir *offer full reciprocity*.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "reciprocity"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto lingüístico y estilístico con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "anaphora", "es": "anáfora" },
+        { "en": "diction", "es": "dicción" },
+        { "en": "lexicon", "es": "léxico" },
+        { "en": "syntax", "es": "sintaxis" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El texto predica con el ejemplo: emplea *seldom, if ever*, *do likewise*, *if so / if not*, *where possible*, *urged to*, *suggests not* y *wherever applicable*.",
+    "explanation_md": "Categorías clave para analizar la cohesión, la selección léxica y la economía estructural de un texto.",
+    "grammar": null,
+    "vocab": "anaphora"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la fórmula condicional elíptica correcta para evaluar la coherencia del párrafo.",
+    "content": {
+      "sentence": "Check whether the paragraph preserves coherence; ___, keep the transition unchanged.",
+      "hint": "en caso afirmativo / de ser así",
+      "options": ["if so", "if that", "so if", "as so"]
+    },
+    "answer": "if so",
+    "accepted_answers": [],
+    "explanation_md": "**if so** sustituye toda la proposición condicional positiva previa (*if the paragraph preserves coherence*).",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "coherence"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras formando una regla editorial con cláusula reducida tras 'where'.",
+    "content": {
+      "words": ["ambiguous", "clarify", "where", "Dictionaries", "usage", "semantics", "appears"],
+      "translation": "Los diccionarios aclaran la semántica donde el uso parece ambiguo."
+    },
+    "answer": "Dictionaries clarify semantics where usage appears ambiguous.",
+    "accepted_answers": [],
+    "explanation_md": "**where usage appears ambiguous** ubica con precisión el alcance de la aclaración semántica.",
     "grammar": "c1-situational-comparative-ellipsis",
-    "vocab": "reciprocity"
+    "vocab": "semantics"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre estilo editorial y elige la oración exacta.",
+    "content": {
+      "audio_text": "The columnist refined her diction, and by doing so strengthened the editorial.",
+      "options": [
+        "The columnist refined her diction, and by doing so strengthened the editorial.",
+        "The columnist refined her diction, and by making so strengthened the editorial.",
+        "The columnist refined her diction, and doing it so strengthened the editorial."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The columnist refined her diction, and by doing so strengthened the editorial.",
+    "accepted_answers": [],
+    "explanation_md": "**by doing so** (*al hacerlo*) enlaza la acción previa (*refined her diction*) con su resultado sin redundancia.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "diction"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre sintaxis y elipsis de infinitivo.",
+    "content": {
+      "audio_text": "Tightening loose syntax improves clarity, though novices hesitate to.",
+      "audio_asset_id": null,
+      "hint": "Cierra con el infinitivo reducido 'to'"
+    },
+    "answer": "Tightening loose syntax improves clarity, though novices hesitate to.",
+    "accepted_answers": ["Tightening loose syntax improves clarity though novices hesitate to"],
+    "explanation_md": "**hesitate to** elide *tighten loose syntax*, recuperable inmediatamente del sujeto de la cláusula principal.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "syntax"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el error de voz en la cláusula elíptica final.",
+    "content": {
+      "incorrect_sentence": "Translators rarely consult archaic lexicons unless obliging to.",
+      "hint": "Debe ir en participio pasivo ('a menos que se vean obligados a hacerlo')."
+    },
+    "answer": "Translators rarely consult archaic lexicons unless obliged to.",
+    "accepted_answers": [],
+    "explanation_md": "**unless obliged to** reduce *unless they are obliged to consult them*, por lo que exige participio pasado pasivo (**obliged**).",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "lexicon"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar la función de la anáfora con 'does likewise'.",
+    "content": {
+      "words": ["does", "Anaphora", "repetition", "and", "likewise", "avoids", "lexical", "substitution"],
+      "translation": "La anáfora evita la repetición, y la sustitución léxica hace lo mismo."
+    },
+    "answer": "Anaphora avoids repetition, and lexical substitution does likewise.",
+    "accepted_answers": ["Anaphora avoids repetition and lexical substitution does likewise"],
+    "explanation_md": "**does likewise** sustituye al verbo transitivo más su objeto (*avoids repetition*).",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "anaphora"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el juicio retórico y elige la versión exacta.",
+    "content": {
+      "audio_text": "Seldom, if ever, does disjointed syntax achieve rhetorical coherence.",
+      "options": [
+        "Seldom, if ever, does disjointed syntax achieve rhetorical coherence.",
+        "Seldom, if never, does disjointed syntax achieve rhetorical coherence.",
+        "Seldom, if ever, disjointed syntax achieves rhetorical coherence."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Seldom, if ever, does disjointed syntax achieve rhetorical coherence.",
+    "accepted_answers": [],
+    "explanation_md": "**Seldom, if ever** exige tanto el inciso positivo *if ever* como la inversión con **does**.",
+    "grammar": "c1-situational-comparative-ellipsis",
+    "vocab": "coherence"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la proforma negativa tras 'believe'.",
+    "content": {
+      "incorrect_sentence": "Does legal semantics allow vague wording here? Appellate judges believe no.",
+      "hint": "Cambia 'no' por el sustituto clausal negativo estándar."
+    },
+    "answer": "Does legal semantics allow vague wording here? Appellate judges believe not.",
+    "accepted_answers": [],
+    "explanation_md": "Con verbos de opinión y juicio (*believe, suspect, assume*), la negación clausal elíptica es siempre **not** (**believe not**).",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "semantics"
+  },
+  {
+    "lesson_slug": "c1-u8-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre dicción y precisión expresiva.",
+    "content": {
+      "audio_text": "Careful diction prevents misunderstanding; by the same token, vague phrasing invites it.",
+      "audio_asset_id": null,
+      "hint": "Usa punto y coma antes de 'by the same token'"
+    },
+    "answer": "Careful diction prevents misunderstanding; by the same token, vague phrasing invites it.",
+    "accepted_answers": ["Careful diction prevents misunderstanding by the same token vague phrasing invites it"],
+    "explanation_md": "**by the same token** enlaza dos consecuencias simétricas derivadas del mismo principio comunicativo.",
+    "grammar": "c1-clausal-verbal-substitution",
+    "vocab": "diction"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración dejando el auxiliar modal perfecto varado (*auxiliary stranding*).",
+    "content": {
+      "sentence": "She never unpacked the allegory, though she really ought to ___.",
+      "hint": "auxiliar necesario tras 'ought to' para el pasado contrafactual",
+      "options": ["have", "do", "be", "did"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar un deber incumplido en el pasado sin repetir el verbo principal, retenemos **ought to have** (*ought to have unpacked it*).",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "allegory"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Aplica elipsis por vaciado (*gapping*) omitiendo el verbo repetido y usando la palabra clave.",
+    "content": {
+      "original_sentence": "The playwright included a classical allusion, and the poet included a pastoral motif.",
+      "keyword": "PASTORAL"
+    },
+    "answer": "The playwright included a classical allusion; the poet, a pastoral motif.",
+    "accepted_answers": [
+      "The playwright included a classical allusion, and the poet a pastoral motif."
+    ],
+    "explanation_md": "En el *gapping*, una coma después del segundo sujeto (**the poet,**) señala la elipsis del verbo **included**.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "allusion"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una coordinación con vaciado (*gapping*).",
+    "content": {
+      "words": ["the", "critics", "canon", "Early", "later", "expanded", "curriculum", "the", "scholars"],
+      "translation": "Los primeros eruditos ampliaron el canon; los críticos posteriores, el currículo."
+    },
+    "answer": "Early scholars expanded the canon; later critics, the curriculum.",
+    "accepted_answers": ["Early scholars expanded the canon later critics the curriculum"],
+    "explanation_md": "El verbo **expanded** se omite en la segunda mitad, dejando solo el sujeto contrastado y su objeto directo.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "canon"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el intercambio del seminario y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The seminar leader had not prepared the exegesis, even though he clearly should have.",
+      "options": [
+        "The seminar leader had not prepared the exegesis, even though he clearly should have.",
+        "The seminar leader had not prepared the exegesis, even though he clearly should did.",
+        "The seminar leader had not prepared the exegesis, even though he clearly ought."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The seminar leader had not prepared the exegesis, even though he clearly should have.",
+    "accepted_answers": [],
+    "explanation_md": "**should have** cierra la cláusula concesiva retomando *prepared the exegesis* sin repetirlo.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "exegesis"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada disciplina o categoría de crítica textual con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "genre", "es": "género literario" },
+        { "en": "exegesis", "es": "exégesis crítica" },
+        { "en": "philology", "es": "filología" },
+        { "en": "prosody", "es": "prosodia" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico especializado propio de estudios literarios, lingüísticos y filológicos de nivel C1.",
+    "grammar": null,
+    "vocab": "genre"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Aplica el vaciado (*gapping*) eliminando la repetición innecesaria del verbo en la segunda cláusula.",
+    "content": {
+      "incorrect_sentence": "One linguist examined morphology; the other, examined classical prosody.",
+      "hint": "Después de la coma tras 'the other,', omite el verbo repetido."
+    },
+    "answer": "One linguist examined morphology; the other, classical prosody.",
+    "accepted_answers": [],
+    "explanation_md": "Si aparece la coma de vaciado tras el sujeto (**the other,**), el verbo **examined** no debe repetirse.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "morphology"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés dejando el auxiliar modal perfecto varado ('should have').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No parafraseó el pasaje, aunque debería haberlo hecho."
+    },
+    "answer": "He did not paraphrase the passage, though he should have.",
+    "accepted_answers": [
+      "She did not paraphrase the passage, though she should have.",
+      "He didn't paraphrase the passage, though he should have.",
+      "He did not paraphrase the passage, although he ought to have."
+    ],
+    "explanation_md": "El inglés no necesita añadir *done it* tras **should have**: el auxiliar compuesto varado basta para cerrar la cláusula.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "paraphrase"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con vaciado (*gapping*) tras punto y coma.",
+    "content": {
+      "audio_text": "Some fellows specialized in comparative philology; others, in medieval exegesis.",
+      "audio_asset_id": null,
+      "hint": "Usa coma después de 'others' para marcar la omisión de 'specialized'"
+    },
+    "answer": "Some fellows specialized in comparative philology; others, in medieval exegesis.",
+    "accepted_answers": ["Some fellows specialized in comparative philology others in medieval exegesis"],
+    "explanation_md": "El *gapping* funciona también cuando el verbo omitido rige un complemento preposicional (**specialized in...**).",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "philology"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura invertida con auxiliar varado tras 'nor'.",
+    "content": {
+      "sentence": "The poet did not explain her prosody, nor ___ she have needed to.",
+      "hint": "modal hipotético en pasado",
+      "options": ["would", "did", "was", "has"]
+    },
+    "answer": "would",
+    "accepted_answers": [],
+    "explanation_md": "**nor would she have needed to** combina inversión tras *nor* con un infinitivo reducido final.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "prosody"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe las dos cláusulas paralelas aplicando vaciado (*gapping*) con la palabra clave.",
+    "content": {
+      "original_sentence": "Swift mastered biting satire, and Pope mastered mock-heroic verse.",
+      "keyword": "VERSE"
+    },
+    "answer": "Swift mastered biting satire; Pope, mock-heroic verse.",
+    "accepted_answers": [
+      "Swift mastered biting satire, and Pope mock-heroic verse."
+    ],
+    "explanation_md": "El paralelismo simétrico entre **Swift** y **Pope** permite omitir **mastered** en la segunda cláusula.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "satire"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración con doble auxiliar varado.",
+    "content": {
+      "words": ["have", "missed", "and", "He", "would", "allusion", "certainly", "she", "might", "the", "have"],
+      "translation": "Él podría haber pasado por alto la alusión, y ella sin duda lo habría hecho."
+    },
+    "answer": "He might have missed the allusion, and she certainly would have.",
+    "accepted_answers": ["He might have missed the allusion and she certainly would have"],
+    "explanation_md": "**would have** retoma exactamente el participio *missed the allusion* ya enunciado.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "allusion"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la comparación académica y elige la oración exacta.",
+    "content": {
+      "audio_text": "Half the faculty defended the traditional canon; the other half, contemporary genre fiction.",
+      "options": [
+        "Half the faculty defended the traditional canon; the other half, contemporary genre fiction.",
+        "Half the faculty defended the traditional canon; the other half, defended contemporary genre fiction.",
+        "Half the faculty defended the traditional canon; the other half did contemporary genre fiction."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Half the faculty defended the traditional canon; the other half, contemporary genre fiction.",
+    "accepted_answers": [],
+    "explanation_md": "El contraste binario (**Half...; the other half,...**) es el entorno prototípico del *gapping* en prosa crítica.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "canon"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar varado para que concuerde con el verbo léxico 'define'.",
+    "content": {
+      "incorrect_sentence": "No reviewer expected the satire to define a genre, yet it surely was.",
+      "hint": "El verbo principal elidido es 'defined a genre', no un verbo copulativo."
+    },
+    "answer": "No reviewer expected the satire to define a genre, yet it surely did.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando se sustituye un verbo dinámico en pasado (*defined a genre*), el auxiliar varado correspondiente es **did**, nunca *was*.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "genre"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando infinitivo reducido negativo ('chose not to') y 'paraphrase'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aunque podía haber parafraseado el texto, optó por no hacerlo."
+    },
+    "answer": "Although she could have paraphrased the text, she chose not to.",
+    "accepted_answers": [
+      "Although he could have paraphrased the text, he chose not to.",
+      "Though she could have paraphrased the text, she chose not to."
+    ],
+    "explanation_md": "**chose not to** elide el infinitivo *paraphrase the text* con máxima economía formal.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "paraphrase"
+  },
+  {
+    "lesson_slug": "c1-u8-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración que cierra con auxiliar varado en presente.",
+    "content": {
+      "audio_text": "Philology once dominated literary seminars, and in several institutes it still does.",
+      "audio_asset_id": null,
+      "hint": "Termina con 'it still does'"
+    },
+    "answer": "Philology once dominated literary seminars, and in several institutes it still does.",
+    "accepted_answers": ["Philology once dominated literary seminars and in several institutes it still does"],
+    "explanation_md": "El cambio de tiempo verbal (*dominated* -> **does**) exige usar el auxiliar de presente **does** al quedar varado al final.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "philology"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la proforma demostrativa correcta para sustituir a 'the clarity' (singular).",
+    "content": {
+      "sentence": "The clarity of modern vernacular far surpasses ___ of archaic court prose.",
+      "hint": "pronombre demostrativo para antecedente singular incontable",
+      "options": ["that", "those", "which", "what"]
+    },
+    "answer": "that",
+    "accepted_answers": [],
+    "explanation_md": "Como el núcleo comparado es singular (**the clarity**), usamos **that of**; si fuera plural, correspondería *those of*.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "archaic"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando grado y consecuencia mediante 'such ... as to' y la palabra clave.",
+    "content": {
+      "original_sentence": "The compendium's footnotes were so thorough that they settled every textual dispute.",
+      "keyword": "SUCH"
+    },
+    "answer": "The compendium's footnotes were such as to settle every textual dispute.",
+    "accepted_answers": [],
+    "explanation_md": "**such as to + infinitivo** sustituye con registro culto a *so + adjetivo + that + cláusula*.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "compendium"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una comparación formal con 'that of'.",
+    "content": {
+      "words": ["of", "diverges", "popular", "Academic", "journalism", "from", "discourse", "that", "often"],
+      "translation": "El discurso académico a menudo diverge del propio del periodismo popular."
+    },
+    "answer": "Academic discourse often diverges from that of popular journalism.",
+    "accepted_answers": [],
+    "explanation_md": "**that of** evita repetir *the discourse of* en comparaciones institucionales o estilísticas.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "discourse"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis editorial y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The novelist revised the prologue, whereas the editor revised the epilogue, though neither ought to have.",
+      "options": [
+        "The novelist revised the prologue, whereas the editor revised the epilogue, though neither ought to have.",
+        "The novelist revised the prologue, whereas the editor revised the epilogue, though neither ought to did.",
+        "The novelist revised the prologue, whereas the editor revised the epilogue, though neither ought have to."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The novelist revised the prologue, whereas the editor revised the epilogue, though neither ought to have.",
+    "accepted_answers": [],
+    "explanation_md": "**neither ought to have** deja el auxiliar modal perfecto varado al final de la oración.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "epilogue"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada elemento paratextual de una obra crítica con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "footnote", "es": "nota al pie" },
+        { "en": "gloss", "es": "glosa explicativa" },
+        { "en": "prologue", "es": "prólogo" },
+        { "en": "epilogue", "es": "epílogo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos indispensables en edición filológica y análisis de aparatos críticos.",
+    "grammar": null,
+    "vocab": "footnote"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia de número en la proforma demostrativa.",
+    "content": {
+      "incorrect_sentence": "Medieval glosses often outnumber that of modern critical editions.",
+      "hint": "'glosses' está en plural; elige la proforma plural correspondiente."
+    },
+    "answer": "Medieval glosses often outnumber those of modern critical editions.",
+    "accepted_answers": [],
+    "explanation_md": "El antecedente es plural (**Medieval glosses**), por lo que exige **those of**, nunca *that of*.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "gloss"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'those of' y el sustantivo 'motif'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los motivos recurrentes de su epílogo evocan los del prólogo."
+    },
+    "answer": "The recurring motifs of her epilogue echo those of the prologue.",
+    "accepted_answers": [
+      "The recurring motifs of his epilogue echo those of the prologue.",
+      "The motifs of her epilogue recall those of the prologue."
+    ],
+    "explanation_md": "**those of the prologue** sustituye a *the recurring motifs of the prologue* con elegancia sintáctica.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "motif"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la instrucción académica con 'Those wishing to...'.",
+    "content": {
+      "audio_text": "Those wishing to consult the original prologue should inspect appendix four.",
+      "audio_asset_id": null,
+      "hint": "Those + participio presente"
+    },
+    "answer": "Those wishing to consult the original prologue should inspect appendix four.",
+    "accepted_answers": ["Those wishing to consult the original prologue should inspect appendix 4"],
+    "explanation_md": "**Those wishing to...** equivale a *People who wish to...* en avisos y notas académicas formales.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "prologue"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula con el auxiliar necesario tras 'should' para expresar omisión pasada.",
+    "content": {
+      "sentence": "The synopsis did not cite the footnote, although it clearly should ___.",
+      "hint": "auxiliar de pasado modal ('debería haberlo hecho')",
+      "options": ["have", "do", "be", "had"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "**should have** retoma la acción pasada *have cited the footnote* sin necesidad de repetir el participio.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "synopsis"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Condensa la estructura consecutiva usando 'such as to' y la palabra clave.",
+    "content": {
+      "original_sentence": "Dante's defense of the vernacular was so persuasive that it reshaped European letters.",
+      "keyword": "SUCH"
+    },
+    "answer": "Dante's defense of the vernacular was such as to reshape European letters.",
+    "accepted_answers": [],
+    "explanation_md": "**was such as to reshape** expresa la fuerza causal del argumento con concisión literaria.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "vernacular"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una comparación editorial con vaciado (*gapping*).",
+    "content": {
+      "words": ["footnotes", "other", "concise", "extensive", "the", "One", "glosses", "favored", "edition"],
+      "translation": "Una edición favoreció notas al pie concisas; la otra, glosas extensas."
+    },
+    "answer": "One edition favored concise footnotes; the other, extensive glosses.",
+    "accepted_answers": ["One edition favored concise footnotes the other extensive glosses"],
+    "explanation_md": "El vaciado omite **favored** tras **the other,** destacando el contraste entre notas breves y glosas extensas.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "footnote"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la reseña bibliográfica y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The scope of this compendium rivals that of nineteenth-century encyclopedias.",
+      "options": [
+        "The scope of this compendium rivals that of nineteenth-century encyclopedias.",
+        "The scope of this compendium rivals those of nineteenth-century encyclopedias.",
+        "The scope of this compendium rivals what of nineteenth-century encyclopedias."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The scope of this compendium rivals that of nineteenth-century encyclopedias.",
+    "accepted_answers": [],
+    "explanation_md": "El referente es singular (**The scope**), por lo que requiere **that of**, no *those of*.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "compendium"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal tras el pronombre plural 'Those who'.",
+    "content": {
+      "incorrect_sentence": "Those who studies archaic syntax soon notice its compact elegance.",
+      "hint": "'Those' es siempre plural y exige verbo en plural."
+    },
+    "answer": "Those who study archaic syntax soon notice its compact elegance.",
+    "accepted_answers": [],
+    "explanation_md": "**Those who** equivale a *The people who*, por lo que rige el verbo en plural (**study**).",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "archaic"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés dejando el auxiliar modal perfecto varado ('might have').",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Su discurso no convenció al jurado, aunque bien podría haberlo hecho."
+    },
+    "answer": "His discourse did not convince the jury, though it well might have.",
+    "accepted_answers": [
+      "Her discourse did not convince the jury, though it well might have.",
+      "His discourse didn't convince the jury, though it well might have."
+    ],
+    "explanation_md": "**it well might have** combina la gradación epistémica *well* con el auxiliar perfecto varado.",
+    "grammar": "c1-gapping-auxiliary-stranding",
+    "vocab": "discourse"
+  },
+  {
+    "lesson_slug": "c1-u8-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reseña filológica sobre la edición bilingüe de un tratado renacentista y responde las preguntas.",
+    "content": {
+      "passage_md": "Preparing a critical compendium of Renaissance tracts demands patience equal to that of an archivist. Whereas earlier printers retained archaic spelling indiscriminately, the new edition balances fidelity with clarity: one volume preserves the vernacular prologue; the second, a modern synopsis alongside marginal glosses. The editor's restraint is such as to leave disputed passages intact rather than rewriting them, even when rival scholars insisted she ought to have. Each footnote traces a recurring motif through philosophical discourse, while an analytical epilogue explains why those wishing to study early prose must weigh punctuation as carefully as vocabulary.",
+      "questions": [
+        {
+          "prompt": "How are the two volumes of the new compendium organized?",
+          "options": [
+            "The first keeps the vernacular prologue while the second provides a synopsis and marginal glosses",
+            "Both volumes modernize all archaic spelling and remove marginal glosses",
+            "The first volume contains only footnotes and the second only the epilogue"
+          ],
+          "answer": "The first keeps the vernacular prologue while the second provides a synopsis and marginal glosses"
+        },
+        {
+          "prompt": "What did rival scholars argue the editor should have done?",
+          "options": [
+            "Rewritten disputed passages instead of leaving them intact",
+            "Removed the analytical epilogue from the second volume",
+            "Deleted every footnote tracing philosophical motifs"
+          ],
+          "answer": "Rewritten disputed passages instead of leaving them intact"
+        },
+        {
+          "prompt": "What advice does the epilogue give to readers studying early prose?",
+          "options": [
+            "To examine punctuation just as carefully as vocabulary",
+            "To ignore archaic spelling in favor of modern summaries",
+            "To read only the synopsis before inspecting the prologue"
+          ],
+          "answer": "To examine punctuation just as carefully as vocabulary"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra *that of*, vaciado (*one volume preserves...; the second,...*), *such as to*, auxiliar varado (*ought to have*) y *those wishing to*.",
+    "grammar": "c1-the-same-such-pro-forms",
+    "vocab": "vernacular"
   }
 ]

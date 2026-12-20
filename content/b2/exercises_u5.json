@@ -86,6 +86,175 @@
     "grammar": null,
     "vocab": "evidence"
   },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella no pudo haber estado en el almacén; tiene una coartada sólida.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella no pudo haber estado en el almacén; tiene una coartada sólida."
+    },
+    "answer": "She can't have been at the warehouse; she has a solid alibi.",
+    "accepted_answers": [
+      "She couldn't have been at the warehouse; she has a solid alibi.",
+      "She can't have been in the warehouse; she has a solid alibi.",
+      "She couldn't have been in the warehouse; she has a solid alibi."
+    ],
+    "explanation_md": "Para expresar imposibilidad lógica en el pasado usamos **can't / couldn't have been**, junto con **alibi** (*coartada*).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "alibi"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo modal de deducción pasada sobre unas huellas.",
+    "content": {
+      "incorrect_sentence": "Someone must left those muddy footprints near the garden gate last night.",
+      "hint": "Falta el auxiliar perfecto ('have') entre 'must' y el participio."
+    },
+    "answer": "Someone must have left those muddy footprints near the garden gate last night.",
+    "accepted_answers": [],
+    "explanation_md": "Los modales de deducción sobre el pasado siempre siguen el patrón **modal + have + participio** (**must have left**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "footprint"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la conclusión de los investigadores.",
+    "content": {
+      "audio_text": "Investigators concluded that an insider must have tampered with the lock.",
+      "audio_asset_id": null,
+      "hint": "an insider must have + phrasal verb 'tampered with'"
+    },
+    "answer": "Investigators concluded that an insider must have tampered with the lock.",
+    "accepted_answers": [],
+    "explanation_md": "**Tamper with** significa *manipular indebidamente o alterar* algo; la certeza lógica se expresa con **must have tampered with**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "tamper with"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la deducción lógica respaldada por metadatos exactos.",
+    "content": {
+      "sentence": "Forensic specialists ___ the deleted message back to a burner phone; the metadata matches.",
+      "hint": "certeza afirmativa (~95% seguro)",
+      "options": ["must have traced", "can't trace", "shouldn't trace", "mustn't have traced"]
+    },
+    "answer": "must have traced",
+    "accepted_answers": [],
+    "explanation_md": "Cuando las pruebas coinciden sin margen razonable de duda (*the metadata matches*), empleamos **must have + participio** (**must have traced**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "trace"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para descartar la falsificación de pruebas irrefutables.",
+    "content": {
+      "words": ["digital", "forged", "such", "timestamps", "suspect", "irrefutable", "have", "The", "can't"],
+      "translation": "El sospechoso no pudo haber falsificado marcas de tiempo digitales tan irrefutables."
+    },
+    "answer": "The suspect can't have forged such irrefutable digital timestamps",
+    "accepted_answers": [],
+    "explanation_md": "**Can't have forged** expresa imposibilidad lógica frente a pruebas **irrefutables**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "irrefutable"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe la imposibilidad pasada usando la palabra clave en mayúsculas (comienza con 'The intruder...'):",
+    "content": {
+      "original_sentence": "It is impossible that the intruder entered through the sealed skylight.",
+      "keyword": "COULDN'T"
+    },
+    "answer": "The intruder couldn't have entered through the sealed skylight.",
+    "accepted_answers": [
+      "The intruder could not have entered through the sealed skylight."
+    ],
+    "explanation_md": "*It is impossible that + Past Simple* equivale a **couldn't / can't have + participio**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "intruder"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la deducción basada en testimonios y elige la oración exacta.",
+    "content": {
+      "audio_text": "Because three witnesses confirmed his alibi, he can't have driven to the port.",
+      "options": [
+        "Because three witnesses confirmed his alibi, he can't have driven to the port.",
+        "Because three witnesses confirmed his alibi, he mustn't have driven to the port.",
+        "Because three witnesses confirmed his alibi, he must have driven to the port."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Because three witnesses confirmed his alibi, he can't have driven to the port.",
+    "accepted_answers": [],
+    "explanation_md": "Con una coartada (**alibi**) confirmada, la deducción negativa correcta es **can't have driven**, jamás *mustn't have*.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "alibi"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Alguien debe de haber manipulado los registros antes de la inspección.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Alguien debe de haber manipulado los registros antes de la inspección."
+    },
+    "answer": "Someone must have tampered with the records before the inspection.",
+    "accepted_answers": [
+      "Somebody must have tampered with the records before the inspection."
+    ],
+    "explanation_md": "*Debe de haber + participio* en deducción lógica se traduce exactamente por **must have + participio** (**must have tampered with**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "tamper with"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el modal incorrecto en esta deducción de imposibilidad pasada.",
+    "content": {
+      "incorrect_sentence": "The intruder mustn't have climbed the outer wall because the motion sensors never went off.",
+      "hint": "El opuesto deductivo de 'must have' es 'can't have' o 'couldn't have', nunca 'mustn't have'."
+    },
+    "answer": "The intruder can't have climbed the outer wall because the motion sensors never went off.",
+    "accepted_answers": [
+      "The intruder couldn't have climbed the outer wall because the motion sensors never went off.",
+      "The intruder cannot have climbed the outer wall because the motion sensors never went off."
+    ],
+    "explanation_md": "En inglés **mustn't have** no existe como modal de deducción; usa **can't have** o **couldn't have**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "intruder"
+  },
+  {
+    "lesson_slug": "b2-u5-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la deducción sobre la huella encontrada.",
+    "content": {
+      "audio_text": "Only someone wearing heavy boots could have left that footprint.",
+      "audio_asset_id": null,
+      "hint": "Only someone wearing heavy boots + could have left..."
+    },
+    "answer": "Only someone wearing heavy boots could have left that footprint.",
+    "accepted_answers": [],
+    "explanation_md": "**Could have left** señala quién tenía la capacidad o condición necesaria para dejar esa huella (**footprint**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "footprint"
+  },
 
   {
     "lesson_slug": "b2-u5-l2",
@@ -173,6 +342,177 @@
     "explanation_md": "También podemos combinar modales de deducción con aspecto continuo: **must have been + verbo-ing** para una acción en curso en aquel instante.",
     "grammar": "b2-past-modals-deduction",
     "vocab": "overlook"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada término de auditoría e irregularidades con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "discrepancy", "es": "discrepancia sospechosa" },
+        { "en": "anomaly", "es": "anomalía" },
+        { "en": "glitch", "es": "falla técnica pasajera" },
+        { "en": "forge", "es": "falsificar un documento" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico habitual en auditorías técnicas, financieras y control de calidad.",
+    "grammar": null,
+    "vocab": "discrepancy"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para proponer una causa accidental posible.",
+    "content": {
+      "words": ["caused", "this", "might", "clerk", "A", "tired", "discrepancy", "have", "minor"],
+      "translation": "Un empleado cansado podría haber causado esta pequeña discrepancia."
+    },
+    "answer": "A tired clerk might have caused this minor discrepancy",
+    "accepted_answers": [],
+    "explanation_md": "**Might have caused** plantea una hipótesis abierta sin acusar con certeza.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "discrepancy"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el diagnóstico técnico y elige la oración exacta.",
+    "content": {
+      "audio_text": "The billing anomaly could have resulted from an unannounced currency update.",
+      "options": [
+        "The billing anomaly could have resulted from an unannounced currency update.",
+        "The billing anomaly could result from an unannounced currency update yesterday.",
+        "The billing anomaly mustn't have resulted from an unannounced currency update."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The billing anomaly could have resulted from an unannounced currency update.",
+    "accepted_answers": [],
+    "explanation_md": "**Could have resulted from** ofrece una posible causa técnica ocurrida en el pasado.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "anomaly"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la hipótesis abierta sobre una falla técnica de ayer.",
+    "content": {
+      "sentence": "Our payment portal ___ a temporary glitch during yesterday's server migration.",
+      "hint": "posibilidad abierta sobre el pasado",
+      "options": ["may have suffered", "must suffer", "can't suffer", "should suffered"]
+    },
+    "answer": "may have suffered",
+    "accepted_answers": [],
+    "explanation_md": "**May have suffered** indica una explicación plausible sobre lo sucedido durante la migración de ayer.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "glitch"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Es posible que el antiguo socio haya falsificado la firma en el cheque.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es posible que el antiguo socio haya falsificado la firma en el cheque."
+    },
+    "answer": "The former partner may have forged the signature on the check.",
+    "accepted_answers": [
+      "The former partner might have forged the signature on the check.",
+      "The former partner could have forged the signature on the check.",
+      "The former partner may have forged the signature on the cheque.",
+      "The former partner might have forged the signature on the cheque."
+    ],
+    "explanation_md": "*Es posible que haya + participio* se traduce con **may / might / could have + participio** (**may have forged**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "forge"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe como hipótesis abierta usando la palabra clave en mayúsculas (comienza con 'The witness...'):",
+    "content": {
+      "original_sentence": "It is possible that the witness fabricated the timeline to protect a friend.",
+      "keyword": "MIGHT"
+    },
+    "answer": "The witness might have fabricated the timeline to protect a friend.",
+    "accepted_answers": [],
+    "explanation_md": "Sustituimos *It is possible that + Past Simple* por **might have + participio** (**might have fabricated**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "fabricate"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar perfecto en esta hipótesis sobre un acceso sospechoso.",
+    "content": {
+      "incorrect_sentence": "Analysts think a suspicious login may has triggered the automated security lock.",
+      "hint": "Después de un verbo modal ('may'), el auxiliar siempre va en infinitivo ('have'), nunca 'has'."
+    },
+    "answer": "Analysts think a suspicious login may have triggered the automated security lock.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque el sujeto sea singular (*a suspicious login*), tras cualquier modal siempre se usa **have** (**may have triggered**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "suspicious"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la hipótesis sobre el registro del sistema.",
+    "content": {
+      "audio_text": "A software glitch could have produced that sudden anomaly in the log.",
+      "audio_asset_id": null,
+      "hint": "A software glitch could have produced..."
+    },
+    "answer": "A software glitch could have produced that sudden anomaly in the log.",
+    "accepted_answers": [],
+    "explanation_md": "**Could have produced** conecta una causa técnica (*glitch*) con su posible efecto (*anomaly*).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "anomaly"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una hipótesis sobre una transferencia sospechosa.",
+    "content": {
+      "words": ["suspicious", "flagged", "the", "have", "last", "might", "transfer", "They", "night"],
+      "translation": "Es posible que hayan marcado la transferencia sospechosa anoche."
+    },
+    "answer": "They might have flagged the suspicious transfer last night",
+    "accepted_answers": [],
+    "explanation_md": "**Might have flagged** indica una acción que posiblemente ocurrió anoche.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "suspicious"
+  },
+  {
+    "lesson_slug": "b2-u5-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre los datos de una encuesta y elige la oración exacta.",
+    "content": {
+      "audio_text": "Critics say the consultant could have fabricated those survey figures under pressure.",
+      "options": [
+        "Critics say the consultant could have fabricated those survey figures under pressure.",
+        "Critics say the consultant can't have fabricated those survey figures under pressure.",
+        "Critics say the consultant could fabricate those survey figures yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Critics say the consultant could have fabricated those survey figures under pressure.",
+    "accepted_answers": [],
+    "explanation_md": "**Could have fabricated** expresa una posibilidad pasada sin presentarla como hecho probado.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "fabricate"
   },
 
   {
@@ -268,24 +608,734 @@
   {
     "lesson_slug": "b2-u5-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta una evaluación breve post-incidente (80–140 palabras) sobre un malentendido laboral, un viaje mal planificado o un misterio cotidiano resuelto: incluye al menos dos deducciones pasadas y dos críticas o acciones hechas en vano.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La gerencia debería haber hecho responsable al supervisor tras el error.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de modales de deducción pasada (must have, can't have, might have)",
-        "Uso correcto de modales de evaluación/necesidad (should/ought to have, needn't have)",
-        "Vocabulario B2 (overlook, assumption, jump to conclusions, double-check, evidence, plausible)",
-        "Coherencia lógica entre pistas y conclusiones"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "When our client failed to join Monday's pitch, several colleagues immediately jumped to conclusions and worried we had lost the contract. However, she can't have canceled deliberately because she had sent enthusiastic notes the night before. As we soon discovered, our coordinator must have overlooked the time-zone difference between Buenos Aires and Madrid! Frankly, we ought to have double-checked the calendar invite before sending it. Moreover, I needn't have stayed up until two in the morning translating extra slides into German, as everyone on the panel spoke fluent English anyway."
+      "direction": "es-en",
+      "source_text": "La gerencia debería haber hecho responsable al supervisor tras el error."
+    },
+    "answer": "Management should have held the supervisor accountable after the mistake.",
+    "accepted_answers": [
+      "Management ought to have held the supervisor accountable after the mistake.",
+      "The management should have held the supervisor accountable after the mistake.",
+      "Management should have held the supervisor accountable after the error."
+    ],
+    "explanation_md": "La colocación **hold someone accountable** (*hacer responsable a alguien*) combinada con **should have** expresa una crítica sobre algo omitido en el pasado.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "accountable"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra sobre responsabilidad y seguridad informática con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "negligence", "es": "negligencia" },
+        { "en": "breach", "es": "brecha o violación de seguridad" },
+        { "en": "protocol", "es": "protocolo" },
+        { "en": "back up", "es": "hacer copia de seguridad" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "La muestra combina **can't have canceled**, **must have overlooked**, **ought to have double-checked** y **needn't have stayed up** con total precisión.",
+    "explanation_md": "Vocabulario frecuente en auditorías de seguridad y análisis de incidentes.",
+    "grammar": null,
+    "vocab": "negligence"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el modal de deducción imposible frente a pruebas de negligencia.",
+    "content": {
+      "sentence": "Such a severe leak ___ from mere carelessness; investigators suspect gross negligence.",
+      "hint": "deducción lógica imposible en el pasado",
+      "options": ["couldn't have resulted", "shouldn't result", "needn't result", "mustn't have resulted"]
+    },
+    "answer": "couldn't have resulted",
+    "accepted_answers": [],
+    "explanation_md": "Para descartar una explicación por considerarla lógicamente imposible, usamos **couldn't / can't have + participio**.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "negligence"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la crítica tras una falla de datos y elige la oración exacta.",
+    "content": {
+      "audio_text": "The IT department ought to have reported the data breach within twenty-four hours.",
+      "options": [
+        "The IT department ought to have reported the data breach within twenty-four hours.",
+        "The IT department ought reported the data breach within twenty-four hours.",
+        "The IT department needn't have reported the data breach within twenty-four hours."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The IT department ought to have reported the data breach within twenty-four hours.",
+    "accepted_answers": [],
+    "explanation_md": "**Ought to have reported** señala un deber incumplido en el pasado.",
     "grammar": "b2-past-modals-criticism-necessity",
-    "vocab": "accountable"
+    "vocab": "breach"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe el reproche sobre el procedimiento de prueba.",
+    "content": {
+      "audio_text": "You shouldn't have bypassed the safety protocol during testing.",
+      "audio_asset_id": null,
+      "hint": "You shouldn't have + participio"
+    },
+    "answer": "You shouldn't have bypassed the safety protocol during testing.",
+    "accepted_answers": [
+      "You should not have bypassed the safety protocol during testing."
+    ],
+    "explanation_md": "**Shouldn't have bypassed** critica haber pasado por alto un **protocolo** obligatorio.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "protocol"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo modal perfecto de recomendación pasada.",
+    "content": {
+      "incorrect_sentence": "We should backed up the entire database before installing the experimental patch.",
+      "hint": "Falta el auxiliar 'have' entre 'should' y 'backed up'."
+    },
+    "answer": "We should have backed up the entire database before installing the experimental patch.",
+    "accepted_answers": [],
+    "explanation_md": "Para criticar algo que no se hizo a tiempo usamos **should have + participio** (**should have backed up**).",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "back up"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para deducir la causa de un borrado accidental.",
+    "content": {
+      "words": ["technician", "deleted", "careless", "a", "folder", "that", "Only", "have", "could"],
+      "translation": "Solo un técnico descuidado pudo haber borrado esa carpeta."
+    },
+    "answer": "Only a careless technician could have deleted that folder",
+    "accepted_answers": [],
+    "explanation_md": "**Could have deleted** plantea la única explicación plausible para un error **descuidado** (*careless*).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "careless"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Un atacante externo debe de haber explotado esa brecha durante la noche.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Un atacante externo debe de haber explotado esa brecha durante la noche."
+    },
+    "answer": "An outside attacker must have exploited that breach overnight.",
+    "accepted_answers": [
+      "An external attacker must have exploited that breach overnight.",
+      "An outside attacker must have exploited that breach during the night.",
+      "An external attacker must have exploited that breach during the night."
+    ],
+    "explanation_md": "Cuando deducimos con alta certeza cómo ocurrió una intrusión, usamos **must have + participio** (**must have exploited**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "breach"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa para expresar que hiciste una copia de seguridad en vano.",
+    "content": {
+      "sentence": "I ___ all those drafts onto USB drives; the cloud system already saves every version automatically.",
+      "hint": "acción hecha pero innecesaria",
+      "options": ["needn't have backed up", "didn't need back up", "mustn't have backed up", "shouldn't back up"]
+    },
+    "answer": "needn't have backed up",
+    "accepted_answers": [],
+    "explanation_md": "**Needn't have backed up** indica que sí guardaste los archivos en memorias USB, pero resultó innecesario.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "back up"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el señalamiento sobre seguridad y elige la oración exacta.",
+    "content": {
+      "audio_text": "They ought not to have left careless notes beside a public terminal.",
+      "options": [
+        "They ought not to have left careless notes beside a public terminal.",
+        "They ought not left careless notes beside a public terminal.",
+        "They mustn't have left careless notes beside a public terminal."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They ought not to have left careless notes beside a public terminal.",
+    "accepted_answers": [],
+    "explanation_md": "La forma negativa formal de *ought to have* es **ought not to have + participio**.",
+    "grammar": "b2-past-modals-criticism-necessity",
+    "vocab": "careless"
+  },
+  {
+    "lesson_slug": "b2-u5-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la deducción sobre el turno nocturno.",
+    "content": {
+      "audio_text": "The night guard must have forgotten the closing protocol.",
+      "audio_asset_id": null,
+      "hint": "The night guard must have forgotten..."
+    },
+    "answer": "The night guard must have forgotten the closing protocol.",
+    "accepted_answers": [],
+    "explanation_md": "**Must have forgotten** deduce una explicación altamente probable ante una puerta abierta o alarma sin activar.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "protocol"
+  },
+
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura que indica que algo no fue necesario y por eso no se hizo.",
+    "content": {
+      "sentence": "We ___ special security clearance because the building was open to visitors, so we walked straight in.",
+      "hint": "no era necesario y no se tramitó",
+      "options": ["didn't need to obtain", "needn't have obtained", "mustn't obtain", "hadn't needed obtain"]
+    },
+    "answer": "didn't need to obtain",
+    "accepted_answers": [],
+    "explanation_md": "Como entraron directamente sin tramitar permiso, corresponde **didn't need to + infinitivo** (**didn't need to obtain**).",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "clearance"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe indicando que el cifrado se hizo en vano usando la palabra clave en mayúsculas (comienza con 'You...'):",
+    "content": {
+      "original_sentence": "You encrypted those public flyers for nothing; anyone is allowed to read them.",
+      "keyword": "NEEDN'T"
+    },
+    "answer": "You needn't have encrypted those public flyers.",
+    "accepted_answers": [
+      "You needn't have encrypted those public flyers; anyone is allowed to read them.",
+      "You need not have encrypted those public flyers."
+    ],
+    "explanation_md": "Cuando una acción **sí ocurrió** pero resultó superflua (*for nothing*), usamos **needn't have + participio**.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "encrypt"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar trabajo técnico hecho en vano.",
+    "content": {
+      "words": ["layer", "redundancy", "needn't", "team", "that", "built", "extra", "Our", "have"],
+      "translation": "Nuestro equipo no hacía falta que construyera esa capa extra de redundancia."
+    },
+    "answer": "Our team needn't have built that extra redundancy layer",
+    "accepted_answers": [],
+    "explanation_md": "**Needn't have built** indica que el equipo sí desarrolló esa **redundancy layer**, aunque luego no era necesaria.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "redundancy"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre la capacitación y elige la oración exacta.",
+    "content": {
+      "audio_text": "Since the dashboard was intuitive, new hires didn't need to read the printed manual.",
+      "options": [
+        "Since the dashboard was intuitive, new hires didn't need to read the printed manual.",
+        "Since the dashboard was intuitive, new hires needn't read the printed manual yesterday.",
+        "Since the dashboard was intuitive, new hires didn't needed to read the printed manual."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Since the dashboard was intuitive, new hires didn't need to read the printed manual.",
+    "accepted_answers": [],
+    "explanation_md": "**Didn't need to read** muestra que no hizo falta leer el manual impreso (y probablemente no lo leyeron).",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "manual"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de control y seguridad con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "clearance", "es": "autorización de seguridad" },
+        { "en": "encrypt", "es": "cifrar o encriptar" },
+        { "en": "exempt", "es": "exento de un requisito" },
+        { "en": "precaution", "es": "precaución" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos esenciales en auditorías de cumplimiento y procedimientos administrativos.",
+    "grammar": null,
+    "vocab": "precaution"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error gramatical después del auxiliar 'didn't'.",
+    "content": {
+      "incorrect_sentence": "The director didn't needed to authorize travel costs under fifty dollars, so she skipped that form.",
+      "hint": "Después de 'didn't', el verbo 'need' debe ir en forma base, sin '-ed'."
+    },
+    "answer": "The director didn't need to authorize travel costs under fifty dollars, so she skipped that form.",
+    "accepted_answers": [
+      "The director did not need to authorize travel costs under fifty dollars, so she skipped that form."
+    ],
+    "explanation_md": "Con el auxiliar negativo **didn't**, el verbo principal va en infinitivo sin marca de pasado: **didn't need to authorize**.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "authorize"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No hacía falta que presentaras el formulario; los becarios están exentos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No hacía falta que presentaras el formulario (lo hiciste en vano); los becarios están exentos."
+    },
+    "answer": "You needn't have submitted the form; interns are exempt.",
+    "accepted_answers": [
+      "You need not have submitted the form; interns are exempt.",
+      "You needn't have handed in the form; interns are exempt."
+    ],
+    "explanation_md": "Como la acción **se realizó en vano**, se usa **You needn't have submitted** junto con el adjetivo **exempt** (*exento*).",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "exempt"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la reflexión sobre una medida preventiva.",
+    "content": {
+      "audio_text": "Taking that precaution turned out to be useful, even though we needn't have worried.",
+      "audio_asset_id": null,
+      "hint": "Taking that precaution ... even though we needn't have worried"
+    },
+    "answer": "Taking that precaution turned out to be useful, even though we needn't have worried.",
+    "accepted_answers": [],
+    "explanation_md": "**Needn't have worried** expresa que nos preocupamos en vano porque todo salió bien.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "precaution"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración indicando que el resumen se redactó en vano.",
+    "content": {
+      "sentence": "Marta spent two hours writing a superfluous summary; she ___ it at all!",
+      "hint": "sí lo escribió, aunque era superfluo",
+      "options": ["needn't have written", "didn't need write", "mustn't have written", "wasn't supposed write"]
+    },
+    "answer": "needn't have written",
+    "accepted_answers": [],
+    "explanation_md": "El contexto deja claro que Marta dedicó dos horas a escribirlo (*spent two hours writing*), por lo tanto corresponde **needn't have written**.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "superfluous"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe indicando que no fue necesario pagar por adelantado usando la palabra clave en mayúsculas (comienza con 'We...'):",
+    "content": {
+      "original_sentence": "It was unnecessary for us to pay in advance, so we kept our cash.",
+      "keyword": "NEED"
+    },
+    "answer": "We didn't need to pay in advance.",
+    "accepted_answers": [
+      "We did not need to pay in advance.",
+      "We didn't need to pay in advance, so we kept our cash."
+    ],
+    "explanation_md": "Como conservaron el efectivo (*kept our cash*), no pagaron; por eso usamos **didn't need to pay**.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "in advance"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar que una llamada de confirmación fue en vano.",
+    "content": {
+      "words": ["morning", "called", "confirm", "appointment", "You", "to", "your", "needn't", "have"],
+      "translation": "No hacía falta que hubieras llamado para confirmar tu cita de la mañana."
+    },
+    "answer": "You needn't have called to confirm your morning appointment",
+    "accepted_answers": [],
+    "explanation_md": "**Needn't have called to confirm** indica que llamaste aunque no era necesario.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "confirm"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el aviso sobre el registro de visitantes y elige la oración exacta.",
+    "content": {
+      "audio_text": "Visitors didn't need to register in advance because entry passes were issued at reception.",
+      "options": [
+        "Visitors didn't need to register in advance because entry passes were issued at reception.",
+        "Visitors needn't have register in advance because entry passes were issued at reception.",
+        "Visitors weren't supposed registering in advance because passes were issued at reception."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Visitors didn't need to register in advance because entry passes were issued at reception.",
+    "accepted_answers": [],
+    "explanation_md": "**Didn't need to register in advance** expresa ausencia de requisito previo.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "in advance"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar tras 'needn't' en esta oración sobre copias innecesarias.",
+    "content": {
+      "incorrect_sentence": "The clerk needn't has printed superfluous copies of a digital-only memo.",
+      "hint": "Después de 'needn't', siempre va 'have', nunca 'has'."
+    },
+    "answer": "The clerk needn't have printed superfluous copies of a digital-only memo.",
+    "accepted_answers": [
+      "The clerk need not have printed superfluous copies of a digital-only memo."
+    ],
+    "explanation_md": "**Needn't** funciona como modal en esta estructura y exige siempre **have + participio** (**needn't have printed**).",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "superfluous"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Se suponía que debíamos seguir el manual paso a paso, pero nadie lo trajo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se suponía que debíamos seguir el manual paso a paso, pero nadie lo trajo."
+    },
+    "answer": "We were supposed to follow the manual step by step, but nobody brought it.",
+    "accepted_answers": [
+      "We were supposed to follow the manual step-by-step, but nobody brought it.",
+      "We were meant to follow the manual step by step, but nobody brought it."
+    ],
+    "explanation_md": "**Be supposed to + infinitivo** en pasado (**were supposed to**) expresa una obligación o expectativa acordada que luego no se cumplió.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "manual"
+  },
+  {
+    "lesson_slug": "b2-u5-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre una confirmación automática.",
+    "content": {
+      "audio_text": "Because the system sent an automated receipt, I didn't need to confirm by phone.",
+      "audio_asset_id": null,
+      "hint": "Because the system sent ... I didn't need to confirm..."
+    },
+    "answer": "Because the system sent an automated receipt, I didn't need to confirm by phone.",
+    "accepted_answers": [],
+    "explanation_md": "**Didn't need to confirm** deja claro que el recibo automático evitó tener que llamar.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "confirm"
+  },
+
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la expresión que indica casi total certeza futura.",
+    "content": {
+      "sentence": "With digital logs on every server, tampered invoices are ___ show up during the review.",
+      "hint": "prácticamente seguro que ocurrirá",
+      "options": ["bound to", "doubtful to", "might well to", "likely for"]
+    },
+    "answer": "bound to",
+    "accepted_answers": [],
+    "explanation_md": "**Be bound to + infinitivo** expresa que un desenlace es prácticamente inevitable dada la evidencia disponible.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "bound to"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'likely' y la palabra clave en mayúsculas (comienza con 'The software...'):",
+    "content": {
+      "original_sentence": "It is very probable that the software will detect fraudulent transfers.",
+      "keyword": "LIKELY"
+    },
+    "answer": "The software is very likely to detect fraudulent transfers.",
+    "accepted_answers": [
+      "The software is quite likely to detect fraudulent transfers."
+    ],
+    "explanation_md": "*It is very probable that X will...* se transforma con fluidez en **X is very likely to + infinitivo**.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "likelihood"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una alta posibilidad en una auditoría.",
+    "content": {
+      "words": ["audit", "may", "billing", "uncover", "An", "well", "probable", "independent", "errors"],
+      "translation": "Es muy posible que una auditoría independiente descubra errores de facturación probables."
+    },
+    "answer": "An independent audit may well uncover probable billing errors",
+    "accepted_answers": [],
+    "explanation_md": "**May well + infinitivo** eleva el grado de probabilidad de *may* a *es muy posible / perfectamente probable*.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "probable"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la evaluación sobre las cámaras y elige la oración exacta.",
+    "content": {
+      "audio_text": "It seems doubtful that surveillance cameras captured the license plate in thick fog.",
+      "options": [
+        "It seems doubtful that surveillance cameras captured the license plate in thick fog.",
+        "It seems bound that surveillance cameras captured the license plate in thick fog.",
+        "It seems doubtful for surveillance cameras capturing the license plate in thick fog."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It seems doubtful that surveillance cameras captured the license plate in thick fog.",
+    "accepted_answers": [],
+    "explanation_md": "**It seems doubtful that...** expresa baja probabilidad o escepticismo razonado.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "doubtful"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de probabilidad y control forense con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "bound to", "es": "seguro que ocurrirá" },
+        { "en": "likelihood", "es": "probabilidad" },
+        { "en": "fraudulent", "es": "fraudulento" },
+        { "en": "forensic", "es": "forense o pericial" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario de precisión para calibrar hipótesis e informes periciales.",
+    "grammar": null,
+    "vocab": "forensic"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el patrón verbal después de 'are bound'.",
+    "content": {
+      "incorrect_sentence": "These upgraded scanners are bound detecting counterfeit notes immediately.",
+      "hint": "La expresión es 'be bound + to + infinitivo', no gerundio."
+    },
+    "answer": "These upgraded scanners are bound to detect counterfeit notes immediately.",
+    "accepted_answers": [],
+    "explanation_md": "**Be bound to** rige siempre infinitivo con **to** (**are bound to detect**).",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "detect"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Es muy probable que la auditoría detecte las cuentas fraudulentas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es muy probable que la auditoría detecte las cuentas fraudulentas."
+    },
+    "answer": "The audit is very likely to detect the fraudulent accounts.",
+    "accepted_answers": [
+      "It is very likely that the audit will detect the fraudulent accounts.",
+      "The audit is highly likely to detect the fraudulent accounts."
+    ],
+    "explanation_md": "Tanto **X is very likely to + verbo** como **It is very likely that...** expresan alta probabilidad con naturalidad en B2.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "fraudulent"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre una auditoría previa.",
+    "content": {
+      "audio_text": "Because the previous audit was clean, we didn't need to hire external inspectors.",
+      "audio_asset_id": null,
+      "hint": "Because the previous audit was clean, we didn't need to..."
+    },
+    "answer": "Because the previous audit was clean, we didn't need to hire external inspectors.",
+    "accepted_answers": [],
+    "explanation_md": "Repaso clave: **didn't need to hire** indica que no fue necesario contratarlos y no se hizo.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "audit"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración indicando una contratación de seguridad hecha en vano.",
+    "content": {
+      "sentence": "The store ___ extra guards all week; the new surveillance cameras were already recording in HD.",
+      "hint": "sí contrataron guardias extra, pero resultó innecesario",
+      "options": ["needn't have hired", "didn't need hire", "is bound to hire", "may well hired"]
+    },
+    "answer": "needn't have hired",
+    "accepted_answers": [],
+    "explanation_md": "**Needn't have hired** señala que se contrató personal adicional sin necesidad real porque ya existía **surveillance** en alta definición.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "surveillance"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una posibilidad sólida en un peritaje.",
+    "content": {
+      "words": ["well", "that", "trace", "today", "inexplicable", "Forensic", "transfer", "specialists", "may"],
+      "translation": "Es muy posible que los especialistas forenses rastreen hoy esa transferencia inexplicable."
+    },
+    "answer": "Forensic specialists may well trace that inexplicable transfer today",
+    "accepted_answers": [],
+    "explanation_md": "**May well trace** indica que es perfectamente probable que logren rastrearla hoy.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "forensic"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el desfase de inventario y elige la opción exacta.",
+    "content": {
+      "audio_text": "The seemingly inexplicable gap in inventory might just have a simple answer.",
+      "options": [
+        "The seemingly inexplicable gap in inventory might just have a simple answer.",
+        "The seemingly inexplicable gap in inventory is bound having a simple answer.",
+        "The seemingly inexplicable gap in inventory needn't have a simple answer."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The seemingly inexplicable gap in inventory might just have a simple answer.",
+    "accepted_answers": [],
+    "explanation_md": "**Might just + verbo** introduce una posibilidad modesta pero real (*cabe la posibilidad de que...*).",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "inexplicable"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el uso de 'to' después de 'might as well'.",
+    "content": {
+      "incorrect_sentence": "Given the tight deadline, we might as well to run the diagnostic tonight.",
+      "hint": "'Might as well' va seguido de infinitivo SIN 'to'."
+    },
+    "answer": "Given the tight deadline, we might as well run the diagnostic tonight.",
+    "accepted_answers": [],
+    "explanation_md": "**Might as well + verbo base** (*ya puestos, mejor hacemos...*) nunca lleva *to*.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "likelihood"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No hacía falta que reescribieras el informe; el sistema ya detectó el fallo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No hacía falta que reescribieras el informe (lo reescribiste en vano); el sistema ya detectó el fallo."
+    },
+    "answer": "You needn't have rewritten the report; the system already detected the flaw.",
+    "accepted_answers": [
+      "You need not have rewritten the report; the system already detected the flaw.",
+      "You needn't have rewritten the report; the system has already detected the flaw."
+    ],
+    "explanation_md": "Usamos **needn't have rewritten** porque la persona sí reescribió el informe innecesariamente.",
+    "grammar": "b2-neednt-have-vs-didnt-need-to",
+    "vocab": "detect"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la advertencia sobre errores contables.",
+    "content": {
+      "audio_text": "Without clear rules, minor accounting mistakes are bound to multiply.",
+      "audio_asset_id": null,
+      "hint": "Without clear rules ... are bound to multiply"
+    },
+    "answer": "Without clear rules, minor accounting mistakes are bound to multiply.",
+    "accepted_answers": [],
+    "explanation_md": "**Are bound to multiply** expresa una consecuencia prácticamente inevitable.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "bound to"
+  },
+  {
+    "lesson_slug": "b2-u5-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el memorando de la unidad de auditoría forense y responde las preguntas.",
+    "content": {
+      "passage_md": "After reviewing three years of municipal procurement files, our **forensic** unit found an **inexplicable** spike in catering invoices. At first, junior clerks worried they had missed a routine form, so they printed forty binders; however, they **needn't have printed** a single page because digital receipts were already archived. Meanwhile, we **didn't need to request** street **surveillance** footage once bank logs confirmed the vendor's address never existed. Given the **likelihood** of coordinated **fraudulent** billing, an external **audit** **is bound to** expand next month, and prosecutors **may well** freeze those accounts soon. Still, it remains **doubtful** that anyone will recover the full sum quickly.",
+      "questions": [
+        {
+          "prompt": "What does the memo tell us about the forty printed binders?",
+          "options": [
+            "Junior clerks printed them unnecessarily since digital receipts were already archived.",
+            "Junior clerks didn't print them because the printer was broken.",
+            "Forensic auditors requested forty binders to inspect street surveillance."
+          ],
+          "answer": "Junior clerks printed them unnecessarily since digital receipts were already archived."
+        },
+        {
+          "prompt": "Why didn't the unit request street surveillance footage?",
+          "options": [
+            "Bank logs had already proved the vendor's address was fake, making footage unnecessary.",
+            "Cameras were turned off during municipal procurement reviews.",
+            "Surveillance footage was too expensive for a forensic audit."
+          ],
+          "answer": "Bank logs had already proved the vendor's address was fake, making footage unnecessary."
+        },
+        {
+          "prompt": "How certain is the unit that the external audit will expand next month?",
+          "options": [
+            "Practically certain ('is bound to expand').",
+            "Very doubtful and unlikely to happen.",
+            "Impossible because bank logs were already closed."
+          ],
+          "answer": "Practically certain ('is bound to expand')."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje contrasta **needn't have printed** (se hizo en vano) y **didn't need to request** (no se solicitó por innecesario) con grados de probabilidad: **is bound to**, **may well** y **doubtful**.",
+    "grammar": "b2-speculation-probability-degrees",
+    "vocab": "forensic"
   }
 ]

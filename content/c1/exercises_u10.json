@@ -7,7 +7,12 @@
     "content": {
       "sentence": "Whether the merger clears antitrust review ___ on divesting two regional terminals.",
       "hint": "'depende crucialmente de'",
-      "options": ["hinges", "weeds", "phases", "irons"]
+      "options": [
+        "hinges",
+        "weeds",
+        "phases",
+        "irons"
+      ]
     },
     "answer": "hinges",
     "accepted_answers": [],
@@ -74,10 +79,22 @@
     "prompt": "Empareja cada phrasal verb abstracto de nivel C1 con su equivalente en español.",
     "content": {
       "pairs": [
-        { "en": "stem from", "es": "originarse en" },
-        { "en": "hinge on", "es": "depender crucialmente de" },
-        { "en": "phase out", "es": "retirar gradualmente" },
-        { "en": "iron out", "es": "limar discrepancias" }
+        {
+          "en": "stem from",
+          "es": "originarse en"
+        },
+        {
+          "en": "hinge on",
+          "es": "depender crucialmente de"
+        },
+        {
+          "en": "phase out",
+          "es": "retirar gradualmente"
+        },
+        {
+          "en": "iron out",
+          "es": "limar discrepancias"
+        }
       ]
     },
     "answer": null,
@@ -86,7 +103,204 @@
     "grammar": null,
     "vocab": "phase out"
   },
-
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar el origen estructural de la desconfianza pública.",
+    "content": {
+      "words": [
+        "opaque",
+        "distrust",
+        "largely",
+        "Public",
+        "from",
+        "stems",
+        "procurement",
+        "decades",
+        "of"
+      ],
+      "translation": "La desconfianza pública se origina en gran medida en décadas de licitaciones opacas."
+    },
+    "answer": "Public distrust largely stems from decades of opaque procurement.",
+    "accepted_answers": [
+      "Public distrust largely stems from decades of opaque procurement"
+    ],
+    "explanation_md": "**Stem from** introduce la causa o raíz de un fenómeno abstracto sin necesidad de pasiva.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "stem from"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando el phrasal verb \"bring about\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La diplomacia paciente ayudó a lograr un consenso sobre la gobernanza."
+    },
+    "answer": "Patient diplomacy helped bring about a consensus on governance.",
+    "accepted_answers": [
+      "Patient diplomacy helped to bring about a consensus on governance.",
+      "Patient diplomacy helped bring about consensus on governance."
+    ],
+    "explanation_md": "**Bring about** (*provocar / hacer que ocurra*) es la alternativa C1 formal a *make happen* para cambios políticos o institucionales.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "bring about"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la oración sobre negociación laboral.",
+    "content": {
+      "audio_text": "Union delegates worked overnight to hammer out a binding productivity pact.",
+      "audio_asset_id": null,
+      "hint": "Incluye el phrasal verb \"hammer out\" (negociar arduamente)"
+    },
+    "answer": "Union delegates worked overnight to hammer out a binding productivity pact.",
+    "accepted_answers": [
+      "Union delegates worked overnight to hammer out a binding productivity pact"
+    ],
+    "explanation_md": "**Hammer out** sugiere un proceso intenso de negociación hasta cerrar un acuerdo o tratado (*hammer out a deal / pact*).",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "hammer out"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el phrasal verb que significa conjurar o mantener a raya una crisis inminente.",
+    "content": {
+      "sentence": "Emergency bridge financing allowed the cooperative to ___ off a hostile takeover.",
+      "hint": "'conjurar / evitar temporalmente'",
+      "options": [
+        "stave",
+        "stem",
+        "boil",
+        "weed"
+      ]
+    },
+    "answer": "stave",
+    "accepted_answers": [],
+    "explanation_md": "**Stave off** (*conjurar / evitar*) se combina habitualmente con crisis, quiebras (*bankruptcy*), hambrunas o adquisiciones hostiles.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "stave off"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha la recomendación de los mediadores y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Mediators urged both delegations to zero in on solvable warranty clauses.",
+      "options": [
+        "Mediators urged both delegations to zero in on solvable warranty clauses.",
+        "Mediators urged both delegations to zero out on solvable warranty clauses.",
+        "Mediators urged both delegations to iron in on solvable warranty clauses."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Mediators urged both delegations to zero in on solvable warranty clauses.",
+    "accepted_answers": [],
+    "explanation_md": "**Zero in on** significa concentrar toda la atención y los recursos en un punto específico.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "zero in on"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir cómo la reforma provocó cambios duraderos.",
+    "content": {
+      "words": [
+        "coalition",
+        "patient",
+        "about",
+        "A",
+        "sweeping",
+        "reform",
+        "brought",
+        "oversight"
+      ],
+      "translation": "Una coalición paciente provocó una profunda reforma de la supervisión."
+    },
+    "answer": "A patient coalition brought about sweeping oversight reform.",
+    "accepted_answers": [
+      "A patient coalition brought about sweeping oversight reform"
+    ],
+    "explanation_md": "**Bring about** admite colocar el objeto después de la partícula cuando el sintagma nominal es extenso (*sweeping oversight reform*).",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "bring about"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empleando \"stave off\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las reservas de liquidez ayudaron a conjurar una suspensión de pagos."
+    },
+    "answer": "Liquidity reserves helped stave off a default.",
+    "accepted_answers": [
+      "Liquidity reserves helped to stave off a default.",
+      "Liquidity reserves helped stave off a payment default."
+    ],
+    "explanation_md": "**Stave off a default** es una colocación financiera exacta para evitar una cesación de pagos.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "stave off"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la partícula incorrecta en este phrasal verb de focalización.",
+    "content": {
+      "incorrect_sentence": "Auditors decided to zero on the offshore subsidiaries first.",
+      "hint": "El verbo completo requiere dos partículas: 'zero in on'."
+    },
+    "answer": "Auditors decided to zero in on the offshore subsidiaries first.",
+    "accepted_answers": [],
+    "explanation_md": "Se trata de un verbo preposicional de tres palabras: **zero in on** (*centrarse de lleno en*); nunca debe omitirse *in*.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "zero in on"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 14,
+    "type": "rephrase",
+    "prompt": "Reformula la oración usando el phrasal verb correspondiente a la palabra clave.",
+    "content": {
+      "original_sentence": "Both ministries spent six months negotiating the fine print of the customs treaty.",
+      "keyword": "HAMMER"
+    },
+    "answer": "Both ministries spent six months trying to hammer out the fine print of the customs treaty.",
+    "accepted_answers": [
+      "Both ministries took six months to hammer out the fine print of the customs treaty."
+    ],
+    "explanation_md": "**Hammer out** sustituye con fuerza idiomática a *spend effort negotiating the details of*.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "hammer out"
+  },
+  {
+    "lesson_slug": "c1-u10-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre causalidad institucional.",
+    "content": {
+      "audio_text": "Persistent bottlenecks often stem from fragmented software standards.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a \"stem from\""
+    },
+    "answer": "Persistent bottlenecks often stem from fragmented software standards.",
+    "accepted_answers": [
+      "Persistent bottlenecks often stem from fragmented software standards"
+    ],
+    "explanation_md": "**Stem from** concuerda en número con el sujeto plural *bottlenecks* (*stem*, sin *-s*).",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "stem from"
+  },
   {
     "lesson_slug": "c1-u10-l2",
     "position": 1,
@@ -95,7 +309,12 @@
     "content": {
       "sentence": "Allow me to play ___ advocate for a moment: what if our main supplier defaults?",
       "hint": "posesivo singular con apóstrofo recto",
-      "options": ["devil's", "devils", "devil", "the devil"]
+      "options": [
+        "devil's",
+        "devils",
+        "devil",
+        "the devil"
+      ]
     },
     "answer": "devil's",
     "accepted_answers": [],
@@ -109,11 +328,22 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para describir un dilema tecnológico mediante un modismo clásico.",
     "content": {
-      "words": ["remains", "automation", "sword", "Predictive", "a", "double-edged", "clinicians", "for"],
+      "words": [
+        "remains",
+        "automation",
+        "sword",
+        "Predictive",
+        "a",
+        "double-edged",
+        "clinicians",
+        "for"
+      ],
       "translation": "La automatización predictiva sigue siendo un arma de doble filo para los médicos."
     },
     "answer": "Predictive automation remains a double-edged sword for clinicians.",
-    "accepted_answers": ["Predictive automation remains a double-edged sword for clinicians"],
+    "accepted_answers": [
+      "Predictive automation remains a double-edged sword for clinicians"
+    ],
     "explanation_md": "**A double-edged sword** condensa una innovación que aporta eficiencia pero entraña riesgos simétricos.",
     "grammar": "c1-executive-academic-idioms",
     "vocab": "double-edged sword"
@@ -146,7 +376,9 @@
       "hint": "Modismo sobre cautela extrema ('walk on eggshells')"
     },
     "answer": "Coalition partners had to walk on eggshells during the budget debate.",
-    "accepted_answers": ["Coalition partners had to walk on eggshells during the budget debate"],
+    "accepted_answers": [
+      "Coalition partners had to walk on eggshells during the budget debate"
+    ],
     "explanation_md": "**Walk on eggshells** describe la tensión diplomática en la que cualquier palabra en falso puede romper un acuerdo.",
     "grammar": "c1-executive-academic-idioms",
     "vocab": "walk on eggshells"
@@ -169,7 +401,208 @@
     "grammar": "c1-metaphorical-abstract-phrasal-verbs",
     "vocab": "stem from"
   },
-
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Selecciona el modismo ejecutivo que designa una estimación preliminar aproximada.",
+    "content": {
+      "sentence": "Before drafting the term sheet, directors requested a realistic ___ figure for integration costs.",
+      "hint": "'cifra aproximada'",
+      "options": [
+        "ballpark",
+        "deadlock",
+        "sandbox",
+        "level"
+      ]
+    },
+    "answer": "ballpark",
+    "accepted_answers": [],
+    "explanation_md": "A **ballpark figure** es una cifra orientativa preliminar antes de disponer de un presupuesto cerrado.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "ballpark figure"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 7,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte sobre la negociación de patentes y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Offering phased royalty tiers finally broke the deadlock over patent licensing.",
+      "options": [
+        "Offering phased royalty tiers finally broke the deadlock over patent licensing.",
+        "Offering phased royalty tiers finally drew the deadlock over patent licensing.",
+        "Offering phased royalty tiers finally called the deadlock over patent licensing."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Offering phased royalty tiers finally broke the deadlock over patent licensing.",
+    "accepted_answers": [],
+    "explanation_md": "**Break the deadlock** (*romper el punto muerto / destrabar una negociación*) es la colocación estándar con el verbo *break*.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "break the deadlock"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición errónea en la expresión idiomática sobre aportación a una alianza.",
+    "content": {
+      "incorrect_sentence": "Each partner must clarify what distribution reach they bring on the table.",
+      "hint": "La expresión fija es 'bring to the table', no 'bring on the table'."
+    },
+    "answer": "Each partner must clarify what distribution reach they bring to the table.",
+    "accepted_answers": [],
+    "explanation_md": "**Bring something to the table** significa aportar capacidades, capital o contactos valiosos a una negociación.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "bring to the table"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para preguntar quién toma las decisiones estratégicas.",
+    "content": {
+      "words": [
+        "on",
+        "allocation",
+        "Clarify",
+        "calls",
+        "which",
+        "shots",
+        "committee",
+        "the",
+        "capital"
+      ],
+      "translation": "Aclara qué comité toma las decisiones sobre la asignación de capital."
+    },
+    "answer": "Clarify which committee calls the shots on capital allocation.",
+    "accepted_answers": [
+      "Clarify which committee calls the shots on capital allocation"
+    ],
+    "explanation_md": "**Call the shots** equivale a ejercer la autoridad decisoria real dentro de un grupo o consejo.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "call the shots"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la postura firme de la presidenta utilizando el modismo con la palabra clave.",
+    "content": {
+      "original_sentence": "On worker safety standards, the incoming chair established a firm boundary that cannot be crossed.",
+      "keyword": "SAND"
+    },
+    "answer": "On worker safety standards, the incoming chair drew a line in the sand.",
+    "accepted_answers": [
+      "The incoming chair drew a line in the sand on worker safety standards."
+    ],
+    "explanation_md": "**Draw a line in the sand** expresa fijar un límite innegociable en una disputa o negociación.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "draw a line in the sand"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando la expresión \"level playing field\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los fabricantes locales exigieron igualdad de condiciones en los aranceles."
+    },
+    "answer": "Domestic manufacturers demanded a level playing field on tariffs.",
+    "accepted_answers": [
+      "Local manufacturers demanded a level playing field on tariffs.",
+      "Domestic manufacturers called for a level playing field on tariffs."
+    ],
+    "explanation_md": "**A level playing field** describe un entorno competitivo sin ventajas regulatorias injustas para ningún actor.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "level playing field"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 12,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada modismo de negociación ejecutiva con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "ballpark figure",
+          "es": "cifra aproximada"
+        },
+        {
+          "en": "break the deadlock",
+          "es": "destrabar el punto muerto"
+        },
+        {
+          "en": "call the shots",
+          "es": "llevar la voz cantante"
+        },
+        {
+          "en": "level playing field",
+          "es": "igualdad de condiciones"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones idiomáticas frecuentes en actas de directorio, fusiones y política comercial.",
+    "grammar": null,
+    "vocab": "ballpark figure"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre una empresa conjunta y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Independent analysts praised the specialized logistics expertise our partners bring to the table.",
+      "options": [
+        "Independent analysts praised the specialized logistics expertise our partners bring to the table.",
+        "Independent analysts praised the specialized logistics expertise our partners bring on the table.",
+        "Independent analysts praised the specialized logistics expertise our partners draw to the table."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Independent analysts praised the specialized logistics expertise our partners bring to the table.",
+    "accepted_answers": [],
+    "explanation_md": "**Bring ... to the table** mantiene el sentido metafórico de la mesa de negociación.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "bring to the table"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige la palabra mal colocada dentro del modismo sobre competencia justa.",
+    "content": {
+      "incorrect_sentence": "Without transparent subsidies, small clinics cannot compete on an equal playing field.",
+      "hint": "El adjetivo idiomático exacto es 'level', no 'equal'."
+    },
+    "answer": "Without transparent subsidies, small clinics cannot compete on a level playing field.",
+    "accepted_answers": [],
+    "explanation_md": "El modismo fijo es **a level playing field** (nunca *equal playing field*); además requiere el artículo *a* antes de *level*.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "level playing field"
+  },
+  {
+    "lesson_slug": "c1-u10-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre cómo se resolvió el bloqueo arbitral.",
+    "content": {
+      "audio_text": "A neutral mediator broke the deadlock after fourteen hours of talks.",
+      "audio_asset_id": null,
+      "hint": "Contiene el pasado \"broke the deadlock\""
+    },
+    "answer": "A neutral mediator broke the deadlock after fourteen hours of talks.",
+    "accepted_answers": [
+      "A neutral mediator broke the deadlock after fourteen hours of talks"
+    ],
+    "explanation_md": "**Break the deadlock** en pasado simple (*broke*) resume con concisión el desbloqueo de una negociación estancada.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "break the deadlock"
+  },
   {
     "lesson_slug": "c1-u10-l3",
     "position": 1,
@@ -266,23 +699,862 @@
   {
     "lesson_slug": "c1-u10-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un artículo de opinión profesional (120-200 palabras) sobre por qué las organizaciones fracasan cuando priorizan el ahorro inmediato sobre la calidad a largo plazo. Incluye al menos tres phrasal verbs metafóricos ('stem from', 'hinge on', 'boil down to', 'weed out', 'iron out', 'phase out') y dos expresiones idiomáticas C1.",
+    "type": "rephrase",
+    "prompt": "Sintetiza la idea central usando el phrasal verb analítico indicado por la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Integración orgánica de al menos tres phrasal verbs abstractos sin caer en tono coloquial",
-        "Uso pertinente de al menos dos modismos C1 (cut corners, double-edged sword, weather the storm, play devil's advocate)",
-        "Cohesión argumentativa y progresión temática clara"
+      "original_sentence": "In the final analysis, institutional longevity depends entirely on earning public trust.",
+      "keyword": "BOILS"
+    },
+    "answer": "In the final analysis, institutional longevity boils down to earning public trust.",
+    "accepted_answers": [
+      "Ultimately, institutional longevity boils down to earning public trust."
+    ],
+    "explanation_md": "**Boil down to** reduce un análisis extenso a su factor determinante con sobriedad ejecutiva.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "boil down to"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la advertencia sobre un ultimátum contraproducente.",
+    "content": {
+      "sentence": "Issuing an ultimatum without backup suppliers can ___ badly during tight negotiations.",
+      "hint": "'salir el tiro por la culata / volverse en contra'",
+      "options": [
+        "backfire",
+        "delegate",
+        "bide",
+        "weather"
+      ]
+    },
+    "answer": "backfire",
+    "accepted_answers": [],
+    "explanation_md": "**Backfire** indica que una táctica produce exactamente el efecto opuesto y perjudicial para quien la aplica.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "backfire"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar paciencia táctica en una negociación.",
+    "content": {
+      "words": [
+        "until",
+        "bide",
+        "Seasoned",
+        "rivals",
+        "negotiators",
+        "time",
+        "their",
+        "fold"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "Cost discipline is widely praised in corporate governance, yet aggressive austerity often proves a double-edged sword. Most high-profile product recalls do not arise from unforeseeable bad luck; rather, they stem from leadership incentives that silently reward managers who cut corners on testing and supplier audits.\n\nWhen quarterly margins tighten, executives are tempted to phase out senior quality-assurance specialists before ironing out underlying workflow bottlenecks. Rarely does anyone in the boardroom dare to play devil's advocate when short-term earnings surge, leaving middle managers to walk on eggshells.\n\nUltimately, institutional longevity boils down to trust. Organizations that weather the storm during economic downturns are those whose leaders recognize that sustainable profitability hinges on weeding out systemic shortcuts before they escalate into reputational disasters."
+      "translation": "Los negociadores experimentados esperan el momento oportuno hasta que los rivales cedan."
+    },
+    "answer": "Seasoned negotiators bide their time until rivals fold.",
+    "accepted_answers": [
+      "Seasoned negotiators bide their time until rivals fold"
+    ],
+    "explanation_md": "**Bide one's time** siempre concuerda el posesivo con el sujeto (*negotiators -> their time*).",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "bide one's time"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el principio de reciprocidad contractual y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Every unilateral concession should be paired with a verifiable reciprocal pledge.",
+      "options": [
+        "Every unilateral concession should be paired with a verifiable reciprocal pledge.",
+        "Every unilateral contention should be paired with a verifiable reciprocal pledge.",
+        "Every unilateral concession should be pared with a verifiable reciprocal pledge."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Every unilateral concession should be paired with a verifiable reciprocal pledge.",
+    "accepted_answers": [],
+    "explanation_md": "**A unilateral concession** (*una concesión unilateral*) se empareja naturalmente con *be paired with* en acuerdos bilaterales.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "concession"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la observación sobre liderazgo y escala organizacional.",
+    "content": {
+      "audio_text": "Founders who refuse to delegate routine tasks stall organizational growth.",
+      "audio_asset_id": null,
+      "hint": "Verbo 'delegate' (delegar responsabilidades)"
+    },
+    "answer": "Founders who refuse to delegate routine tasks stall organizational growth.",
+    "accepted_answers": [
+      "Founders who refuse to delegate routine tasks stall organizational growth"
+    ],
+    "explanation_md": "**Delegate** funciona tanto de manera transitiva (*delegate tasks*) como intransitiva (*refuse to delegate*).",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "delegate"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Elige el sustantivo C1 que significa peso o influencia real en una negociación.",
+    "content": {
+      "sentence": "Forming a joint purchasing alliance gave smaller clinics decisive ___ at the bargaining table.",
+      "hint": "'peso negociador / influencia'",
+      "options": [
+        "clout",
+        "stewardship",
+        "concession",
+        "deadlock"
+      ]
+    },
+    "answer": "clout",
+    "accepted_answers": [],
+    "explanation_md": "**Clout** (*peso político o negociador*) es frecuente en economía, prensa financiera y ciencia política (*bargaining clout*).",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "clout"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la forma incorrecta del modismo que expresa acuerdo mutuo intermedio.",
+    "content": {
+      "incorrect_sentence": "Both syndicates agreed to meet at the halfway on milestone bonuses.",
+      "hint": "El adverbio 'halfway' no lleva ni artículo ni preposición antes: 'meet halfway'."
+    },
+    "answer": "Both syndicates agreed to meet halfway on milestone bonuses.",
+    "accepted_answers": [],
+    "explanation_md": "La expresión canónica es **meet (someone) halfway** (*llegar a un punto intermedio*), nunca *meet at the halfway*.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "meet halfway"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para definir el valor de la tutela directiva a largo plazo.",
+    "content": {
+      "words": [
+        "resilience",
+        "optics",
+        "stewardship",
+        "over",
+        "Long-term",
+        "prioritizes",
+        "quarterly"
+      ],
+      "translation": "La gestión responsable a largo plazo prioriza la resiliencia por encima de la imagen trimestral."
+    },
+    "answer": "Long-term stewardship prioritizes resilience over quarterly optics.",
+    "accepted_answers": [
+      "Long-term stewardship prioritizes resilience over quarterly optics"
+    ],
+    "explanation_md": "**Stewardship** (*gestión responsable / custodia*) contrasta la solidez institucional con la presión cortoplacista (*quarterly optics*).",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "stewardship"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando el adjetivo compuesto \"win-win\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los centros logísticos compartidos crearon un acuerdo mutuamente beneficioso."
+    },
+    "answer": "Shared logistics hubs created a win-win arrangement.",
+    "accepted_answers": [
+      "Shared logistics hubs created a win-win agreement.",
+      "Shared logistics centers created a win-win arrangement."
+    ],
+    "explanation_md": "**A win-win arrangement / outcome** lleva guion cuando actúa como modificador delante del sustantivo.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "win-win"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre gobernanza corporativa y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Board stewardship requires questioning aggressive projections before risks compound.",
+      "options": [
+        "Board stewardship requires questioning aggressive projections before risks compound.",
+        "Board stewardship requires questioning aggressive projections before risks backfire.",
+        "Board clout requires questioning aggressive projections before risks compound."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Board stewardship requires questioning aggressive projections before risks compound.",
+    "accepted_answers": [],
+    "explanation_md": "En el nivel C1, **board stewardship** alude al deber fiduciario de velar por la salud duradera de la institución.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "stewardship"
+  },
+  {
+    "lesson_slug": "c1-u10-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término estratégico de negociación con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "backfire",
+          "es": "resultar contraproducente"
+        },
+        {
+          "en": "bide one's time",
+          "es": "esperar el momento oportuno"
+        },
+        {
+          "en": "clout",
+          "es": "peso negociador"
+        },
+        {
+          "en": "meet halfway",
+          "es": "llegar a un punto intermedio"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Observa cómo los modismos y *phrasal verbs* abstractos aportan vigor expresivo y fluidez idiomática genuinamente C1.",
+    "explanation_md": "Léxico de alta precisión para negociaciones, gobernanza y análisis competitivo.",
+    "grammar": null,
+    "vocab": "backfire"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Selecciona la preposición correcta en la locución que expresa incompatibilidad.",
+    "content": {
+      "sentence": "The subsidiary's aggressive pricing stood at ___ with the group's ethical charter.",
+      "hint": "'en desacuerdo con / reñido con'",
+      "options": [
+        "odds",
+        "tandem",
+        "large",
+        "checks"
+      ]
+    },
+    "answer": "odds",
+    "accepted_answers": [],
+    "explanation_md": "**Be / stand at odds with** significa hallarse en contradicción o desacuerdo con un principio o postura.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "at odds with"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una valoración general mediante un binomio fijo.",
+    "content": {
+      "words": [
+        "endorsed",
+        "large,",
+        "directors",
+        "By",
+        "and",
+        "regional",
+        "the",
+        "budget",
+        "decentralized"
+      ],
+      "translation": "En líneas generales, los directores regionales respaldaron el presupuesto descentralizado."
+    },
+    "answer": "By and large, regional directors endorsed the decentralized budget.",
+    "accepted_answers": [
+      "By and large regional directors endorsed the decentralized budget"
+    ],
+    "explanation_md": "**By and large** (*en términos generales / en conjunto*) funciona como adverbial oracional al inicio o en posición media.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "by and large"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la frase utilizando el binomio institucional indicado por la palabra clave.",
+    "content": {
+      "original_sentence": "Sound corporate governance relies on mutual oversight mechanisms between the board and management.",
+      "keyword": "CHECKS"
+    },
+    "answer": "Sound corporate governance relies on clear checks and balances between the board and management.",
+    "accepted_answers": [
+      "Sound corporate governance relies on checks and balances between the board and management."
+    ],
+    "explanation_md": "**Checks and balances** designa el sistema de pesos y contrapesos que impide la concentración de poder.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "checks and balances"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la afirmación sobre liderazgo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Leadership is first and foremost an exercise in accountability under pressure.",
+      "options": [
+        "Leadership is first and foremost an exercise in accountability under pressure.",
+        "Leadership is foremost and first an exercise in accountability under pressure.",
+        "Leadership is first and parcel an exercise in accountability under pressure."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Leadership is first and foremost an exercise in accountability under pressure.",
+    "accepted_answers": [],
+    "explanation_md": "Los binomios fijos no admiten inversión de sus términos: siempre se dice **first and foremost** (*ante todo / en primer lugar*).",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "first and foremost"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Empareja cada binomio fijo de nivel C1 con su traducción exacta al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "null and void",
+          "es": "nulo y sin efecto"
+        },
+        {
+          "en": "give and take",
+          "es": "concesiones mutuas"
+        },
+        {
+          "en": "part and parcel",
+          "es": "parte intrínseca"
+        },
+        {
+          "en": "by and large",
+          "es": "en líneas generales"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Los binomios jurídicos y ejecutivos aportan ritmo idiomático y exactitud terminológica.",
+    "grammar": null,
+    "vocab": "null and void"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el orden invertido del binomio sobre reciprocidad en negociaciones.",
+    "content": {
+      "incorrect_sentence": "Durable alliances thrive on patient take and give rather than rigid ultimatums.",
+      "hint": "El orden canónico del binomio es 'give and take'."
+    },
+    "answer": "Durable alliances thrive on patient give and take rather than rigid ultimatums.",
+    "accepted_answers": [],
+    "explanation_md": "Los binomios ingleses tienen un orden irreversible fijado por el uso: **give and take** (nunca *take and give*).",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "give and take"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando la locución \"in tandem with\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los equipos técnicos trabajaron en conjunto con la asesoría legal para revisar las garantías."
+    },
+    "answer": "Technical teams worked in tandem with legal counsel to revise the warranties.",
+    "accepted_answers": [
+      "The technical teams worked in tandem with legal counsel to review the warranties.",
+      "Technical teams worked in tandem with legal counsel to review warranties."
+    ],
+    "explanation_md": "**Work in tandem with** (*trabajar en sintonía / conjuntamente con*) eleva la prosa frente a *work together with*.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "in tandem with"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la cláusula contractual.",
+    "content": {
+      "audio_text": "Failure to close financing by October renders the option agreement null and void.",
+      "audio_asset_id": null,
+      "hint": "Finaliza con el binomio jurídico \"null and void\""
+    },
+    "answer": "Failure to close financing by October renders the option agreement null and void.",
+    "accepted_answers": [
+      "Failure to close financing by October renders the option agreement null and void"
+    ],
+    "explanation_md": "**Render ... null and void** (*declarar nulo y sin efecto*) es una colocación clásica del derecho contractual anglosajón.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "null and void"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el binomio que indica que algo forma parte inevitable de un proceso.",
+    "content": {
+      "sentence": "Managed dissent is part and ___ of healthy executive decision-making.",
+      "hint": "'parte intrínseca e inseparable'",
+      "options": [
+        "parcel",
+        "cons",
+        "error",
+        "void"
+      ]
+    },
+    "answer": "parcel",
+    "accepted_answers": [],
+    "explanation_md": "**Part and parcel of** significa elemento esencial o inevitable de una actividad o institución.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "part and parcel"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar la evaluación equilibrada de una escisión corporativa.",
+    "content": {
+      "words": [
+        "of",
+        "off",
+        "weighed",
+        "pros",
+        "Directors",
+        "cons",
+        "and",
+        "spinning",
+        "the",
+        "division",
+        "the"
+      ],
+      "translation": "Los directores sopesaron los pros y los contras de escindir la división."
+    },
+    "answer": "Directors weighed the pros and cons of spinning off the division.",
+    "accepted_answers": [
+      "Directors weighed the pros and cons of spinning off the division"
+    ],
+    "explanation_md": "**Weigh the pros and cons of + -ing** es la colocación idiomática culta para evaluar ventajas y desventajas.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "pros and cons"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reformula la frase mediante el binomio que indica aprendizaje iterativo usando la palabra clave.",
+    "content": {
+      "original_sentence": "Through repeated experimentation and correction of mistakes, the team refined its incentive structure.",
+      "keyword": "TRIAL"
+    },
+    "answer": "Through disciplined trial and error, the team refined its incentive structure.",
+    "accepted_answers": [
+      "Through trial and error, the team refined its incentive structure."
+    ],
+    "explanation_md": "**Trial and error** (*ensayo y error*) condensa en tres palabras un proceso iterativo de prueba y ajuste.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "trial and error"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el anuncio de coordinación regulatoria y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Municipal regulators acted in tandem with energy auditors to inspect older substations.",
+      "options": [
+        "Municipal regulators acted in tandem with energy auditors to inspect older substations.",
+        "Municipal regulators acted in odds with energy auditors to inspect older substations.",
+        "Municipal regulators acted on tandem with energy auditors to inspect older substations."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Municipal regulators acted in tandem with energy auditors to inspect older substations.",
+    "accepted_answers": [],
+    "explanation_md": "**In tandem with** rige siempre la preposición inicial *in* y la final *with*.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "in tandem with"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición equivocada tras el giro \"at odds\".",
+    "content": {
+      "incorrect_sentence": "His optimistic revenue forecast stood at odds to the external audit findings.",
+      "hint": "La locución exige 'with', no 'to'."
+    },
+    "answer": "His optimistic revenue forecast stood at odds with the external audit findings.",
+    "accepted_answers": [],
+    "explanation_md": "Siempre se dice **at odds with** (*en contradicción o desacuerdo con*), nunca *at odds to*.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "at odds with"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés incluyendo \"checks and balances\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sin pesos y contrapesos claros, los comités ejecutivos pierden legitimidad."
+    },
+    "answer": "Without clear checks and balances, executive committees lose legitimacy.",
+    "accepted_answers": [
+      "Without clear checks and balances, executive committees lose their legitimacy."
+    ],
+    "explanation_md": "**Checks and balances** funciona como sustantivo plural (*clear checks and balances*).",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "checks and balances"
+  },
+  {
+    "lesson_slug": "c1-u10-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la reflexión sobre riesgos inherentes a la innovación.",
+    "content": {
+      "audio_text": "Calculated risk is part and parcel of scaling frontier research.",
+      "audio_asset_id": null,
+      "hint": "Contiene el binomio \"part and parcel\""
+    },
+    "answer": "Calculated risk is part and parcel of scaling frontier research.",
+    "accepted_answers": [
+      "Calculated risk is part and parcel of scaling frontier research"
+    ],
+    "explanation_md": "**Be part and parcel of + -ing** permite enlazar cláusulas nominalizadas con fluidez.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "part and parcel"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el giro que significa de forma generalizada y sin excepciones.",
+    "content": {
+      "sentence": "Instead of cutting budgets ___ the board, leadership shielded core research labs.",
+      "hint": "'de manera generalizada / sin excepciones'",
+      "options": [
+        "across",
+        "along",
+        "around",
+        "above"
+      ]
+    },
+    "answer": "across",
+    "accepted_answers": [],
+    "explanation_md": "**Across the board** (*en todos los ámbitos / de forma generalizada*) es una colocación clave en política fiscal y gestión.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "across the board"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir un enfrentamiento prolongado entre fundadores.",
+    "content": {
+      "words": [
+        "expansion",
+        "over",
+        "remained",
+        "Founders",
+        "loggerheads",
+        "at",
+        "strategy"
+      ],
+      "translation": "Los fundadores permanecieron enfrentados respecto a la estrategia de expansión."
+    },
+    "answer": "Founders remained at loggerheads over expansion strategy.",
+    "accepted_answers": [
+      "Founders remained at loggerheads over expansion strategy"
+    ],
+    "explanation_md": "**Be / remain at loggerheads (over)** expresa un desacuerdo tenaz e irreconciliable entre dos partes.",
     "grammar": "c1-executive-academic-idioms",
-    "vocab": "boil down to"
+    "vocab": "at loggerheads"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reescribe la frase utilizando el modismo sobre asumir el mayor impacto con la palabra clave.",
+    "content": {
+      "original_sentence": "Regional distributors usually suffer the worst impact of abrupt tariff adjustments.",
+      "keyword": "BRUNT"
+    },
+    "answer": "Regional distributors usually bear the brunt of abrupt tariff adjustments.",
+    "accepted_answers": [
+      "Regional distributors often bear the brunt of abrupt tariff adjustments."
+    ],
+    "explanation_md": "**Bear the brunt of** (*llevarse la peor parte / absorber el golpe principal de*) es un giro habitual en análisis económico.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "bear the brunt"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el balance sobre madurez negociadora y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Negotiation maturity improved by leaps and bounds once teams adopted structured debriefs.",
+      "options": [
+        "Negotiation maturity improved by leaps and bounds once teams adopted structured debriefs.",
+        "Negotiation maturity improved in leaps and bounds once teams adopted structured debriefs.",
+        "Negotiation maturity improved by leaps and odds once teams adopted structured debriefs."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Negotiation maturity improved by leaps and bounds once teams adopted structured debriefs.",
+    "accepted_answers": [],
+    "explanation_md": "**By leaps and bounds** (*a pasos agigantados*) siempre usa la preposición *by* y el plural en ambos sustantivos.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "by leaps and bounds"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada expresión idiomática o binomio de liderazgo con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "rule of thumb",
+          "es": "criterio práctico empírico"
+        },
+        {
+          "en": "at loggerheads",
+          "es": "en abierto enfrentamiento"
+        },
+        {
+          "en": "on the same page",
+          "es": "en sintonía de criterios"
+        },
+        {
+          "en": "throw in the towel",
+          "es": "tirar la toalla"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones esenciales para interpretar y redactar discursos directivos con naturalidad.",
+    "grammar": null,
+    "vocab": "rule of thumb"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la palabra alterada en la expresión que significa ganar ventaja decisiva.",
+    "content": {
+      "incorrect_sentence": "Early market intelligence helped the consortium get the higher hand during licensing talks.",
+      "hint": "El modismo exacto utiliza 'upper hand', no 'higher hand'."
+    },
+    "answer": "Early market intelligence helped the consortium get the upper hand during licensing talks.",
+    "accepted_answers": [],
+    "explanation_md": "**Get / gain the upper hand** (*tomar la delantera / imponerse*) nunca admite *higher hand*.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "get the upper hand"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando la expresión \"in the long run\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las alianzas transparentes con proveedores rinden frutos a largo plazo."
+    },
+    "answer": "Transparent supplier partnerships pay off in the long run.",
+    "accepted_answers": [
+      "Transparent partnerships with suppliers pay off in the long run."
+    ],
+    "explanation_md": "**In the long run** (*a la larga / a largo plazo*) contrasta resultados duraderos frente a ganancias inmediatas.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "in the long run"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la recomendación previa a una reunión legal.",
+    "content": {
+      "audio_text": "Before meeting external counsel, ensure finance and compliance are on the same page.",
+      "audio_asset_id": null,
+      "hint": "Termina con el modismo \"on the same page\""
+    },
+    "answer": "Before meeting external counsel, ensure finance and compliance are on the same page.",
+    "accepted_answers": [
+      "Before meeting external counsel, ensure finance and compliance are on the same page"
+    ],
+    "explanation_md": "**Be on the same page** equivale a compartir el mismo diagnóstico y los mismos criterios antes de actuar.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "on the same page"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el término que completa la locución para un criterio práctico general.",
+    "content": {
+      "sentence": "As a rule of ___, never enter high-stakes negotiations without a clear walk-away threshold.",
+      "hint": "'regla práctica / criterio empírico'",
+      "options": [
+        "thumb",
+        "hand",
+        "page",
+        "board"
+      ]
+    },
+    "answer": "thumb",
+    "accepted_answers": [],
+    "explanation_md": "**As a rule of thumb** introduce una guía práctica basada en la experiencia acumulada más que en una fórmula exacta.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "rule of thumb"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para criticar una política de incorporación sin apoyo.",
+    "content": {
+      "words": [
+        "faulted",
+        "policy",
+        "or",
+        "Critics",
+        "sink",
+        "the",
+        "swim",
+        "onboarding"
+      ],
+      "translation": "Los críticos censuraron la política de incorporación de salir adelante o hundirse."
+    },
+    "answer": "Critics faulted the sink or swim onboarding policy.",
+    "accepted_answers": [
+      "Critics faulted the sink-or-swim onboarding policy.",
+      "Critics faulted the sink or swim onboarding policy"
+    ],
+    "explanation_md": "**Sink or swim** describe un entorno donde no hay tutela intermedia: el individuo sobrevive por sí mismo o fracasa.",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "sink or swim"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reformula la frase usando el modismo sobre rendirse con la palabra clave.",
+    "content": {
+      "original_sentence": "Rather than surrender after one stalled round of mediation, the envoys reframed the agenda.",
+      "keyword": "TOWEL"
+    },
+    "answer": "Rather than throw in the towel after one stalled round of mediation, the envoys reframed the agenda.",
+    "accepted_answers": [
+      "Rather than throwing in the towel after one stalled round of mediation, the envoys reframed the agenda."
+    ],
+    "explanation_md": "**Throw in the towel** (*tirar la toalla / darse por vencido*) conserva su fuerza figurada incluso en crónicas diplomáticas.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "throw in the towel"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la reflexión sobre gobernanza sostenible y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Cutting safety audits may boost margins briefly, yet it erodes trust in the long run.",
+      "options": [
+        "Cutting safety audits may boost margins briefly, yet it erodes trust in the long run.",
+        "Cutting safety audits may boost margins briefly, yet it erodes trust on the long run.",
+        "Cutting safety audits may boost margins briefly, yet it erodes trust across the board."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Cutting safety audits may boost margins briefly, yet it erodes trust in the long run.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el uso de la preposición *in* en **in the long run** (*a largo plazo*).",
+    "grammar": "c1-formal-collocations-binomials",
+    "vocab": "in the long run"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la preposición incorrecta en el modismo sobre alineación de equipos.",
+    "content": {
+      "incorrect_sentence": "Legal and procurement teams are finally at the same page regarding indemnification.",
+      "hint": "La preposición correcta es 'on', no 'at'."
+    },
+    "answer": "Legal and procurement teams are finally on the same page regarding indemnification.",
+    "accepted_answers": [],
+    "explanation_md": "La forma idiomática fija es **be on the same page** (*estar en la misma sintonía*), nunca *at the same page*.",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "on the same page"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"bear the brunt\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los hogares rurales suelen llevarse la peor parte de los recortes en transporte."
+    },
+    "answer": "Rural households often bear the brunt of transport cuts.",
+    "accepted_answers": [
+      "Rural households usually bear the brunt of transport cuts.",
+      "Rural households often bear the brunt of transportation cuts."
+    ],
+    "explanation_md": "**Bear the brunt of** enlaza con naturalidad sujetos colectivos (*rural households*) con el origen del perjuicio.",
+    "grammar": "c1-metaphorical-abstract-phrasal-verbs",
+    "vocab": "bear the brunt"
+  },
+  {
+    "lesson_slug": "c1-u10-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el caso práctico sobre mediación corporativa y responde las preguntas.",
+    "content": {
+      "passage_md": "When two European rail-freight cooperatives merged last autumn, regional depots remained at loggerheads over scheduling software and overtime rules. Rather than imposing austerity across the board—a move that would have caused frontline drivers to bear the brunt of integration costs—the new leadership brought union stewards and IT architects into tandem from day one. Early pilots stumbled, yet operational efficiency improved by leaps and bounds once both teams got on the same page through weekly trial-and-error reviews. As a rule of thumb, the chair insisted that neither side try to get the upper hand through last-minute ultimatums; durable trust, she argued, hinges on patient give and take that pays off in the long run.",
+      "questions": [
+        {
+          "prompt": "Why did leadership avoid imposing austerity across the board?",
+          "options": [
+            "Because frontline drivers would have borne the brunt of integration costs",
+            "Because union stewards refused to adopt any scheduling software",
+            "Because regional depots had already resolved overtime rules"
+          ],
+          "answer": "Because frontline drivers would have borne the brunt of integration costs"
+        },
+        {
+          "prompt": "What helped operational efficiency improve by leaps and bounds?",
+          "options": [
+            "Aligning teams through weekly trial-and-error reviews",
+            "Issuing strict ultimatums before launching software pilots",
+            "Replacing all union stewards with external IT consultants"
+          ],
+          "answer": "Aligning teams through weekly trial-and-error reviews"
+        },
+        {
+          "prompt": "What rule of thumb did the chair enforce during negotiations?",
+          "options": [
+            "Neither side should seek the upper hand through last-minute ultimatums",
+            "All overtime disputes should be deferred indefinitely",
+            "IT architects should call the shots without union input"
+          ],
+          "answer": "Neither side should seek the upper hand through last-minute ultimatums"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje sintetiza phrasal verbs (*hinges on*), modismos (*at loggerheads*, *bear the brunt*, *get the upper hand*, *on the same page*) y binomios (*across the board*, *by leaps and bounds*, *trial and error*, *give and take*).",
+    "grammar": "c1-executive-academic-idioms",
+    "vocab": "get the upper hand"
   }
 ]

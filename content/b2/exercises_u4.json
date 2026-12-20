@@ -87,6 +87,181 @@
     "grammar": null,
     "vocab": "commute"
   },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Desearía que nuestro suburbio tuviera mejores conexiones de autobús.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Desearía que nuestro suburbio tuviera mejores conexiones de autobús."
+    },
+    "answer": "I wish our suburb had better bus connections.",
+    "accepted_answers": [
+      "I wish that our suburb had better bus connections.",
+      "If only our suburb had better bus connections."
+    ],
+    "explanation_md": "Para expresar deseos sobre una carencia actual, **wish** va seguido de **Past Simple** (**had**), nunca de presente.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "suburb"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal después de 'If only' para expresar un deseo presente.",
+    "content": {
+      "incorrect_sentence": "If only our landlord isn't so strict about hanging pictures on the wall.",
+      "hint": "Después de 'If only' sobre el presente usamos Past Simple (en estilo cuidado, 'weren't')."
+    },
+    "answer": "If only our landlord weren't so strict about hanging pictures on the wall.",
+    "accepted_answers": [
+      "If only our landlord wasn't so strict about hanging pictures on the wall.",
+      "If only our landlord were not so strict about hanging pictures on the wall."
+    ],
+    "explanation_md": "Para un deseo irreal sobre el presente con el verbo *to be*, en B2 se prefiere **weren't** (aunque *wasn't* también se oye en registro informal).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "landlord"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre los inquilinos del edificio.",
+    "content": {
+      "audio_text": "Every tenant in this building wishes the heating worked properly.",
+      "audio_asset_id": null,
+      "hint": "Every tenant ... wishes + Past Simple"
+    },
+    "answer": "Every tenant in this building wishes the heating worked properly.",
+    "accepted_answers": [],
+    "explanation_md": "**Tenant** (*inquilino*) concuerda en tercera persona (**wishes**), y la cláusula subordinada retrocede a **worked**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "tenant"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa el lamento sobre el transporte público en hora pico.",
+    "content": {
+      "sentence": "If only the downtown trains ___ so overcrowded every morning!",
+      "hint": "deseo irreal en plural sobre el presente",
+      "options": ["weren't", "aren't", "won't be", "haven't been"]
+    },
+    "answer": "weren't",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto plural (*the downtown trains*) y sentido presente irreal, la forma correcta tras **If only** es **weren't**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "overcrowded"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un deseo presente sobre la vivienda.",
+    "content": {
+      "words": ["more", "afford", "could", "spacious", "If", "we", "apartment", "a", "only"],
+      "translation": "Ojalá pudiéramos pagar un apartamento más espacioso."
+    },
+    "answer": "If only we could afford a more spacious apartment",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **If only + sujeto + could + infinitivo** para desear una capacidad que hoy no tenemos.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "spacious"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe el deseo presente usando 'I wish' y la palabra clave en mayúsculas (comienza con 'I wish...'):",
+    "content": {
+      "original_sentence": "It is a shame there aren't more pedestrian streets in the historic quarter.",
+      "keyword": "WERE"
+    },
+    "answer": "I wish there were more pedestrian streets in the historic quarter.",
+    "accepted_answers": [
+      "I wish that there were more pedestrian streets in the historic quarter."
+    ],
+    "explanation_md": "La estructura existencial *there aren't* pasa a **there were** al introducirla con **I wish**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "pedestrian"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el contrato de alquiler y elige la oración exacta.",
+    "content": {
+      "audio_text": "She wishes her landlord allowed tenants to keep small pets.",
+      "options": [
+        "She wishes her landlord allowed tenants to keep small pets.",
+        "She wishes her landlord allows tenants to keep small pets.",
+        "She wished her landlord will allow tenants to keep small pets."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She wishes her landlord allowed tenants to keep small pets.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **She wishes**, el verbo que describe la regla actual del propietario debe ir en **Past Simple** (**allowed**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "landlord"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ojalá el metro no estuviera tan abarrotado a primera hora.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ojalá el metro no estuviera tan abarrotado a primera hora."
+    },
+    "answer": "I wish the subway weren't so overcrowded early in the morning.",
+    "accepted_answers": [
+      "I wish the subway wasn't so overcrowded early in the morning.",
+      "If only the subway weren't so overcrowded early in the morning.",
+      "I wish the underground weren't so overcrowded early in the morning.",
+      "I wish the metro weren't so overcrowded early in the morning."
+    ],
+    "explanation_md": "**Overcrowded** (*abarrotado*) describe espacios con demasiada gente; con **wish**, el verbo *be* adopta **weren't**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "overcrowded"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal del deseo irreal sobre el presente.",
+    "content": {
+      "incorrect_sentence": "I wish my studio is spacious enough to host my friends for dinner.",
+      "hint": "Con 'I wish' nunca uses presente ('is') para describir una realidad contraria a la actual."
+    },
+    "answer": "I wish my studio were spacious enough to host my friends for dinner.",
+    "accepted_answers": [
+      "I wish my studio was spacious enough to host my friends for dinner."
+    ],
+    "explanation_md": "El español usa subjuntivo (*ojalá fuera*); el inglés usa **Past Simple** o subjuntivo **were** tras **I wish**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "spacious"
+  },
+  {
+    "lesson_slug": "b2-u4-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre el centro urbano.",
+    "content": {
+      "audio_text": "Locals wish the city center had wider pedestrian zones.",
+      "audio_asset_id": null,
+      "hint": "Locals wish + the city center + Past Simple"
+    },
+    "answer": "Locals wish the city center had wider pedestrian zones.",
+    "accepted_answers": [
+      "Locals wish the city centre had wider pedestrian zones."
+    ],
+    "explanation_md": "**Pedestrian zones** (*zonas peatonales*) va acompañado del deseo en **Past Simple** (**had**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "pedestrian"
+  },
 
   {
     "lesson_slug": "b2-u4-l2",
@@ -176,6 +351,183 @@
     "explanation_md": "Al referirse a *last month*, **If only** requiere **Past Perfect** (**had applied**).",
     "grammar": "b2-wish-if-only-present-past",
     "vocab": "put off"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra sobre contratos y decisiones con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "lease", "es": "contrato de alquiler" },
+        { "en": "deposit", "es": "depósito o fianza" },
+        { "en": "relocate", "es": "mudarse o reubicarse" },
+        { "en": "negotiate", "es": "negociar condiciones" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave al hablar de contratos de vivienda y traslados.",
+    "grammar": null,
+    "vocab": "lease"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para lamentar no haber revisado un contrato pasado.",
+    "content": {
+      "words": ["read", "had", "more", "the", "wish", "carefully", "I", "we", "lease"],
+      "translation": "Ojalá hubiéramos leído el contrato de alquiler con más cuidado."
+    },
+    "answer": "I wish we had read the lease more carefully",
+    "accepted_answers": [],
+    "explanation_md": "Para un lamento pasado, **I wish** exige **Past Perfect** (**had read**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "lease"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el arrepentimiento financiero y elige la oración exacta.",
+    "content": {
+      "audio_text": "If only I had asked for the security deposit receipt in writing!",
+      "options": [
+        "If only I had asked for the security deposit receipt in writing!",
+        "If only I asked for the security deposit receipt in writing!",
+        "If only I would ask for the security deposit receipt in writing!"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If only I had asked for the security deposit receipt in writing!",
+    "accepted_answers": [],
+    "explanation_md": "**If only + had asked** señala una omisión pasada que ahora lamentamos.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "deposit"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa el arrepentimiento sobre una mudanza precipitada.",
+    "content": {
+      "sentence": "Mark wishes he ___ to another city without checking the job market first.",
+      "hint": "acción pasada que ahora lamenta",
+      "options": ["hadn't relocated", "didn't relocate", "wouldn't relocate", "hasn't relocated"]
+    },
+    "answer": "hadn't relocated",
+    "accepted_answers": [],
+    "explanation_md": "Como la mudanza ya ocurrió en el pasado, tras **wishes** debemos usar **Past Perfect** (**hadn't relocated**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "relocate"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ojalá hubiéramos negociado un mejor precio antes de firmar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ojalá hubiéramos negociado un mejor precio antes de firmar."
+    },
+    "answer": "I wish we had negotiated a better price before signing.",
+    "accepted_answers": [
+      "I wish we'd negotiated a better price before signing.",
+      "If only we had negotiated a better price before signing.",
+      "If only we'd negotiated a better price before signing."
+    ],
+    "explanation_md": "Tras **before** usamos gerundio (**before signing**), y el lamento pasado requiere **had negotiated**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "negotiate"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe el remordimiento usando la palabra clave en mayúsculas (comienza con 'Elena...'):",
+    "content": {
+      "original_sentence": "Elena feels deeply regretful that she turned down the scholarship last spring.",
+      "keyword": "WISHES"
+    },
+    "answer": "Elena wishes she hadn't turned down the scholarship last spring.",
+    "accepted_answers": [
+      "Elena wishes she had not turned down the scholarship last spring.",
+      "Elena wishes that she hadn't turned down the scholarship last spring."
+    ],
+    "explanation_md": "Convertimos *feels regretful that she turned down* en **wishes she hadn't turned down** (*Past Perfect*).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "regretful"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para expresar arrepentimiento por una decisión pasada.",
+    "content": {
+      "incorrect_sentence": "If only the committee didn't make such a short-sighted decision last year.",
+      "hint": "'Last year' exige Past Perfect tras 'If only'."
+    },
+    "answer": "If only the committee hadn't made such a short-sighted decision last year.",
+    "accepted_answers": [
+      "If only the committee had not made such a short-sighted decision last year."
+    ],
+    "explanation_md": "Con referencia explícita al pasado (*last year*), **didn't make** debe cambiar a **hadn't made**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "short-sighted"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre una decisión cortoplacista.",
+    "content": {
+      "audio_text": "Looking back, they wish they hadn't backed such a short-sighted plan.",
+      "audio_asset_id": null,
+      "hint": "Looking back, they wish + Past Perfect negativo"
+    },
+    "answer": "Looking back, they wish they hadn't backed such a short-sighted plan.",
+    "accepted_answers": [
+      "Looking back, they wish they had not backed such a short-sighted plan."
+    ],
+    "explanation_md": "**Short-sighted** (*cortoplacista / falto de visión*) suele evaluarse en retrospectiva con **wish + Past Perfect**.",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "short-sighted"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para lamentar la pérdida de una fianza el mes pasado.",
+    "content": {
+      "words": ["recovered", "deposit", "only", "full", "If", "month", "had", "last", "she", "her"],
+      "translation": "Ojalá ella hubiera recuperado su depósito completo el mes pasado."
+    },
+    "answer": "If only she had recovered her full deposit last month",
+    "accepted_answers": [],
+    "explanation_md": "**If only she had recovered** expresa un deseo no cumplido en el pasado (*last month*).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "deposit"
+  },
+  {
+    "lesson_slug": "b2-u4-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la valoración retrospectiva y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "She sounded deeply regretful and wished she had spoken up sooner.",
+      "options": [
+        "She sounded deeply regretful and wished she had spoken up sooner.",
+        "She sounded deeply regretful and wished she spoke up sooner.",
+        "She sounded deeply regretful and wishes she would speak up sooner."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She sounded deeply regretful and wished she had spoken up sooner.",
+    "accepted_answers": [],
+    "explanation_md": "Incluso cuando **wished** está en pasado, un arrepentimiento sobre un momento anterior sigue usando **had + participio** (**had spoken up**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "regretful"
   },
 
   {
@@ -274,24 +626,750 @@
   {
     "lesson_slug": "b2-u4-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un mensaje constructivo para el foro de tu comunidad o edificio (80–140 palabras) señalando dos problemas de convivencia o mantenimiento, algo que lamentas que no se haya hecho antes y qué cambio urgente propones.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ya es hora de que el ayuntamiento aborde el problema del ruido.",
     "content": {
-      "rubric_focus": [
-        "Uso diferenciado de 'wish + Past Simple/Perfect', 'wish + would' y 'It's high time / would rather'",
-        "Respetar la restricción de sujetos distintos en 'wish + would'",
-        "Vocabulario B2 (inconsiderate, overdue, address, put off, commute, affordable, bother)",
-        "Tono firme pero respetuoso"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Dear neighbors, frankly, it's high time we addressed two overdue issues in our building. First, I wish people wouldn't leave heavy parcels blocking the main hallway, as it bothers residents with strollers and wheelchairs. Second, if only we hadn't put off servicing the central elevator last autumn, we wouldn't be climbing six flights of stairs every morning before our commute! I wish our maintenance fund were larger, of course, but we can't settle for temporary patches forever. I'd rather everyone attended Thursday's meeting so we can approve a fair repair schedule together."
+      "direction": "es-en",
+      "source_text": "Ya es hora de que el ayuntamiento aborde el problema del ruido."
+    },
+    "answer": "It's high time the city council addressed the noise issue.",
+    "accepted_answers": [
+      "It is high time the city council addressed the noise issue.",
+      "It's about time the city council addressed the noise issue.",
+      "It's high time the municipality addressed the noise problem.",
+      "It's high time the city council addressed the noise problem."
+    ],
+    "explanation_md": "**It's high time + sujeto + Past Simple** (**addressed**) transmite que una solución ya debería haberse tomado.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "address"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra sobre normas vecinales y convivencia con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "curfew", "es": "horario límite de ruido" },
+        { "en": "litter", "es": "tirar basura en la vía pública" },
+        { "en": "nuisance", "es": "molestia o fastidio" },
+        { "en": "enforce", "es": "hacer cumplir una norma" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "La respuesta modelo integra con total naturalidad **it's high time we addressed**, **I wish people wouldn't leave**, **if only we hadn't put off**, **I wish our fund were** e **I'd rather everyone attended**.",
+    "explanation_md": "Léxico frecuente en reclamaciones comunitarias y ordenanzas municipales.",
+    "grammar": null,
+    "vocab": "curfew"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura que expresa queja ante la conducta repetida de los vecinos.",
+    "content": {
+      "sentence": "I wish my upstairs neighbors ___ the building's midnight curfew.",
+      "hint": "queja por hábito molesto de otra persona",
+      "options": ["would respect", "respect", "had respected", "will respect"]
+    },
+    "answer": "would respect",
+    "accepted_answers": [],
+    "explanation_md": "Cuando queremos que **otra persona** cambie una conducta molesta, usamos **wish + sujeto distinto + would + verbo base**.",
     "grammar": "b2-wish-would-high-time-rather",
-    "vocab": "address"
+    "vocab": "curfew"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la queja ambiental y elige la oración exacta.",
+    "content": {
+      "audio_text": "If only tourists wouldn't leave litter all along the riverbank!",
+      "options": [
+        "If only tourists wouldn't leave litter all along the riverbank!",
+        "If only tourists don't leave litter all along the riverbank!",
+        "If only tourists hadn't left litter to the riverbank!"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "If only tourists wouldn't leave litter all along the riverbank!",
+    "accepted_answers": [],
+    "explanation_md": "**If only + sujeto + wouldn't + verbo** refuerza la indignación ante una conducta ajena repetida.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "litter"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre una molestia nocturna.",
+    "content": {
+      "audio_text": "It's about time the council stopped that late-night nuisance.",
+      "audio_asset_id": null,
+      "hint": "It's about time + the council + Past Simple"
+    },
+    "answer": "It's about time the council stopped that late-night nuisance.",
+    "accepted_answers": [
+      "It is about time the council stopped that late-night nuisance."
+    ],
+    "explanation_md": "**It's about time** funciona igual que *It's high time* y exige **Past Simple** (**stopped**).",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "nuisance"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para lamentar una omisión del otoño pasado.",
+    "content": {
+      "incorrect_sentence": "I wish we didn't ignore the building maintenance schedule last autumn.",
+      "hint": "'Last autumn' ubica el arrepentimiento en el pasado; usa Past Perfect."
+    },
+    "answer": "I wish we hadn't ignored the building maintenance schedule last autumn.",
+    "accepted_answers": [
+      "I wish we had not ignored the building maintenance schedule last autumn."
+    ],
+    "explanation_md": "Para arrepentimientos sobre acciones pasadas (*last autumn*), usamos **wish + Past Perfect** (**hadn't ignored**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "maintenance"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para exigir el cumplimiento urgente de las normas.",
+    "content": {
+      "words": ["high", "these", "inspectors", "rules", "enforced", "safety", "It's", "time"],
+      "translation": "Ya es hora de que los inspectores hagan cumplir estas normas de seguridad."
+    },
+    "answer": "It's high time inspectors enforced these safety rules",
+    "accepted_answers": [],
+    "explanation_md": "Con **It's high time**, el verbo **enforced** va en pasado simple para indicar urgencia presente.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "enforce"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ojalá la gente dejara de tirar basura en el parque; es una verdadera molestia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ojalá la gente dejara de tirar basura en el parque; es una verdadera molestia."
+    },
+    "answer": "I wish people would stop littering in the park; it's a real nuisance.",
+    "accepted_answers": [
+      "I wish people would stop littering in the park; it is a real nuisance.",
+      "If only people would stop littering in the park; it's a real nuisance."
+    ],
+    "explanation_md": "Combinamos la queja **I wish people would stop + -ing** con el sustantivo **nuisance** (*molestia*).",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "nuisance"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa el lamento sobre una falla de mantenimiento ocurrida antes.",
+    "content": {
+      "sentence": "If only the management ___ the elevator maintenance earlier, it wouldn't be broken today.",
+      "hint": "arrepentimiento pasado con efecto actual",
+      "options": ["had scheduled", "scheduled", "would schedule", "schedules"]
+    },
+    "answer": "had scheduled",
+    "accepted_answers": [],
+    "explanation_md": "Al lamentar algo que no se hizo antes (*earlier*), **If only** requiere **Past Perfect** (**had scheduled**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "maintenance"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la declaración vecinal y elige la oración exacta.",
+    "content": {
+      "audio_text": "Frankly, residents wish the municipality would enforce fines for illegal dumping.",
+      "options": [
+        "Frankly, residents wish the municipality would enforce fines for illegal dumping.",
+        "Frankly, residents wish the municipality enforces fines for illegal dumping.",
+        "Frankly, residents are wishing the municipality enforced fines for illegal dumping."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Frankly, residents wish the municipality would enforce fines for illegal dumping.",
+    "accepted_answers": [],
+    "explanation_md": "**Wish + the municipality + would enforce** reclama una acción firme por parte de terceros.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "enforce"
+  },
+  {
+    "lesson_slug": "b2-u4-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre horarios en casa.",
+    "content": {
+      "audio_text": "Many parents wish their teenagers came home before curfew.",
+      "audio_asset_id": null,
+      "hint": "Many parents wish + Past Simple ('came home')"
+    },
+    "answer": "Many parents wish their teenagers came home before curfew.",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar un deseo general sobre el presente, también puede usarse **wish + Past Simple** (**came**).",
+    "grammar": "b2-wish-if-only-present-past",
+    "vocab": "curfew"
+  },
+
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta para expresar preferencia sobre la conducta de tu compañero.",
+    "content": {
+      "sentence": "I'd rather my roommate ___ unannounced guests over on weeknights.",
+      "hint": "preferencia presente/futura sobre otro sujeto",
+      "options": ["didn't invite", "doesn't invite", "won't invite", "hasn't invited"]
+    },
+    "answer": "didn't invite",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **would rather** tiene **un sujeto distinto** (*my roommate*), las preferencias presentes o futuras van en **Past Simple** (**didn't invite**).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "roommate"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la petición con cortesía firme usando la palabra clave en mayúsculas (comienza con 'I'd...'):",
+    "content": {
+      "original_sentence": "Please don't leave the kitchen chores until midnight.",
+      "keyword": "RATHER"
+    },
+    "answer": "I'd rather you didn't leave the kitchen chores until midnight.",
+    "accepted_answers": [
+      "I would rather you didn't leave the kitchen chores until midnight.",
+      "I'd rather you did not leave the kitchen chores until midnight."
+    ],
+    "explanation_md": "**I'd rather you didn't + verbo base** suaviza una orden sin perder firmeza.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "chore"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar preferencia sobre cómo repartir los gastos.",
+    "content": {
+      "words": ["bills", "split", "equally", "utility", "would", "we", "the", "I", "sooner"],
+      "translation": "Preferiría que dividiéramos las facturas de servicios en partes iguales."
+    },
+    "answer": "I would sooner we split the utility bills equally",
+    "accepted_answers": [],
+    "explanation_md": "**Would sooner** equivale a *would rather*; con sujeto distinto (*we*), el verbo **split** va en Past Simple (igual a su forma base).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "split"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre convivencia y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "We'd rather new tenants were courteous toward older residents.",
+      "options": [
+        "We'd rather new tenants were courteous toward older residents.",
+        "We'd rather new tenants are courteous toward older residents.",
+        "We'd rather new tenants will be courteous toward older residents."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "We'd rather new tenants were courteous toward older residents.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **We'd rather + nuevo sujeto**, usamos **were** para expresar la cualidad deseada en el presente.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "courteous"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de convivencia compartida con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "roommate", "es": "compañero de piso" },
+        { "en": "chore", "es": "tarea doméstica" },
+        { "en": "privacy", "es": "privacidad" },
+        { "en": "soundproof", "es": "insonorizado" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial para negociar reglas claras en viviendas compartidas.",
+    "grammar": null,
+    "vocab": "privacy"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal después de 'would sooner + sujeto distinto'.",
+    "content": {
+      "incorrect_sentence": "She'd sooner her hosts aren't so overly formal, even though they're hospitable.",
+      "hint": "Con sujeto distinto ('her hosts'), 'would sooner' exige pasado irreal, no presente ('aren't')."
+    },
+    "answer": "She'd sooner her hosts weren't so overly formal, even though they're hospitable.",
+    "accepted_answers": [
+      "She would sooner her hosts weren't so overly formal, even though they're hospitable.",
+      "She'd sooner her hosts were not so overly formal, even though they're hospitable."
+    ],
+    "explanation_md": "**Would sooner + sujeto distinto** sigue exactamente la misma regla que *would rather*: exige **weren't** (*Past Simple*).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "hospitable"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Preferiría que no te entrometieras en mi espacio de trabajo sin preguntar.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Preferiría que no te entrometieras en mi espacio de trabajo sin preguntar."
+    },
+    "answer": "I'd rather you didn't intrude on my workspace without asking.",
+    "accepted_answers": [
+      "I would rather you didn't intrude on my workspace without asking.",
+      "I'd rather you did not intrude on my workspace without asking.",
+      "I'd sooner you didn't intrude on my workspace without asking."
+    ],
+    "explanation_md": "**Intrude on** (*entrometerse en*) se conjuga en **Past Simple negativo** (**didn't intrude**) tras **I'd rather you**.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "intrude"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la regla básica de convivencia.",
+    "content": {
+      "audio_text": "Most flatmates would rather everyone respected each other's privacy.",
+      "audio_asset_id": null,
+      "hint": "Most flatmates would rather + everyone + Past Simple"
+    },
+    "answer": "Most flatmates would rather everyone respected each other's privacy.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **would rather everyone**, el verbo **respected** adopta el pasado irreal.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "privacy"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la frase para lamentar lo que otra persona hizo ayer.",
+    "content": {
+      "sentence": "I'd sooner you ___ us yesterday before signing a mutual agreement with the agency.",
+      "hint": "preferencia sobre un hecho ya ocurrido en el pasado",
+      "options": ["had consulted", "consulted", "consult", "would consult"]
+    },
+    "answer": "had consulted",
+    "accepted_answers": [],
+    "explanation_md": "Cuando lamentamos lo que **otra persona hizo ayer**, **would rather / sooner** exige **Past Perfect** (**had consulted**).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "mutual"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe lamentando una acción pasada ajena usando la palabra clave en mayúsculas (comienza con 'I would...'):",
+    "content": {
+      "original_sentence": "It's a pity you didn't notify me before canceling the internet service.",
+      "keyword": "SOONER"
+    },
+    "answer": "I would sooner you had notified me before canceling the internet service.",
+    "accepted_answers": [
+      "I would sooner you'd notified me before canceling the internet service.",
+      "I would sooner you had notified me before cancelling the internet service."
+    ],
+    "explanation_md": "Para un reproche sobre el **pasado** de otro sujeto (*you*), usamos **I would sooner + you + had + participio**.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "notify"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para lamentar que el propietario no instalara aislamiento.",
+    "content": {
+      "words": ["landlord", "would", "had", "soundproof", "the", "installed", "We", "windows", "rather"],
+      "translation": "Habríamos preferido que el propietario hubiera instalado ventanas insonorizadas."
+    },
+    "answer": "We would rather the landlord had installed soundproof windows",
+    "accepted_answers": [],
+    "explanation_md": "**Would rather + the landlord + had installed** expresa lo que preferíamos que hubiera ocurrido en el pasado.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "soundproof"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la petición sobre mudanza y selecciona la oración correcta.",
+    "content": {
+      "audio_text": "I'd rather you notified the building supervisor before moving heavy furniture.",
+      "options": [
+        "I'd rather you notified the building supervisor before moving heavy furniture.",
+        "I'd rather you notify the building supervisor before moving heavy furniture.",
+        "I'd rather you to notify the building supervisor before moving heavy furniture."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I'd rather you notified the building supervisor before moving heavy furniture.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque se refiera a una acción futura, al cambiar de sujeto (*I -> you*) usamos **notified** (*Past Simple*).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "notify"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar negativo después de 'I'd rather you'.",
+    "content": {
+      "incorrect_sentence": "Honestly, I'd rather you don't split the group right before the final tour.",
+      "hint": "El negativo tras 'I'd rather + otro sujeto' requiere auxiliar pasado ('didn't')."
+    },
+    "answer": "Honestly, I'd rather you didn't split the group right before the final tour.",
+    "accepted_answers": [
+      "Honestly, I would rather you didn't split the group right before the final tour.",
+      "Honestly, I'd rather you did not split the group right before the final tour."
+    ],
+    "explanation_md": "Nunca uses *don't* después de **I'd rather you**; la forma correcta es **didn't split**.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "split"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Preferiríamos que nuestros anfitriones no hubieran gastado tanto por ser hospitalarios.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Preferiríamos que nuestros anfitriones no hubieran gastado tanto por ser hospitalarios."
+    },
+    "answer": "We'd rather our hosts hadn't spent so much to be hospitable.",
+    "accepted_answers": [
+      "We would rather our hosts hadn't spent so much to be hospitable.",
+      "We'd rather our hosts had not spent so much to be hospitable.",
+      "We'd sooner our hosts hadn't spent so much to be hospitable."
+    ],
+    "explanation_md": "Al referirse a un gasto pasado de terceros, usamos **We'd rather our hosts hadn't spent**.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "hospitable"
+  },
+  {
+    "lesson_slug": "b2-u4-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre un acuerdo pasado.",
+    "content": {
+      "audio_text": "Both families would sooner they had reached a mutual compromise earlier.",
+      "audio_asset_id": null,
+      "hint": "Both families would sooner + Past Perfect"
+    },
+    "answer": "Both families would sooner they had reached a mutual compromise earlier.",
+    "accepted_answers": [],
+    "explanation_md": "**Would sooner they had reached** expresa preferencia sobre algo que debería haber sucedido antes.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "mutual"
+  },
+
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la comparación irreal sobre una actitud prepotente.",
+    "content": {
+      "sentence": "He cuts ahead of the queue as if he ___ more entitled than everyone else.",
+      "hint": "comparación claramente irreal en el presente",
+      "options": ["were", "is", "will be", "has been"]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "Tras **as if / as though**, cuando la situación es claramente ficticia o exagerada en el presente, usamos **Past Simple** o **were**.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "entitled"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'as though' y la palabra clave en mayúsculas (comienza con 'She gives...'):",
+    "content": {
+      "original_sentence": "She gives orders around the office, though in reality she isn't the owner.",
+      "keyword": "THOUGH"
+    },
+    "answer": "She gives orders around the office as though she owned the place.",
+    "accepted_answers": [
+      "She gives orders around the office as though she were the owner.",
+      "She gives orders around the office as though she owned it."
+    ],
+    "explanation_md": "**As though + Past Simple** (**owned / were**) señala que la apariencia es falsa en la realidad actual.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "own"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para criticar una conducta arrogante en la vía pública.",
+    "content": {
+      "words": ["owned", "the", "as", "arrogant", "That", "acts", "he", "if", "street", "driver"],
+      "translation": "Ese conductor arrogante actúa como si fuera dueño de la calle."
+    },
+    "answer": "That arrogant driver acts as if he owned the street",
+    "accepted_answers": [],
+    "explanation_md": "**Acts as if he owned** contrapone el presente real (*acts*) con la ficción irreal (*owned*).",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "arrogant"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la descripción sobre la respuesta de un funcionario y elige la opción exacta.",
+    "content": {
+      "audio_text": "The official shrugged and behaved as though the crisis left him completely indifferent.",
+      "options": [
+        "The official shrugged and behaved as though the crisis left him completely indifferent.",
+        "The official shrugged and behaved as though the crisis leaves him completely indifferent.",
+        "The official shrugged and behaves as though the crisis will leave him indifferent."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The official shrugged and behaved as though the crisis left him completely indifferent.",
+    "accepted_answers": [],
+    "explanation_md": "**Behaved as though ... left** mantiene la distancia irreal respecto a la actitud fingida.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "indifferent"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término sobre actitudes y vida urbana con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "entitled", "es": "con derecho a todo" },
+        { "en": "glare", "es": "mirar con furia" },
+        { "en": "municipality", "es": "municipio o ayuntamiento" },
+        { "en": "congestion", "es": "congestión de tráfico" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para describir conflictos cívicos y problemas urbanos.",
+    "grammar": null,
+    "vocab": "congestion"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para una comparación irreal sobre un hecho pasado.",
+    "content": {
+      "incorrect_sentence": "He glared at the cyclist as if the cyclist has damaged his car on purpose.",
+      "hint": "Cuando 'as if' se refiere a una acción anterior en el pasado, exige Past Perfect."
+    },
+    "answer": "He glared at the cyclist as if the cyclist had damaged his car on purpose.",
+    "accepted_answers": [
+      "He glared at the cyclist as if he had damaged his car on purpose."
+    ],
+    "explanation_md": "Si la suposición irreal es **anterior** a la acción principal (*glared*), se usa **as if + Past Perfect** (**had damaged**).",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "glare"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella se encogió de hombros como si nada importante hubiera pasado.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella se encogió de hombros como si nada importante hubiera pasado."
+    },
+    "answer": "She shrugged as if nothing important had happened.",
+    "accepted_answers": [
+      "She shrugged as though nothing important had happened.",
+      "She shrugged her shoulders as if nothing important had happened."
+    ],
+    "explanation_md": "*Como si nada hubiera pasado* equivale exactamente a **as if / as though nothing ... had happened**.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "shrug"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta sobre evasión urbana.",
+    "content": {
+      "audio_text": "Why do they pretend as though the traffic problem didn't exist?",
+      "audio_asset_id": null,
+      "hint": "Why do they pretend as though + Past Simple negativo"
+    },
+    "answer": "Why do they pretend as though the traffic problem didn't exist?",
+    "accepted_answers": [
+      "Why do they pretend as though the traffic problem did not exist?"
+    ],
+    "explanation_md": "**Pretend as though + didn't exist** marca que el problema claramente sí existe en la realidad.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "pretend"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma que expresa preferencia sobre una decisión municipal del pasado.",
+    "content": {
+      "sentence": "Commuters would rather the municipality ___ in tram lines last decade instead of widening highways.",
+      "hint": "preferencia sobre una decisión pasada ('last decade') de otro sujeto",
+      "options": ["had invested", "invests", "would invest", "is investing"]
+    },
+    "answer": "had invested",
+    "accepted_answers": [],
+    "explanation_md": "Con un sujeto distinto (*the municipality*) y referencia pasada (*last decade*), **would rather** exige **Past Perfect** (**had invested**).",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "municipality"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar qué preferirían los vecinos que hiciera el ayuntamiento.",
+    "content": {
+      "words": ["sooner", "local", "the", "cycling", "upgraded", "Residents", "infrastructure", "would", "council"],
+      "translation": "Los vecinos preferirían que el ayuntamiento mejorara la infraestructura ciclista local."
+    },
+    "answer": "Residents would sooner the council upgraded local cycling infrastructure",
+    "accepted_answers": [],
+    "explanation_md": "**Would sooner + the council + upgraded** (*Past Simple*) expresa preferencia presente/futura sobre la acción de la autoridad.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "infrastructure"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre el tráfico y elige la oración exacta.",
+    "content": {
+      "audio_text": "Some commuters talk as if urban congestion were effortless to eliminate overnight.",
+      "options": [
+        "Some commuters talk as if urban congestion were effortless to eliminate overnight.",
+        "Some commuters talk as if urban congestion is effortless to eliminate overnight.",
+        "Some commuters talked as if urban congestion will be effortless to eliminate overnight."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Some commuters talk as if urban congestion were effortless to eliminate overnight.",
+    "accepted_answers": [],
+    "explanation_md": "El uso de **were** tras **as if** subraya que eliminar la congestión de la noche a la mañana es completamente irreal.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "congestion"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para expresar una ficción respecto a un momento anterior.",
+    "content": {
+      "incorrect_sentence": "They acted as though they never saw the no-parking sign before.",
+      "hint": "Para referirte a algo anterior a 'acted', usa Past Perfect tras 'as though'."
+    },
+    "answer": "They acted as though they had never seen the no-parking sign before.",
+    "accepted_answers": [
+      "They acted as though they'd never seen the no-parking sign before."
+    ],
+    "explanation_md": "**Acted as though + had never seen** aclara que fingían no haber visto la señal previamente.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "pretend"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Preferiría que el director no hablara de forma tan arrogante en las reuniones.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Preferiría que el director no hablara de forma tan arrogante en las reuniones."
+    },
+    "answer": "I'd rather the director didn't speak so arrogantly in meetings.",
+    "accepted_answers": [
+      "I would rather the director didn't speak so arrogantly in meetings.",
+      "I'd rather the director did not speak so arrogantly in meetings.",
+      "I'd rather the director didn't talk so arrogantly in meetings."
+    ],
+    "explanation_md": "Tras **I'd rather + otro sujeto** (*the director*), la preferencia presente negativa usa **didn't speak**.",
+    "grammar": "b2-would-rather-sooner-different-subject",
+    "vocab": "arrogant"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la observación crítica sobre obras públicas.",
+    "content": {
+      "audio_text": "Politicians sometimes speak as if aging infrastructure repaired itself.",
+      "audio_asset_id": null,
+      "hint": "Politicians sometimes speak as if + Past Simple"
+    },
+    "answer": "Politicians sometimes speak as if aging infrastructure repaired itself.",
+    "accepted_answers": [
+      "Politicians sometimes speak as if ageing infrastructure repaired itself."
+    ],
+    "explanation_md": "**As if ... repaired itself** usa el pasado irreal para ironizar sobre promesas poco realistas.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "infrastructure"
+  },
+  {
+    "lesson_slug": "b2-u4-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la crónica sobre la audiencia vecinal de movilidad y responde las preguntas.",
+    "content": {
+      "passage_md": "Tuesday's town hall on downtown **congestion** grew heated within minutes. When a consultant claimed widening the ring road would solve delays permanently, commuters reacted **as if** he **had proposed** magic rather than engineering. Next, a representative from the **municipality** **shrugged** and answered **as though** aging **infrastructure** **were** solely the residents' fault. Several **entitled** motorists even spoke **as if** they **owned** public curb space. Afterward, neighborhood delegates told reporters they **would rather** the council **invested** in night buses immediately, and **would sooner** planners **had consulted** cyclists before approving last spring's budget.",
+      "questions": [
+        {
+          "prompt": "Why did commuters react negatively to the consultant's highway proposal?",
+          "options": [
+            "They felt his solution sounded unrealistic and detached from real traffic problems.",
+            "They wanted the ring road widened even further without night buses.",
+            "They believed the consultant owned several public parking garages."
+          ],
+          "answer": "They felt his solution sounded unrealistic and detached from real traffic problems."
+        },
+        {
+          "prompt": "What did the municipality representative's attitude suggest?",
+          "options": [
+            "He acted as though residents were to blame for poor public infrastructure.",
+            "He apologized and promised to resign before Friday.",
+            "He praised cyclists for designing last spring's budget."
+          ],
+          "answer": "He acted as though residents were to blame for poor public infrastructure."
+        },
+        {
+          "prompt": "What do neighborhood delegates wish planners had done earlier?",
+          "options": [
+            "Consulted cyclists before passing last spring's budget.",
+            "Eliminated night buses to protect curb parking.",
+            "Ignored public infrastructure complaints until next year."
+          ],
+          "answer": "Consulted cyclists before passing last spring's budget."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra **as if / as though + Past Simple / were / Past Perfect** para actitudes irreales y **would rather / sooner + otro sujeto** para preferencias presentes y pasadas.",
+    "grammar": "b2-as-if-as-though-unreal",
+    "vocab": "municipality"
   }
 ]

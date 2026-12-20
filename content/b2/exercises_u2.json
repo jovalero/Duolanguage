@@ -87,6 +87,177 @@
     "grammar": null,
     "vocab": "eyewitness"
   },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La gente hacía fila tranquilamente hasta que estalló un alboroto repentino cerca de la puerta.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La gente hacía fila tranquilamente hasta que estalló un alboroto repentino cerca de la puerta."
+    },
+    "answer": "People were queuing calmly until a sudden commotion broke out near the gate.",
+    "accepted_answers": [
+      "People were waiting in line calmly until a sudden commotion broke out near the gate.",
+      "People were lining up calmly until a sudden commotion broke out near the gate."
+    ],
+    "explanation_md": "**Were queuing calmly** describe la escena continua de fondo interrumpida por un suceso puntual en **Past Simple** (**broke out**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "commotion"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal de la escena de fondo mientras estallaron los aplausos.",
+    "content": {
+      "incorrect_sentence": "Cheers erupted across the square while the band still tuned its instruments.",
+      "hint": "La acción de fondo simultánea con 'while' debe ir en Past Continuous."
+    },
+    "answer": "Cheers erupted across the square while the band was still tuning its instruments.",
+    "accepted_answers": [
+      "Cheers erupted across the square while the band were still tuning its instruments."
+    ],
+    "explanation_md": "Tras **while**, una acción duradera que sirve de telón de fondo requiere **Past Continuous** (**was still tuning**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "erupt"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el fragmento sobre una redacción de noticias y escríbelo exactamente.",
+    "content": {
+      "audio_text": "Reporters were drafting the front-page headline when the second bulletin arrived.",
+      "audio_asset_id": null,
+      "hint": "Past Continuous ('were drafting') + 'headline' + Past Simple"
+    },
+    "answer": "Reporters were drafting the front-page headline when the second bulletin arrived.",
+    "accepted_answers": [
+      "Reporters were drafting the front page headline when the second bulletin arrived."
+    ],
+    "explanation_md": "**Were drafting** marca la tarea en progreso interrumpida por la llegada del boletín (**arrived**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "headline"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma adecuada para el telón de fondo previo a la evacuación.",
+    "content": {
+      "sentence": "Villagers ___ peacefully when rising floodwaters forced them to flee.",
+      "hint": "escena tranquila en progreso antes de la interrupción",
+      "options": ["were sleeping", "slept", "had been slept", "are sleeping"]
+    },
+    "answer": "were sleeping",
+    "accepted_answers": [],
+    "explanation_md": "El **Past Continuous** (**were sleeping**) establece la calma previa justo antes de que las aguas los obligaran a huir (**forced**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "flee"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir la búsqueda al amanecer.",
+    "content": {
+      "words": ["were", "for", "searching", "desperately", "Crews", "when", "survivors", "broke", "dawn"],
+      "translation": "Los equipos estaban buscando desesperadamente sobrevivientes cuando amaneció."
+    },
+    "answer": "Crews were desperately searching for survivors when dawn broke",
+    "accepted_answers": [],
+    "explanation_md": "El adverbio **desperately** se ubica naturalmente entre el auxiliar **were** y el participio presente **searching**.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "desperately"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre un relato histórico y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "The local chronicle described how residents rebuilt the town after the fire.",
+      "options": [
+        "The local chronicle described how residents rebuilt the town after the fire.",
+        "The local chronicle was describing how residents rebuild the town after the fire.",
+        "The local chronicle has described how residents were rebuilding the town after the fire."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The local chronicle described how residents rebuilt the town after the fire.",
+    "accepted_answers": [],
+    "explanation_md": "Dos acciones principales cerradas en la narración van en **Past Simple** (**described**, **rebuilt**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "chronicle"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'erupted' para mostrar la interrupción repentina durante una escena en curso (comienza con 'While the mayor...'):",
+    "content": {
+      "original_sentence": "The mayor was halfway through his speech, and suddenly loud protests started in the hall.",
+      "keyword": "ERUPTED"
+    },
+    "answer": "While the mayor was giving his speech, loud protests suddenly erupted in the hall.",
+    "accepted_answers": [
+      "While the mayor was speaking, loud protests suddenly erupted in the hall.",
+      "While the mayor was giving his speech, loud protests erupted in the hall."
+    ],
+    "explanation_md": "Combinamos **While + Past Continuous** (*was giving his speech*) con **erupted** en Past Simple para el estallido súbito.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "erupt"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal cuando dos acciones ocurren una inmediatamente después de la otra.",
+    "content": {
+      "incorrect_sentence": "The alarm rang and guests were fleeing through the side exit immediately.",
+      "hint": "Una secuencia rápida de hechos principales usa Past Simple en ambos verbos."
+    },
+    "answer": "The alarm rang and guests fled through the side exit immediately.",
+    "accepted_answers": [],
+    "explanation_md": "Para eventos sucesivos que hacen avanzar la trama (*sonó la alarma y huyeron*), usamos **Past Simple** (**rang ... fled**), evitando el participio irregular incorrecto.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "flee"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los operadores intentaban desesperadamente restablecer la señal mientras caía la nieve.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los operadores intentaban desesperadamente restablecer la señal mientras caía la nieve."
+    },
+    "answer": "Operators were desperately trying to restore the signal while snow was falling.",
+    "accepted_answers": [
+      "The operators were desperately trying to restore the signal while snow was falling.",
+      "Operators were desperately trying to restore the signal while it was snowing."
+    ],
+    "explanation_md": "Dos acciones simultáneas en progreso en el pasado van ambas en **Past Continuous** (**were desperately trying ... while snow was falling**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "desperately"
+  },
+  {
+    "lesson_slug": "b2-u2-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha la frase sobre el incidente en el teatro y escríbelo con exactitud.",
+    "content": {
+      "audio_text": "Guards heard a brief commotion backstage while the orchestra was playing the overture.",
+      "audio_asset_id": null,
+      "hint": "Past Simple ('heard') + 'commotion' + Past Continuous"
+    },
+    "answer": "Guards heard a brief commotion backstage while the orchestra was playing the overture.",
+    "accepted_answers": [],
+    "explanation_md": "**Heard** introduce el suceso puntual en medio de la música continua (**was playing**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "commotion"
+  },
 
   {
     "lesson_slug": "b2-u2-l2",
@@ -177,6 +348,178 @@
     "explanation_md": "La desaparición sucedió semanas **antes** de *opened* y *realized*, por lo que usamos **had vanished**.",
     "grammar": "b2-narrative-past-continuous-perfect",
     "vocab": "turn out"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de investigación histórica y archivos con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "archive", "es": "archivo histórico o documental" },
+        { "en": "manuscript", "es": "manuscrito" },
+        { "en": "conceal", "es": "ocultar o esconder" },
+        { "en": "uncover", "es": "destapar o descubrir" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario muy habitual en reportajes de investigación, reseñas y textos de nivel B2.",
+    "grammar": null,
+    "vocab": "archive"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para aclarar qué desapareció antes del inventario.",
+    "content": {
+      "words": ["letters", "had", "inventory", "vanished", "the", "Several", "before"],
+      "translation": "Varias cartas habían desaparecido antes del inventario."
+    },
+    "answer": "Several letters had vanished before the inventory",
+    "accepted_answers": [],
+    "explanation_md": "**Had vanished** marca el suceso previo al punto de referencia pasado (*the inventory*).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "vanish"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el hallazgo periodístico y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Leaked memos showed that officials had concealed the true casualty count.",
+      "options": [
+        "Leaked memos showed that officials had concealed the true casualty count.",
+        "Leaked memos were showing that officials conceal the true casualty count.",
+        "Leaked memos showed that officials had been concealing the true casualty count yesterday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Leaked memos showed that officials had concealed the true casualty count.",
+    "accepted_answers": [],
+    "explanation_md": "El ocultamiento (**had concealed**) fue anterior a que los documentos lo revelaran (**showed**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "conceal"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración combinando un descubrimiento con el tiempo pasado anterior.",
+    "content": {
+      "sentence": "Investigative journalists ___ letters that had been sealed for fifty years.",
+      "hint": "acción principal del hallazgo en Past Simple",
+      "options": ["uncovered", "had uncovered", "were uncovering", "have uncovered"]
+    },
+    "answer": "uncovered",
+    "accepted_answers": [],
+    "explanation_md": "El hallazgo (**uncovered**) va en Past Simple como evento principal, mientras que el estado anterior (**had been sealed**) va en Past Perfect.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "uncover"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el orden temporal en esta escena de biblioteca.",
+    "content": {
+      "incorrect_sentence": "Librarians discovered that an assistant misfiled the medieval manuscript two years earlier.",
+      "hint": "El error de archivo ocurrió dos años ANTES del descubrimiento."
+    },
+    "answer": "Librarians discovered that an assistant had misfiled the medieval manuscript two years earlier.",
+    "accepted_answers": [],
+    "explanation_md": "Con la referencia **two years earlier** respecto a *discovered*, es obligatorio usar **Past Perfect** (**had misfiled**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "manuscript"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La corresponsal reveló hechos que nunca se habían publicado anteriormente.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La corresponsal reveló hechos que nunca se habían publicado anteriormente."
+    },
+    "answer": "The correspondent revealed facts that had never previously been published.",
+    "accepted_answers": [
+      "The correspondent revealed facts that had never been published previously.",
+      "The reporter revealed facts that had never previously been published."
+    ],
+    "explanation_md": "Con **never previously** referido a todo el tiempo anterior a *revealed*, corresponde **Past Perfect pasivo** (**had never previously been published**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "previously"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'archive' y Past Perfect para resaltar la acción completada antes de la reapertura (comienza con 'By the time...'):",
+    "content": {
+      "original_sentence": "Historians finished digitizing the photo archive before the museum reopened.",
+      "keyword": "ARCHIVE"
+    },
+    "answer": "By the time the museum reopened, historians had digitized the photo archive.",
+    "accepted_answers": [
+      "By the time the museum reopened, historians had finished digitizing the photo archive.",
+      "Before the museum reopened, historians had digitized the photo archive."
+    ],
+    "explanation_md": "**By the time + Past Simple** combinado con **had digitized** deja claro qué ocurrió en primer lugar.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "archive"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 13,
+    "type": "dictation",
+    "prompt": "Escucha el misterio histórico y escribe la oración completa en inglés.",
+    "content": {
+      "audio_text": "Nobody could explain why the original maps had vanished from the vault.",
+      "audio_asset_id": null,
+      "hint": "'had vanished' (Past Perfect) + 'vault'"
+    },
+    "answer": "Nobody could explain why the original maps had vanished from the vault.",
+    "accepted_answers": [],
+    "explanation_md": "La desaparición previa de los mapas se expresa con **had vanished** respecto a *could explain*.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "vanish"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar que el testigo no había declarado antes.",
+    "content": {
+      "words": ["not", "spoken", "previously", "had", "witness", "to", "The", "investigators"],
+      "translation": "El testigo no había hablado previamente con los investigadores."
+    },
+    "answer": "The witness had not spoken previously to investigators",
+    "accepted_answers": ["The witness had not previously spoken to investigators"],
+    "explanation_md": "El adverbio **previously** refuerza el salto atrás propio del **Past Perfect** (**had not spoken**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "previously"
+  },
+  {
+    "lesson_slug": "b2-u2-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión de la auditoría y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Once investigators uncovered the hidden ledger, the whole scheme quickly collapsed.",
+      "options": [
+        "Once investigators uncovered the hidden ledger, the whole scheme quickly collapsed.",
+        "Once investigators were uncovering the hidden ledger, the whole scheme had quickly collapsed.",
+        "Once investigators uncover the hidden ledger, the whole scheme quickly collapsed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Once investigators uncovered the hidden ledger, the whole scheme quickly collapsed.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **Once** indica una secuencia cronológica clara sin ambigüedad, dos **Past Simple** seguidos son totalmente naturales.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "uncover"
   },
 
   {
@@ -275,24 +618,733 @@
   {
     "lesson_slug": "b2-u2-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una crónica breve (80–140 palabras) sobre un viaje accidentado, un corte eléctrico inesperado o un descubrimiento sorprendente. Asegúrate de combinar los cuatro tiempos narrativos para ordenar qué estaba ocurriendo, qué había pasado antes y cómo se resolvió.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los inspectores llevaban semanas realizando una revisión exhaustiva antes de publicar sus conclusiones.",
     "content": {
-      "rubric_focus": [
-        "Uso coordinado de Past Simple, Past Continuous, Past Perfect Simple y Past Perfect Continuous",
-        "Marcadores temporales precisos (by the time, prior to, while, suddenly)",
-        "Vocabulario narrativo B2 (unfold, stranded, chaos, turn out, thorough, aftermath)",
-        "Cohesión narrativa y ritmo atractivo"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Last November, I was waiting for a late flight in Lisbon when a sudden storm plunged the airport into chaos. Heavy winds had been battering the coast all afternoon, and airlines had already called off a dozen regional routes prior to our boarding time. Hundreds of tired travelers were left stranded near the gates as rumors unfolded. By the time technicians restored the main screens, we had been sitting on our suitcases for five hours. Fortunately, it turned out that the crew had arranged hotel vouchers and shuttle buses for everyone, bringing order after a thoroughly exhausting night."
+      "direction": "es-en",
+      "source_text": "Los inspectores llevaban semanas realizando una revisión exhaustiva antes de publicar sus conclusiones."
+    },
+    "answer": "Inspectors had been conducting a thorough review for weeks before publishing their findings.",
+    "accepted_answers": [
+      "The inspectors had been conducting a thorough review for weeks before publishing their findings.",
+      "Inspectors had been carrying out a thorough review for weeks before publishing their findings.",
+      "The inspectors had been carrying out a thorough review for weeks before they published their findings."
+    ],
+    "explanation_md": "'Llevaban + tiempo + gerundio antes de un hecho pasado' se expresa con **Past Perfect Continuous** (**had been conducting / carrying out ... for weeks**).",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "thorough"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de relatos de rescate y expediciones con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "expedition", "es": "expedición" },
+        { "en": "reconstruct", "es": "reconstruir" },
+        { "en": "hardship", "es": "penuria o adversidad" },
+        { "en": "relentless", "es": "implacable o incesante" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Observa cómo la muestra entrelaza **was waiting** (escena), **plunged** (evento), **had been battering / had been sitting** (duración previa) y **had already called off** (acción anterior completada).",
+    "explanation_md": "Este vocabulario permite describir esfuerzos prolongados y condiciones adversas con precisión B2.",
+    "grammar": null,
+    "vocab": "expedition"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa destacando cuánto tiempo llevaba avanzando la expedición antes del hallazgo.",
+    "content": {
+      "sentence": "The polar expedition ___ for six weeks before spotting the sheltered ridge.",
+      "hint": "duración continua previa a un evento pasado",
+      "options": ["had been trekking", "has been trekking", "was trekked", "treks"]
+    },
+    "answer": "had been trekking",
+    "accepted_answers": [],
+    "explanation_md": "Para enfatizar el esfuerzo sostenido durante seis semanas hasta el momento pasado en que divisaron la cresta, usamos **had been trekking**.",
     "grammar": "b2-past-perfect-continuous-background",
-    "vocab": "thorough"
+    "vocab": "expedition"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento sobre arqueología y elige la oración exacta.",
+    "content": {
+      "audio_text": "Archaeologists had been reconstructing the mosaic for months before visitors arrived.",
+      "options": [
+        "Archaeologists had been reconstructing the mosaic for months before visitors arrived.",
+        "Archaeologists have been reconstructing the mosaic for months before visitors arrived.",
+        "Archaeologists were reconstructing the mosaic since months before visitors had arrived."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Archaeologists had been reconstructing the mosaic for months before visitors arrived.",
+    "accepted_answers": [],
+    "explanation_md": "**Had been reconstructing ... for months** enlaza una labor continua con el límite pasado (*before visitors arrived*).",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "reconstruct"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha la crónica minera y escribe la oración exacta en inglés.",
+    "content": {
+      "audio_text": "Miners had been enduring freezing conditions for days when the shaft finally opened.",
+      "audio_asset_id": null,
+      "hint": "Past Perfect Continuous ('had been enduring') + 'when'"
+    },
+    "answer": "Miners had been enduring freezing conditions for days when the shaft finally opened.",
+    "accepted_answers": [],
+    "explanation_md": "**Had been enduring** muestra la resistencia prolongada hasta que se abrió el pozo (**opened**).",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "endure"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para narrar las dificultades que enfrentaron los colonos.",
+    "content": {
+      "words": ["severe", "winter", "during", "faced", "first", "Early", "settlers", "hardship", "their"],
+      "translation": "Los primeros colonos enfrentaron severas penurias durante su primer invierno."
+    },
+    "answer": "Early settlers faced severe hardship during their first winter",
+    "accepted_answers": [],
+    "explanation_md": "Para un hecho histórico cerrado sin foco en continuidad previa inmediata, **Past Simple** (**faced**) es la opción directa.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "hardship"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal cuando hay una duración continua previa a una escena pasada.",
+    "content": {
+      "incorrect_sentence": "Relentless winds were battering the harbor walls all night, so the pier was flooded at dawn.",
+      "hint": "Si el viento azotó durante toda la noche ANTES del amanecer, usa Past Perfect Continuous para explicar la causa."
+    },
+    "answer": "Relentless winds had been battering the harbor walls all night, so the pier was flooded at dawn.",
+    "accepted_answers": [],
+    "explanation_md": "Para explicar la **causa prolongada previa** del estado observado al amanecer (*was flooded at dawn*), usamos **had been battering**.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "relentless"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los residentes habían estado soportando cortes de energía durante toda la semana.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los residentes habían estado soportando cortes de energía durante toda la semana."
+    },
+    "answer": "Residents had been enduring power outages all week.",
+    "accepted_answers": [
+      "The residents had been enduring power outages all week.",
+      "Residents had been enduring power cuts all week.",
+      "The residents had been enduring power cuts for the whole week."
+    ],
+    "explanation_md": "'Habían estado + gerundio' corresponde directamente a **had been enduring** en **Past Perfect Continuous**.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "endure"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige entre Past Perfect Simple y Continuous al mencionar una cantidad cerrada.",
+    "content": {
+      "sentence": "By midnight, the forensics team ___ three crucial scenes from the witnesses' notes.",
+      "hint": "resultado cuantificable cerrado ('three crucial scenes')",
+      "options": ["had reconstructed", "had been reconstructing", "reconstructs", "was reconstructing"]
+    },
+    "answer": "had reconstructed",
+    "accepted_answers": [],
+    "explanation_md": "Al especificar un logro numérico concreto (**three crucial scenes**), usamos **Past Perfect Simple** (**had reconstructed**), no Continuous.",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "reconstruct"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte meteorológico retrospectivo y elige la opción exacta.",
+    "content": {
+      "audio_text": "Relentless heat had been drying out the valley for months prior to the wildfire.",
+      "options": [
+        "Relentless heat had been drying out the valley for months prior to the wildfire.",
+        "Relentless heat has been drying out the valley for months prior to the wildfire.",
+        "Relentless heat had dried out the valley since months prior to the wildfire."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Relentless heat had been drying out the valley for months prior to the wildfire.",
+    "accepted_answers": [],
+    "explanation_md": "**Had been drying out ... for months** explica el proceso gradual previo al incendio.",
+    "grammar": "b2-past-perfect-continuous-background",
+    "vocab": "relentless"
+  },
+  {
+    "lesson_slug": "b2-u2-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa sobre cómo superaron la adversidad.",
+    "content": {
+      "audio_text": "Few outsiders knew how much hardship the crew had endured during the crossing.",
+      "audio_asset_id": null,
+      "hint": "Past Perfect Simple ('had endured') + 'hardship'"
+    },
+    "answer": "Few outsiders knew how much hardship the crew had endured during the crossing.",
+    "accepted_answers": [],
+    "explanation_md": "**Had endured** ubica las penurias de la travesía con anterioridad al momento en que otros lo supieron (**knew**).",
+    "grammar": "b2-narrative-past-continuous-perfect",
+    "vocab": "hardship"
+  },
+
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura válida para expresar un estado o hábito de épocas pasadas.",
+    "content": {
+      "sentence": "In that era, urgent dispatches ___ travel across the Atlantic by steamship.",
+      "hint": "costumbre o realidad de antaño",
+      "options": ["used to", "use to", "were used to", "would to"]
+    },
+    "answer": "used to",
+    "accepted_answers": [],
+    "explanation_md": "**Used to + infinitivo** describe costumbres o situaciones pasadas ya terminadas; cuidado con *use to* sin *d* en afirmativas y con *were used to + -ing* (estar acostumbrado).",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "era"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe evocando una acción repetida del pasado con 'would' (comienza con 'Years ago, villagers...'):",
+    "content": {
+      "original_sentence": "Years ago, villagers regularly celebrated the harvest custom together in the main square.",
+      "keyword": "WOULD"
+    },
+    "answer": "Years ago, villagers would celebrate the harvest custom together in the main square.",
+    "accepted_answers": [
+      "Years ago, villagers would regularly celebrate the harvest custom together in the main square."
+    ],
+    "explanation_md": "Cuando ya existe un marco temporal pasado (*Years ago*) y el verbo expresa una **acción repetida**, **would + infinitivo** aporta un tono nostálgico natural.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "custom"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para evocar reuniones dominicales de antaño.",
+    "content": {
+      "words": ["plaza", "every", "gather", "Neighbors", "on", "would", "the", "Sunday"],
+      "translation": "Los vecinos solían reunirse en la plaza cada domingo."
+    },
+    "answer": "Neighbors would gather on the plaza every Sunday",
+    "accepted_answers": [],
+    "explanation_md": "**Gather** es una acción dinámica repetida, por lo que **would gather** funciona perfectamente.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "gather"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el recuerdo sobre oficios tradicionales y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Artisan guilds used to hand down weaving techniques within the same family.",
+      "options": [
+        "Artisan guilds used to hand down weaving techniques within the same family.",
+        "Artisan guilds use to hand down weaving techniques within the same family.",
+        "Artisan guilds were used to hand down weaving techniques within the same family."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Artisan guilds used to hand down weaving techniques within the same family.",
+    "accepted_answers": [],
+    "explanation_md": "**Used to hand down** (*solían transmitir*) describe una práctica histórica que ya no es habitual.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "hand down"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada palabra vinculada a tradiciones y memoria con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "heritage", "es": "patrimonio o herencia cultural" },
+        { "en": "reminisce", "es": "rememorar con nostalgia" },
+        { "en": "bygone", "es": "pasado o de antaño" },
+        { "en": "telegraph", "es": "telégrafo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Este vocabulario aparece con frecuencia en ensayos culturales y narraciones nostálgicas de nivel B2.",
+    "grammar": null,
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error al usar 'would' con un verbo de estado pasado.",
+    "content": {
+      "incorrect_sentence": "Our town would have a tiny museum that preserved local heritage before the flood.",
+      "hint": "'Would' NO puede usarse con verbos de estado como 'have / live / own / be'."
+    },
+    "answer": "Our town used to have a tiny museum that preserved local heritage before the flood.",
+    "accepted_answers": [
+      "Our town had a tiny museum that preserved local heritage before the flood."
+    ],
+    "explanation_md": "**Have** (posesión o existencia) es un verbo de estado; por eso solo podemos usar **used to have** o **had**, nunca *would have* para hábitos pasados.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Ella recordaba vívidamente cómo solía sonar el campanario al mediodía.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ella recordaba vívidamente cómo solía sonar el campanario al mediodía."
+    },
+    "answer": "She vividly recalled how the bell tower used to chime at noon.",
+    "accepted_answers": [
+      "She vividly remembered how the bell tower used to ring at noon.",
+      "She vividly recalled how the bell tower would chime at noon.",
+      "She vividly remembered how the bell tower used to chime at noon."
+    ],
+    "explanation_md": "El adverbio **vividly** refuerza la memoria sensorial, y **used to chime / would chime** expresa la rutina sonora del pasado.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "vividly"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha el dato histórico sobre prensa y escríbelo exactamente en inglés.",
+    "content": {
+      "audio_text": "Before telephones existed, editors used to receive urgent dispatches by telegraph.",
+      "audio_asset_id": null,
+      "hint": "'used to receive' + 'telegraph'"
+    },
+    "answer": "Before telephones existed, editors used to receive urgent dispatches by telegraph.",
+    "accepted_answers": [],
+    "explanation_md": "**Used to receive** presenta una práctica habitual de la época previa al teléfono.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "telegraph"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración combinando frecuencia y 'would' en un relato retrospectivo.",
+    "content": {
+      "sentence": "Whenever we visited my grandfather, he ___ about setting type by hand.",
+      "hint": "acción repetida nostálgica en el pasado",
+      "options": ["would often reminisce", "was used to reminisce", "used to reminiscing", "would often to reminisce"]
+    },
+    "answer": "would often reminisce",
+    "accepted_answers": [],
+    "explanation_md": "En narraciones situadas en el pasado (*Whenever we visited...*), **would often reminisce** expresa una acción entrañable repetida.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "reminisce"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir fotografías de otra época.",
+    "content": {
+      "words": ["charm", "photographs", "of", "bygone", "a", "capture", "era", "Sepia", "the"],
+      "translation": "Las fotografías en sepia capturan el encanto de una época pasada."
+    },
+    "answer": "Sepia photographs capture the charm of a bygone era",
+    "accepted_answers": [],
+    "explanation_md": "La colocación **a bygone era** es una expresión idiomática muy elegante en B2 para referirse a tiempos pasados.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "bygone"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre un sentimiento actual y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Listening to old radio broadcasts makes him feel deeply nostalgic about his childhood.",
+      "options": [
+        "Listening to old radio broadcasts makes him feel deeply nostalgic about his childhood.",
+        "Listening to old radio broadcasts would make him be deeply nostalgic right now.",
+        "Listening to old radio broadcasts used to making him feel deeply nostalgic."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Listening to old radio broadcasts makes him feel deeply nostalgic about his childhood.",
+    "accepted_answers": [],
+    "explanation_md": "Aquí describimos una reacción presente (**makes him feel deeply nostalgic**), no un hábito terminado.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "nostalgic"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'used to' en forma negativa correcta (comienza con 'Most families didn't...'):",
+    "content": {
+      "original_sentence": "In the past, most families never handed down written recipes to their grandchildren.",
+      "keyword": "USE"
+    },
+    "answer": "Most families didn't use to hand down written recipes to their grandchildren.",
+    "accepted_answers": [
+      "Most families did not use to hand down written recipes to their grandchildren."
+    ],
+    "explanation_md": "Recuerda que tras el auxiliar **didn't**, se escribe **use to** (sin *-d* final): **didn't use to hand down**.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "hand down"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error al indicar cuántas veces exactas ocurrió algo en el pasado.",
+    "content": {
+      "incorrect_sentence": "During that nostalgic trip, we would visit the harbor museum exactly three times.",
+      "hint": "Cuando especificas un número exacto de veces ('three times'), NO puedes usar 'would' ni 'used to'."
+    },
+    "answer": "During that nostalgic trip, we visited the harbor museum exactly three times.",
+    "accepted_answers": [],
+    "explanation_md": "**Would** y **used to** describen hábitos indefinidos; si indicas cuántas veces exactas sucedió (**three times**), es obligatorio usar **Past Simple** (**visited**).",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "nostalgic"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Mi abuela solía reunir a toda la familia cada invierno.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Mi abuela solía reunir a toda la familia cada invierno."
+    },
+    "answer": "My grandmother used to gather the whole family every winter.",
+    "accepted_answers": [
+      "My grandmother would gather the whole family every winter.",
+      "My grandma used to gather the whole family every winter.",
+      "My grandmother used to gather the entire family every winter."
+    ],
+    "explanation_md": "Al tratarse de una acción repetida (**gather**), tanto **used to gather** como **would gather** son correctos.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "gather"
+  },
+  {
+    "lesson_slug": "b2-u2-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha la frase sobre tradiciones pasadas y escríbela en inglés.",
+    "content": {
+      "audio_text": "Townspeople used to believe that the winter custom protected every harvest.",
+      "audio_asset_id": null,
+      "hint": "Verbo de estado 'believe' con 'used to' (nunca 'would')"
+    },
+    "answer": "Townspeople used to believe that the winter custom protected every harvest.",
+    "accepted_answers": [],
+    "explanation_md": "Como **believe** es un verbo de estado mental, exige **used to believe** y rechaza *would believe*.",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "custom"
+  },
+
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la frase para expresar un acuerdo histórico que estuvo a punto de firmarse.",
+    "content": {
+      "sentence": "The two nations ___ signing a peace treaty when border talks suddenly stalled.",
+      "hint": "inminencia interrumpida en el pasado",
+      "options": ["were on the verge of", "were bound to", "would to", "had been verge on"]
+    },
+    "answer": "were on the verge of",
+    "accepted_answers": [],
+    "explanation_md": "**Were on the verge of + -ing** indica que algo estaba al borde de ocurrir justo antes de una interrupción.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "on the verge of"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal para expresar el futuro visto desde un momento del pasado.",
+    "content": {
+      "incorrect_sentence": "The cargo vessel was bound for Lisbon, though nobody knew it will never arrive.",
+      "hint": "En una narración en pasado ('knew'), 'will' debe retroceder a 'would'."
+    },
+    "answer": "The cargo vessel was bound for Lisbon, though nobody knew it would never arrive.",
+    "accepted_answers": [],
+    "explanation_md": "Desde la perspectiva de un narrador en el pasado (*nobody knew*), las predicciones o destinos futuros usan **would** (**would never arrive**), jamás *will*.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "bound for"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una salida programada en el pasado que se retrasó.",
+    "content": {
+      "words": ["set", "was", "to", "fleet", "sail", "at", "The", "due", "dawn"],
+      "translation": "Estaba previsto que la flota zarpara al amanecer."
+    },
+    "answer": "The fleet was due to set sail at dawn",
+    "accepted_answers": [],
+    "explanation_md": "**Was due to + infinitivo** expresa un horario o salida oficialmente programada desde un punto pasado.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "set sail"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario histórico y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Few realized that the obscure pamphlet was destined to spark a reform movement.",
+      "options": [
+        "Few realized that the obscure pamphlet was destined to spark a reform movement.",
+        "Few realized that the obscure pamphlet is destined sparking a reform movement.",
+        "Few realize that the obscure pamphlet was destined to sparked a reform movement."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Few realized that the obscure pamphlet was destined to spark a reform movement.",
+    "accepted_answers": [],
+    "explanation_md": "**Was destined to + infinitivo** presenta un desenlace histórico inevitable visto en retrospectiva.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "destined"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada palabra o expresión de relatos históricos con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "on the verge of", "es": "a punto de o al borde de" },
+        { "en": "bound for", "es": "con destino a o rumbo a" },
+        { "en": "upheaval", "es": "agitación o convulsión social" },
+        { "en": "memorial", "es": "monumento conmemorativo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Expresiones clave para narrar giros históricos y planes vistos desde el pasado.",
+    "grammar": null,
+    "vocab": "upheaval"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 6,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'about' para indicar una acción inminente interrumpida en el pasado (comienza con 'The crew...'):",
+    "content": {
+      "original_sentence": "The crew was seconds away from abandoning the weather station when radio contact returned.",
+      "keyword": "ABOUT"
+    },
+    "answer": "The crew was about to abandon the weather station when radio contact returned.",
+    "accepted_answers": [
+      "The crew were about to abandon the weather station when radio contact returned."
+    ],
+    "explanation_md": "**Was / were about to + infinitivo** expresa con precisión el instante inmediato anterior a una interrupción (*when radio contact returned*).",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "abandon"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Los ingenieros advirtieron que el puente de madera iba a colapsar bajo la nieve pesada.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los ingenieros advirtieron que el puente de madera iba a colapsar bajo la nieve pesada."
+    },
+    "answer": "Engineers warned that the wooden bridge was going to collapse under the heavy snow.",
+    "accepted_answers": [
+      "The engineers warned that the wooden bridge was going to collapse under heavy snow.",
+      "Engineers warned that the wooden bridge was going to collapse under heavy snow.",
+      "The engineers warned that the wooden bridge would collapse under the heavy snow."
+    ],
+    "explanation_md": "'Iba a colapsar' tras un verbo de advertencia en pasado (*warned*) se traduce con **was going to collapse**.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "collapse"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha la revelación retrospectiva y escríbela exactamente en inglés.",
+    "content": {
+      "audio_text": "Years later, it would emerge that the diary had been written in code.",
+      "audio_asset_id": null,
+      "hint": "'would emerge' (futuro en el pasado) + Past Perfect pasivo"
+    },
+    "answer": "Years later, it would emerge that the diary had been written in code.",
+    "accepted_answers": [],
+    "explanation_md": "**Would emerge** indica un hecho posterior dentro de una línea temporal pasada (*acabaría saliendo a la luz*).",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "emerge"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para un estado pasado previo a una convulsión social.",
+    "content": {
+      "sentence": "Before that political upheaval, residents ___ much higher trust in local institutions.",
+      "hint": "estado mental del pasado (verbo 'have')",
+      "options": ["used to have", "would have", "were about to have", "use to have"]
+    },
+    "answer": "used to have",
+    "accepted_answers": [],
+    "explanation_md": "Con el verbo estático **have** referido a un estado continuo anterior en el pasado, usamos **used to have** (y no *would have*).",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "upheaval"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un destino histórico formal con 'was to'.",
+    "content": {
+      "words": ["national", "marker", "to", "become", "stone", "a", "The", "was", "memorial"],
+      "translation": "El hito de piedra estaba destinado a convertirse en un monumento conmemorativo nacional."
+    },
+    "answer": "The stone marker was to become a national memorial",
+    "accepted_answers": [],
+    "explanation_md": "La estructura formal **was to + infinitivo** se usa en biografías e historia para señalar qué acabaría sucediendo después.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "memorial"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre una tregua pasada y elige la opción exacta.",
+    "content": {
+      "audio_text": "They assumed the ceasefire would hold, though fighting eventually resumed.",
+      "options": [
+        "They assumed the ceasefire would hold, though fighting eventually resumed.",
+        "They assumed the ceasefire will hold, though fighting eventually resumes.",
+        "They were assuming the ceasefire is about to hold, though fighting eventually resumed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "They assumed the ceasefire would hold, though fighting eventually resumed.",
+    "accepted_answers": [],
+    "explanation_md": "**Assumed ... would hold** refleja una expectativa pasada sobre el futuro inmediato que luego fue desmentida (*eventually resumed*).",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "eventually"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige el error al expresar una costumbre repetida ante un monumento.",
+    "content": {
+      "incorrect_sentence": "Every autumn, veterans were used to gather quietly beside the stone memorial.",
+      "hint": "'Were used to' significa 'estaban acostumbrados a (+ -ing)', no 'solían (+ infinitivo)'."
+    },
+    "answer": "Every autumn, veterans used to gather quietly beside the stone memorial.",
+    "accepted_answers": [
+      "Every autumn, veterans would gather quietly beside the stone memorial."
+    ],
+    "explanation_md": "Para expresar hábito pasado (*solían reunirse*), usamos **used to gather** o **would gather** (jamás *were used to + infinitivo*).",
+    "grammar": "b2-past-habits-used-to-would-nuance",
+    "vocab": "memorial"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El barco estaba por zarpar cuando llegó un telegrama urgente.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El barco estaba por zarpar cuando llegó un telegrama urgente."
+    },
+    "answer": "The ship was about to set sail when an urgent telegram arrived.",
+    "accepted_answers": [
+      "The vessel was about to set sail when an urgent telegram arrived.",
+      "The ship was on the verge of setting sail when an urgent telegram arrived."
+    ],
+    "explanation_md": "**Was about to set sail** transmite de forma natural la inminencia de la partida justo antes de la llegada del telegrama.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "set sail"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha el comentario sobre un plan frustrado y escríbelo exactamente.",
+    "content": {
+      "audio_text": "They were going to abandon the coastal route, yet clear skies changed their minds.",
+      "audio_asset_id": null,
+      "hint": "'were going to abandon' (plan no cumplido)"
+    },
+    "answer": "They were going to abandon the coastal route, yet clear skies changed their minds.",
+    "accepted_answers": [],
+    "explanation_md": "**Were going to abandon** introduce una intención previa que finalmente se modificó.",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "abandon"
+  },
+  {
+    "lesson_slug": "b2-u2-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la reseña histórica sobre una expedición marítima y responde las preguntas.",
+    "content": {
+      "passage_md": "In the autumn of 1912, three research ships **were due to set sail** from Porto, **bound for** uncharted southern waters. In those decades, naval crews **used to rely** heavily on coastal lighthouses and handwritten charts, and older captains **would gather** each evening to compare barometers. Nobody aboard suspected that political **upheaval** back home **was going to delay** resupply vessels for eight months. In fact, the expedition **was about to abandon** its winter camp when a supply sloop finally appeared on the horizon. Years later, historians discovered letters showing the voyage **was destined** to reshape oceanography — and that its youngest navigator **would eventually** design the port's national **memorial**.",
+      "questions": [
+        {
+          "prompt": "What does 'was going to delay resupply vessels' indicate in the story?",
+          "options": [
+            "A future event seen from the perspective of 1912 that the crew did not yet know about.",
+            "A permanent habit the older captains repeated every evening.",
+            "An event that had already finished long before the ships left Porto."
+          ],
+          "answer": "A future event seen from the perspective of 1912 that the crew did not yet know about."
+        },
+        {
+          "prompt": "How close was the crew to leaving their winter camp when help arrived?",
+          "options": [
+            "They were on the immediate point of abandoning it.",
+            "They had already abandoned it eight months earlier.",
+            "They were never intending to stay in the camp."
+          ],
+          "answer": "They were on the immediate point of abandoning it."
+        },
+        {
+          "prompt": "Why does the author use 'would gather' in the second sentence?",
+          "options": [
+            "To describe a repeated past action that happened regularly in that era.",
+            "To predict a future meeting that has not occurred yet.",
+            "To express a state of possession in the past."
+          ],
+          "answer": "To describe a repeated past action that happened regularly in that era."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El relato combina **was due to / was going to / was about to / was destined / would** (futuro en el pasado) con **used to rely** y **would gather** (hábitos del pasado).",
+    "grammar": "b2-future-in-the-past",
+    "vocab": "eventually"
   }
 ]

@@ -82,6 +82,174 @@
     "grammar": "c1-mandative-subjunctive",
     "vocab": "oversight"
   },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Selecciona la forma verbal mandativa que exige el estatuto.",
+    "content": {
+      "sentence": "The statute mandates that every public agency ___ annual procurement logs.",
+      "hint": "infinitivo sin 'to' y sin '-s' de tercera persona",
+      "options": ["publish", "publishes", "published", "to publish"]
+    },
+    "answer": "publish",
+    "accepted_answers": [],
+    "explanation_md": "Tras **mandates that**, aunque el sujeto sea singular (*every public agency*), el verbo va en subjuntivo invariable (**publish**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "statute"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando subjuntivo mandativo tras 'recommend that'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La asesoría recomendó que las partes lleguen a un acuerdo antes de que comience un litigio costoso."
+    },
+    "answer": "Counsel recommended that the parties settle before costly litigation begins.",
+    "accepted_answers": [
+      "Counsel recommended that the parties reach an agreement before costly litigation begins.",
+      "Counsel recommended that the parties settle before costly litigation commences."
+    ],
+    "explanation_md": "Tras **recommended that**, usamos el verbo base (**settle**) independientemente del tiempo pasado de *recommended*.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "litigation"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la cláusula contractual sobre arbitraje.",
+    "content": {
+      "audio_text": "The treaty stipulates that investor disputes be referred to neutral arbitration.",
+      "audio_asset_id": null,
+      "hint": "stipulates that... be referred..."
+    },
+    "answer": "The treaty stipulates that investor disputes be referred to neutral arbitration.",
+    "accepted_answers": ["The treaty stipulates that investor disputes be referred to neutral arbitration"],
+    "explanation_md": "La voz pasiva del subjuntivo mandativo se forma siempre con **be + participio** (**be referred**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "arbitration"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo de la subordinada tras 'insisted that'.",
+    "content": {
+      "incorrect_sentence": "Advocates insisted that parliament enacts robust protections for marginalized tenants.",
+      "hint": "Elimina la '-s' del verbo para formar el subjuntivo mandativo."
+    },
+    "answer": "Advocates insisted that parliament enact robust protections for marginalized tenants.",
+    "accepted_answers": [],
+    "explanation_md": "En estilo jurídico y parlamentario, **insisted that** rige subjuntivo sin flexión de persona (**enact**, no *enacts*).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "enact"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una cláusula mandativa pasiva sobre una enmienda.",
+    "content": {
+      "words": ["be", "The", "mandates", "amendment", "that", "rights", "protected"],
+      "translation": "La enmienda exige que los derechos sean protegidos."
+    },
+    "answer": "The amendment mandates that rights be protected.",
+    "accepted_answers": ["The amendment mandates that rights be protected"],
+    "explanation_md": "**mandates that + sujeto + be + participio** expresa obligatoriedad normativa impersonal.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "amendment"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término jurídico-institucional con su traducción exacta.",
+    "content": {
+      "pairs": [
+        { "en": "statute", "es": "estatuto / ley escrita" },
+        { "en": "litigation", "es": "litigio judicial" },
+        { "en": "arbitration", "es": "arbitraje jurídico" },
+        { "en": "amendment", "es": "enmienda constitucional" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial en textos legislativos, tratados y resoluciones judiciales de nivel C1.",
+    "grammar": null,
+    "vocab": "statute"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe con subjuntivo mandativo formal usando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Human rights groups urged lawmakers to enact stricter privacy safeguards.",
+      "keyword": "PROPOSED"
+    },
+    "answer": "Human rights groups proposed that lawmakers enact stricter privacy safeguards.",
+    "accepted_answers": [],
+    "explanation_md": "Sustituimos *urged X to + inf* por **proposed that + sujeto + verbo base** (**enact**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "enact"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la resolución judicial y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "The judge insisted that both corporations avoid unnecessary litigation during mediation.",
+      "options": [
+        "The judge insisted that both corporations avoid unnecessary litigation during mediation.",
+        "The judge insisted both corporations to avoid unnecessary litigation during mediation.",
+        "The judge insisted that both corporations avoiding unnecessary litigation during mediation."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The judge insisted that both corporations avoid unnecessary litigation during mediation.",
+    "accepted_answers": [],
+    "explanation_md": "**Insist** no admite objeto + *to*-infinitivo; requiere **insist that + sujeto + verbo base**.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "litigation"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando 'It is imperative that' y subjuntivo pasivo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es imperativo que la disputa comercial se someta a arbitraje independiente."
+    },
+    "answer": "It is imperative that the trade dispute be submitted to independent arbitration.",
+    "accepted_answers": [
+      "It is imperative that the commercial dispute be submitted to independent arbitration.",
+      "It is imperative that the trade dispute be referred to independent arbitration."
+    ],
+    "explanation_md": "**It is imperative that + sujeto + be submitted** mantiene el subjuntivo pasivo invariable.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "arbitration"
+  },
+  {
+    "lesson_slug": "c1-u3-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha con atención y escribe la cláusula constitucional completa.",
+    "content": {
+      "audio_text": "It is vital that the constitutional amendment safeguard freedom of peaceful assembly.",
+      "audio_asset_id": null,
+      "hint": "It is vital that... safeguard (sin '-s')"
+    },
+    "answer": "It is vital that the constitutional amendment safeguard freedom of peaceful assembly.",
+    "accepted_answers": ["It is vital that the constitutional amendment safeguard freedom of peaceful assembly"],
+    "explanation_md": "Tras **It is vital that**, el sujeto singular (*the constitutional amendment*) va seguido de verbo sin *-s* (**safeguard**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "amendment"
+  },
 
   {
     "lesson_slug": "c1-u3-l2",
@@ -173,6 +341,171 @@
     "explanation_md": "Expresiones de altísimo rendimiento en textos jurídicos, ensayos C1 y comprensión lectora avanzada.",
     "grammar": null,
     "vocab": "lest"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula preventiva con la forma subjuntiva correcta tras 'lest'.",
+    "content": {
+      "sentence": "Judges sealed pretrial transcripts lest premature leaks ___ the jury.",
+      "hint": "subjuntivo afirmativo invariable sin '-s'",
+      "options": ["prejudice", "prejudiced", "not prejudice", "to prejudice"]
+    },
+    "answer": "prejudice",
+    "accepted_answers": [],
+    "explanation_md": "**lest** ya contiene la negación implícita (*para que no...*) y exige verbo en forma base (**prejudice**).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "prejudice"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Elimina la negación redundante tras 'lest'.",
+    "content": {
+      "incorrect_sentence": "Monitors observed every interview lest a witness does not face subtle coercion.",
+      "hint": "Retira 'does not' y deja el verbo 'face' en subjuntivo base."
+    },
+    "answer": "Monitors observed every interview lest a witness face subtle coercion.",
+    "accepted_answers": [],
+    "explanation_md": "Es un error frecuente añadir *not / does not* después de **lest**; el verbo debe ir en afirmativo base (**face**).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "coercion"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe procesal y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Be that as it may, prosecutors lacked sufficient evidence to indict the former envoy.",
+      "options": [
+        "Be that as it may, prosecutors lacked sufficient evidence to indict the former envoy.",
+        "Be it as that may, prosecutors lacked sufficient evidence to indict the former envoy.",
+        "Be that as it might, prosecutors lacked sufficient evidence to indict the former envoy."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Be that as it may, prosecutors lacked sufficient evidence to indict the former envoy.",
+    "accepted_answers": [],
+    "explanation_md": "La fórmula fija es siempre **Be that as it may**.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "indict"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una oración formal encabezada por 'Suffice it to say'.",
+    "content": {
+      "words": ["committee", "issued", "a", "Suffice", "it", "say", "the", "subpoena", "that", "to"],
+      "translation": "Baste decir que el comité emitió una citación judicial."
+    },
+    "answer": "Suffice it to say that the committee issued a subpoena.",
+    "accepted_answers": ["Suffice it to say that the committee issued a subpoena"],
+    "explanation_md": "**Suffice it to say that...** conserva el subjuntivo arcaico en tercera persona singular (*suffice* sin *-s*).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "subpoena"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'lest' con subjuntivo pasivo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los estatutos preservan canales de apelación para evitar que se niegue reparación legal a los ciudadanos."
+    },
+    "answer": "Statutes preserve appeal channels lest citizens be denied legal redress.",
+    "accepted_answers": [
+      "The statutes preserve appeal channels lest citizens be denied legal redress.",
+      "Statutes preserve appeal channels lest citizens should be denied legal redress."
+    ],
+    "explanation_md": "**lest citizens be denied legal redress** utiliza la voz pasiva en subjuntivo (*be denied*).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "redress"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando una fórmula subjuntiva fija con la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "I certainly do not intend to challenge diplomatic immunity when treaties apply.",
+      "keyword": "FAR"
+    },
+    "answer": "Far be it from me to challenge diplomatic immunity when treaties apply.",
+    "accepted_answers": [],
+    "explanation_md": "**Far be it from me to + infinitivo** (*Lejos de mí pretender...*) es una fórmula de subjuntivo retórico de registro elevado.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "immunity"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la oración preventiva con 'lest'.",
+    "content": {
+      "audio_text": "Auditors recorded every deposition lest executives allege procedural coercion later.",
+      "audio_asset_id": null,
+      "hint": "lest + sujeto + verbo base"
+    },
+    "answer": "Auditors recorded every deposition lest executives allege procedural coercion later.",
+    "accepted_answers": ["Auditors recorded every deposition lest executives allege procedural coercion later"],
+    "explanation_md": "Tras **lest**, el verbo **allege** permanece en su forma base aunque el verbo principal (*recorded*) esté en pasado.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "coercion"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal incorrecta tras 'lest'.",
+    "content": {
+      "incorrect_sentence": "The magistrate barred cameras from the courtroom lest sensational coverage prejudices potential jurors.",
+      "hint": "Sustituye 'prejudices' por la forma invariable de subjuntivo."
+    },
+    "answer": "The magistrate barred cameras from the courtroom lest sensational coverage prejudice potential jurors.",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto singular (*sensational coverage*), **lest** sigue exigiendo subjuntivo sin *-s* (**prejudice**).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "prejudice"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para redactar una directriz preventiva con 'lest'.",
+    "content": {
+      "words": ["appeals", "lest", "Preserve", "redress", "citizens", "lose", "legal"],
+      "translation": "Preserven las apelaciones para evitar que los ciudadanos pierdan reparación legal."
+    },
+    "answer": "Preserve appeals lest citizens lose legal redress.",
+    "accepted_answers": ["Preserve appeals lest citizens lose legal redress"],
+    "explanation_md": "**Preserve appeals** (imperativo) se enlaza con **lest citizens lose** para advertir del riesgo que se busca evitar.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "redress"
+  },
+  {
+    "lesson_slug": "c1-u3-l2",
+    "position": 15,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario parlamentario y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Suffice it to say that the senate panel issued a subpoena for unredacted records.",
+      "options": [
+        "Suffice it to say that the senate panel issued a subpoena for unredacted records.",
+        "Suffices it to say that the senate panel issued a subpoena for unredacted records.",
+        "Suffice to say it that the senate panel issued a subpoena for unredacted records."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Suffice it to say that the senate panel issued a subpoena for unredacted records.",
+    "accepted_answers": [],
+    "explanation_md": "La expresión idiomática invariable es **Suffice it to say (that)...** sin *-s* en *suffice*.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "subpoena"
   },
 
   {
@@ -271,23 +604,730 @@
   {
     "lesson_slug": "c1-u3-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta una propuesta formal de reforma estatutaria (120-200 palabras) para una fundación internacional recomendando controles anticorrupción más estrictos. Usa al menos dos subjuntivos mandativos y una cláusula con 'lest' o fórmula subjuntiva.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando doble subjuntivo mandativo en una propuesta estatutaria.",
     "content": {
-      "rubric_focus": [
-        "Aplicación impecable del subjuntivo mandativo afirmativo y negativo (be / not be / verbo base)",
-        "Inclusión natural de 'lest', 'be that as it may' o 'suffice it to say'",
-        "Tono propositivo e institucional propio de una propuesta CAE C1"
+      "direction": "es-en",
+      "source_text": "Proponemos que el estatuto exija que cada capítulo acate normas éticas estrictas."
+    },
+    "answer": "We propose that the charter mandate that every chapter abide by stringent ethical standards.",
+    "accepted_answers": [
+      "We propose that the charter stipulate that every chapter abide by stringent ethical standards.",
+      "We propose that the statute mandate that every chapter abide by stringent ethical standards."
+    ],
+    "explanation_md": "Tanto **propose that** como **mandate / stipulate that** exigen verbo base sin *-s* (**mandate**, **abide by**).",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "stringent"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula normativa con el subjuntivo correcto.",
+    "content": {
+      "sentence": "It is essential that the accord ___ binding enforcement mechanisms.",
+      "hint": "forma base invariable tras 'It is essential that'",
+      "options": ["contain", "contains", "contained", "to contain"]
+    },
+    "answer": "contain",
+    "accepted_answers": [],
+    "explanation_md": "**It is essential that + sujeto + verbo base** requiere **contain** sin *-s*.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "binding"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal empleado después de 'lest'.",
+    "content": {
+      "incorrect_sentence": "Courts intervened promptly lest warrantless searches became a routine infringement.",
+      "hint": "Usa 'become' en subjuntivo invariable en lugar de 'became'."
+    },
+    "answer": "Courts intervened promptly lest warrantless searches become a routine infringement.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque el verbo principal (*intervened*) esté en pasado, **lest** exige subjuntivo base (**become**) o *should become*.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "infringement"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la petición jurídica y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Defense lawyers petitioned that the governor grant clemency on humanitarian grounds.",
+      "options": [
+        "Defense lawyers petitioned that the governor grant clemency on humanitarian grounds.",
+        "Defense lawyers petitioned that the governor granted clemency on humanitarian grounds.",
+        "Defense lawyers petitioned the governor granting clemency on humanitarian grounds."
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "PROPOSAL FOR STATUTORY GOVERNANCE REFORM\n\nRecent expansion into thirteen regional chapters requires that our foundation modernize its internal oversight mechanisms. Suffice it to say that informal trust alone can no longer safeguard donor confidence.\n\nFirst, we propose that the charter stipulate that every procurement contract above twenty thousand dollars be awarded through competitive bidding. Furthermore, it is imperative that board trustees not hold equity in any shortlisted vendor, lest perceived conflicts of interest tarnish our institutional credibility.\n\nSome regional directors contend that stringent compliance rules may delay emergency relief grants. Be that as it may, transparent fast-track protocols can preserve agility while ensuring that every chapter abide by uniform ethical standards. Adopting these amendments will protect both our humanitarian mission and our legal standing."
+      "audio_asset_id": null
+    },
+    "answer": "Defense lawyers petitioned that the governor grant clemency on humanitarian grounds.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **petitioned that**, el sujeto singular (*the governor*) rige el subjuntivo **grant** sin *-s* ni *-ed*.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "clemency"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 9,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para expresar una garantía constitucional de debido proceso.",
+    "content": {
+      "words": ["every", "that", "demands", "due", "charter", "receive", "detainee", "process", "The"],
+      "translation": "La carta exige que cada detenido reciba el debido proceso."
+    },
+    "answer": "The charter demands that every detainee receive due process.",
+    "accepted_answers": ["The charter demands that every detainee receive due process"],
+    "explanation_md": "Con **every detainee** como sujeto subordinado, **demands that** exige **receive** sin *-s*.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "due process"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando subjuntivo mandativo tras 'mandates that'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La convención exige que cada signatario presente auditorías anuales de derechos humanos."
+    },
+    "answer": "The convention mandates that each signatory submit annual human rights audits.",
+    "accepted_answers": [
+      "The convention mandates that every signatory submit annual human rights audits.",
+      "The convention requires that each signatory submit annual human rights audits."
+    ],
+    "explanation_md": "**mandates that each signatory submit** mantiene **submit** en forma base pese al sujeto singular *each signatory*.",
+    "grammar": "c1-mandative-subjunctive",
+    "vocab": "signatory"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término de derecho público con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "binding", "es": "jurídicamente vinculante" },
+        { "en": "infringement", "es": "vulneración de derechos" },
+        { "en": "clemency", "es": "indulto / clemencia" },
+        { "en": "tribunal", "es": "tribunal especial o arbitral" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Las propuestas C1 destacan cuando las recomendaciones se formulan con subjuntivo mandativo (*propose that... stipulate*, *imperative that... not hold*).",
+    "explanation_md": "Conceptos jurídicos recurrentes en tratados internacionales y dictámenes estatutarios.",
+    "grammar": null,
+    "vocab": "binding"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con precisión la recomendación diplomática.",
+    "content": {
+      "audio_text": "Diplomats urged that an independent tribunal adjudicate the maritime boundary claim.",
+      "audio_asset_id": null,
+      "hint": "urged that + sujeto + adjudicate"
+    },
+    "answer": "Diplomats urged that an independent tribunal adjudicate the maritime boundary claim.",
+    "accepted_answers": ["Diplomats urged that an independent tribunal adjudicate the maritime boundary claim"],
+    "explanation_md": "**urged that an independent tribunal adjudicate** emplea el subjuntivo mandativo para recomendaciones formales.",
     "grammar": "c1-mandative-subjunctive",
-    "vocab": "stringent"
+    "vocab": "tribunal"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Reescribe con estilo jurídico preventivo utilizando la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "Regulators tightened oversight so that vendor shortcuts would not cause a privacy infringement.",
+      "keyword": "LEST"
+    },
+    "answer": "Regulators tightened oversight lest vendor shortcuts cause a privacy infringement.",
+    "accepted_answers": [
+      "Regulators tightened oversight lest vendor shortcuts should cause a privacy infringement."
+    ],
+    "explanation_md": "**lest** reemplaza a *so that... would not* eliminando la negación explícita y conservando el verbo base (**cause**).",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "infringement"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Elige la fórmula concesiva correcta para abrir el dictamen del tribunal.",
+    "content": {
+      "sentence": "___, the arbitration tribunal insisted that both ministries disclose classified annexes.",
+      "hint": "locución fija de subjuntivo equivalente a 'Sea como fuere'",
+      "options": [
+        "Be that as it may",
+        "Be it as that may",
+        "As it may be that",
+        "May that be as"
+      ]
+    },
+    "answer": "Be that as it may",
+    "accepted_answers": [],
+    "explanation_md": "**Be that as it may** concede las objeciones previas antes de afirmar una decisión firme.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "tribunal"
+  },
+  {
+    "lesson_slug": "c1-u3-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración combinando fórmula subjuntiva y debido proceso.",
+    "content": {
+      "audio_text": "Suffice it to say that appellate judges demanded strict adherence to due process.",
+      "audio_asset_id": null,
+      "hint": "Suffice it to say that..."
+    },
+    "answer": "Suffice it to say that appellate judges demanded strict adherence to due process.",
+    "accepted_answers": ["Suffice it to say that appellate judges demanded strict adherence to due process"],
+    "explanation_md": "**Suffice it to say that** introduce una síntesis concluyente en el discurso jurídico.",
+    "grammar": "c1-formulaic-lest-subjunctive",
+    "vocab": "due process"
+  },
+
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura de urgencia retrasada con 'It is high time'.",
+    "content": {
+      "sentence": "It is high time the senate ___ ratification of the regional anti-corruption pact.",
+      "hint": "pasado simple con valor de urgencia presente",
+      "options": ["completed", "completes", "complete", "has completed"]
+    },
+    "answer": "completed",
+    "accepted_answers": [],
+    "explanation_md": "**It is high time + sujeto** exige **Past Simple** (**completed**) para indicar que una acción ya debería haberse ejecutado.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "ratification"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando urgencia institucional mediante la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Lawmakers should have enfranchised overseas residents long ago.",
+      "keyword": "ABOUT"
+    },
+    "answer": "It is about time lawmakers enfranchised overseas residents.",
+    "accepted_answers": [
+      "It is about time that lawmakers enfranchised overseas residents."
+    ],
+    "explanation_md": "**It is about time + sujeto + Past Simple** (**enfranchised**) expresa crítica o apremio institucional.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "enfranchise"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal en la cláusula mandativa sobre sufragio universal.",
+    "content": {
+      "incorrect_sentence": "Campaigners demanded that universal suffrage is enshrined in municipal charters.",
+      "hint": "Sustituye 'is' por el subjuntivo invariable 'be'."
+    },
+    "answer": "Campaigners demanded that universal suffrage be enshrined in municipal charters.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **demanded that**, el inglés formal requiere subjuntivo **be** (o *should be*), no indicativo *is*.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "suffrage"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar una negación en subjuntivo mandativo.",
+    "content": {
+      "words": ["rules", "not", "disenfranchise", "vital", "is", "It", "that", "voters", "rigid"],
+      "translation": "Es vital que las normas rígidas no priven de derechos electorales a los votantes."
+    },
+    "answer": "It is vital that rigid rules not disenfranchise voters.",
+    "accepted_answers": ["It is vital that rigid rules not disenfranchise voters"],
+    "explanation_md": "La negación mandativa antepone **not** directamente al infinitivo sin *do* (**not disenfranchise**).",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "disenfranchise"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre derecho migratorio y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It is high time border agencies streamlined fair asylum hearings for displaced families.",
+      "options": [
+        "It is high time border agencies streamlined fair asylum hearings for displaced families.",
+        "It is high time border agencies streamline fair asylum hearings for displaced families.",
+        "It is high time for border agencies streamlined fair asylum hearings for displaced families."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is high time border agencies streamlined fair asylum hearings for displaced families.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **It is high time + sujeto**, el verbo va en **Past Simple** (**streamlined**).",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "asylum"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando subjuntivo mandativo tras 'ordered that'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El magistrado ordenó que los procedimientos de extradición se pausen hasta que concluya la apelación."
+    },
+    "answer": "The magistrate ordered that extradition proceedings pause until appeal review concludes.",
+    "accepted_answers": [
+      "The magistrate ordered that extradition proceedings be paused until appeal review concludes.",
+      "The magistrate ordered that extradition proceedings should pause until appellate review concludes."
+    ],
+    "explanation_md": "**ordered that + sujeto + pause** (o *should pause*) mantiene el registro judicial propio del nivel C1.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "extradition"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con precisión el análisis jurídico sobre derogación legal.",
+    "content": {
+      "audio_text": "Legal scholars contend it is high time legislators repealed the archaic defamation law.",
+      "audio_asset_id": null,
+      "hint": "it is high time + sujeto + Past Simple"
+    },
+    "answer": "Legal scholars contend it is high time legislators repealed the archaic defamation law.",
+    "accepted_answers": ["Legal scholars contend it is high time legislators repealed the archaic defamation law"],
+    "explanation_md": "Observa que **it is high time legislators repealed** exige pasado simple **repealed** con significado de urgencia actual.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "repeal"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de derecho público y derechos civiles con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "ratification", "es": "ratificación de un tratado" },
+        { "en": "suffrage", "es": "derecho al voto" },
+        { "en": "asylum", "es": "asilo político" },
+        { "en": "injunction", "es": "medida cautelar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico de derecho constitucional, electoral y procesal de alto rendimiento en C1.",
+    "grammar": null,
+    "vocab": "ratification"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la exigencia de la corte de apelaciones con la forma mandativa adecuada.",
+    "content": {
+      "sentence": "The appellate panel insisted that the trial verdict ___ grounded solely in admissible evidence.",
+      "hint": "subjuntivo pasivo invariable",
+      "options": ["be", "was", "is", "would be"]
+    },
+    "answer": "be",
+    "accepted_answers": [],
+    "explanation_md": "Tras **insisted that**, la forma culta invariable es **be grounded**.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "verdict"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal empleado después de 'It is high time'.",
+    "content": {
+      "incorrect_sentence": "It is high time appellate courts establish clear legal precedent on digital evidence.",
+      "hint": "En 'It is high time + sujeto', el verbo adopta forma de Past Simple."
+    },
+    "answer": "It is high time appellate courts established clear legal precedent on digital evidence.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia del subjuntivo mandativo (*It is imperative that courts establish*), **It is high time** exige **Past Simple** (**established**).",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "precedent"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la variante británica formal con 'should' y la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Petitioners asked the court to issue an immediate injunction halting demolition.",
+      "keyword": "SHOULD"
+    },
+    "answer": "Petitioners requested that the court should issue an immediate injunction halting demolition.",
+    "accepted_answers": [
+      "Petitioners asked that the court should issue an immediate injunction halting demolition."
+    ],
+    "explanation_md": "En cláusulas mandativas, el inglés británico formal alterna el subjuntivo base con **should + infinitivo** (**should issue**).",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "injunction"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar apremio legislativo con 'It is high time'.",
+    "content": {
+      "words": ["high", "repealed", "statutes", "is", "outdated", "It", "time", "parliament"],
+      "translation": "Ya es hora de que el parlamento derogue los estatutos obsoletos."
+    },
+    "answer": "It is high time parliament repealed outdated statutes.",
+    "accepted_answers": ["It is high time parliament repealed outdated statutes"],
+    "explanation_md": "**It is high time + sujeto + Past Simple** (**repealed**) subraya que la reforma lleva demasiado retraso.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "repeal"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el dictamen sobre derecho al voto y elige la transcripción correcta.",
+    "content": {
+      "audio_text": "It is imperative that strict identification laws not disenfranchise rural voters.",
+      "options": [
+        "It is imperative that strict identification laws not disenfranchise rural voters.",
+        "It is imperative that strict identification laws do not disenfranchise rural voters.",
+        "It is imperative that strict identification laws not disenfranchised rural voters."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is imperative that strict identification laws not disenfranchise rural voters.",
+    "accepted_answers": [],
+    "explanation_md": "La negación mandativa estándar omite *do*: **not disenfranchise**.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "disenfranchise"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la exigencia judicial.",
+    "content": {
+      "audio_text": "It is imperative that appellate rulings establish clear and durable legal precedent.",
+      "audio_asset_id": null,
+      "hint": "It is imperative that... establish"
+    },
+    "answer": "It is imperative that appellate rulings establish clear and durable legal precedent.",
+    "accepted_answers": ["It is imperative that appellate rulings establish clear and durable legal precedent"],
+    "explanation_md": "Contrasta este patrón (**It is imperative that + verbo base**) con *It is high time + Past Simple*.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "precedent"
+  },
+  {
+    "lesson_slug": "c1-u3-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando 'It is high time' para expresar urgencia.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ya va siendo hora de que el tribunal publique su veredicto final."
+    },
+    "answer": "It is high time the court published its final verdict.",
+    "accepted_answers": [
+      "It is high time that the court published its final verdict.",
+      "It is high time the tribunal published its final verdict."
+    ],
+    "explanation_md": "**It is high time + sujeto + Past Simple** (**published**) expresa que la publicación ya está retrasada.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "verdict"
+  },
+
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración combinando urgencia retrasada y subjuntivo enumerativo.",
+    "content": {
+      "sentence": "It is high time parliament ___ digital privacy rights, be it through statute or charter.",
+      "hint": "Past Simple tras 'It is high time'",
+      "options": ["codified", "codifies", "codify", "has codified"]
+    },
+    "answer": "codified",
+    "accepted_answers": [],
+    "explanation_md": "**It is high time + sujeto** rige **Past Simple** (**codified**), mientras la aposición conserva el subjuntivo **be it**.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "codify"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la fórmula concesiva fosilizada indicada por la palabra clave.",
+    "content": {
+      "original_sentence": "No matter what happens, both delegations pledged to honor the maritime treaty.",
+      "keyword": "COME"
+    },
+    "answer": "Come what may, both delegations pledged to honor the maritime treaty.",
+    "accepted_answers": [],
+    "explanation_md": "**Come what may** (*Pase lo que pase*) es una locución fija de subjuntivo concesivo propia de compromisos solemnes.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "treaty"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo tras el auxiliar modal en la cláusula concesiva con 'Whatever'.",
+    "content": {
+      "incorrect_sentence": "Whatever pressure the envoy may faces, she refuses to dilute human rights clauses.",
+      "hint": "Después de 'may' utiliza el infinitivo sin '-s'."
+    },
+    "answer": "Whatever pressure the envoy may face, she refuses to dilute human rights clauses.",
+    "accepted_answers": [],
+    "explanation_md": "En la concesión universal **Whatever + sustantivo + sujeto + may + infinitivo**, el verbo principal va sin flexión (**face**).",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "envoy"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar urgencia diplomática con 'It is high time'.",
+    "content": {
+      "words": ["time", "mediators", "It", "diplomatic", "high", "broke", "impasse", "is", "the"],
+      "translation": "Ya es hora de que los mediadores rompan el callejón sin salida diplomático."
+    },
+    "answer": "It is high time mediators broke the diplomatic impasse.",
+    "accepted_answers": ["It is high time mediators broke the diplomatic impasse"],
+    "explanation_md": "**It is high time + sujeto + Past Simple** (**broke**) señala que el estancamiento lleva demasiado tiempo sin resolverse.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "impasse"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha la cláusula diplomática y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Whether it be a border dispute or trade friction, neutral panels should arbitrate impartially.",
+      "options": [
+        "Whether it be a border dispute or trade friction, neutral panels should arbitrate impartially.",
+        "Whether it is be a border dispute or trade friction, neutral panels should arbitrate impartially.",
+        "Whether be it a border dispute or trade friction, neutral panels should arbitrate impartially."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Whether it be a border dispute or trade friction, neutral panels should arbitrate impartially.",
+    "accepted_answers": [],
+    "explanation_md": "Las fórmulas enumerativas cultas son **Whether it be X or Y** y **Be it X or Y** (nunca *Whether be it*).",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "arbitrate"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés iniciando la oración con 'Come what may'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Pase lo que pase, los tribunales constitucionales deben defender la igualdad ante la ley."
+    },
+    "answer": "Come what may, constitutional courts must uphold equality before the law.",
+    "accepted_answers": [
+      "Come what may, constitutional courts must uphold equal protection under the law.",
+      "Come what may, the constitutional courts must uphold equality before the law."
+    ],
+    "explanation_md": "**Come what may** encabeza compromisos institucionales firmes independientemente de las circunstancias futuras.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "uphold"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración jurídica con aposición subjuntiva 'be it'.",
+    "content": {
+      "audio_text": "Any lower ruling, be it unanimous or divided, may be overturned on constitutional grounds.",
+      "audio_asset_id": null,
+      "hint": "be it unanimous or divided"
+    },
+    "answer": "Any lower ruling, be it unanimous or divided, may be overturned on constitutional grounds.",
+    "accepted_answers": ["Any lower ruling be it unanimous or divided may be overturned on constitutional grounds"],
+    "explanation_md": "**be it X or Y** intercala con concisión una disyunción concesiva (*sea unánime o dividida*).",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "overturn"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Vincula cada término de diplomacia y codificación legal con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "codify", "es": "codificar en ley" },
+        { "en": "treaty", "es": "tratado internacional" },
+        { "en": "envoy", "es": "enviado diplomático" },
+        { "en": "impasse", "es": "callejón sin salida" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario central de resoluciones diplomáticas, tratados y derecho internacional.",
+    "grammar": null,
+    "vocab": "codify"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona la locución subjuntiva correcta para completar la cláusula de cumplimiento.",
+    "content": {
+      "sentence": "Every disclosure error, ___ deliberate or inadvertent, requires formal notification.",
+      "hint": "equivale a 'ya sea... o...'",
+      "options": [
+        "whether it be",
+        "whether it is be",
+        "be it whether",
+        "if it were be"
+      ]
+    },
+    "answer": "whether it be",
+    "accepted_answers": [],
+    "explanation_md": "**whether it be X or Y** conserva el subjuntivo **be** dentro de un inciso concesivo formal.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "inadvertent"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo tras el modal 'may' en la cláusula concesiva.",
+    "content": {
+      "incorrect_sentence": "Whatever loopholes lawyers may cited, proven fraud suffices to nullify the contract.",
+      "hint": "Usa 'cite' en infinitivo sin '-ed' tras 'may'."
+    },
+    "answer": "Whatever loopholes lawyers may cite, proven fraud suffices to nullify the contract.",
+    "accepted_answers": [],
+    "explanation_md": "En **Whatever + sustantivo + sujeto + may + verbo**, el modal **may** exige infinitivo base (**cite**).",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "nullify"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una cláusula concesiva con 'Be it'.",
+    "content": {
+      "words": ["Be", "or", "divided", "unanimous", "it", "judges", "may", "overturn", "rulings"],
+      "translation": "Ya sea unánime o dividida, los jueces pueden revocar resoluciones."
+    },
+    "answer": "Be it unanimous or divided, judges may overturn rulings.",
+    "accepted_answers": ["Be it unanimous or divided judges may overturn rulings"],
+    "explanation_md": "**Be it + adjetivo + or + adjetivo** antepone la concesión con máxima economía sintáctica.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "overturn"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando urgencia institucional mediante la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "Emergency decrees really ought to respect fundamental civil liberties by now.",
+      "keyword": "HIGH"
+    },
+    "answer": "It is high time emergency decrees respected fundamental civil liberties.",
+    "accepted_answers": [
+      "It is high time that emergency decrees respected fundamental civil liberties."
+    ],
+    "explanation_md": "**It is high time + sujeto + Past Simple** (**respected**) transmite exigencia perentoria sobre una norma vigente.",
+    "grammar": "c1-it-is-time-if-only-past-perfect-nuance",
+    "vocab": "civil liberties"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el dictamen contractual y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Whatever technicalities counsel may invoke, verified fraud suffices to nullify the accord.",
+      "options": [
+        "Whatever technicalities counsel may invoke, verified fraud suffices to nullify the accord.",
+        "Whatever technicalities counsel may invokes, verified fraud suffices to nullify the accord.",
+        "Whatever technicalities may counsel invoke, verified fraud suffices to nullify the accord."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Whatever technicalities counsel may invoke, verified fraud suffices to nullify the accord.",
+    "accepted_answers": [],
+    "explanation_md": "En **Whatever + sustantivo + sujeto + may + infinitivo**, el orden entre sujeto (*counsel*) y modal (*may*) no se invierte.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "nullify"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'be it deliberate or inadvertent'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Cualquier omisión, ya sea deliberada o inadvertida, debe notificarse por escrito."
+    },
+    "answer": "Any omission, be it deliberate or inadvertent, must be reported in writing.",
+    "accepted_answers": [
+      "Any omission, whether it be deliberate or inadvertent, must be reported in writing.",
+      "Any omission, be it deliberate or inadvertent, must be notified in writing."
+    ],
+    "explanation_md": "**be it deliberate or inadvertent** reproduce con elegancia jurídica la fórmula concesiva en español *ya sea deliberada o inadvertida*.",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "inadvertent"
+  },
+  {
+    "lesson_slug": "c1-u3-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la resolución diplomática sobre libertades civiles y responde las preguntas.",
+    "content": {
+      "passage_md": "After months of procedural impasse, the regional envoy warned that it is high time member states codified binding safeguards into a unified treaty. Whether it be emergency surveillance or cross-border detention, every state measure must uphold fundamental civil liberties, come what may. Whatever jurisdictional objections ministries may raise, neutral panels stand ready to arbitrate disputes impartially and overturn arbitrary sanctions. Any violation, be it deliberate or inadvertent, suffices to nullify bilateral trade exemptions.",
+      "questions": [
+        {
+          "prompt": "What does the regional envoy say member states urgently need to do?",
+          "options": [
+            "Codify binding safeguards into a unified treaty",
+            "Suspend neutral arbitration panels during emergencies",
+            "Expand bilateral trade exemptions regardless of violations"
+          ],
+          "answer": "Codify binding safeguards into a unified treaty"
+        },
+        {
+          "prompt": "What can neutral panels do regardless of jurisdictional objections?",
+          "options": [
+            "Arbitrate disputes impartially and overturn arbitrary sanctions",
+            "Delay treaty ratification until border tensions cease",
+            "Exempt state surveillance from constitutional scrutiny"
+          ],
+          "answer": "Arbitrate disputes impartially and overturn arbitrary sanctions"
+        },
+        {
+          "prompt": "What happens if any violation occurs, even unintentionally?",
+          "options": [
+            "It suffices to nullify bilateral trade exemptions",
+            "It triggers a confidential warning without legal effect",
+            "It grants ministries temporary immunity from sanctions"
+          ],
+          "answer": "It suffices to nullify bilateral trade exemptions"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "La resolución entrelaza **it is high time + pasado** (*codified*) con subjuntivos concesivos (**Whether it be**, **come what may**, **Whatever... may**, **be it**).",
+    "grammar": "c1-may-it-be-whatever-concessive-subjunctive",
+    "vocab": "civil liberties"
   }
 ]

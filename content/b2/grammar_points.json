@@ -374,5 +374,380 @@
         "es": "Además, los urbanistas deben tener en cuenta los cambios demográficos a largo plazo."
       }
     ]
+  },
+  {
+    "slug": "b2-present-continuous-annoyance-trends",
+    "title": "Present Continuous: Changing Trends & Repeated Annoying Habits",
+    "explanation_md": "Además de acciones en curso, en B2 el **Present Continuous** describe tendencias en evolución (*More firms are adopting hybrid models*) y, combinado con **always, constantly, continually**, expresa hábitos repetitivos que generan fastidio o sorpresa (*He is constantly interrupting*).\n\nEn español suele traducirse con \"siempre está + gerundio\" o presente simple enfático.",
+    "examples": [
+      {
+        "en": "Urban commuters are increasingly opting for electric bicycles.",
+        "es": "Quienes viajan al trabajo en ciudad optan cada vez más por bicicletas eléctricas."
+      },
+      {
+        "en": "My colleague is constantly checking notifications during strategy meetings.",
+        "es": "Mi colega se pasa la vida mirando notificaciones durante las reuniones de estrategia."
+      }
+    ]
+  },
+  {
+    "slug": "b2-verbs-perception-bare-vs-ing",
+    "title": "Verbs of Perception: See / Hear Someone Do vs. Doing",
+    "explanation_md": "Tras verbos de percepción (**see, hear, watch, notice, feel**) + objeto:\n- **Bare infinitive** (sin *to*) indica que percibiste la acción **completa**, de principio a fin (*I saw her lock the office*).\n- **-ing** indica que la acción estaba **en progreso** en ese instante (*I heard them arguing in the corridor*).\n\nEn voz pasiva, el infinitivo recupera **to** (*She was seen to leave early*).",
+    "examples": [
+      {
+        "en": "We watched the technician recalibrate the entire sensor array.",
+        "es": "Vimos al técnico recalibrar todo el conjunto de sensores (de principio a fin)."
+      },
+      {
+        "en": "Passing the studio, I heard the orchestra rehearsing the finale.",
+        "es": "Al pasar frente al estudio, oí a la orquesta ensayando el final."
+      }
+    ]
+  },
+  {
+    "slug": "b2-past-habits-used-to-would-nuance",
+    "title": "Past Habits & States: Used to vs. Would vs. Past Simple",
+    "explanation_md": "**Used to** y **would** describen rutinas del pasado que ya no ocurren, pero tienen una regla clave:\n- **Used to** sirve tanto para acciones repetidas como para **estados** (*live, own, believe, be*).\n- **Would** solo sirve para **acciones repetidas** en un marco temporal ya situado y **nunca** con verbos de estado (*We would live* es incorrecto).\n- **Past Simple** es obligatorio si indicas cuántas veces o cuánto tiempo exacto duró.",
+    "examples": [
+      {
+        "en": "Back in college, we would spend hours debating ethics in the library.",
+        "es": "En la universidad solíamos pasar horas debatiendo sobre ética en la biblioteca."
+      },
+      {
+        "en": "She used to own a cramped bookstore before moving online.",
+        "es": "Ella solía tener una librería diminuta antes de pasarse a internet."
+      }
+    ]
+  },
+  {
+    "slug": "b2-future-in-the-past",
+    "title": "Future in the Past (was going to, would, was about to, was due to)",
+    "explanation_md": "Para mirar hacia el futuro desde un punto del pasado (planes cumplidos o frustrados):\n- **was/were going to** o **was/were supposed to**: intención o plan previo (a menudo no cumplido).\n- **was/were about to + infinitive**: algo inminente interrumpido.\n- **was/were due to**: algo programado en agenda u horario.\n- **would + infinitive**: \"iba a / acabaría por...\" en relatos retrospectivos.",
+    "examples": [
+      {
+        "en": "I was about to submit the tender when the client revised the budget.",
+        "es": "Estaba a punto de enviar la licitación cuando el cliente revisó el presupuesto."
+      },
+      {
+        "en": "Nobody realized that this small startup would reshape the industry.",
+        "es": "Nadie imaginaba que esa pequeña empresa emergente transformaría el sector."
+      }
+    ]
+  },
+  {
+    "slug": "b2-conditional-conjunctions-advanced",
+    "title": "Conditional Linkers B2: Provided that, On condition that, Supposing, In case",
+    "explanation_md": "En B2 amplías *if* con conectores de precisión:\n- **provided (that) / providing (that) / as long as / on condition that**: \"siempre y cuando / a condición de que\".\n- **supposing (that) / what if**: plantea un escenario hipotético en pregunta o hipótesis.\n- **in case** (\"por si acaso\", precaución previa) NO equivale a *if* (\"si se cumple la condición\").",
+    "examples": [
+      {
+        "en": "We will fund the pilot provided that every department shares the metrics.",
+        "es": "Financiaremos el piloto siempre que cada departamento comparta las métricas."
+      },
+      {
+        "en": "Save a local backup copy in case the cloud server drops offline.",
+        "es": "Guarda una copia de respaldo local por si el servidor en la nube se cae."
+      }
+    ]
+  },
+  {
+    "slug": "b2-unless-without-if-not-for",
+    "title": "Conditional Alternatives: Unless, Otherwise & If it weren't / hadn't been for",
+    "explanation_md": "Estructuras esenciales para expresar condiciones negativas sin abusar de *if... not*:\n- **Unless**: equivale a *if... not* (\"a menos que\"), nunca acompañado de verbo en negativo.\n- **Otherwise**: \"de lo contrario / si no\" al enlazar dos oraciones.\n- **If it were not for / If it had not been for + sustantivo**: \"si no fuera por / de no haber sido por...\".",
+    "examples": [
+      {
+        "en": "If it had not been for Maya, the audit would have missed that flaw.",
+        "es": "De no haber sido por Maya, la auditoría habría pasado por alto ese fallo."
+      },
+      {
+        "en": "Sign the waiver promptly; otherwise, your reservation expires at noon.",
+        "es": "Firma la exención pronto; de lo contrario, tu reserva caduca al mediodía."
+      }
+    ]
+  },
+  {
+    "slug": "b2-would-rather-sooner-different-subject",
+    "title": "Would Rather / Would Sooner + Different Subject + Unreal Past",
+    "explanation_md": "Cuando **preferirías que otra persona** haga o hubiera hecho algo, usas **subject + would rather / would sooner + second subject + Past**:\n- **Past Simple** para preferencias sobre el presente o futuro (*I would rather you told me directly*).\n- **Past Perfect** para lamentar algo que otra persona ya hizo (*I would rather she had consulted us first*).\n\nRecuerda: si el sujeto no cambia, se usa infinitivo sin *to* (*I would rather stay*).",
+    "examples": [
+      {
+        "en": "Honestly, I would rather you did not share those draft figures yet.",
+        "es": "Sinceramente, preferiría que todavía no compartieras esas cifras preliminares."
+      },
+      {
+        "en": "The board would sooner they had disclosed the shortfall earlier.",
+        "es": "La junta habría preferido que hubieran revelado el déficit antes."
+      }
+    ]
+  },
+  {
+    "slug": "b2-as-if-as-though-unreal",
+    "title": "As if / As though + Unreal Past & Past Perfect",
+    "explanation_md": "Tras **as if / as though** (\"como si\"), el tiempo verbal señala si la comparación es real o ficticia:\n- Si parece **real o probable**, usa presente o pasado normal (*It looks as if it is going to rain*).\n- Si es **claramente irreal o exagerado** respecto al presente, usa **Past Simple / were** (*He talks as if he owned the firm*).\n- Si es irreal respecto a un hecho **anterior**, usa **Past Perfect** (*She acted as though nothing had happened*).",
+    "examples": [
+      {
+        "en": "Some pundits speak as if inflation were effortless to reverse.",
+        "es": "Algunos comentaristas hablan como si la inflación fuera fácil de revertir."
+      },
+      {
+        "en": "After the merger, he behaved as though he had orchestrated it single-handedly.",
+        "es": "Tras la fusión, se comportó como si la hubiera orquestado él solo."
+      }
+    ]
+  },
+  {
+    "slug": "b2-neednt-have-vs-didnt-need-to",
+    "title": "Needn't Have Done vs. Didn't Need to Do & Was Supposed to",
+    "explanation_md": "Distinción clásica de B2 First:\n- **needn't have + Past Participle**: **sí hiciste** la acción, aunque luego resultó innecesaria (*You needn't have printed all 50 pages; we went paperless*).\n- **didn't need to + infinitive**: no era necesario y por lo general **no lo hiciste** (*I didn't need to wear a tie*).\n- **was/were supposed to**: algo esperado o acordado que normalmente **no ocurrió**.",
+    "examples": [
+      {
+        "en": "You needn't have booked a taxi; the shuttle service is free.",
+        "es": "No hacía falta que hubieras pedido un taxi (lo pediste); el traslado es gratis."
+      },
+      {
+        "en": "Because the meeting shifted online, we didn't need to travel.",
+        "es": "Como la reunión pasó a ser virtual, no tuvimos que viajar."
+      }
+    ]
+  },
+  {
+    "slug": "b2-speculation-probability-degrees",
+    "title": "Speculation & Probability: Bound to, Likely to, May Well, Might As Well",
+    "explanation_md": "Matices de probabilidad y actitud muy frecuentes en B2:\n- **be bound to + inf**: prácticamente seguro que ocurrirá (*Traffic is bound to worsen*).\n- **be (un)likely to + inf**: probable / improbable.\n- **may / might well + inf**: es muy posible / perfectamente probable (*Prices may well stabilize*).\n- **might as well + inf**: ya puestos / no perdemos nada haciéndolo.",
+    "examples": [
+      {
+        "en": "With demand surging, raw material costs are bound to climb.",
+        "es": "Con la demanda disparada, es seguro que los costos de materias primas subirán."
+      },
+      {
+        "en": "The presentation starts in two minutes, so we might as well grab seats.",
+        "es": "La presentación empieza en dos minutos, así que mejor tomemos asiento ya."
+      }
+    ]
+  },
+  {
+    "slug": "b2-passive-prepositions-phrasal-verbs",
+    "title": "Passive Voice with Phrasal Verbs & Verbs with Two Objects",
+    "explanation_md": "Dos reglas clave de la voz pasiva en B2:\n1. En verbos preposicionales o *phrasal verbs* en pasiva, **la partícula o preposición permanece pegada al verbo** (*The proposal was turned down*; *Nobody likes being laughed at*).\n2. Con verbos de doble objeto (*give, offer, award, teach*), es más natural convertir al **destinatario (persona)** en sujeto pasivo (*Applicants were sent confirmation emails*).",
+    "examples": [
+      {
+        "en": "The outdated safety protocol was finally done away with last spring.",
+        "es": "El protocolo de seguridad obsoleto fue finalmente eliminado la primavera pasada."
+      },
+      {
+        "en": "Every finalist was granted a two-week mentorship after the pitch.",
+        "es": "A cada finalista se le concedió una mentoría de dos semanas tras la presentación."
+      }
+    ]
+  },
+  {
+    "slug": "b2-reporting-verbs-patterns-b2",
+    "title": "Advanced Reporting Verbs & Patterns (accuse, deny, urge, apologize)",
+    "explanation_md": "Supera *say* y *tell* dominando la estructura exacta de cada verbo de reporte:\n- **Verbo + -ing**: *deny, admit, suggest, recommend* (*He denied altering the figures*).\n- **Verbo + objeto + to-inf**: *urge, remind, advise, persuade, warn* (*Experts urged citizens to conserve water*).\n- **Verbo + (objeto) + preposición + -ing**: *accuse someone of, blame someone for, apologize for, insist on, congratulate someone on*.",
+    "examples": [
+      {
+        "en": "The regulator accused the contractor of concealing safety defects.",
+        "es": "El regulador acusó al contratista de ocultar defectos de seguridad."
+      },
+      {
+        "en": "Auditors urged the charity to publish quarterly expense breakdowns.",
+        "es": "Los auditores instaron a la organización a publicar desgloses trimestrales de gastos."
+      }
+    ]
+  },
+  {
+    "slug": "b2-be-due-to-about-to-on-the-verge",
+    "title": "Imminent & Scheduled Future: Be Due to, Be About to, On the Verge of",
+    "explanation_md": "Para expresar proyecciones temporales precisas en contexto profesional o noticioso:\n- **be due to + inf**: previsto oficialmente según horario o calendario.\n- **be about to + inf**: a punto de suceder en segundos o minutos.\n- **be on the verge / brink of + -ing / noun**: al borde de un hito o crisis relevante.\n- **be set to + inf**: preparado / encaminado a ocurrir según previsiones.",
+    "examples": [
+      {
+        "en": "The upgraded satellite network is due to go live next Thursday.",
+        "es": "Está previsto que la red satelital mejorada entre en funcionamiento el próximo jueves."
+      },
+      {
+        "en": "Researchers are on the verge of validating a low-cost battery electrolyte.",
+        "es": "Los investigadores están al borde de validar un electrolito de batería de bajo costo."
+      }
+    ]
+  },
+  {
+    "slug": "b2-future-time-clauses-present-perfect",
+    "title": "Future Time Clauses with Present Perfect (once, as soon as, until)",
+    "explanation_md": "En cláusulas temporales referidas al futuro (**when, once, as soon as, after, until**), **nunca** va *will*. Además, en B2 se usa el **Present Perfect** en lugar del *Present Simple* para recalcar que una acción debe quedar **totalmente completada** antes de pasar a la siguiente (*Once you have signed, we will release the keys*).",
+    "examples": [
+      {
+        "en": "Once the committee has reviewed all applications, we will notify candidates.",
+        "es": "Una vez que el comité haya revisado todas las solicitudes, notificaremos a los candidatos."
+      },
+      {
+        "en": "Do not shut down the server until the backup has finished syncing.",
+        "es": "No apagues el servidor hasta que la copia de respaldo haya terminado de sincronizarse."
+      }
+    ]
+  },
+  {
+    "slug": "b2-passive-gerunds-infinitives",
+    "title": "Passive & Perfect Gerunds and Infinitives",
+    "explanation_md": "Para combinar verbos seguidos de **-ing** o **to + infinitivo** con voz pasiva o anterioridad temporal:\n- **Passive gerund**: *being + past participle* (*She dislikes being patronized*).\n- **Passive infinitive**: *to be + past participle* (*The contract expects to be signed today*).\n- **Perfect infinitive / gerund**: *to have done / having done* para hechos anteriores al verbo principal (*He claimed to have resolved the bug*).",
+    "examples": [
+      {
+        "en": "Most consumers resent being tracked without explicit consent.",
+        "es": "A la mayoría de los consumidores les molesta ser rastreados sin consentimiento explícito."
+      },
+      {
+        "en": "The witness denied having seen any confidential folder on the desk.",
+        "es": "El testigo negó haber visto ninguna carpeta confidencial sobre el escritorio."
+      }
+    ]
+  },
+  {
+    "slug": "b2-preposition-plus-gerund-clauses",
+    "title": "Prepositions & Linkers Followed by -ing / Possessive + -ing",
+    "explanation_md": "Toda preposición seguida de verbo exige **-ing** (*by, without, besides, instead of, in addition to, look forward to, be opposed to*). Recuerda especialmente que **to** en *be used to, object to, look forward to* es **preposición**, no marca de infinitivo (*I object to paying hidden fees*). En registro formal, el sujeto del gerundio puede ir en posesivo (*despite his arriving late*).",
+    "examples": [
+      {
+        "en": "In addition to cutting emissions, the redesign reduced shipping weights.",
+        "es": "Además de recortar emisiones, el rediseño redujo los pesos de envío."
+      },
+      {
+        "en": "Staff look forward to receiving transparent feedback every quarter.",
+        "es": "El personal espera con interés recibir retroalimentación transparente cada trimestre."
+      }
+    ]
+  },
+  {
+    "slug": "b2-relative-clauses-prepositions-whom-which",
+    "title": "Formal Relative Clauses with Prepositions & Sentential ', which'",
+    "explanation_md": "En inglés escrito formal:\n1. La preposición precede al pronombre relativo: **in which, by whom, for which, from which** (nunca *preposition + that* ni *preposition + who*).\n2. **whose** indica posesión tanto para personas como para organizaciones o cosas (*a policy whose impact...*).\n3. **, which** tras toda una oración comenta la situación completa (*The flight was delayed, which threw off our schedule*).",
+    "examples": [
+      {
+        "en": "The methodology on which our findings depend has been peer-reviewed.",
+        "es": "La metodología de la que dependen nuestros hallazgos ha sido revisada por pares."
+      },
+      {
+        "en": "Attendance tripled this semester, which exceeded our boldest projections.",
+        "es": "La asistencia se triplicó este semestre, lo cual superó nuestras proyecciones más ambiciosas."
+      }
+    ]
+  },
+  {
+    "slug": "b2-modifiers-intensifiers-precision-b2",
+    "title": "Modifiers & Gradation for Persuasion (far, considerably, nowhere near, rather)",
+    "explanation_md": "Para argumentar con precisión B2 sin recurrir siempre a *very*:\n- Con comparativos: **far, considerably, marginally, slightly** + comparativo (*considerably cheaper*).\n- Negación enfática de igualdad: **nowhere near as ... as / nothing like as ... as** (\"ni de lejos tan...\").\n- Matiz con adjetivos: **utterly / completely** solo con adjetivos extremos (*utterly impractical*); **quite / rather** con adjetivos graduables.",
+    "examples": [
+      {
+        "en": "Solar storage is nowhere near as expensive as critics once claimed.",
+        "es": "El almacenamiento solar no es ni de lejos tan caro como afirmaban antes los críticos."
+      },
+      {
+        "en": "Marginally lower interest rates can still boost household confidence.",
+        "es": "Tasas de interés ligeramente más bajas aún pueden impulsar la confianza de los hogares."
+      }
+    ]
+  },
+  {
+    "slug": "b2-purpose-result-clauses-b2",
+    "title": "Purpose & Result Linkers B2 (so as not to, in order that, such... that, thereby)",
+    "explanation_md": "Diferencia clara entre **propósito** (meta buscada) y **resultado** (consecuencia real):\n- **Propósito**: **so as (not) to / in order (not) to + inf** (mismo sujeto); **in order that / so that + sujeto + modal** (sujetos distintos o formales).\n- **Resultado**: **so + adj/adv + that**, **such (a/an) + adj + sustantivo + that**, y en ensayos **consequently / therefore / thereby + -ing**.",
+    "examples": [
+      {
+        "en": "We anonymized the survey entries so as not to compromise privacy.",
+        "es": "Anonimizamos las respuestas de la encuesta para no comprometer la privacidad."
+      },
+      {
+        "en": "The firm automated invoicing, thereby eliminating manual transcription errors.",
+        "es": "La empresa automatizó la facturación, eliminando así errores manuales de transcripción."
+      }
+    ]
+  },
+  {
+    "slug": "b2-reason-cause-participles-prepositions",
+    "title": "Reason & Cause Linkers (owing to, on account of, given that, seeing that)",
+    "explanation_md": "Sustituye *because* repetitivo por conectores B2 según la estructura gramatical:\n- **+ Sustantivo / -ing**: **owing to, due to, on account of, as a result of** (*Due to severe delays...*).\n- **+ Cláusula (sujeto + verbo)**: **since, as, given (that), seeing (that), now that** (*Given that budgets shrank, we prioritized maintenance*).",
+    "examples": [
+      {
+        "en": "On account of supply bottlenecks, the rollout was deferred until autumn.",
+        "es": "A causa de los cuellos de botella en suministros, el lanzamiento se aplazó hasta otoño."
+      },
+      {
+        "en": "Given that three witnesses corroborated the timeline, the case was reopened.",
+        "es": "Dado que tres testigos corroboraron la cronología, se reabrió el caso."
+      }
+    ]
+  },
+  {
+    "slug": "b2-countable-uncountable-nuances",
+    "title": "Uncountable Abstract Nouns & Dual-Meaning Nouns (advice, research, work/works)",
+    "explanation_md": "Error muy común en hispanohablantes en B2: usar en plural sustantivos que en inglés son **incontables**: *advice, information, research, equipment, evidence, furniture, luggage, progress, news*. Nunca llevan *a/an* ni *-s* (*a piece of advice*, no *an advice*).\n\nOtros cambian de significado según sean contables o incontables: **work** (trabajo) vs **works** (obras de arte/ingeniería); **experience** (experiencia laboral) vs **an experience** (vivencia puntual).",
+    "examples": [
+      {
+        "en": "Substantial research is required before releasing clinical equipment.",
+        "es": "Se requiere una investigación exhaustiva antes de lanzar equipamiento clínico."
+      },
+      {
+        "en": "That mentor gave me a valuable piece of advice before my interview.",
+        "es": "Ese mentor me dio un consejo valioso antes de mi entrevista."
+      }
+    ]
+  },
+  {
+    "slug": "b2-distributive-quantifiers-agreement",
+    "title": "Quantifiers & Subject-Verb Agreement (a number of vs. the number of, neither of)",
+    "explanation_md": "Reglas finas de concordancia en B2:\n- **A number of + sustantivo plural** = \"varios\" -> verbo en **plural** (*A number of delegates have arrived*).\n- **The number of + sustantivo plural** = \"la cifra de\" -> verbo en **singular** (*The number of errors has dropped*).\n- **Neither of / Either of / None of + plural**: verbo en singular en registro formal (y plural coloquial). **Every / Each** siempre exigen singular.",
+    "examples": [
+      {
+        "en": "A growing number of graduates are launching cooperative ventures.",
+        "es": "Un número creciente de graduados está lanzando proyectos cooperativos."
+      },
+      {
+        "en": "The number of unresolved complaints has declined steadily since May.",
+        "es": "El número de quejas sin resolver ha descendido de forma sostenida desde mayo."
+      }
+    ]
+  },
+  {
+    "slug": "b2-three-word-phrasal-verbs-b2",
+    "title": "Three-Word & Inseparable Phrasal Verbs (get away with, live up to, cut down on)",
+    "explanation_md": "Los *phrasal verbs* de tres partículas (verbo + adverbio + preposición) son siempre **inseparables**: el objeto va al final, nunca en medio (*live up to expectations*, *come up with a solution*, *get away with cheating*, *cut down on waste*, *look down on*, *put up with*). Si va seguido de verbo, ese verbo va en **-ing** (*get round to updating*).",
+    "examples": [
+      {
+        "en": "Public transit must live up to commuters' expectations for punctuality.",
+        "es": "El transporte público debe estar a la altura de las expectativas de puntualidad de los usuarios."
+      },
+      {
+        "en": "Our engineers finally came up with a way to cut down on server heat.",
+        "es": "Nuestros ingenieros por fin idearon una forma de reducir el calor de los servidores."
+      }
+    ]
+  },
+  {
+    "slug": "b2-articles-generic-institutional-reference",
+    "title": "Articles & Zero Article: Generic, Abstract & Institutional Reference",
+    "explanation_md": "En B2 el contraste entre **the** y **artículo cero (Ø)** cambia el significado:\n- Generalizaciones plurales o abstractas van **sin artículo**: *Society needs trust; Innovation drives growth* (no *The society*).\n- Instituciones (**hospital, prison, university, school, church**) sin artículo indican su **función principal** (*She is at university* = estudia allí); con **the** indican el edificio físico (*Meet me outside the university*).",
+    "examples": [
+      {
+        "en": "Independent journalism plays a vital role in democratic society.",
+        "es": "El periodismo independiente desempeña un papel vital en la sociedad democrática."
+      },
+      {
+        "en": "Two contractors visited the hospital to inspect its emergency generators.",
+        "es": "Dos contratistas visitaron el hospital (el edificio) para revisar sus generadores de emergencia."
+      }
+    ]
+  },
+  {
+    "slug": "b2-gradable-modifiers-comparative-correlatives",
+    "title": "Proportional Comparatives (The more..., the less...) & Precision Ratios",
+    "explanation_md": "Para expresar covariación proporcional en inglés formal y oral:\n- **The + comparativo..., the + comparativo...**: *The earlier we intervene, the cheaper the repair becomes*.\n- Cuantificación exacta de diferencias: **twice as fast as**, **three times more efficient than**, **by far the most reliable**, **not nearly as risky as**.",
+    "examples": [
+      {
+        "en": "The clearer the brief is, the fewer revisions the design team needs.",
+        "es": "Cuanto más claro sea el encargo, menos revisiones necesita el equipo de diseño."
+      },
+      {
+        "en": "This solid-state prototype charges twice as fast as legacy cells.",
+        "es": "Este prototipo de estado sólido se carga el doble de rápido que las celdas antiguas."
+      }
+    ]
   }
 ]

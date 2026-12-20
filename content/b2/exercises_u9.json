@@ -86,7 +86,174 @@
     "grammar": null,
     "vocab": "misconception"
   },
-
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la It-cleft para situar el punto exacto de un cambio institucional.",
+    "content": {
+      "sentence": "It was only after the national ___ that parliament revised the charter.",
+      "hint": "consulta popular / votación ciudadana directa",
+      "options": ["referendum", "lack", "rhetoric", "partisan"]
+    },
+    "answer": "referendum",
+    "accepted_answers": [],
+    "explanation_md": "**It was only after [evento] that...** enfatiza el momento decisivo tras el **referendum**.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "referendum"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo usado tras una persona en esta oración hendida.",
+    "content": {
+      "incorrect_sentence": "It was the rural senators which drafted the clean-water legislation.",
+      "hint": "Para referirte a personas ('the rural senators') en una It-cleft, usa 'who' (o 'that'), nunca 'which'."
+    },
+    "answer": "It was the rural senators who drafted the clean-water legislation.",
+    "accepted_answers": [
+      "It was the rural senators that drafted the clean-water legislation."
+    ],
+    "explanation_md": "En una **It-cleft** enfocada en personas (**the rural senators**), debemos usar **who** (o *that*), jamás *which*.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "legislation"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una It-cleft: Fue mediante una papeleta secreta que el concejo eligió a su nueva presidenta.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Fue mediante una papeleta secreta que el concejo eligió a su nueva presidenta."
+    },
+    "answer": "It was through a secret ballot that the council elected its new chair.",
+    "accepted_answers": [
+      "It was by a secret ballot that the council elected its new chair.",
+      "It was through a secret ballot that the council elected its new president.",
+      "It was by secret ballot that the council elected its new chair."
+    ],
+    "explanation_md": "Aislamos el mecanismo de votación (**through a secret ballot**) con **It was ... that ...** para dar énfasis formal.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "ballot"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la It-cleft enfocada en el papel de los electores.",
+    "content": {
+      "audio_text": "It is local constituents who hold representatives accountable between elections.",
+      "audio_asset_id": null,
+      "hint": "It is local constituents who..."
+    },
+    "answer": "It is local constituents who hold representatives accountable between elections.",
+    "accepted_answers": [],
+    "explanation_md": "Aunque **constituents** es plural, el inicio fijo siempre es **It is** (nunca *They are*) seguido de **who** y el verbo en plural (**hold**).",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "constituent"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar la causa de la división electoral.",
+    "content": {
+      "words": ["divides", "partisan", "that", "voters", "rhetoric", "It", "unnecessarily", "is"],
+      "translation": "Es la retórica partidista lo que divide innecesariamente a los votantes."
+    },
+    "answer": "It is partisan rhetoric that divides voters unnecessarily",
+    "accepted_answers": [],
+    "explanation_md": "**It is partisan rhetoric that...** focaliza el sujeto causante para corregir una interpretación errónea.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "rhetoric"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha la intervención en el debate y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It wasn't empty rhetoric that won the debate, but concrete data on hospital funding.",
+      "options": [
+        "It wasn't empty rhetoric that won the debate, but concrete data on hospital funding.",
+        "It wasn't empty rhetoric what won the debate, rather data on hospital funding.",
+        "There wasn't any rhetoric that lost the debate despite hospital funding."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It wasn't empty rhetoric that won the debate, but concrete data on hospital funding.",
+    "accepted_answers": [],
+    "explanation_md": "El patrón contrastivo **It wasn't X that..., but Y** es ideal para refutar una idea equivocada con elegancia.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "rhetoric"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando al autor de la iniciativa con la palabra clave en mayúsculas (comienza con 'It was...'):",
+    "content": {
+      "original_sentence": "The transport committee introduced that safety legislation in November.",
+      "keyword": "THAT"
+    },
+    "answer": "It was the transport committee that introduced that safety legislation in November.",
+    "accepted_answers": [],
+    "explanation_md": "Para poner en primer plano a una institución (**the transport committee**) usamos **It was ... that ...**.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "legislation"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el enlace relativo usado tras una expresión de lugar en esta It-cleft.",
+    "content": {
+      "incorrect_sentence": "It was at the central school where residents cast their ballot yesterday.",
+      "hint": "Cuando la frase de lugar incluye preposición ('at the central school'), las It-clefts usan 'that', no 'where'."
+    },
+    "answer": "It was at the central school that residents cast their ballot yesterday.",
+    "accepted_answers": [],
+    "explanation_md": "En una **It-cleft** con frase preposicional (**at the central school**), el nexo obligatorio es **that**, no *where*.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "ballot"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una It-cleft: Fue a los electores de la costa a quienes afectó primero la nueva legislación.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Fue a los electores de la costa a quienes afectó primero la nueva legislación."
+    },
+    "answer": "It was coastal constituents who were affected first by the new legislation.",
+    "accepted_answers": [
+      "It was coastal constituents that were affected first by the new legislation.",
+      "It was the coastal constituents who were affected first by the new legislation.",
+      "It was coastal constituents whom the new legislation affected first."
+    ],
+    "explanation_md": "**It was coastal constituents who...** destaca exactamente qué grupo sufrió el impacto inicial.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "constituent"
+  },
+  {
+    "lesson_slug": "b2-u9-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige el adjetivo adecuado para describir un sesgo político de partido.",
+    "content": {
+      "sentence": "It is precisely ___ bias that independent fact-checkers work to expose.",
+      "hint": "sesgado hacia un partido político",
+      "options": ["partisan", "underlying", "transparent", "crucial"]
+    },
+    "answer": "partisan",
+    "accepted_answers": [],
+    "explanation_md": "**Partisan bias** alude al sesgo de partido; **It is precisely ... that ...** subraya el foco de la labor de verificación.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "partisan"
+  },
   {
     "lesson_slug": "b2-u9-l2",
     "position": 1,
@@ -172,7 +339,179 @@
     "grammar": "b2-wh-cleft-emphatic-do",
     "vocab": "priority"
   },
-
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Conecta cada concepto de liderazgo y gobierno con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "coalition", "es": "coalición o alianza" },
+        { "en": "mandate", "es": "mandato electoral o institucional" },
+        { "en": "integrity", "es": "integridad o rectitud" },
+        { "en": "agenda", "es": "agenda política o de trabajo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos centrales en discursos cívicos, negociaciones y programas de gobierno.",
+    "grammar": null,
+    "vocab": "coalition"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una Wh-cleft sobre defensa ciudadana.",
+    "content": {
+      "words": ["groups", "budgeting", "advocate", "transparent", "What", "civic", "is"],
+      "translation": "Lo que defienden los grupos cívicos es una elaboración de presupuestos transparente."
+    },
+    "answer": "What civic groups advocate is transparent budgeting",
+    "accepted_answers": [],
+    "explanation_md": "La cláusula **What civic groups advocate** ocupa la posición de sujeto antes del verbo **is**.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "advocate"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre un discurso público y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "What made her keynote so memorable wasn't its length, but her eloquent defense of civic integrity.",
+      "options": [
+        "What made her keynote so memorable wasn't its length, but her eloquent defense of civic integrity.",
+        "That made her keynote memorable wasn't its length, who defended integrity.",
+        "What did her keynote memorable was its length rather than integrity."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "What made her keynote so memorable wasn't its length, but her eloquent defense of civic integrity.",
+    "accepted_answers": [],
+    "explanation_md": "**What made X so memorable wasn't A, but B** combina Wh-cleft con contraste retórico.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "eloquent"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la palabra inicial correcta para esta Wh-cleft sobre legitimidad política.",
+    "content": {
+      "sentence": "___ gives a coalition lasting legitimacy is keeping its campaign promises.",
+      "hint": "equivale a 'Lo que / Aquello que'",
+      "options": ["What", "That", "Which", "It"]
+    },
+    "answer": "What",
+    "accepted_answers": [],
+    "explanation_md": "Al abrir una oración con el significado de *Lo que...* sin antecedente previo, usamos siempre **What**.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "mandate"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal en esta Wh-cleft enfocada en una acción pasada.",
+    "content": {
+      "incorrect_sentence": "What the mayors did at the summit were sign a shared climate agenda.",
+      "hint": "Toda la cláusula 'What the mayors did...' funciona como sujeto singular ('was')."
+    },
+    "answer": "What the mayors did at the summit was sign a shared climate agenda.",
+    "accepted_answers": [
+      "What the mayors did at the summit was to sign a shared climate agenda."
+    ],
+    "explanation_md": "Aunque *mayors* sea plural, el sujeto real de la oración principal es la cláusula nominal **What the mayors did...**, que rige verbo en singular (**was**).",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "agenda"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una Wh-cleft: Lo que el electorado valora por encima de todo es la integridad pública.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo que el electorado valora por encima de todo es la integridad pública."
+    },
+    "answer": "What the electorate values above all is public integrity.",
+    "accepted_answers": [
+      "What voters value above all is public integrity.",
+      "What the electorate values most of all is public integrity."
+    ],
+    "explanation_md": "**What the electorate values above all is...** coloca la cualidad central (**public integrity**) en el foco final.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "integrity"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar la única condición necesaria con 'All... is...'.",
+    "content": {
+      "words": ["coalition", "trust", "needs", "fragile", "All", "mutual", "the", "is"],
+      "translation": "Lo único que necesita la frágil coalición es confianza mutua."
+    },
+    "answer": "All the fragile coalition needs is mutual trust",
+    "accepted_answers": [],
+    "explanation_md": "**All + sujeto + verbo + is + complemento** sintetiza *Lo único que... es...* con gran fuerza persuasiva.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "coalition"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Reescribe encabezando con una Wh-cleft usando la palabra clave en mayúsculas (comienza con 'What...'):",
+    "content": {
+      "original_sentence": "The new administration should prioritize rural transit on its agenda first.",
+      "keyword": "WHAT"
+    },
+    "answer": "What the new administration should prioritize on its agenda first is rural transit.",
+    "accepted_answers": [
+      "What the new administration should prioritize first on its agenda is rural transit."
+    ],
+    "explanation_md": "Trasladamos el foco (**rural transit**) al final tras **is** encabezando con **What the new administration should prioritize...**",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "agenda"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el reclamo vecinal y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "All that neighborhood associations advocate for is safer pedestrian crossings.",
+      "options": [
+        "All that neighborhood associations advocate for is safer pedestrian crossings.",
+        "All what neighborhood associations advocate is pedestrian crossings.",
+        "It is neighborhood associations advocate for safer pedestrian crossings."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "All that neighborhood associations advocate for is safer pedestrian crossings.",
+    "accepted_answers": [],
+    "explanation_md": "**All (that) ... advocate for is...** es la construcción correcta (nunca *All what...*).",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "advocate"
+  },
+  {
+    "lesson_slug": "b2-u9-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración hendida sobre un discurso elocuente.",
+    "content": {
+      "audio_text": "What stands out in her speech is how calmly she frames the mandate.",
+      "audio_asset_id": null,
+      "hint": "What stands out ... is how calmly..."
+    },
+    "answer": "What stands out in her speech is how calmly she frames the mandate.",
+    "accepted_answers": [],
+    "explanation_md": "**What stands out... is...** sirve tanto para destacar objetos como cláusulas completas con *how*.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "eloquent"
+  },
   {
     "lesson_slug": "b2-u9-l3",
     "position": 1,
@@ -264,24 +603,716 @@
   {
     "lesson_slug": "b2-u9-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta una intervención persuasiva breve (80–140 palabras) para una reunión de trabajo o debate universitario defendiendo cuál debería ser la prioridad número uno de tu equipo o institución: emplea al menos una 'It-cleft', una 'Wh-cleft' ('What...' o 'All...') y un auxiliar enfático ('do/does/did').",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una It-cleft: Fue precisamente este comité el que decidió abordar el problema de raíz.",
     "content": {
-      "rubric_focus": [
-        "Uso correcto de al menos una It-cleft ('It is/was... that/who...')",
-        "Uso correcto de al menos una Wh-cleft ('What... is...' o 'All... is...') y un 'do/does/did' enfático",
-        "Vocabulario B2 (crucial, priority, tackle, underlying, misconception, compelling, consensus)",
-        "Fuerza persuasiva y registro apropiado"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Thank you all for joining today. First, let me clear up a common misconception: it isn't student motivation that has declined this semester, but access to quiet study spaces on campus. While last year's library remodel didn't expand seating as much as hoped, it did improve lighting and digital terminals significantly. However, what is crucial right now is tackling the underlying shortage of group rooms before exam season begins. All students are asking for is transparent booking rules and extended evening hours. Reaching a quick consensus on this top priority will benefit the entire faculty."
+      "direction": "es-en",
+      "source_text": "Fue precisamente este comité el que decidió abordar el problema de raíz."
+    },
+    "answer": "It was precisely this committee that decided to tackle the root problem.",
+    "accepted_answers": [
+      "It was precisely this committee that decided to tackle the problem at its root.",
+      "It was precisely this committee which decided to tackle the root problem."
+    ],
+    "explanation_md": "**It was precisely [entidad] that...** enfoca con precisión retórica quién asumió la decisión de **tackle** (*abordar con firmeza*) el problema.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "tackle"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término de debate y negociación con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "rebuttal", "es": "refutación o réplica" },
+        { "en": "stance", "es": "postura o posición" },
+        { "en": "resolution", "es": "resolución o moción aprobada" },
+        { "en": "diplomacy", "es": "diplomacia" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El texto integra de forma ejemplar **it isn't student motivation that...**, **it did improve**, **what is crucial right now is tackling** y **All students are asking for is...**",
+    "explanation_md": "Vocabulario imprescindible para redactar réplicas, resoluciones y ensayos argumentativos B2.",
+    "grammar": null,
+    "vocab": "rebuttal"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa el contraste afirmativo con el auxiliar enfático en pasado.",
+    "content": {
+      "sentence": "Although the brief was short, it ___ present a remarkably persuasive case.",
+      "hint": "auxiliar enfático afirmativo en pasado",
+      "options": ["did", "do", "does", "was"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "Como el verbo principal está en forma base (**present**) y el contexto es pasado (*was*), usamos **did** para reforzar la concesión.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "persuasive"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la It-cleft sobre un acuerdo diplomático.",
+    "content": {
+      "audio_text": "It was through patient diplomacy that delegates passed the final resolution.",
+      "audio_asset_id": null,
+      "hint": "It was through + sustantivo + that..."
+    },
+    "answer": "It was through patient diplomacy that delegates passed the final resolution.",
+    "accepted_answers": [],
+    "explanation_md": "**It was through patient diplomacy that...** pone el énfasis en el método que hizo posible aprobar la resolución.",
     "grammar": "b2-it-cleft-sentences",
-    "vocab": "tackle"
+    "vocab": "diplomacy"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo principal tras el auxiliar enfático 'does'.",
+    "content": {
+      "incorrect_sentence": "The minister does maintains a cautious stance on trade tariffs.",
+      "hint": "El auxiliar 'does' ya lleva la marca de tercera persona; el verbo va en infinitivo sin '-s'."
+    },
+    "answer": "The minister does maintain a cautious stance on trade tariffs.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **does** enfático en presente, el verbo principal pierde la *-s* y queda en forma base: **does maintain**.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "stance"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis poselectoral y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It was her calm rebuttal in the third round that shifted undecided voters.",
+      "options": [
+        "It was her calm rebuttal in the third round that shifted undecided voters.",
+        "What was her calm rebuttal in the third round who shifted voters.",
+        "It did her calm rebuttal that shifted undecided voters."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It was her calm rebuttal in the third round that shifted undecided voters.",
+    "accepted_answers": [],
+    "explanation_md": "**It was [elemento] that [verbo]** destaca con claridad qué momento del debate inclinó la balanza.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "rebuttal"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para enfatizar un logro diplomático en pasado.",
+    "content": {
+      "words": ["an", "did", "Quiet", "crisis", "diplomacy", "unnecessary", "prevent"],
+      "translation": "La diplomacia discreta sí evitó una crisis innecesaria."
+    },
+    "answer": "Quiet diplomacy did prevent an unnecessary crisis",
+    "accepted_answers": [],
+    "explanation_md": "Antepone **did** a **prevent** para confirmar con énfasis que la diplomacia sí funcionó.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "diplomacy"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés combinando auxiliar enfático y Wh-cleft: Sí reconocemos tu postura, pero lo que necesitamos ahora es consenso.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Sí reconocemos tu postura, pero lo que necesitamos ahora es consenso."
+    },
+    "answer": "We do acknowledge your stance, but what we need now is consensus.",
+    "accepted_answers": [
+      "We do recognize your stance, but what we need now is consensus.",
+      "We do recognise your stance, but what we need now is consensus."
+    ],
+    "explanation_md": "**We do acknowledge** refuerza la concesión inicial y **what we need now is...** concentra la prioridad final.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "stance"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Completa la It-cleft contrastiva sobre qué convence en un debate.",
+    "content": {
+      "sentence": "It isn't louder slogans ___ win debates, but a well-structured rebuttal.",
+      "hint": "nexo de la It-cleft",
+      "options": ["that", "what", "who", "whom"]
+    },
+    "answer": "that",
+    "accepted_answers": ["which"],
+    "explanation_md": "Con cosas o conceptos (*louder slogans*), la **It-cleft** emplea **that** para enlazar con el resto de la cláusula.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "rebuttal"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la declaración en sesión plenaria y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "I do genuinely think that a persuasive resolution depends on listening to critics.",
+      "options": [
+        "I do genuinely think that a persuasive resolution depends on listening to critics.",
+        "I does genuinely thinks that a persuasive resolution depends on critics.",
+        "It is genuinely think that a persuasive resolution depends on critics."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "I do genuinely think that a persuasive resolution depends on listening to critics.",
+    "accepted_answers": [],
+    "explanation_md": "**I do genuinely think** intercala el adverbio entre el auxiliar enfático **do** y el verbo base **think**.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "persuasive"
+  },
+  {
+    "lesson_slug": "b2-u9-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la Wh-cleft sobre una resolución consensuada.",
+    "content": {
+      "audio_text": "What earned broad support was a practical resolution everyone could defend.",
+      "audio_asset_id": null,
+      "hint": "What earned ... was a practical resolution..."
+    },
+    "answer": "What earned broad support was a practical resolution everyone could defend.",
+    "accepted_answers": [],
+    "explanation_md": "**What earned broad support was...** destaca el resultado concreto al final de la oración.",
+    "grammar": "b2-wh-cleft-emphatic-do",
+    "vocab": "resolution"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma relativa formal con preposición antepuesta para describir un lugar institucional.",
+    "content": {
+      "sentence": "The chamber ___ parliament debates constitutional bills dates back to 1875.",
+      "hint": "preposición formal + pronombre relativo para cosas/lugares (nunca 'in that')",
+      "options": ["in which", "in that", "in where", "whose"]
+    },
+    "answer": "in which",
+    "accepted_answers": [],
+    "explanation_md": "En registro escrito formal anteponemos la preposición a **which** (**in which**); nunca se usa *in that* ni *in where*.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "parliament"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Eleva la oración a registro jurídico formal moviendo la preposición delante del pronombre relativo con la palabra clave en mayúsculas (comienza con 'The senior legislator...'):",
+    "content": {
+      "original_sentence": "The senior legislator that the citizens sent the petition to promised a hearing.",
+      "keyword": "WHOM"
+    },
+    "answer": "The senior legislator to whom the citizens sent the petition promised a hearing.",
+    "accepted_answers": [],
+    "explanation_md": "Tras una preposición (**to**) referida a una persona, el registro formal exige **whom** (**to whom**), nunca *to who* ni *to that*.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "legislator"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una cláusula relativa formal con 'on which'.",
+    "content": {
+      "words": ["weekly", "which", "on", "committee", "rely", "we", "The", "meets"],
+      "translation": "El comité en el que confiamos se reúne semanalmente."
+    },
+    "answer": "The committee on which we rely meets weekly",
+    "accepted_answers": [],
+    "explanation_md": "*Rely on* conserva su preposición delante de **which** (**on which we rely**) en prosa formal.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "committee"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis legislativo y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "The bill includes a clear oversight provision, without which local agencies could not act.",
+      "options": [
+        "The bill includes a clear oversight provision, without which local agencies could not act.",
+        "The bill includes a clear oversight provision, without that local agencies could not act.",
+        "The bill includes a clear oversight provision, without whom local agencies could not act."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The bill includes a clear oversight provision, without which local agencies could not act.",
+    "accepted_answers": [],
+    "explanation_md": "**, without which** remite al sustantivo *provision* (*sin la cual*) con la sintaxis propia de textos legales.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "provision"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término parlamentario y jurídico con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "enact", "es": "promulgar o aprobar como ley" },
+        { "en": "ratify", "es": "ratificar" },
+        { "en": "jurisdiction", "es": "jurisdicción" },
+        { "en": "petition", "es": "petición o solicitud formal" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario esencial en derecho público, tratados internacionales y debates legislativos.",
+    "grammar": null,
+    "vocab": "ratify"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre relativo usado inmediatamente después de la preposición 'with'.",
+    "content": {
+      "incorrect_sentence": "The foreign delegate with who the council negotiated signed the trade accord.",
+      "hint": "Después de una preposición ('with'), 'who' debe cambiar a 'whom'."
+    },
+    "answer": "The foreign delegate with whom the council negotiated signed the trade accord.",
+    "accepted_answers": [],
+    "explanation_md": "Siempre que la preposición precede al relativo de persona, es obligatorio emplear **whom** (**with whom**).",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "delegate"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando ', which' para comentar toda la oración previa: La ley fue promulgada por unanimidad, lo cual sorprendió a los observadores.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La ley fue promulgada por unanimidad, lo cual sorprendió a los observadores."
+    },
+    "answer": "The law was enacted unanimously, which surprised observers.",
+    "accepted_answers": [
+      "The law was enacted unanimously, which surprised the observers."
+    ],
+    "explanation_md": "La coma seguida de **which** (**, which surprised...**) equivale a *lo cual* y retoma toda la cláusula anterior, no solo una palabra.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "enact"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración formal con 'under which'.",
+    "content": {
+      "audio_text": "The framework under which the regional council exercises jurisdiction expires next year.",
+      "audio_asset_id": null,
+      "hint": "The framework under which..."
+    },
+    "answer": "The framework under which the regional council exercises jurisdiction expires next year.",
+    "accepted_answers": [],
+    "explanation_md": "**Under which** (*bajo el cual*) introduce con precisión jurídica la norma que otorga jurisdicción al concejo.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "jurisdiction"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el pronombre correcto para comentar la situación completa tras una coma.",
+    "content": {
+      "sentence": "Over five thousand residents signed the petition, ___ prompted an immediate council review.",
+      "hint": "significa 'lo cual' referido a todo el hecho anterior",
+      "options": ["which", "that", "what", "whom"]
+    },
+    "answer": "which",
+    "accepted_answers": [],
+    "explanation_md": "En cláusulas oracionales tras coma (**sentential relative clauses**), solo **which** puede referirse a toda la acción previa (nunca *that* ni *what*).",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "petition"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Une ambas ideas comentando el hecho completo con la palabra clave en mayúsculas (comienza con 'Three member states...'):",
+    "content": {
+      "original_sentence": "Three member states refused to ratify the treaty, and that delayed its enforcement.",
+      "keyword": "WHICH"
+    },
+    "answer": "Three member states refused to ratify the treaty, which delayed its enforcement.",
+    "accepted_answers": [],
+    "explanation_md": "Reemplazamos *, and that* por **, which** para construir una relativa de oración fluida y natural en B2.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "ratify"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una cláusula formal con 'by which'.",
+    "content": {
+      "words": ["approved", "tomorrow", "by", "The", "are", "convenes", "council", "which", "funds"],
+      "translation": "El concejo por el cual se aprueban los fondos se reúne mañana."
+    },
+    "answer": "The council by which funds are approved convenes tomorrow",
+    "accepted_answers": [],
+    "explanation_md": "**By which funds are approved** combina preposición antepuesta + relativo + voz pasiva en estilo institucional.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "council"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la nota parlamentaria y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "The speed with which legislators enacted the emergency relief provision impressed legal scholars.",
+      "options": [
+        "The speed with which legislators enacted the emergency relief provision impressed legal scholars.",
+        "The speed with that legislators enacted the emergency relief provision impressed scholars.",
+        "The speed with whom legislators enacted the emergency provision impressed scholars."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The speed with which legislators enacted the emergency relief provision impressed legal scholars.",
+    "accepted_answers": [],
+    "explanation_md": "**The speed with which...** (*la rapidez con la que...*) es una colocación formal muy frecuente en ensayos y crónicas.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "enact"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el relativo inválido tras la preposición 'in'.",
+    "content": {
+      "incorrect_sentence": "The clause in that the budget provision appears was amended late last night.",
+      "hint": "Nunca se coloca 'that' inmediatamente después de una preposición ('in that')."
+    },
+    "answer": "The clause in which the budget provision appears was amended late last night.",
+    "accepted_answers": [],
+    "explanation_md": "Tras cualquier preposición (**in, on, by, for**) referida a cosas, usamos **which** (**in which**), nunca *that*.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "provision"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés en registro formal usando 'with whom': El delegado con quien hablamos redactó la primera disposición de la ley.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El delegado con quien hablamos redactó la primera disposición de la ley."
+    },
+    "answer": "The delegate with whom we spoke drafted the first provision of the law.",
+    "accepted_answers": [
+      "The delegate with whom we talked drafted the first provision of the law.",
+      "The delegate with whom we spoke wrote the first provision of the law."
+    ],
+    "explanation_md": "Anteponer **with** a **whom** (**with whom we spoke**) reproduce con exactitud la sintaxis formal del español *con quien hablamos*.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "delegate"
+  },
+  {
+    "lesson_slug": "b2-u9-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con el posesivo relativo 'whose'.",
+    "content": {
+      "audio_text": "The ethics committee, whose report was published today, urged stricter rules.",
+      "audio_asset_id": null,
+      "hint": "The ethics committee, whose report..."
+    },
+    "answer": "The ethics committee, whose report was published today, urged stricter rules.",
+    "accepted_answers": [],
+    "explanation_md": "**Whose** (*cuyo*) sirve tanto para personas como para instituciones y organismos (**The ethics committee, whose report...**).",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "committee"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el modificador preciso para expresar una diferencia grande antes de un comparativo.",
+    "content": {
+      "sentence": "Voter turnout among young citizens was ___ higher than pollsters had forecast.",
+      "hint": "significa 'considerablemente / mucho más'",
+      "options": ["considerably", "utterly", "nowhere near", "very"]
+    },
+    "answer": "considerably",
+    "accepted_answers": [],
+    "explanation_md": "Antes de un comparativo (**higher**), usamos intensificadores de grado como **considerably** o *far* (nunca *very* ni *utterly*).",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "considerably"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el intensificador inadecuado ante un adjetivo extremo ('impossible').",
+    "content": {
+      "incorrect_sentence": "The audit proved the viral rumor was very impossible to verify.",
+      "hint": "'Impossible' es un adjetivo extremo (no graduable); cambia 'very' por 'utterly' o 'completely'."
+    },
+    "answer": "The audit proved the viral rumor was utterly impossible to verify.",
+    "accepted_answers": [
+      "The audit proved the viral rumor was completely impossible to verify."
+    ],
+    "explanation_md": "Los adjetivos no graduables o extremos como **impossible** no admiten *very*; se combinan con **utterly** o *completely*.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "utterly"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para negar una igualdad con énfasis ('ni de lejos tan...').",
+    "content": {
+      "words": ["near", "data", "accurate", "nowhere", "as", "polls", "are", "census", "Online", "as"],
+      "translation": "Las encuestas en línea no son ni de lejos tan precisas como los datos del censo."
+    },
+    "answer": "Online polls are nowhere near as accurate as census data",
+    "accepted_answers": [],
+    "explanation_md": "**Nowhere near as + adjetivo + as** es una estructura de comparación B2 muy natural para señalar una gran brecha.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "nowhere near"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el modificador de diferencia mínima en mayúsculas (comienza con 'Turnout...'):",
+    "content": {
+      "original_sentence": "Turnout this Sunday was only a tiny bit lower than in 2022.",
+      "keyword": "MARGINALLY"
+    },
+    "answer": "Turnout this Sunday was marginally lower than in 2022.",
+    "accepted_answers": [],
+    "explanation_md": "**Marginally + comparativo** (*levemente / por un margen mínimo*) eleva el registro analítico en informes y debates.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "marginally"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto del debate público y la verificación informativa con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "polarization", "es": "polarización" },
+        { "en": "turnout", "es": "participación electoral o asistencia" },
+        { "en": "credibility", "es": "credibilidad" },
+        { "en": "debunk", "es": "desmentir con pruebas" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico de alta frecuencia en periodismo cívico, sociología y análisis de opinión pública.",
+    "grammar": null,
+    "vocab": "debunk"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha la nota sobre verificación de datos y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "The impartial panel to whom journalists submitted evidence debunked three misleading charts.",
+      "options": [
+        "The impartial panel to whom journalists submitted evidence debunked three misleading charts.",
+        "The impartial panel to that journalists submitted evidence hid three charts.",
+        "The impartial panel to who journalists submitted evidence approved misleading charts."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The impartial panel to whom journalists submitted evidence debunked three misleading charts.",
+    "accepted_answers": [],
+    "explanation_md": "**To whom** sigue la regla de relativas formales con preposición antepuesta para personas (*panel* como conjunto humano).",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "impartial"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'nowhere near as... as': La polarización actual no es ni de lejos tan simple como sugieren algunos titulares.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La polarización actual no es ni de lejos tan simple como sugieren algunos titulares."
+    },
+    "answer": "Current polarization is nowhere near as simple as some headlines suggest.",
+    "accepted_answers": [
+      "Today's polarization is nowhere near as simple as some headlines suggest.",
+      "Current polarisation is nowhere near as simple as some headlines suggest."
+    ],
+    "explanation_md": "**Nowhere near as simple as** traduce con precisión idiomática *ni de lejos tan simple como*.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "polarization"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con el comparativo modificado por 'considerably'.",
+    "content": {
+      "audio_text": "Civic trust grows considerably faster when public audits remain impartial.",
+      "audio_asset_id": null,
+      "hint": "considerably faster + when..."
+    },
+    "answer": "Civic trust grows considerably faster when public audits remain impartial.",
+    "accepted_answers": [],
+    "explanation_md": "**Considerably faster** cuantifica una aceleración marcada dentro de un argumento formal.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "civic"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la relativa de oración que evalúa el efecto de la corrección inmediata.",
+    "content": {
+      "sentence": "Both networks corrected the error within an hour, ___ protected their credibility.",
+      "hint": "pronombre relativo tras coma referido a toda la acción previa",
+      "options": ["which", "that", "what", "whom"]
+    },
+    "answer": "which",
+    "accepted_answers": [],
+    "explanation_md": "Tras una coma para comentar el resultado global (*lo cual protegió su credibilidad*), usamos únicamente **which**.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "credibility"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el relativo inválido tras la preposición 'on'.",
+    "content": {
+      "incorrect_sentence": "The civic charter on that impartial monitors rely sets strict transparency rules.",
+      "hint": "Sustituye 'on that' por 'on which'."
+    },
+    "answer": "The civic charter on which impartial monitors rely sets strict transparency rules.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca usamos *preposición + that*; la forma correcta en registro formal es **on which**.",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "impartial"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo el adverbio por el intensificador extremo en mayúsculas (comienza con 'The conspiracy theory...'):",
+    "content": {
+      "original_sentence": "The conspiracy theory was completely false, so scientists debunked it quickly.",
+      "keyword": "UTTERLY"
+    },
+    "answer": "The conspiracy theory was utterly false, so scientists debunked it quickly.",
+    "accepted_answers": [],
+    "explanation_md": "**Utterly** se combina con adjetivos absolutos como *false, absurd, impractical* para transmitir rechazo categórico.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "debunk"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un aumento notable de la participación.",
+    "content": {
+      "words": ["civic", "rose", "turnout", "Youth", "considerably", "elections", "in"],
+      "translation": "La participación juvenil subió considerablemente en las elecciones cívicas."
+    },
+    "answer": "Youth turnout rose considerably in civic elections",
+    "accepted_answers": [],
+    "explanation_md": "**Considerably** también modifica verbos de cambio (*rose considerably*) con gran precisión estilística.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "turnout"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión editorial y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Marginally stricter verification rules can restore credibility without slowing civic participation.",
+      "options": [
+        "Marginally stricter verification rules can restore credibility without slowing civic participation.",
+        "Utterly stricter verification rules destroyed credibility and civic participation.",
+        "Marginally strict verification rules cannot restore credibility with participation."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Marginally stricter verification rules can restore credibility without slowing civic participation.",
+    "accepted_answers": [],
+    "explanation_md": "**Marginally stricter** (*ligeramente más estrictas*) modera el comparativo para defender una reforma equilibrada.",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "credibility"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'to which': La comisión imparcial a la que acudieron los ciudadanos desmintió la noticia falsa.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La comisión imparcial a la que acudieron los ciudadanos desmintió la noticia falsa."
+    },
+    "answer": "The impartial commission to which citizens turned debunked the fake news.",
+    "accepted_answers": [
+      "The impartial commission to which citizens turned debunked the false news.",
+      "The impartial committee to which citizens turned debunked the fake news."
+    ],
+    "explanation_md": "El verbo *turn to* proyecta su preposición delante del relativo de entidad (**to which citizens turned**).",
+    "grammar": "b2-relative-clauses-prepositions-whom-which",
+    "vocab": "impartial"
+  },
+  {
+    "lesson_slug": "b2-u9-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo sobre participación ciudadana y verificación informativa, y responde.",
+    "content": {
+      "passage_md": "Many commentators claim that online **polarization** has made **civic** dialogue **utterly** impossible. Yet a recent study of twelve municipalities suggests the picture is **nowhere near** as bleak as viral threads imply. In towns where residents attended moderated assemblies, **turnout** in local budgets rose **considerably**, **which** surprised even veteran organizers. Although disagreement dropped only **marginally**, trust in municipal **credibility** climbed sharply once an **impartial** newsroom team — **to whom** residents submitted questionable claims — began to **debunk** fabricated rumors within hours. The method **by which** communities rebuild trust, researchers conclude, relies less on louder slogans than on transparent, verifiable facts.",
+      "questions": [
+        {
+          "prompt": "What does the author mean by saying the picture is 'nowhere near as bleak as viral threads imply'?",
+          "options": [
+            "The actual situation is much less pessimistic than online commentary suggests.",
+            "Online polarization has made all civic dialogue utterly impossible.",
+            "Viral threads are far more accurate than municipal studies."
+          ],
+          "answer": "The actual situation is much less pessimistic than online commentary suggests."
+        },
+        {
+          "prompt": "In the sentence 'turnout ... rose considerably, which surprised even veteran organizers', what does 'which' refer to?",
+          "options": [
+            "The entire fact that turnout rose considerably in local budgets.",
+            "Only the word 'budgets'.",
+            "The veteran organizers themselves."
+          ],
+          "answer": "The entire fact that turnout rose considerably in local budgets."
+        },
+        {
+          "prompt": "How did the impartial newsroom team help boost municipal credibility?",
+          "options": [
+            "By quickly debunking false rumors that residents sent to them.",
+            "By marginally lowering local budget turnout.",
+            "By avoiding any verification of questionable claims."
+          ],
+          "answer": "By quickly debunking false rumors that residents sent to them."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra modificadores precisos (**utterly, nowhere near as... as, considerably, marginally**) junto con relativas formales (**to whom, by which, , which**).",
+    "grammar": "b2-modifiers-intensifiers-precision-b2",
+    "vocab": "polarization"
   }
 ]

@@ -1,0 +1,1496 @@
+[
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige si corresponde artículo cero o definido para una generalización abstracta.",
+    "content": {
+      "sentence": "___ relies heavily on accessible public libraries and free archives.",
+      "hint": "concepto abstracto generalizado en inglés ('la sociedad moderna' en general)",
+      "options": [
+        "Modern society",
+        "The modern society",
+        "A modern society",
+        "The societies"
+      ]
+    },
+    "answer": "Modern society",
+    "accepted_answers": [],
+    "explanation_md": "En inglés, las generalizaciones con sustantivos abstractos o colectivos como **society** van **sin artículo** (*Modern society*, nunca *The modern society* salvo que se especifique una sociedad concreta).",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "society"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo el sustantivo concreto por el concepto abstracto sin artículo usando la palabra clave en mayúsculas (comienza con \"Democracy...\"):",
+    "content": {
+      "original_sentence": "A democratic system thrives when local newsrooms stay independent.",
+      "keyword": "DEMOCRACY"
+    },
+    "answer": "Democracy thrives when local newsrooms stay independent.",
+    "accepted_answers": [
+      "Democracy thrives when local newsrooms remain independent."
+    ],
+    "explanation_md": "**Democracy** en sentido genérico abstracto se emplea sin artículo (**Democracy thrives...**, no *The democracy*).",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "democracy"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar un principio general de salud pública sin artículo.",
+    "content": {
+      "words": [
+        "Preventive",
+        "healthcare",
+        "lowers",
+        "hospital",
+        "admissions",
+        "emergency"
+      ],
+      "translation": "La atención sanitaria preventiva reduce los ingresos hospitalarios de emergencia."
+    },
+    "answer": "Preventive healthcare lowers emergency hospital admissions",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **healthcare** (incontable genérico) como el plural genérico **emergency hospital admissions** prescinden del artículo *the*.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "healthcare"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la afirmación institucional y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "An independent judiciary protects citizens against arbitrary rulings.",
+      "options": [
+        "An independent judiciary protects citizens against arbitrary rulings.",
+        "Independent judiciary protects the citizens against the arbitrary rulings.",
+        "The independent judiciary protect a citizen against arbitrary rulings."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "An independent judiciary protects citizens against arbitrary rulings.",
+    "accepted_answers": [],
+    "explanation_md": "Aquí **an independent judiciary** representa un tipo de institución contable en general, mientras que **citizens** y **rulings** en plural genérico no llevan *the*.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "judiciary"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto cívico e institucional con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "institution",
+          "es": "institución pública o social"
+        },
+        {
+          "en": "bureaucracy",
+          "es": "burocracia administrativa"
+        },
+        {
+          "en": "welfare",
+          "es": "bienestar social o asistencia"
+        },
+        {
+          "en": "citizenship",
+          "es": "ciudadanía"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos abstractos y cívicos clave donde los hispanohablantes suelen insertar *the* por calco del español.",
+    "grammar": null,
+    "vocab": "institution"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el artículo innecesario ante un concepto abstracto genérico.",
+    "content": {
+      "incorrect_sentence": "Regional investment can narrow the income inequality over time.",
+      "hint": "En generalizaciones con sustantivos abstractos incontables ('income inequality'), se omite 'the'."
+    },
+    "answer": "Regional investment can narrow income inequality over time.",
+    "accepted_answers": [],
+    "explanation_md": "**Income inequality** en sentido general no lleva *the* (a diferencia del español *la desigualdad de ingresos*).",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "inequality"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés sin usar artículo en \"la alfabetización\": La alfabetización adulta abre puertas al empleo estable.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La alfabetización adulta abre puertas al empleo estable."
+    },
+    "answer": "Adult literacy opens doors to stable employment.",
+    "accepted_answers": [
+      "Adult literacy opens the door to stable employment."
+    ],
+    "explanation_md": "Tanto **Adult literacy** como **stable employment** son conceptos abstractos genéricos y van con artículo cero.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "literacy"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre bienestar social.",
+    "content": {
+      "audio_text": "Social welfare programs cushion families during economic recessions.",
+      "audio_asset_id": null,
+      "hint": "sustantivos plurales genéricos sin 'the'"
+    },
+    "answer": "Social welfare programs cushion families during economic recessions.",
+    "accepted_answers": [],
+    "explanation_md": "Los plurales genéricos (**programs, families, economic recessions**) prescinden de *the* cuando hablan de categorías en general.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "welfare"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige entre función institucional y referencia general sin artículo.",
+    "content": {
+      "sentence": "Streamlining ___ helps clinics serve patients far more quickly.",
+      "hint": "burocracia en sentido general (incontable sin artículo)",
+      "options": [
+        "bureaucracy",
+        "the bureaucracy",
+        "a bureaucracy",
+        "bureaucracies"
+      ]
+    },
+    "answer": "bureaucracy",
+    "accepted_answers": [],
+    "explanation_md": "Al referirnos a **bureaucracy** como fenómeno general, el inglés utiliza el artículo cero.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "bureaucracy"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe distinguiendo el edificio físico de la función institucional usando la palabra clave en mayúsculas (comienza con \"Contractors...\"):",
+    "content": {
+      "original_sentence": "Contractors entered the building of the university institution to inspect the library.",
+      "keyword": "THE"
+    },
+    "answer": "Contractors visited the university to inspect the library.",
+    "accepted_answers": [
+      "Contractors entered the university to inspect the library."
+    ],
+    "explanation_md": "Cuando vamos a la institución por su **edificio físico** (como contratistas o visitantes), usamos **the university**; si alguien estudia allí, decimos *at university* sin artículo.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "institution"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para definir la ciudadanía activa sin artículo innecesario.",
+    "content": {
+      "words": [
+        "Active",
+        "citizenship",
+        "extends",
+        "beyond",
+        "casting",
+        "a",
+        "ballot"
+      ],
+      "translation": "La ciudadanía activa va más allá de emitir un voto."
+    },
+    "answer": "Active citizenship extends beyond casting a ballot",
+    "accepted_answers": [],
+    "explanation_md": "**Active citizenship** lleva artículo cero por ser concepto abstracto genérico, mientras que *a ballot* es un acto individual contable.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "citizenship"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste institucional y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Her brother is studying law at university, while her mother works near the hospital.",
+      "options": [
+        "Her brother is studying law at university, while her mother works near the hospital.",
+        "Her brother is studying law at the university, while her mother works near hospital.",
+        "Her brother is studying a law at university, while her mother works near the hospital."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Her brother is studying law at university, while her mother works near the hospital.",
+    "accepted_answers": [],
+    "explanation_md": "**At university** indica función académica (ser estudiante); **near the hospital** señala una ubicación física concreta.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "society"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el artículo superfluo delante de una generalización abstracta.",
+    "content": {
+      "incorrect_sentence": "Without press freedom, the democracy gradually erodes from within.",
+      "hint": "En inglés, 'democracy' en sentido abstracto general no lleva 'the'."
+    },
+    "answer": "Without press freedom, democracy gradually erodes from within.",
+    "accepted_answers": [],
+    "explanation_md": "Evita traducir *la democracia* literalmente como *the democracy* cuando hablas del sistema político en abstracto.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "democracy"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés cuidando los artículos: El poder judicial revisó la nueva ley ayer.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El poder judicial revisó la nueva ley ayer."
+    },
+    "answer": "The judiciary reviewed the new law yesterday.",
+    "accepted_answers": [
+      "The judiciary examined the new law yesterday."
+    ],
+    "explanation_md": "Cuando aludimos al órgano concreto de un país en un hecho puntual (**the judiciary**), sí usamos **the** (a diferencia de conceptos abstractos puros).",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "judiciary"
+  },
+  {
+    "lesson_slug": "b2-u12-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre desigualdad educativa.",
+    "content": {
+      "audio_text": "Early tutoring reduces educational inequality across rural districts.",
+      "audio_asset_id": null,
+      "hint": "sin 'the' delante de 'educational inequality' ni 'rural districts'"
+    },
+    "answer": "Early tutoring reduces educational inequality across rural districts.",
+    "accepted_answers": [],
+    "explanation_md": "**Early tutoring** y **educational inequality** son conceptos genéricos no contables y van sin artículo.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "inequality"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura comparativa proporcional (\"cuanto menor..., más...\").",
+    "content": {
+      "sentence": "The lower the student-teacher ratio, ___ individualized feedback becomes.",
+      "hint": "segunda mitad del comparativo correlativo 'The + comparativo..., the + comparativo...'",
+      "options": [
+        "the more",
+        "the most",
+        "more",
+        "as much"
+      ]
+    },
+    "answer": "the more",
+    "accepted_answers": [],
+    "explanation_md": "La estructura proporcional es siempre **The + comparativo..., the + comparativo...** (**the more individualized**), nunca con superlativo (*the most*).",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "ratio"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe cuantificando exactamente la velocidad con la palabra clave en mayúsculas (comienza con \"Median...\"):",
+    "content": {
+      "original_sentence": "Median household income grew at double the speed in coastal hubs.",
+      "keyword": "TWICE"
+    },
+    "answer": "Median household income grew twice as fast in coastal hubs.",
+    "accepted_answers": [
+      "Median household income grew twice as quickly in coastal hubs."
+    ],
+    "explanation_md": "**Twice as + adjetivo/adverbio + as** expresa el doble de magnitud con precisión estadística.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "median"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir un comparativo proporcional sobre encuestas.",
+    "content": {
+      "words": [
+        "the",
+        "margin",
+        "The",
+        "narrower",
+        "the",
+        "more",
+        "reliable",
+        "the",
+        "poll"
+      ],
+      "translation": "Cuanto más estrecho el margen, más confiable la encuesta."
+    },
+    "answer": "The narrower the margin the more reliable the poll",
+    "accepted_answers": [],
+    "explanation_md": "Observa el paralelismo exacto: **The narrower the margin, the more reliable the poll**.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "margin"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis de resultados y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Applicants in the top percentile scored three times higher on syntax.",
+      "options": [
+        "Applicants in the top percentile scored three times higher on syntax.",
+        "Applicants in the top percentile scored three times as high than syntax.",
+        "Applicants in the bottom percentile scored three times higher on syntax."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Applicants in the top percentile scored three times higher on syntax.",
+    "accepted_answers": [],
+    "explanation_md": "Con múltiplos de tres o más usamos **three times higher (than)** o **three times as high as** (jamás *as high than*).",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "percentile"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término cuantitativo con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "threshold",
+          "es": "umbral o límite mínimo"
+        },
+        {
+          "en": "proportion",
+          "es": "proporción"
+        },
+        {
+          "en": "disparity",
+          "es": "disparidad o brecha"
+        },
+        {
+          "en": "fluctuation",
+          "es": "fluctuación o variación"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico de precisión estadística indispensable para interpretar gráficos y comparar tendencias en B2.",
+    "grammar": null,
+    "vocab": "threshold"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el superlativo erróneo dentro de un comparativo correlativo.",
+    "content": {
+      "incorrect_sentence": "The stronger the correlation, the easiest it is to test causal hypotheses.",
+      "hint": "En 'The..., the...', ambas partes llevan comparativo ('easier'), no superlativo ('easiest')."
+    },
+    "answer": "The stronger the correlation, the easier it is to test causal hypotheses.",
+    "accepted_answers": [],
+    "explanation_md": "La fórmula es **The + comparativo..., the + comparativo...** (**the easier**, jamás *the easiest*).",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "correlation"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"four times faster than\": Los centros de datos mostraron un crecimiento exponencial, expandiéndose cuatro veces más rápido que las carreteras.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los centros de datos mostraron un crecimiento exponencial, expandiéndose cuatro veces más rápido que las carreteras."
+    },
+    "answer": "Data centers showed exponential growth, expanding four times faster than roads.",
+    "accepted_answers": [
+      "Data centres showed exponential growth, expanding four times faster than roads."
+    ],
+    "explanation_md": "Para comparar múltiplos exactos de velocidad usamos **four times faster than** (o *four times as fast as*).",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "exponential"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración proporcional sobre brecha salarial.",
+    "content": {
+      "audio_text": "The wider the wage disparity, the harder social mobility becomes.",
+      "audio_asset_id": null,
+      "hint": "The wider ..., the harder ..."
+    },
+    "answer": "The wider the wage disparity, the harder social mobility becomes.",
+    "accepted_answers": [],
+    "explanation_md": "**The wider ... the harder ...** conecta dos variables que aumentan proporcionalmente.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "disparity"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la negación enfática de igualdad en una serie estadística.",
+    "content": {
+      "sentence": "Monthly price fluctuations were ___ as steep as analysts had feared.",
+      "hint": "significa 'ni de lejos tan pronunciadas como'",
+      "options": [
+        "not nearly",
+        "nowhere",
+        "far more",
+        "by far"
+      ]
+    },
+    "answer": "not nearly",
+    "accepted_answers": [],
+    "explanation_md": "**Not nearly as + adjetivo + as** (equivalente a *nowhere near as... as*) subraya una gran diferencia negativa; *nowhere* sin *near* es incompleto.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "fluctuation"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe usando una estructura proporcional \"The..., the...\" con la palabra clave en mayúsculas (comienza con \"The larger...\"):",
+    "content": {
+      "original_sentence": "When a larger proportion of residents graduate, regional productivity climbs higher.",
+      "keyword": "HIGHER"
+    },
+    "answer": "The larger the proportion of graduates, the higher regional productivity climbs.",
+    "accepted_answers": [
+      "The larger the proportion of residents who graduate, the higher regional productivity climbs."
+    ],
+    "explanation_md": "Convertimos la condicional temporal en un comparativo correlativo compacto: **The larger..., the higher...**.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "proportion"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para calificar una correlación como la más sólida por amplio margen.",
+    "content": {
+      "words": [
+        "far",
+        "the",
+        "strongest",
+        "This",
+        "is",
+        "by",
+        "correlation",
+        "observed"
+      ],
+      "translation": "Esta es por lejos la correlación más fuerte observada."
+    },
+    "answer": "This is by far the strongest correlation observed",
+    "accepted_answers": [],
+    "explanation_md": "**By far + superlativo** (**by far the strongest**) es el modificador de grado más preciso para destacar el primer puesto indiscutido.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "correlation"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el criterio de certificación y elige la frase exacta.",
+    "content": {
+      "audio_text": "This year the passing threshold is considerably higher than it was last decade.",
+      "options": [
+        "This year the passing threshold is considerably higher than it was last decade.",
+        "This year the passing threshold is considerably highest than it was last decade.",
+        "This year the passing threshold is nowhere near higher than it was last decade."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "This year the passing threshold is considerably higher than it was last decade.",
+    "accepted_answers": [],
+    "explanation_md": "**Considerably + comparativo (`higher`)** refuerza la diferencia sin caer en el básico *much* o el incorrecto *very higher*.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "threshold"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de \"twice\" con un comparativo en lugar de \"as... as\".",
+    "content": {
+      "incorrect_sentence": "Our teacher-to-tutor ratio is twice better than the national average.",
+      "hint": "Con 'twice' o 'half', el inglés prefiere 'twice as good as' en lugar de 'twice better than'."
+    },
+    "answer": "Our teacher-to-tutor ratio is twice as good as the national average.",
+    "accepted_answers": [],
+    "explanation_md": "Con **twice** (y *half*), usamos **twice as + adjetivo base + as** (**twice as good as**), evitando *twice better than*.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "ratio"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"nowhere near as\": El margen de error no es ni de lejos tan amplio como antes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El margen de error no es ni de lejos tan amplio como antes."
+    },
+    "answer": "The margin of error is nowhere near as wide as before.",
+    "accepted_answers": [
+      "The margin of error is nowhere near as wide as it used to be.",
+      "The margin of error is not nearly as wide as before."
+    ],
+    "explanation_md": "**Nowhere near as + adjetivo + as** es la fórmula enfática de B2 para *ni de lejos tan... como*.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "margin"
+  },
+  {
+    "lesson_slug": "b2-u12-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre la mediana salarial.",
+    "content": {
+      "audio_text": "The median wage is marginally higher in the capital than in rural counties.",
+      "audio_asset_id": null,
+      "hint": "'marginally higher ... than ...'"
+    },
+    "answer": "The median wage is marginally higher in the capital than in rural counties.",
+    "accepted_answers": [],
+    "explanation_md": "**Marginally + comparativo** expresa una diferencia muy pequeña pero medible en informes estadísticos.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "median"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la opción correcta para referirte al fenómeno genérico de la urbanización.",
+    "content": {
+      "sentence": "___ transforms rural provinces within a single generation.",
+      "hint": "sustantivo abstracto generalizado sin artículo 'the'",
+      "options": [
+        "Rapid urbanization",
+        "The rapid urbanization",
+        "A rapid urbanization",
+        "Rapid urbanizations"
+      ]
+    },
+    "answer": "Rapid urbanization",
+    "accepted_answers": [],
+    "explanation_md": "En análisis demográficos generales, **Rapid urbanization** lleva artículo cero.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "urbanization"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe como comparativo correlativo usando la palabra clave en mayúsculas (comienza con \"The faster...\"):",
+    "content": {
+      "original_sentence": "As demographic aging accelerates faster, pension demand rises higher.",
+      "keyword": "HIGHER"
+    },
+    "answer": "The faster demographic aging accelerates, the higher pension demand rises.",
+    "accepted_answers": [],
+    "explanation_md": "**The faster..., the higher...** expresa covariación directa entre el envejecimiento demográfico y la demanda de pensiones.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "demographic"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para cuantificar la caída de la pobreza infantil.",
+    "content": {
+      "words": [
+        "Child",
+        "poverty",
+        "fell",
+        "twice",
+        "as",
+        "fast",
+        "as",
+        "expected"
+      ],
+      "translation": "La pobreza infantil cayó el doble de rápido de lo esperado."
+    },
+    "answer": "Child poverty fell twice as fast as expected",
+    "accepted_answers": [],
+    "explanation_md": "Integramos el concepto genérico sin artículo (**Child poverty**) con la comparación proporcional **twice as fast as**.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "poverty"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la afirmación sobre política fiscal y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Fair taxation funds public universities and hospitals across every province.",
+      "options": [
+        "Fair taxation funds public universities and hospitals across every province.",
+        "The fair taxation funds the public universities and hospitals across every province.",
+        "Fair taxations fund public university and hospital across every province."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Fair taxation funds public universities and hospitals across every province.",
+    "accepted_answers": [],
+    "explanation_md": "**Fair taxation** (abstracto genérico) y **public universities and hospitals** (plurales genéricos) van sin artículo *the*.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "taxation"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término demográfico o normativo con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "census",
+          "es": "censo poblacional"
+        },
+        {
+          "en": "governance",
+          "es": "gobernanza o gestión pública"
+        },
+        {
+          "en": "charter",
+          "es": "carta constitucional o estatuto"
+        },
+        {
+          "en": "ordinance",
+          "es": "ordenanza o normativa local"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para redactar informes cívicos, demográficos y legales de nivel B2.",
+    "grammar": null,
+    "vocab": "census"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el artículo superfluo delante del concepto abstracto \"unemployment\".",
+    "content": {
+      "incorrect_sentence": "Long-term the unemployment drops when vocational training expands.",
+      "hint": "Para hablar del desempleo en general, omite 'the'."
+    },
+    "answer": "Long-term unemployment drops when vocational training expands.",
+    "accepted_answers": [],
+    "explanation_md": "**Long-term unemployment** y **vocational training** son nociones abstractas genéricas y nunca llevan *the* en generalizaciones.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "unemployment"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"not nearly as\": La reserva de pensiones no es ni de lejos tan frágil como afirmaban algunos críticos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La reserva de pensiones no es ni de lejos tan frágil como afirmaban algunos críticos."
+    },
+    "answer": "The pension reserve is not nearly as fragile as some critics claimed.",
+    "accepted_answers": [
+      "The pension reserve is nowhere near as fragile as some critics claimed."
+    ],
+    "explanation_md": "**Not nearly as + adjetivo + as** (o *nowhere near as... as*) atenúa rotundamente una exageración previa.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "pension"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre gobernanza transparente.",
+    "content": {
+      "audio_text": "Transparent governance builds trust between citizens and local councils.",
+      "audio_asset_id": null,
+      "hint": "sustantivos genéricos sin 'the'"
+    },
+    "answer": "Transparent governance builds trust between citizens and local councils.",
+    "accepted_answers": [],
+    "explanation_md": "Observa la ausencia total de artículos: **Transparent governance**, **trust**, **citizens** y **local councils** tienen valor genérico.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "governance"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el artículo correcto para referirte a una ordenanza específica ya actualizada.",
+    "content": {
+      "sentence": "Under ___ updated municipal ordinance, noise appeals must be resolved within thirty days.",
+      "hint": "se trata de una normativa concreta y definida",
+      "options": [
+        "the",
+        "an",
+        "zero article (none)",
+        "these"
+      ]
+    },
+    "answer": "the",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia de los conceptos abstractos genéricos, un documento jurídico específico y singular (**the updated municipal ordinance**) exige el artículo definido **the**.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "ordinance"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe usando un múltiplo comparativo con la palabra clave en mayúsculas (comienza con \"Urban...\"):",
+    "content": {
+      "original_sentence": "Urban poverty dropped at triple the pace seen in neighboring regions.",
+      "keyword": "THREE"
+    },
+    "answer": "Urban poverty dropped three times faster than in neighboring regions.",
+    "accepted_answers": [
+      "Urban poverty fell three times faster than in neighboring regions.",
+      "Urban poverty dropped three times as fast as in neighboring regions."
+    ],
+    "explanation_md": "**Three times faster than** (o *three times as fast as*) cuantifica con claridad la proporción del descenso.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "poverty"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar la relación entre tributación y escuelas.",
+    "content": {
+      "words": [
+        "Progressive",
+        "taxation",
+        "funds",
+        "public",
+        "schools",
+        "and",
+        "clinics"
+      ],
+      "translation": "La tributación progresiva financia escuelas y clínicas públicas."
+    },
+    "answer": "Progressive taxation funds public schools and clinics",
+    "accepted_answers": [],
+    "explanation_md": "**Progressive taxation** (incontable genérico) y **public schools and clinics** (plurales genéricos) prescinden de *the*.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "taxation"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la relación proporcional sobre jubilaciones y elige la opción exacta.",
+    "content": {
+      "audio_text": "The longer life expectancy grows, the more carefully pension funds must be managed.",
+      "options": [
+        "The longer life expectancy grows, the more carefully pension funds must be managed.",
+        "The longest life expectancy grows, the more carefully pension funds must be managed.",
+        "The longer life expectancy grows, the most carefully pension funds must be managed."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The longer life expectancy grows, the more carefully pension funds must be managed.",
+    "accepted_answers": [],
+    "explanation_md": "En **The longer..., the more carefully...**, el adverbio comparativo *more carefully* mantiene el paralelismo proporcional.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "pension"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el modificador incompatible delante de un comparativo.",
+    "content": {
+      "incorrect_sentence": "Demographic shifts are very faster in coastal cities than in mountain towns.",
+      "hint": "Nunca uses 'very' delante de un comparativo ('faster'); usa 'far', 'much' o 'considerably'."
+    },
+    "answer": "Demographic shifts are considerably faster in coastal cities than in mountain towns.",
+    "accepted_answers": [
+      "Demographic shifts are far faster in coastal cities than in mountain towns.",
+      "Demographic shifts are much faster in coastal cities than in mountain towns."
+    ],
+    "explanation_md": "*Very* solo modifica adjetivos en grado positivo (*very fast*); para intensificar comparativos en B2 usamos **considerably**, **far** o **much**.",
+    "grammar": "b2-gradable-modifiers-comparative-correlatives",
+    "vocab": "demographic"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La carta municipal protege los derechos de todos los residentes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La carta municipal protege los derechos de todos los residentes."
+    },
+    "answer": "The city charter protects the rights of all residents.",
+    "accepted_answers": [
+      "The municipal charter protects the rights of all residents.",
+      "The city charter protects all residents' rights."
+    ],
+    "explanation_md": "Usamos **the city charter** para el documento concreto y **the rights of all residents** por ir especificado con *of*.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "charter"
+  },
+  {
+    "lesson_slug": "b2-u12-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre el censo nacional.",
+    "content": {
+      "audio_text": "The national census guides school funding across every municipality.",
+      "audio_asset_id": null,
+      "hint": "'The national census' (singular definido) + 'guides school funding...'"
+    },
+    "answer": "The national census guides school funding across every municipality.",
+    "accepted_answers": [],
+    "explanation_md": "Frente al evento oficial único (**The national census**), empleamos **the**; en cambio, **school funding** en general va sin artículo.",
+    "grammar": "b2-articles-generic-institutional-reference",
+    "vocab": "census"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el tercer condicional invertido (registro formal B2).",
+    "content": {
+      "sentence": "___ the board certified the lab in May, exports could have begun immediately.",
+      "hint": "inversión formal sin 'if' en Third Conditional",
+      "options": [
+        "Had",
+        "If had",
+        "Were",
+        "Would"
+      ]
+    },
+    "answer": "Had",
+    "accepted_answers": [],
+    "explanation_md": "En el tercer condicional formal podemos omitir *if* e invertir **Had + sujeto + participio** (**Had the board certified...**).",
+    "grammar": "b2-third-conditional",
+    "vocab": "certify"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando certeza lógica en el pasado con la palabra clave en mayúsculas (comienza con \"Her credentials...\"):",
+    "content": {
+      "original_sentence": "I am almost certain that the registrar verified her credentials last week.",
+      "keyword": "MUST"
+    },
+    "answer": "Her credentials must have been verified by the registrar last week.",
+    "accepted_answers": [
+      "The registrar must have verified her credentials last week."
+    ],
+    "explanation_md": "Para una deducción casi segura sobre el pasado usamos **must have + participio** (en pasiva: **must have been verified**).",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "credential"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar urgencia con \"It is high time\".",
+    "content": {
+      "words": [
+        "It",
+        "is",
+        "high",
+        "time",
+        "agencies",
+        "shortened",
+        "unfair",
+        "probation",
+        "periods"
+      ],
+      "translation": "Ya es hora de que las agencias acorten los períodos de prueba injustos."
+    },
+    "answer": "It is high time agencies shortened unfair probation periods",
+    "accepted_answers": [],
+    "explanation_md": "**It is high time + sujeto + Past Simple** (**shortened**) señala que un cambio debería haberse aplicado hace tiempo.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "probation"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte en pasiva personal y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Regulatory compliance is estimated to have risen across ninety percent of clinics.",
+      "options": [
+        "Regulatory compliance is estimated to have risen across ninety percent of clinics.",
+        "Regulatory compliance is estimating to have risen across ninety percent of clinics.",
+        "Regulatory compliance is estimated that it rose across ninety percent of clinics."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Regulatory compliance is estimated to have risen across ninety percent of clinics.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el hecho reportado es anterior al reporte actual, la pasiva personal usa el infinitivo perfecto: **is estimated to have risen**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "compliance"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término jurídico y de cumplimiento normativo con su traducción.",
+    "content": {
+      "pairs": [
+        {
+          "en": "attest",
+          "es": "atestiguar o dar fe de"
+        },
+        {
+          "en": "tribunal",
+          "es": "tribunal administrativo o especializado"
+        },
+        {
+          "en": "arbitration",
+          "es": "arbitraje o mediación vinculante"
+        },
+        {
+          "en": "precedent",
+          "es": "precedente jurídico"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico de auditorías, tribunales y cumplimiento normativo para integrar estructuras B2.",
+    "grammar": null,
+    "vocab": "tribunal"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre tiempo presente y pasado irreal tras \"would rather\" con sujeto distinto.",
+    "content": {
+      "incorrect_sentence": "Staff would rather management resolves formal grievances without months of delay.",
+      "hint": "Cuando el sujeto cambia después de 'would rather' (staff vs. management), el verbo va en Past Simple."
+    },
+    "answer": "Staff would rather management resolved formal grievances without months of delay.",
+    "accepted_answers": [],
+    "explanation_md": "**Sujeto A + would rather + Sujeto B + Past Simple** (**resolved**) expresa preferencia sobre la conducta ajena en el presente o futuro.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "grievance"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando un condicional en pasado: Si el testigo no hubiera dado su testimonio, el veredicto habría sido diferente.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Si el testigo no hubiera dado su testimonio, el veredicto habría sido diferente."
+    },
+    "answer": "If the witness hadn't given testimony, the verdict would have been different.",
+    "accepted_answers": [
+      "If the witness had not given testimony, the verdict would have been different.",
+      "Had the witness not given testimony, the verdict would have been different."
+    ],
+    "explanation_md": "Third Conditional clásico: **If + Past Perfect, ... would have + participio**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "testimony"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración en pasiva personal sobre un tribunal.",
+    "content": {
+      "audio_text": "The employment tribunal is reported to have upheld the appeal.",
+      "audio_asset_id": null,
+      "hint": "'is reported to have upheld'"
+    },
+    "answer": "The employment tribunal is reported to have upheld the appeal.",
+    "accepted_answers": [],
+    "explanation_md": "**Is reported to have + participio** presenta una decisión previa confirmada por un tribunal.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "tribunal"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el modal pasado que expresa imposibilidad lógica en el pasado.",
+    "content": {
+      "sentence": "The arbitration panel ___ reviewed two thousand pages of evidence in ten minutes.",
+      "hint": "imposibilidad deductiva en el pasado (¡cuidado con 'mustn't'!)",
+      "options": [
+        "can't have",
+        "mustn't have",
+        "should have",
+        "may not"
+      ]
+    },
+    "answer": "can't have",
+    "accepted_answers": [
+      "couldn't have"
+    ],
+    "explanation_md": "Para negar una deducción lógica en el pasado usamos **can't have** o **couldn't have + participio**; *mustn't have* no se usa para deducción.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "arbitration"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Transforma a pasiva personal encabezando con \"Compliance...\" y usando la palabra clave en mayúsculas:",
+    "content": {
+      "original_sentence": "Experts believe that compliance is improving across regional hospitals.",
+      "keyword": "BELIEVED"
+    },
+    "answer": "Compliance is believed to be improving across regional hospitals.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando la acción reportada está en progreso en el presente (*is improving*), la pasiva personal emplea el infinitivo continuo: **is believed to be improving**.",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "compliance"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar un Third Conditional sobre certificación.",
+    "content": {
+      "words": [
+        "we",
+        "certified",
+        "early",
+        "avoided",
+        "fines",
+        "had",
+        "we",
+        "If",
+        "would",
+        "have"
+      ],
+      "translation": "Si hubiéramos certificado temprano, habríamos evitado multas."
+    },
+    "answer": "If we had certified early we would have avoided fines",
+    "accepted_answers": [],
+    "explanation_md": "Estructura base del tercer condicional: **If + sujeto + had + V3, sujeto + would have + V3**.",
+    "grammar": "b2-third-conditional",
+    "vocab": "certify"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la queja laboral con \"wish + would\" y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Inspectors wish administrators would answer formal grievances far more promptly.",
+      "options": [
+        "Inspectors wish administrators would answer formal grievances far more promptly.",
+        "Inspectors wish administrators will answer formal grievances far more promptly.",
+        "Inspectors wish they themselves would answer formal grievances far more promptly."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Inspectors wish administrators would answer formal grievances far more promptly.",
+    "accepted_answers": [],
+    "explanation_md": "**Wish + otro sujeto + would + verbo base** expresa malestar o reclamo para que otra persona cambie de actitud.",
+    "grammar": "b2-wish-would-high-time-rather",
+    "vocab": "grievance"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el modal erróneo de imposibilidad deductiva en pasado.",
+    "content": {
+      "incorrect_sentence": "She mustn't have forged the arbitration record because she was abroad.",
+      "hint": "El opuesto deductivo de 'must have' es 'can't have' o 'couldn't have'."
+    },
+    "answer": "She can't have forged the arbitration record because she was abroad.",
+    "accepted_answers": [
+      "She couldn't have forged the arbitration record because she was abroad."
+    ],
+    "explanation_md": "El español *no debe de haber* se traduce como **can't have** o **couldn't have** (+ participio), jamás *mustn't have*.",
+    "grammar": "b2-past-modals-deduction",
+    "vocab": "arbitration"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando pasiva impersonal: Se dice que este fallo sentó un precedente importante.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se dice que este fallo sentó un precedente importante."
+    },
+    "answer": "It is said that this ruling set an important precedent.",
+    "accepted_answers": [
+      "This ruling is said to have set an important precedent.",
+      "It is said that this decision set an important precedent."
+    ],
+    "explanation_md": "Podemos optar por la pasiva impersonal (**It is said that...**) o por la pasiva personal con infinitivo perfecto (**This ruling is said to have set...**).",
+    "grammar": "b2-impersonal-personal-passive",
+    "vocab": "precedent"
+  },
+  {
+    "lesson_slug": "b2-u12-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración en Third Conditional con \"attest\".",
+    "content": {
+      "audio_text": "If two witnesses had attested to the signature, the contract would have stood.",
+      "audio_asset_id": null,
+      "hint": "If + Past Perfect ('had attested to') ..., ... 'would have stood'"
+    },
+    "answer": "If two witnesses had attested to the signature, the contract would have stood.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo formal **attest to** (*dar fe de*) se combina aquí con un Third Conditional completo.",
+    "grammar": "b2-third-conditional",
+    "vocab": "attest"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa el Future Perfect para una meta cumplida antes de una fecha límite.",
+    "content": {
+      "sentence": "By December, the language institute ___ its international accreditation.",
+      "hint": "acción completada antes de un límite futuro ('By December')",
+      "options": [
+        "will have renewed",
+        "will be renewing",
+        "has been renewing",
+        "would have renewed"
+      ]
+    },
+    "answer": "will have renewed",
+    "accepted_answers": [],
+    "explanation_md": "Con **By + fecha futura**, el **Future Perfect** (**will have renewed**) expresa que la renovación ya estará completada para entonces.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "accreditation"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando \"communicative competency\" mediante una It-cleft usando la palabra clave en mayúsculas (comienza con \"It is...\"):",
+    "content": {
+      "original_sentence": "Employers prize communicative competency above memorized grammar lists.",
+      "keyword": "THAT"
+    },
+    "answer": "It is communicative competency that employers prize above memorized grammar lists.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura **It is + [elemento focalizado] + that + resto** resalta qué valoran exactamente los empleadores.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "competency"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una cláusula de participio perfecto.",
+    "content": {
+      "words": [
+        "Having",
+        "completed",
+        "annual",
+        "benchmarking",
+        "examiners",
+        "calibrated",
+        "the",
+        "scale"
+      ],
+      "translation": "Habiendo completado la evaluación comparativa anual, los examinadores calibraron la escala."
+    },
+    "answer": "Having completed annual benchmarking examiners calibrated the scale",
+    "accepted_answers": [],
+    "explanation_md": "**Having + participio pasado** indica que el *benchmarking* concluyó antes de la calibración realizada por el mismo sujeto (*examiners*).",
+    "grammar": "b2-participle-clauses",
+    "vocab": "benchmarking"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario del jurado y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Despite tight timing, her essay offered a crisp synthesis of both positions.",
+      "options": [
+        "Despite tight timing, her essay offered a crisp synthesis of both positions.",
+        "Although tight timing, her essay offered a crisp synthesis of both positions.",
+        "Despite of tight timing, her essay offered a crisp synthesis of both positions."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Despite tight timing, her essay offered a crisp synthesis of both positions.",
+    "accepted_answers": [],
+    "explanation_md": "**Despite** precede directamente al sintagma nominal *tight timing* sin *of* y sin verbo interno.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "synthesis"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada palabra clave de evaluación B2 con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "proficiency",
+          "es": "dominio o competencia avanzada"
+        },
+        {
+          "en": "examiner",
+          "es": "examinador o evaluador"
+        },
+        {
+          "en": "rubric",
+          "es": "rúbrica de calificación"
+        },
+        {
+          "en": "rigor",
+          "es": "rigor académico"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos esenciales en exámenes internacionales y criterios de certificación MCER B2.",
+    "grammar": null,
+    "vocab": "proficiency"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la separación incorrecta del phrasal verb de tres palabras.",
+    "content": {
+      "incorrect_sentence": "Candidates should check up the official rubric on before test day.",
+      "hint": "Los phrasal verbs de tres palabras ('check up on') son inseparables."
+    },
+    "answer": "Candidates should check up on the official rubric before test day.",
+    "accepted_answers": [],
+    "explanation_md": "**Check up on** (*revisar / comprobar*) nunca se divide: el objeto (*the official rubric*) va siempre después de *on*.",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "rubric"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"even though\": Aunque la tarea era exigente, mantuvo una coherencia notable.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aunque la tarea era exigente, mantuvo una coherencia notable."
+    },
+    "answer": "Even though the task was demanding, she maintained remarkable coherence.",
+    "accepted_answers": [
+      "Even though the task was demanding, he maintained remarkable coherence.",
+      "Even though the task was demanding, it maintained remarkable coherence."
+    ],
+    "explanation_md": "**Even though** introduce una cláusula completa en pasado (*the task was demanding*) antes de destacar el logro (*remarkable coherence*).",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "coherence"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración en Future Perfect Continuous sobre fluidez.",
+    "content": {
+      "audio_text": "By June, our cohort will have been practicing spoken fluency for ten months.",
+      "audio_asset_id": null,
+      "hint": "'By June, our cohort will have been practicing...'"
+    },
+    "answer": "By June, our cohort will have been practicing spoken fluency for ten months.",
+    "accepted_answers": [
+      "By June, our cohort will have been practising spoken fluency for ten months."
+    ],
+    "explanation_md": "**Will have been practicing ... for ten months** enfatiza la duración acumulada de una práctica constante al llegar junio.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "fluency"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la cláusula de participio correcta (pasiva o activa) según el sujeto posterior.",
+    "content": {
+      "sentence": "___ by experienced examiners, the mock tests reveal subtle grammar blind spots.",
+      "hint": "el sujeto posterior es 'the mock tests' (sentido pasivo: los exámenes fueron diseñados)",
+      "options": [
+        "Designed",
+        "Designing",
+        "Having designed",
+        "To designing"
+      ]
+    },
+    "answer": "Designed",
+    "accepted_answers": [],
+    "explanation_md": "Como *the mock tests* reciben la acción de diseñar, encabezamos la cláusula con el participio pasado (**Designed by...**).",
+    "grammar": "b2-participle-clauses",
+    "vocab": "examiner"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe destacando al autor de la mejora mediante una It-cleft con la palabra clave en mayúsculas (comienza con \"It was...\"):",
+    "content": {
+      "original_sentence": "Academic rigor turned that rough draft into a publishable report.",
+      "keyword": "THAT"
+    },
+    "answer": "It was academic rigor that turned that rough draft into a publishable report.",
+    "accepted_answers": [],
+    "explanation_md": "**It was academic rigor that...** concentra la atención en el factor decisivo de la mejora.",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "rigor"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para proyectar el dominio B2 antes de otoño.",
+    "content": {
+      "words": [
+        "By",
+        "autumn",
+        "students",
+        "will",
+        "have",
+        "reached",
+        "solid",
+        "B2",
+        "proficiency"
+      ],
+      "translation": "Para otoño, los estudiantes habrán alcanzado un sólido dominio B2."
+    },
+    "answer": "By autumn students will have reached solid B2 proficiency",
+    "accepted_answers": [],
+    "explanation_md": "**By autumn + will have reached** señala un hito cumplido antes de la llegada del otoño.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "proficiency"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el consejo de preparación con phrasal verbs y elige la frase exacta.",
+    "content": {
+      "audio_text": "Read up on formal connectors so you do not run out of cohesive devices.",
+      "options": [
+        "Read up on formal connectors so you do not run out of cohesive devices.",
+        "Read up formal connectors on so you do not run out of cohesive devices.",
+        "Look down on formal connectors so you do not run out of cohesive devices."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Read up on formal connectors so you do not run out of cohesive devices.",
+    "accepted_answers": [],
+    "explanation_md": "Combina dos phrasal verbs de tres palabras inseparables: **read up on** (*estudiar a fondo sobre*) y **run out of** (*quedarse sin*).",
+    "grammar": "b2-three-word-phrasal-verbs-b2",
+    "vocab": "coherence"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la palabra faltante tras \"In spite of\" antes de una cláusula con verbo.",
+    "content": {
+      "incorrect_sentence": "In spite of the synthesis required cutting two examples, the argument stayed convincing.",
+      "hint": "Para poner sujeto + verbo después de 'In spite of', añade 'the fact that'."
+    },
+    "answer": "In spite of the fact that the synthesis required cutting two examples, the argument stayed convincing.",
+    "accepted_answers": [
+      "Although the synthesis required cutting two examples, the argument stayed convincing."
+    ],
+    "explanation_md": "**In spite of** es preposición; antes de *the synthesis required...* necesitamos insertar **the fact that** o sustituir por **Although**.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "synthesis"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando una cláusula de participio inicial: Tras obtener la acreditación, el centro amplió sus becas.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tras obtener la acreditación, el centro amplió sus becas."
+    },
+    "answer": "Having earned accreditation, the center expanded its scholarships.",
+    "accepted_answers": [
+      "Having obtained accreditation, the center expanded its scholarships.",
+      "Having gained accreditation, the center expanded its scholarships.",
+      "Having earned accreditation, the centre expanded its scholarships."
+    ],
+    "explanation_md": "**Having earned / obtained accreditation** expresa una acción previa completada por el mismo sujeto (*the center*).",
+    "grammar": "b2-participle-clauses",
+    "vocab": "accreditation"
+  },
+  {
+    "lesson_slug": "b2-u12-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la guía final de certificación MCER B2 y responde las preguntas.",
+    "content": {
+      "passage_md": "By the time candidates sit the final exam, they **will have practiced** every core structure across twelve units. **Having reviewed** the official **rubric** carefully, most learners **check up on** weak spots early rather than cramming overnight. **It is** consistent **rigor** and **coherence** **that** distinguish true B2 **proficiency** from memorized templates. **Despite** occasional hesitation under time pressure, speakers who **read up on** varied topics achieve natural **fluency** and clear **synthesis** — qualities every **examiner** values when awarding **accreditation**.",
+      "questions": [
+        {
+          "prompt": "What distinguishes genuine B2 proficiency from memorized templates?",
+          "options": [
+            "Consistent rigor and coherence.",
+            "Cramming overnight right before the test.",
+            "Avoiding the official rubric until test day."
+          ],
+          "answer": "Consistent rigor and coherence."
+        },
+        {
+          "prompt": "What do most successful learners do after reviewing the official rubric?",
+          "options": [
+            "They check up on their weak spots early.",
+            "They skip practicing spoken fluency.",
+            "They memorize fixed templates instead of varied topics."
+          ],
+          "answer": "They check up on their weak spots early."
+        },
+        {
+          "prompt": "According to the passage, how do speakers achieve natural fluency despite time pressure?",
+          "options": [
+            "By reading up on varied topics.",
+            "By avoiding any hesitation completely.",
+            "By writing only short lists without synthesis."
+          ],
+          "answer": "By reading up on varied topics."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Síntesis final del nivel B2: integra **Future Perfect** (*will have practiced*), **Participle Clause** (*Having reviewed*), **It-cleft** (*It is... that*), **Concesión** (*Despite*) y **Three-word Phrasal Verbs** (*check up on, read up on*).",
+    "grammar": "b2-it-cleft-sentences",
+    "vocab": "fluency"
+  }
+]

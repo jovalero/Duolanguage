@@ -24,7 +24,12 @@
     "content": {
       "sentence": "All the archival team sought ___ to foreground forgotten testimonies from dockworkers.",
       "hint": "verbo copulativo singular en pasado",
-      "options": ["was", "were", "did", "had"]
+      "options": [
+        "was",
+        "were",
+        "did",
+        "had"
+      ]
     },
     "answer": "was",
     "accepted_answers": [],
@@ -85,7 +90,220 @@
     "grammar": "c1-wh-all-inferential-clefts",
     "vocab": "contention"
   },
-
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige el elemento inicial correcto para construir una pseudo-hendida.",
+    "content": {
+      "sentence": "___ urban planners sought to curb through mixed-use zoning was unchecked suburban sprawl.",
+      "hint": "pronombre de pseudo-hendida (\"Lo que...\")",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "It"
+      ]
+    },
+    "answer": "What",
+    "accepted_answers": [],
+    "explanation_md": "**What + sujeto + verbo + was + foco** aísla el objetivo principal de la reforma urbanística.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "zoning"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar el efecto de las leyes de zonificación.",
+    "content": {
+      "words": [
+        "destructive",
+        "laws",
+        "What",
+        "suburban",
+        "zoning",
+        "sprawl",
+        "strict",
+        "is",
+        "prevent"
+      ],
+      "translation": "Lo que las leyes estrictas de zonificación previenen es la expansión suburbana destructiva."
+    },
+    "answer": "What strict zoning laws prevent is destructive suburban sprawl.",
+    "accepted_answers": [
+      "What strict zoning laws prevent is destructive suburban sprawl"
+    ],
+    "explanation_md": "El foco de la pseudo-hendida (**destructive suburban sprawl**) queda al final para recibir el énfasis principal.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "sprawl"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración hendida exclusiva con \"All\".",
+    "content": {
+      "audio_text": "All the civic coalition demanded was to pedestrianize the historic market square.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"All... was to pedestrianize\""
+    },
+    "answer": "All the civic coalition demanded was to pedestrianize the historic market square.",
+    "accepted_answers": [
+      "All the civic coalition demanded was to pedestrianize the historic market square"
+    ],
+    "explanation_md": "**All + sujeto + verbo + was (to) + infinitivo** enfatiza que la petición se limitaba únicamente a ese punto.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "pedestrianize"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Transforma el contraste en una oración hendida inferencial encabezada por \"It\" y la palabra clave.",
+    "content": {
+      "original_sentence": "Critics object not to the glass facade itself, but to the lack of public seating.",
+      "keyword": "THAT"
+    },
+    "answer": "It is not the glass facade itself that critics object to, but the lack of public seating.",
+    "accepted_answers": [
+      "It is not the glass facade itself that critics object to but the lack of public seating."
+    ],
+    "explanation_md": "**It is not X that..., but Y** corrige la atribución errónea del motivo de crítica arquitectónica.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "facade"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia del verbo copulativo en esta hendida encabezada por \"All\".",
+    "content": {
+      "incorrect_sentence": "All the municipal architects drafted were an ambitious blueprint for transit corridors.",
+      "hint": "El núcleo focalizado \"an ambitious blueprint\" es singular y exige verbo en singular (\"was\")."
+    },
+    "answer": "All the municipal architects drafted was an ambitious blueprint for transit corridors.",
+    "accepted_answers": [],
+    "explanation_md": "En **All they drafted was X**, el verbo concuerda en singular cuando X representa una sola obra o meta.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "blueprint"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando una pseudo-hendida con \"What\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Lo que la ciudad necesita hacer es peatonalizar el núcleo central según el nuevo plano maestro."
+    },
+    "answer": "What the city needs to do is pedestrianize the central core under the new blueprint.",
+    "accepted_answers": [
+      "What the city needs to do is to pedestrianize the central core under the new blueprint.",
+      "What the city must do is pedestrianize the central core according to the new blueprint.",
+      "What the city needs to do is pedestrianize the central core according to the new blueprint."
+    ],
+    "explanation_md": "**What X needs to do is (to) + infinitivo** admite tanto infinitivo con *to* como sin *to* tras *is*.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "pedestrianize"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la tesis urbanística y elige la opción exacta.",
+    "content": {
+      "audio_text": "What the revised blueprint underscores is how outdated zoning fuels relentless sprawl.",
+      "options": [
+        "What the revised blueprint underscores is how outdated zoning fuels relentless sprawl.",
+        "What the revised blueprint underscores are how outdated zoning fuels relentless sprawl.",
+        "That the revised blueprint underscores is how outdated zoning fuels relentless sprawl."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "What the revised blueprint underscores is how outdated zoning fuels relentless sprawl.",
+    "accepted_answers": [],
+    "explanation_md": "Toda la cláusula *What the revised blueprint underscores* exige cópula singular (**is**).",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "blueprint"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un elemento arquitectónico mediante \"It-cleft\".",
+    "content": {
+      "words": [
+        "anchors",
+        "stone",
+        "preserved",
+        "that",
+        "is",
+        "facade",
+        "It",
+        "plaza",
+        "the",
+        "the"
+      ],
+      "translation": "Es la fachada de piedra preservada la que ancla la plaza."
+    },
+    "answer": "It is the preserved stone facade that anchors the plaza.",
+    "accepted_answers": [
+      "It is the preserved stone facade that anchors the plaza"
+    ],
+    "explanation_md": "**It is X that + verbo** aísla *the preserved stone facade* como elemento focal central.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "facade"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la hendida contrastiva sobre tráfico urbano.",
+    "content": {
+      "audio_text": "It is not residential density that causes congestion, but exclusionary zoning.",
+      "audio_asset_id": null,
+      "hint": "Estructura \"It is not X that..., but Y\""
+    },
+    "answer": "It is not residential density that causes congestion, but exclusionary zoning.",
+    "accepted_answers": [
+      "It is not residential density that causes congestion but exclusionary zoning"
+    ],
+    "explanation_md": "La estructura correctiva niega un diagnóstico común antes de introducir la causa real al final.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "zoning"
+  },
+  {
+    "lesson_slug": "c1-u6-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto de diseño y planificación urbana con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "zoning",
+          "es": "zonificación urbanística"
+        },
+        {
+          "en": "sprawl",
+          "es": "expansión urbana descontrolada"
+        },
+        {
+          "en": "pedestrianize",
+          "es": "peatonalizar"
+        },
+        {
+          "en": "blueprint",
+          "es": "plano maestro / anteproyecto"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico indispensable para analizar políticas territoriales y arquitectura cívica.",
+    "grammar": null,
+    "vocab": "sprawl"
+  },
   {
     "lesson_slug": "c1-u6-l2",
     "position": 1,
@@ -107,11 +325,22 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para construir una anteposición enfática con 'So + adjetivo'.",
     "content": {
-      "words": ["were", "disconcerting", "resigned", "revelations", "So", "the", "that", "ministers"],
+      "words": [
+        "were",
+        "disconcerting",
+        "resigned",
+        "revelations",
+        "So",
+        "the",
+        "that",
+        "ministers"
+      ],
       "translation": "Tan desconcertantes fueron las revelaciones que varios ministros renunciaron."
     },
     "answer": "So disconcerting were the revelations that ministers resigned.",
-    "accepted_answers": ["So disconcerting were the revelations that ministers resigned"],
+    "accepted_answers": [
+      "So disconcerting were the revelations that ministers resigned"
+    ],
     "explanation_md": "Al anteponer **So + adjetivo**, invertimos el verbo copulativo (**were**) antes del sujeto (**the revelations**).",
     "grammar": "c1-emphatic-fronting-inversion",
     "vocab": "disconcerting"
@@ -124,7 +353,12 @@
     "content": {
       "sentence": "Pivotal to the peace accord ___ the envoy's quiet diplomatic gravitas.",
       "hint": "concordancia con el sujeto pospuesto singular 'gravitas'",
-      "options": ["was", "were", "did", "had"]
+      "options": [
+        "was",
+        "were",
+        "did",
+        "had"
+      ]
     },
     "answer": "was",
     "accepted_answers": [],
@@ -143,7 +377,9 @@
       "hint": "Participio antepuesto 'Gone' + inversión de 'to be'"
     },
     "answer": "Gone are the days when monopolies could ignore environmental accountability.",
-    "accepted_answers": ["Gone are the days when monopolies could ignore environmental accountability"],
+    "accepted_answers": [
+      "Gone are the days when monopolies could ignore environmental accountability"
+    ],
     "explanation_md": "**Gone are the days when...** (*Atrás quedaron los días en que...*) es un clásico recurso de apertura en ensayos C1.",
     "grammar": "c1-emphatic-fronting-inversion",
     "vocab": "pivotal"
@@ -155,10 +391,22 @@
     "prompt": "Une cada término de énfasis analítico con su traducción precisa al español.",
     "content": {
       "pairs": [
-        { "en": "pivotal", "es": "decisivo" },
-        { "en": "gravitas", "es": "aplomo solemne" },
-        { "en": "disconcerting", "es": "inquietante" },
-        { "en": "crux", "es": "meollo" }
+        {
+          "en": "pivotal",
+          "es": "decisivo"
+        },
+        {
+          "en": "gravitas",
+          "es": "aplomo solemne"
+        },
+        {
+          "en": "disconcerting",
+          "es": "inquietante"
+        },
+        {
+          "en": "crux",
+          "es": "meollo"
+        }
       ]
     },
     "answer": null,
@@ -167,7 +415,194 @@
     "grammar": null,
     "vocab": "pivotal"
   },
-
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la anteposición enfática concordando el verbo con el sujeto pospuesto.",
+    "content": {
+      "sentence": "So divisive ___ the brutalist concrete towers that voters petitioned for a redesign.",
+      "hint": "verbo copulativo en pasado para el sujeto plural \"towers\"",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "had"
+      ]
+    },
+    "answer": "were",
+    "accepted_answers": [],
+    "explanation_md": "En **So + adjetivo + be + sujeto**, el verbo invertido concuerda con el sujeto plural pospuesto (**the brutalist concrete towers**).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "brutalist"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 7,
+    "type": "rephrase",
+    "prompt": "Antepón el adjetivo predicativo invirtiendo verbo y sujeto con la palabra clave.",
+    "content": {
+      "original_sentence": "The monolithic civic hall was so imposing that pedestrians rarely lingered outside.",
+      "keyword": "SO"
+    },
+    "answer": "So imposing was the monolithic civic hall that pedestrians rarely lingered outside.",
+    "accepted_answers": [],
+    "explanation_md": "**So imposing was + sujeto + that...** traslada el grado del adjetivo al inicio para maximizar su fuerza expresiva.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "monolithic"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés anteponiendo el predicado \"Pivotal to...\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Fundamental para la nueva estética del distrito fue la alameda sombreada."
+    },
+    "answer": "Pivotal to the district's new aesthetic was the shaded promenade.",
+    "accepted_answers": [
+      "Central to the district's new aesthetic was the shaded promenade.",
+      "Pivotal to the new aesthetic of the district was the shaded promenade.",
+      "Central to the new aesthetic of the district was the shaded promenade."
+    ],
+    "explanation_md": "Anteponer **Pivotal to X was Y** reserva el elemento nuevo (*the shaded promenade*) para el final de la frase.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "aesthetic"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha la valoración arquitectónica y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Equally transformative was the riverside promenade linking two former industrial piers.",
+      "options": [
+        "Equally transformative was the riverside promenade linking two former industrial piers.",
+        "Equally transformative were the riverside promenade linking two former industrial piers.",
+        "Equally transformative was the brutalist promenade linking two former industrial piers."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Equally transformative was the riverside promenade linking two former industrial piers.",
+    "accepted_answers": [],
+    "explanation_md": "**Equally transformative was + sujeto singular** invierte con naturalidad predicado y sujeto.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "promenade"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la concordancia verbal en esta anteposición con sujeto gerundio.",
+    "content": {
+      "incorrect_sentence": "Essential to climate resilience are retrofitting uninsulated post-war housing blocks.",
+      "hint": "El sujeto pospuesto \"retrofitting... housing blocks\" es una acción singular (gerundio) y exige \"is\"."
+    },
+    "answer": "Essential to climate resilience is retrofitting uninsulated post-war housing blocks.",
+    "accepted_answers": [],
+    "explanation_md": "Los sujetos en gerundio (*retrofitting...*) son siempre singulares, por lo que el verbo invertido debe ser **is**.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "retrofit"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una anteposición enfática con \"Such\".",
+    "content": {
+      "words": [
+        "resilient",
+        "that",
+        "the",
+        "was",
+        "flood",
+        "pivotal",
+        "Such",
+        "embankments",
+        "proved"
+      ],
+      "translation": "Tal fue la inundación que los malecones resilientes resultaron decisivos."
+    },
+    "answer": "Such was the flood that resilient embankments proved pivotal.",
+    "accepted_answers": [
+      "Such was the flood that resilient embankments proved pivotal"
+    ],
+    "explanation_md": "**Such was the flood that...** enfatiza la magnitud de un evento sin recurrir a *so big*.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "resilient"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando anteposición enfática con \"So costly...\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Tan costoso resultó rehabilitar las fachadas brutalistas que el concejo dividió el presupuesto."
+    },
+    "answer": "So costly did retrofitting the brutalist facades prove that the council split the budget.",
+    "accepted_answers": [
+      "So costly was retrofitting the brutalist facades that the council split the budget.",
+      "So expensive did retrofitting the brutalist facades prove that the council split the budget."
+    ],
+    "explanation_md": "Tras **So + adjetivo** con verbo léxico (*prove*), invertimos con auxiliar (**did... prove**), o directamente **was** con cópula.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "retrofit"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la frase de crítica urbana y elige la opción exacta.",
+    "content": {
+      "audio_text": "Gone are the days when monolithic concrete plazas ignored coastal aesthetic traditions.",
+      "options": [
+        "Gone are the days when monolithic concrete plazas ignored coastal aesthetic traditions.",
+        "Gone is the days when monolithic concrete plazas ignored coastal aesthetic traditions.",
+        "Gone were the days where monolithic concrete plazas ignored coastal aesthetic traditions."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Gone are the days when monolithic concrete plazas ignored coastal aesthetic traditions.",
+    "accepted_answers": [],
+    "explanation_md": "**Gone are the days when...** concuerda en plural con *the days* y emplea el relativo temporal **when**.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "monolithic"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 14,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de \"Such\" delante de un adjetivo sin sustantivo.",
+    "content": {
+      "incorrect_sentence": "Such resilient were the retrofitted sea walls that the storm surge caused minimal damage.",
+      "hint": "Ante un adjetivo solo (\"resilient\") debemos usar \"So\", nunca \"Such\"."
+    },
+    "answer": "So resilient were the retrofitted sea walls that the storm surge caused minimal damage.",
+    "accepted_answers": [],
+    "explanation_md": "Distinción clave: **So + adjetivo** (*So resilient were...*) frente a **Such + sintagma nominal** (*Such was their resilience...*).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "resilient"
+  },
+  {
+    "lesson_slug": "c1-u6-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con predicado antepuesto.",
+    "content": {
+      "audio_text": "Central to their resilient aesthetic was a tree-lined promenade replacing the expressway.",
+      "audio_asset_id": null,
+      "hint": "Comienza con \"Central to...\""
+    },
+    "answer": "Central to their resilient aesthetic was a tree-lined promenade replacing the expressway.",
+    "accepted_answers": [
+      "Central to their resilient aesthetic was a tree-lined promenade replacing the expressway"
+    ],
+    "explanation_md": "**Central to X was Y** estructura el cierre destacando la alameda arbolada como pieza clave.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "aesthetic"
+  },
   {
     "lesson_slug": "c1-u6-l3",
     "position": 1,
@@ -263,23 +698,862 @@
   {
     "lesson_slug": "c1-u6-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una reseña crítica o columna de opinión (120-200 palabras) sobre un documental, libro o reforma educativa reciente que haya cambiado el debate público. Utiliza al menos dos oraciones hendidas ('What / All / It is... that') y una anteposición enfática ('Such was... / So... / Central to...').",
+    "type": "rephrase",
+    "prompt": "Focaliza el punto más relevante de la ponencia usando una pseudo-hendida con la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Control de hendidas (What..., All..., It is not X that...) para dirigir el foco argumentativo",
-        "Inclusión de al menos una estructura de predicado antepuesto con inversión (Such was, So + adj, Pivotal/Salient to)",
-        "Riqueza léxica C1 (underscore, crux, catalyst, overarching, disconcerting)"
+      "original_sentence": "The delegates' refusal to disclose lobbying donors stood out as the most salient detail.",
+      "keyword": "WHAT"
+    },
+    "answer": "What stood out as the most salient detail was the delegates' refusal to disclose lobbying donors.",
+    "accepted_answers": [
+      "What stood out as the most salient detail was the refusal of delegates to disclose lobbying donors."
+    ],
+    "explanation_md": "La pseudo-hendida **What stood out... was + sintagma nominal** desplaza el foco informativo hacia el cierre de la oración.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "salient"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la pseudo-hendida que define el núcleo de una democracia plural.",
+    "content": {
+      "sentence": "___ anchors democratic pluralism is not unanimity, but protected institutional dissent.",
+      "hint": "pronombre de pseudo-hendida",
+      "options": [
+        "What",
+        "That",
+        "It",
+        "Such"
+      ]
+    },
+    "answer": "What",
+    "accepted_answers": [],
+    "explanation_md": "**What anchors X is not A, but B** combina pseudo-hendida con contraste retórico limpio.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "pluralism"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para anteponer el predicado adjetival con inversión.",
+    "content": {
+      "words": [
+        "civic",
+        "legitimacy",
+        "forums",
+        "Vital",
+        "are",
+        "deliberative",
+        "lasting",
+        "to",
+        "genuinely"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "Few documentaries this decade have reshaped civic debate as decisively as Silent Estuaries. What sets Sofia Marin's film apart from conventional environmental journalism is its forensic restraint: all the director does is foreground municipal water ledgers alongside interviews with coastal engineers.\n\nIt is not industrial growth itself that the documentary condemns, but the regulatory opacity surrounding chemical discharge permits. So disconcerting were the archival findings presented in the final act that regional prosecutors opened a formal inquiry within forty-eight hours of the premiere.\n\nCentral to the film's overarching message is an indispensable truth: ecological restoration hinges on public access to real-time data. Such has been its resonance across university campuses that Silent Estuaries may well prove a lasting catalyst for transparency legislation."
+      "translation": "Vitales para una legitimidad duradera son los foros cívicos genuinamente deliberativos."
+    },
+    "answer": "Vital to lasting legitimacy are genuinely deliberative civic forums.",
+    "accepted_answers": [
+      "Vital to lasting legitimacy are genuinely deliberative civic forums"
+    ],
+    "explanation_md": "**Vital to X are Y** concuerda en plural (*are*) con *genuinely deliberative civic forums*.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "deliberative"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis sobre populismo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "It is not economic anxiety alone that fuels populism, but perceived institutional arrogance.",
+      "options": [
+        "It is not economic anxiety alone that fuels populism, but perceived institutional arrogance.",
+        "It is not economic anxiety alone what fuels populism, but perceived institutional arrogance.",
+        "What is not economic anxiety alone that fuels populism, but perceived institutional arrogance."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "It is not economic anxiety alone that fuels populism, but perceived institutional arrogance.",
+    "accepted_answers": [],
+    "explanation_md": "En las *It-clefts* contrastivas el relativo obligatorio es **that**, nunca *what*.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "populism"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la anteposición con inversión en pasado perfecto.",
+    "content": {
+      "audio_text": "So insulated had the technocracy become that voters questioned its democratic legitimacy.",
+      "audio_asset_id": null,
+      "hint": "Invierte \"had\" antes de \"the technocracy\""
+    },
+    "answer": "So insulated had the technocracy become that voters questioned its democratic legitimacy.",
+    "accepted_answers": [
+      "So insulated had the technocracy become that voters questioned its democratic legitimacy"
+    ],
+    "explanation_md": "Tras **So + adjetivo** en Past Perfect, invertimos el auxiliar **had** antes del sujeto (**had the technocracy become**).",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "technocracy"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el error típico de interferencia del español en esta \"It-cleft\".",
+    "content": {
+      "incorrect_sentence": "It is transparent deliberation what confers legitimacy on a divided parliament.",
+      "hint": "En las hendidas con \"It is...\", el relativo correcto es \"that\" (o \"which\"), jamás \"what\"."
+    },
+    "answer": "It is transparent deliberation that confers legitimacy on a divided parliament.",
+    "accepted_answers": [],
+    "explanation_md": "El calco de *Es X lo que...* lleva a escribir *It is X what*, pero en inglés estándar solo cabe **It is X that**.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "legitimacy"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura enfática \"Such + be + sustantivo\".",
+    "content": {
+      "sentence": "Such ___ the fragility of the consensus that a single walkout derailed the summit.",
+      "hint": "verbo copulativo en pasado para el sujeto \"the fragility\"",
+      "options": [
+        "was",
+        "were",
+        "did",
+        "had"
+      ]
+    },
+    "answer": "was",
+    "accepted_answers": [],
+    "explanation_md": "El núcleo del sujeto pospuesto es **the fragility** (singular), por lo que exige **was**.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "consensus"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una hendida exclusiva con \"All\".",
+    "content": {
+      "words": [
+        "accountability",
+        "opaque",
+        "demanded",
+        "rather",
+        "technocracy",
+        "was",
+        "than",
+        "All",
+        "citizens"
+      ],
+      "translation": "Lo único que exigieron los ciudadanos fue rendición de cuentas en lugar de una tecnocracia opaca."
+    },
+    "answer": "All citizens demanded was accountability rather than opaque technocracy.",
+    "accepted_answers": [
+      "All citizens demanded was accountability rather than opaque technocracy"
+    ],
+    "explanation_md": "**All citizens demanded was...** restringe la demanda ciudadana a la rendición de cuentas.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "technocracy"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la síntesis sobre construcción de acuerdos y elige la opción exacta.",
+    "content": {
+      "audio_text": "Pivotal to forging consensus was a deliberative assembly open to rival voices.",
+      "options": [
+        "Pivotal to forging consensus was a deliberative assembly open to rival voices.",
+        "Pivotal to forging consensus were a deliberative assembly open to rival voices.",
+        "Pivotal to forging populism was a deliberative assembly open to rival voices."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Pivotal to forging consensus was a deliberative assembly open to rival voices.",
+    "accepted_answers": [],
+    "explanation_md": "El sujeto pospuesto singular *a deliberative assembly* rige **was** en la anteposición.",
+    "grammar": "c1-emphatic-fronting-inversion",
+    "vocab": "consensus"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la pseudo-hendida sobre teoría democrática.",
+    "content": {
+      "audio_text": "What populism threatens most is the slow, deliberative work of democratic pluralism.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"populism\", \"deliberative\" y \"pluralism\""
+    },
+    "answer": "What populism threatens most is the slow, deliberative work of democratic pluralism.",
+    "accepted_answers": [
+      "What populism threatens most is the slow deliberative work of democratic pluralism"
+    ],
+    "explanation_md": "**What X threatens most is Y** coloca el contraste valorativo en el cierre de la frase.",
+    "grammar": "c1-wh-all-inferential-clefts",
+    "vocab": "pluralism"
+  },
+  {
+    "lesson_slug": "c1-u6-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto de teoría política con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "pluralism",
+          "es": "pluralismo político"
+        },
+        {
+          "en": "deliberative",
+          "es": "deliberativo"
+        },
+        {
+          "en": "technocracy",
+          "es": "tecnocracia"
+        },
+        {
+          "en": "legitimacy",
+          "es": "legitimidad política"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "En una reseña CAE C1, alternar hendidas y anteposiciones evita la monotonía de oraciones declarativas planas (*Sujeto + Verbo + Objeto*).",
-    "grammar": "c1-wh-all-inferential-clefts",
-    "vocab": "salient"
+    "explanation_md": "Términos medulares para ponencias sobre instituciones democráticas y consenso.",
+    "grammar": null,
+    "vocab": "deliberative"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con objeto directo antepuesto sin duplicación pronominal.",
+    "content": {
+      "sentence": "That rigid planning doctrine the coalition ___; smaller concessions, however, passed.",
+      "hint": "verbo transitivo directo sin pronombre repetido \"it\"",
+      "options": [
+        "rejected outright",
+        "rejected it outright",
+        "did reject they",
+        "they rejected"
+      ]
+    },
+    "answer": "rejected outright",
+    "accepted_answers": [],
+    "explanation_md": "En **That doctrine the coalition rejected**, el objeto ya está al inicio; añadir *it* o repetir *they* sería agramatical.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "doctrine"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Contrasta ambas políticas anteponiendo los objetos directos con la palabra clave.",
+    "content": {
+      "original_sentence": "Municipal planners neglected affordable housing, yet they heavily subsidized luxury towers.",
+      "keyword": "SUBSIDIZED"
+    },
+    "answer": "Affordable housing municipal planners neglected; luxury towers, however, they heavily subsidized.",
+    "accepted_answers": [
+      "Affordable housing municipal planners neglected; luxury towers they heavily subsidized."
+    ],
+    "explanation_md": "La anteposición paralela (*Affordable housing...; luxury towers...*) resalta el contraste de prioridades.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "affordable housing"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre redundante en esta anteposición de objeto directo.",
+    "content": {
+      "incorrect_sentence": "This divisive ideology the mayor refused to endorse it during the summit.",
+      "hint": "Al anteponer el objeto (\"This divisive ideology\"), no repitas \"it\" después del verbo."
+    },
+    "answer": "This divisive ideology the mayor refused to endorse during the summit.",
+    "accepted_answers": [],
+    "explanation_md": "A diferencia del español (*Esta ideología el alcalde se negó a respaldarla*), el inglés prohíbe el pronombre resumptivo *it*.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "ideology"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras anteponiendo el objeto directo para resaltar el contraste.",
+    "content": {
+      "words": [
+        "questioning",
+        "they",
+        "while",
+        "privilege",
+        "praised",
+        "True",
+        "inherited",
+        "meritocracy"
+      ],
+      "translation": "La verdadera meritocracia la elogiaron mientras cuestionaban los privilegios heredados."
+    },
+    "answer": "True meritocracy they praised while questioning inherited privilege.",
+    "accepted_answers": [
+      "True meritocracy they praised while questioning inherited privilege"
+    ],
+    "explanation_md": "**True meritocracy they praised** mantiene el orden normal sujeto + verbo después del objeto antepuesto.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "meritocracy"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés manteniendo la anteposición contrastiva de ambos objetos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los permisos locales sí aceptaron descentralizarlos; la financiación del transporte la mantuvieron centralizada."
+    },
+    "answer": "Local permits they agreed to decentralize; transit funding they kept centralized.",
+    "accepted_answers": [
+      "Local permits they did agree to decentralize; transit funding they kept centralized.",
+      "Local permits they agreed to decentralize; transport funding they kept centralized."
+    ],
+    "explanation_md": "Observa cómo ambos objetos (*Local permits* y *transit funding*) abren cada cláusula sin añadir *them* ni *it*.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "decentralize"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste retórico sobre diseño urbano y elige la opción exacta.",
+    "content": {
+      "audio_text": "An egalitarian public realm we can still build; unchecked speculation we must curb.",
+      "options": [
+        "An egalitarian public realm we can still build; unchecked speculation we must curb.",
+        "An egalitarian public realm can we still build; unchecked speculation must we curb.",
+        "An egalitarian public realm we can still build it; unchecked speculation we must curb it."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "An egalitarian public realm we can still build; unchecked speculation we must curb.",
+    "accepted_answers": [],
+    "explanation_md": "Ni hay inversión sujeto-modal ni pronombre resumptivo *it* tras *build* o *curb*.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "egalitarian"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe el contraste con objetos antepuestos.",
+    "content": {
+      "audio_text": "Genuine civic engagement the committee championed, whereas token consultations it dismissed.",
+      "audio_asset_id": null,
+      "hint": "Sin coma tras el objeto antepuesto y sin pronombre repetido"
+    },
+    "answer": "Genuine civic engagement the committee championed, whereas token consultations it dismissed.",
+    "accepted_answers": [
+      "Genuine civic engagement the committee championed whereas token consultations it dismissed"
+    ],
+    "explanation_md": "En ambas cláusulas el objeto antecede al sujeto (*the committee*, *it*) para contrastar actitudes opuestas.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "civic engagement"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa el objeto antepuesto que inicia la comparación de fases urbanas.",
+    "content": {
+      "sentence": "The neglected ___ architects restored first; peripheral garages waited until phase two.",
+      "hint": "espacio público / ámbito público",
+      "options": [
+        "public realm",
+        "public realm it",
+        "did public realm",
+        "whereby public realm"
+      ]
+    },
+    "answer": "public realm",
+    "accepted_answers": [],
+    "explanation_md": "**The neglected public realm** funciona como objeto directo de *restored* en posición inicial enfática.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "public realm"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Reformula contrastando ambos objetos al inicio de cada cláusula con la palabra clave.",
+    "content": {
+      "original_sentence": "Residents welcomed moderate urban density, whereas they fiercely opposed highway widening.",
+      "keyword": "OPPOSED"
+    },
+    "answer": "Moderate urban density residents welcomed; highway widening they fiercely opposed.",
+    "accepted_answers": [
+      "Moderate urban density residents welcomed, whereas highway widening they fiercely opposed."
+    ],
+    "explanation_md": "Colocar **Moderate urban density** y **highway widening** al frente vuelve el contraste inmediato y memorable.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "density"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando anteposición de objeto sin pronombres repetidos.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El desarrollo orientado al transporte público el concejo lo respaldó; la expansión periférica la rechazó."
+    },
+    "answer": "Transit-oriented development the council backed; peripheral sprawl it rejected.",
+    "accepted_answers": [
+      "Transit-oriented development the council supported; peripheral sprawl it rejected.",
+      "Transit-oriented development the council endorsed; peripheral sprawl it rejected."
+    ],
+    "explanation_md": "Recuerda omitir el *lo/la* español al trasladar el objeto al inicio en inglés (**backed**, no *backed it*).",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "transit-oriented"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la inversión injustificada tras anteponer un objeto directo no negativo.",
+    "content": {
+      "incorrect_sentence": "That egalitarian housing charter did the board ratify unanimously, whereas the tax cut they shelved.",
+      "hint": "Sin adverbio negativo ni \"so/such\", la anteposición de objeto conserva orden sujeto + verbo (\"the board ratified\")."
+    },
+    "answer": "That egalitarian housing charter the board ratified unanimously, whereas the tax cut they shelved.",
+    "accepted_answers": [],
+    "explanation_md": "La anteposición marcada de objeto (*object fronting*) NO invierte sujeto y auxiliar (*the board ratified*, no *did the board ratify*).",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "egalitarian"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anteponer el objeto directo en una oración sobre prioridades vecinales.",
+    "content": {
+      "words": [
+        "housing",
+        "practical",
+        "rejected",
+        "of",
+        "Partisan",
+        "favor",
+        "voters",
+        "ideology",
+        "in"
+      ],
+      "translation": "La ideología partidista la rechazaron los votantes a favor de vivienda práctica."
+    },
+    "answer": "Partisan ideology voters rejected in favor of practical housing.",
+    "accepted_answers": [
+      "Partisan ideology voters rejected in favor of practical housing"
+    ],
+    "explanation_md": "**Partisan ideology voters rejected** destaca qué fue lo rechazado desde la primera palabra.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "ideology"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el giro de política urbana y selecciona la opción correcta.",
+    "content": {
+      "audio_text": "Outdated zoning doctrine the city abandoned; transit-oriented density it actively promoted.",
+      "options": [
+        "Outdated zoning doctrine the city abandoned; transit-oriented density it actively promoted.",
+        "Outdated zoning doctrine did the city abandon; transit-oriented density it actively promoted.",
+        "Outdated zoning doctrine the city abandoned it; transit-oriented density it actively promoted."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Outdated zoning doctrine the city abandoned; transit-oriented density it actively promoted.",
+    "accepted_answers": [],
+    "explanation_md": "Ambas mitades usan orden **Objeto + Sujeto + Verbo** sin auxiliar invertido ni pronombre redundante.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "doctrine"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la distribución de competencias administrativas.",
+    "content": {
+      "audio_text": "Fiscal oversight the ministry retained; cultural programming it chose to decentralize.",
+      "audio_asset_id": null,
+      "hint": "Distingue \"retained\" y \"decentralize\""
+    },
+    "answer": "Fiscal oversight the ministry retained; cultural programming it chose to decentralize.",
+    "accepted_answers": [
+      "Fiscal oversight the ministry retained cultural programming it chose to decentralize"
+    ],
+    "explanation_md": "El punto y coma separa dos cláusulas simétricas con objetos antepuestos (*Fiscal oversight* frente a *cultural programming*).",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "decentralize"
+  },
+  {
+    "lesson_slug": "c1-u6-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Conecta cada concepto de urbanismo cívico con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "affordable housing",
+          "es": "vivienda asequible"
+        },
+        {
+          "en": "civic engagement",
+          "es": "participación cívica"
+        },
+        {
+          "en": "public realm",
+          "es": "espacio público / ámbito público"
+        },
+        {
+          "en": "transit-oriented",
+          "es": "orientado al transporte público"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Colocaciones frecuentes en ensayos de planificación metropolitana y democracia local.",
+    "grammar": null,
+    "vocab": "affordable housing"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura de extraposición con el sujeto preparatorio formal.",
+    "content": {
+      "sentence": "___ remains to be seen whether metropolitan rail upgrades can ensure long-term sustainability.",
+      "hint": "pronombre preparatorio en extraposición",
+      "options": [
+        "It",
+        "That",
+        "What",
+        "There"
+      ]
+    },
+    "answer": "It",
+    "accepted_answers": [],
+    "explanation_md": "**It remains to be seen whether...** pospone una cláusula interrogativa pesada al final para mantener el equilibrio rítmico.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "sustainability"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Eleva el registro existencial anteponiendo el marco formal con la palabra clave.",
+    "content": {
+      "original_sentence": "Strong evidence exists that preserving architectural heritage helps revitalize historic wards.",
+      "keyword": "THERE"
+    },
+    "answer": "There exists strong evidence that preserving architectural heritage helps revitalize historic wards.",
+    "accepted_answers": [],
+    "explanation_md": "**There exists + sintagma nominal** sustituye al coloquial *There is* y al orden pesado *X exists*.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el pronombre inicial erróneo en la fórmula fija de extraposición.",
+    "content": {
+      "incorrect_sentence": "That goes without saying that protecting the greenbelt requires coordinated metropolitan governance.",
+      "hint": "La extraposición preparatoria emplea \"It\" como sujeto formal, nunca \"That\"."
+    },
+    "answer": "It goes without saying that protecting the greenbelt requires coordinated metropolitan governance.",
+    "accepted_answers": [],
+    "explanation_md": "La locución fija en inglés culto es siempre **It goes without saying that...** (*Ni que decir tiene que...*).",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "greenbelt"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una extraposición valorativa elegante.",
+    "content": {
+      "words": [
+        "noting",
+        "libraries",
+        "It",
+        "is",
+        "neighborhoods",
+        "worth",
+        "revitalize",
+        "that"
+      ],
+      "translation": "Cabe señalar que las bibliotecas revitalizan los barrios."
+    },
+    "answer": "It is worth noting that libraries revitalize neighborhoods.",
+    "accepted_answers": [
+      "It is worth noting that libraries revitalize neighborhoods"
+    ],
+    "explanation_md": "**It is worth noting that...** introduce un matiz relevante sin recargar el sujeto inicial.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "revitalize"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando anteposición de objeto sin pronombres redundantes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La gobernanza metropolitana el electorado la apoyó; la autocracia tecnocrática la rechazó."
+    },
+    "answer": "Metropolitan governance the constituency supported; technocratic autocracy it rejected.",
+    "accepted_answers": [
+      "Metropolitan governance the constituency backed; technocratic autocracy it rejected.",
+      "Metropolitan governance the constituency endorsed; technocratic autocracy it rejected."
+    ],
+    "explanation_md": "El contraste retórico se logra anteponiendo ambos objetos (*Metropolitan governance* y *technocratic autocracy*) sin duplicar *it*.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "constituency"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha la formulación existencial formal y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "There remains considerable debate over how spatial planning can revitalize neglected ports.",
+      "options": [
+        "There remains considerable debate over how spatial planning can revitalize neglected ports.",
+        "It remains considerable debate over how spatial planning can revitalize neglected ports.",
+        "There remain considerable debate over how spatial planning can revitalize neglected ports."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "There remains considerable debate over how spatial planning can revitalize neglected ports.",
+    "accepted_answers": [],
+    "explanation_md": "**There remains + sustantivo singular/incontable** (*considerable debate*) exige el verbo en singular (**remains**).",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "spatial"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con \"It remains to be seen\".",
+    "content": {
+      "audio_text": "It remains to be seen whether voters envisage stricter limits on greenbelt development.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"whether voters envisage\" y \"greenbelt\""
+    },
+    "answer": "It remains to be seen whether voters envisage stricter limits on greenbelt development.",
+    "accepted_answers": [
+      "It remains to be seen whether voters envisage stricter limits on greenbelt development"
+    ],
+    "explanation_md": "Tras *It remains to be seen*, la subordinada dubitativa se introduce preferentemente con **whether**.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "envisage"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa el marco existencial formal con el verbo intransitivo adecuado.",
+    "content": {
+      "sentence": "There ___ genuine concern across every constituency that opaque decrees erode accountability into autocracy.",
+      "hint": "verbo formal sinónimo de \"surge / aparece\"",
+      "options": [
+        "arises",
+        "happens it",
+        "is it",
+        "exists of"
+      ]
+    },
+    "answer": "arises",
+    "accepted_answers": [],
+    "explanation_md": "**There arises + sustantivo** reemplaza a *There is* para señalar la aparición de un problema o inquietud (*genuine concern*).",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "autocracy"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Enfatiza la decisión sobre el cinturón verde anteponiendo el objeto directo con la palabra clave.",
+    "content": {
+      "original_sentence": "Planners protected the greenbelt fiercely, whereas they rezoned abandoned rail yards.",
+      "keyword": "PROTECTED"
+    },
+    "answer": "The greenbelt planners protected fiercely; abandoned rail yards they rezoned.",
+    "accepted_answers": [
+      "The greenbelt planners protected fiercely, whereas abandoned rail yards they rezoned."
+    ],
+    "explanation_md": "La anteposición de **The greenbelt** y **abandoned rail yards** organiza la frase en paralelo contrastivo.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "greenbelt"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige la duplicación pronominal en la anteposición de objeto.",
+    "content": {
+      "incorrect_sentence": "Transparent metropolitan governance the coalition championed it, while secret contracts it opposed.",
+      "hint": "No dupliques el objeto antepuesto con el pronombre \"it\" después de \"championed\"."
+    },
+    "answer": "Transparent metropolitan governance the coalition championed, while secret contracts it opposed.",
+    "accepted_answers": [],
+    "explanation_md": "En inglés, **championed** toma directamente el objeto adelantado sin añadir *it* detrás.",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "governance"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para posponer una pregunta indirecta con \"It\" preparatorio.",
+    "content": {
+      "words": [
+        "sustainability",
+        "planners",
+        "spatial",
+        "how",
+        "unclear",
+        "remains",
+        "It",
+        "envisage"
+      ],
+      "translation": "Sigue sin estar claro cómo contemplan los planificadores la sostenibilidad espacial."
+    },
+    "answer": "It remains unclear how planners envisage spatial sustainability.",
+    "accepted_answers": [
+      "It remains unclear how planners envisage spatial sustainability"
+    ],
+    "explanation_md": "**It remains unclear how...** mantiene la claridad discursiva al desplazar la cláusula interrogativa al final.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "envisage"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"It goes without saying that...\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No hace falta decir que proteger el patrimonio local fortalece la gobernanza urbana."
+    },
+    "answer": "It goes without saying that protecting local heritage strengthens urban governance.",
+    "accepted_answers": [
+      "It goes without saying that safeguarding local heritage strengthens urban governance.",
+      "It goes without saying that preserving local heritage strengthens urban governance."
+    ],
+    "explanation_md": "**It goes without saying that...** es la fórmula idiomática exacta para expresar una obviedad compartida.",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "heritage"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la declaración política con objetos antepuestos y elige la opción exacta.",
+    "content": {
+      "audio_text": "Urban sustainability our constituency demands; spatial exclusion it refuses to tolerate.",
+      "options": [
+        "Urban sustainability our constituency demands; spatial exclusion it refuses to tolerate.",
+        "Urban sustainability does our constituency demand; spatial exclusion it refuses to tolerate.",
+        "Urban sustainability our constituency demands it; spatial exclusion it refuses to tolerate."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Urban sustainability our constituency demands; spatial exclusion it refuses to tolerate.",
+    "accepted_answers": [],
+    "explanation_md": "Dos objetos contrastados (*Urban sustainability* y *spatial exclusion*) preceden a sus respectivos sujetos (*our constituency* e *it*).",
+    "grammar": "c1-object-complement-fronting",
+    "vocab": "constituency"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 14,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de ordenamiento territorial y política con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "greenbelt",
+          "es": "cinturón verde urbano"
+        },
+        {
+          "en": "heritage",
+          "es": "patrimonio histórico o arquitectónico"
+        },
+        {
+          "en": "constituency",
+          "es": "electorado / circunscripción electoral"
+        },
+        {
+          "en": "autocracy",
+          "es": "autocracia"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para ensayos de urbanismo metropolitano y gobernanza democrática.",
+    "grammar": null,
+    "vocab": "metropolitan"
+  },
+  {
+    "lesson_slug": "c1-u6-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis sobre planificación metropolitana y gobernanza democrática y responde las preguntas.",
+    "content": {
+      "passage_md": "It goes without saying that expanding cities face acute spatial trade-offs. Across rapidly growing corridors, there remains intense disagreement over how metropolitan governance should balance ecological sustainability with transit access. Preservationists and civic delegates often draw a sharp line in public hearings: architectural heritage and the surrounding greenbelt they defend fiercely, whereas speculative sprawl they reject outright. Still, there exists compelling evidence that infill projects can revitalize neglected rail districts without encroaching on protected woodlands. It remains to be seen whether every local constituency will endorse the compromises planners envisage, yet transparent deliberation prevents regional planning from drifting toward technocratic autocracy.",
+      "questions": [
+        {
+          "prompt": "What contrast is highlighted through object fronting in the third sentence?",
+          "options": [
+            "Delegates defend heritage and the greenbelt while rejecting speculative sprawl",
+            "Delegates reject heritage preservation in order to accelerate woodland expansion",
+            "Planners prioritize speculative sprawl over revitalizing rail districts"
+          ],
+          "answer": "Delegates defend heritage and the greenbelt while rejecting speculative sprawl"
+        },
+        {
+          "prompt": "What does existing evidence suggest about infill projects?",
+          "options": [
+            "They can revitalize neglected rail districts without encroaching on protected woodlands",
+            "They inevitably force metropolitan governance toward technocratic autocracy",
+            "They eliminate all spatial disagreements across every local constituency"
+          ],
+          "answer": "They can revitalize neglected rail districts without encroaching on protected woodlands"
+        },
+        {
+          "prompt": "What role does transparent deliberation play according to the conclusion?",
+          "options": [
+            "It prevents regional planning from drifting toward technocratic autocracy",
+            "It guarantees that every constituency immediately endorses all compromises",
+            "It replaces the need to envisage long-term ecological sustainability"
+          ],
+          "answer": "It prevents regional planning from drifting toward technocratic autocracy"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto combina extraposiciones preparatorias (*It goes without saying*, *It remains to be seen*, *there exists/remains*) con anteposición contrastiva de objetos (*heritage... they defend; sprawl they reject*).",
+    "grammar": "c1-preparatory-it-extraposition",
+    "vocab": "spatial"
   }
 ]

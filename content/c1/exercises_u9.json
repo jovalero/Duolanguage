@@ -88,7 +88,174 @@
     "grammar": null,
     "vocab": "counterintuitive"
   },
-
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una concesión preposicional con 'Notwithstanding'.",
+    "content": {
+      "words": ["ancient", "courts", "Notwithstanding", "demand", "empirical", "this", "proof", "precept", "modern"],
+      "translation": "A pesar de este antiguo precepto, los tribunales modernos exigen pruebas empíricas."
+    },
+    "answer": "Notwithstanding this ancient precept, modern courts demand empirical proof.",
+    "accepted_answers": ["Notwithstanding this ancient precept modern courts demand empirical proof"],
+    "explanation_md": "**Notwithstanding** actúa aquí como preposición concesiva formal ante el sintagma nominal *this ancient precept*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "precept"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'albeit' y el adjetivo 'deductive'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El método deductivo resulta riguroso, si bien limitado en las ciencias experimentales."
+    },
+    "answer": "The deductive method proves rigorous, albeit limited in experimental sciences.",
+    "accepted_answers": [
+      "The deductive method is rigorous, albeit limited in experimental sciences.",
+      "The deductive method proves rigorous, albeit limited in the experimental sciences."
+    ],
+    "explanation_md": "**albeit limited** introduce un participio-adjetivo sin verbo conjugado, cumpliendo la regla estricta de *albeit*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "deductive"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración contrastiva con 'whereas'.",
+    "content": {
+      "audio_text": "Strict empiricism relies on observation, whereas rationalism prioritizes innate deductive axioms.",
+      "audio_asset_id": null,
+      "hint": "Usa 'whereas' tras la coma para contrastar ambas corrientes"
+    },
+    "answer": "Strict empiricism relies on observation, whereas rationalism prioritizes innate deductive axioms.",
+    "accepted_answers": ["Strict empiricism relies on observation whereas rationalism prioritizes innate deductive axioms"],
+    "explanation_md": "**whereas** contrapone de forma simétrica dos proposiciones completas sobre empirismo y racionalismo.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "empiricism"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la conjunción que precisa en qué medida falla la tesis expuesta.",
+    "content": {
+      "sentence": "The essay fails to substantiate the thesis it propounds, ___ it omits counterevidence.",
+      "hint": "en la medida en que / puesto que",
+      "options": ["inasmuch as", "albeit", "notwithstanding", "whereas"]
+    },
+    "answer": "inasmuch as",
+    "accepted_answers": [],
+    "explanation_md": "**inasmuch as** introduce la cláusula finita que explica y acota el alcance de la crítica.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "propound"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe la concesión en registro formal usando la preposición en mayúsculas.",
+    "content": {
+      "original_sentence": "Even though the syllogism had a valid structure, its opening premise remained counterintuitive.",
+      "keyword": "NOTWITHSTANDING"
+    },
+    "answer": "Notwithstanding the valid structure of the syllogism, its opening premise remained counterintuitive.",
+    "accepted_answers": [
+      "Notwithstanding the syllogism's valid structure, its opening premise remained counterintuitive."
+    ],
+    "explanation_md": "**Notwithstanding** convierte la cláusula concesiva finita (*Even though... had*) en un sintagma nominal compacto.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "syllogism"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una comparación filosófica con 'whereas'.",
+    "content": {
+      "words": ["consistency", "prizes", "whereas", "observable", "Empiricism", "evidence", "internal", "pure", "values", "deduction"],
+      "translation": "El empirismo valora la evidencia observable, mientras que la deducción pura premia la coherencia interna."
+    },
+    "answer": "Empiricism values observable evidence, whereas pure deduction prizes internal consistency.",
+    "accepted_answers": ["Empiricism values observable evidence whereas pure deduction prizes internal consistency"],
+    "explanation_md": "**whereas** enlaza dos sujetos y predicados contrastantes con idéntico peso sintáctico.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "empiricism"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura sintáctica que sigue a 'albeit'.",
+    "content": {
+      "incorrect_sentence": "The syllogism looks persuasive, albeit it rests on a dubious precept.",
+      "hint": "Elimina el sujeto y conjuga en participio ('albeit resting...') o sustituye 'albeit' por 'although'."
+    },
+    "answer": "The syllogism looks persuasive, albeit resting on a dubious precept.",
+    "accepted_answers": [
+      "The syllogism looks persuasive, although it rests on a dubious precept."
+    ],
+    "explanation_md": "**albeit** jamás admite sujeto + verbo finito (*it rests*); debe reducirse a participio (**albeit resting**) o cambiarse a *although*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "syllogism"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario filosófico y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "The treatise propounds a counterintuitive precept, albeit with rigorous deductive support.",
+      "options": [
+        "The treatise propounds a counterintuitive precept, albeit with rigorous deductive support.",
+        "The treatise propounds a counterintuitive precept, albeit it has rigorous deductive support.",
+        "The treatise propounds a counterintuitive precept, whereas with rigorous deductive support."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "The treatise propounds a counterintuitive precept, albeit with rigorous deductive support.",
+    "accepted_answers": [],
+    "explanation_md": "**albeit with...** es un giro frecuente de nivel C1 porque introduce un sintagma preposicional sin verbo conjugado.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "propound"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'Notwithstanding' y 'precept'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No obstante ese precepto deductivo, el empirismo exige verificación."
+    },
+    "answer": "Notwithstanding that deductive precept, empiricism demands verification.",
+    "accepted_answers": [
+      "Notwithstanding this deductive precept, empiricism demands verification.",
+      "Notwithstanding that deductive precept, empiricism requires verification."
+    ],
+    "explanation_md": "**Notwithstanding** encabeza la concesión sin necesitar *of* antes de *that deductive precept*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "precept"
+  },
+  {
+    "lesson_slug": "c1-u9-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la proposición lógica con 'inasmuch as'.",
+    "content": {
+      "audio_text": "Deductive logic preserves truth, inasmuch as valid premises guarantee a sound conclusion.",
+      "audio_asset_id": null,
+      "hint": "Incluye 'inasmuch as' tras la coma"
+    },
+    "answer": "Deductive logic preserves truth, inasmuch as valid premises guarantee a sound conclusion.",
+    "accepted_answers": ["Deductive logic preserves truth inasmuch as valid premises guarantee a sound conclusion"],
+    "explanation_md": "**inasmuch as** precisa la razón lógica exacta por la cual la deducción preserva la verdad.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "deductive"
+  },
   {
     "lesson_slug": "c1-u9-l2",
     "position": 1,
@@ -171,7 +338,181 @@
     "grammar": "c1-inverted-fronted-concession",
     "vocab": "formidable"
   },
-
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Vincula cada término filosófico o dialéctico con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "antinomy", "es": "antinomia" },
+        { "en": "dialectic", "es": "dialéctica" },
+        { "en": "hermeneutics", "es": "hermenéutica" },
+        { "en": "corollary", "es": "corolario lógico" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico especializado para analizar contradicciones aparentes, interpretación textual y consecuencias lógicas.",
+    "grammar": null,
+    "vocab": "antinomy"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la conjunción empleada tras el adjetivo antepuesto 'Startling'.",
+    "content": {
+      "incorrect_sentence": "Startling although the juxtaposition seemed, it clarified the central antinomy.",
+      "hint": "Tras un adjetivo antepuesto solo se usan 'though' o 'as', nunca 'although'."
+    },
+    "answer": "Startling though the juxtaposition seemed, it clarified the central antinomy.",
+    "accepted_answers": [
+      "Startling as the juxtaposition seemed, it clarified the central antinomy."
+    ],
+    "explanation_md": "Aunque *although* y *though* suelen alternar en posición inicial, tras adjetivo o adverbio antepuesto únicamente son válidos **though** y **as**.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "juxtaposition"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la frase concesiva con 'Try as' y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Try as scholars might to reconcile both schools, the antinomy persisted.",
+      "options": [
+        "Try as scholars might to reconcile both schools, the antinomy persisted.",
+        "Trying as scholars might to reconcile both schools, the antinomy persisted.",
+        "Try although scholars might to reconcile both schools, the antinomy persisted."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Try as scholars might to reconcile both schools, the antinomy persisted.",
+    "accepted_answers": [],
+    "explanation_md": "El patrón idiomático es **verbo en forma base (Try) + as + sujeto + might/may**.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "reconcile"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la estructura concesiva ante un verbo de valoración intelectual.",
+    "content": {
+      "sentence": "___ as I value classical dialectic, it cannot settle every empirical dispute.",
+      "hint": "'Por mucho que valore...'",
+      "options": ["Much", "Although", "Despite", "However"]
+    },
+    "answer": "Much",
+    "accepted_answers": [],
+    "explanation_md": "**Much as + sujeto + verbo** introduce una concesión de grado ante verbos de actitud mental (*value, respect, admire*).",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "dialectic"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Transforma la concesiva anteponiendo el adjetivo con la palabra clave.",
+    "content": {
+      "original_sentence": "Even though modern hermeneutics seems abstract, it guides constitutional judges daily.",
+      "keyword": "AS"
+    },
+    "answer": "Abstract as modern hermeneutics may seem, it guides constitutional judges daily.",
+    "accepted_answers": [
+      "Abstract as modern hermeneutics seems, it guides constitutional judges daily."
+    ],
+    "explanation_md": "**Abstract as modern hermeneutics may seem** antepone el adjetivo predicativo para enfatizar la concesión.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "hermeneutics"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una concesiva antepuesta sobre un corolario.",
+    "content": {
+      "words": ["appeared", "hypotheses", "reconciled", "that", "Unexpected", "two", "it", "though", "corollary", "rival"],
+      "translation": "Por inesperado que pareciera ese corolario, concilió dos hipótesis rivales."
+    },
+    "answer": "Unexpected though that corollary appeared, it reconciled two rival hypotheses.",
+    "accepted_answers": ["Unexpected though that corollary appeared it reconciled two rival hypotheses"],
+    "explanation_md": "**Unexpected though + sujeto + appeared** coloca el foco en el carácter sorprendente del corolario.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "corollary"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración concesiva sobre una antinomia.",
+    "content": {
+      "audio_text": "Intractable though the antinomy may look, dialectic offers a path forward.",
+      "audio_asset_id": null,
+      "hint": "Adjetivo inicial + though + sujeto + may look"
+    },
+    "answer": "Intractable though the antinomy may look, dialectic offers a path forward.",
+    "accepted_answers": ["Intractable though the antinomy may look dialectic offers a path forward"],
+    "explanation_md": "**may look** suaviza la apariencia de insolubilidad antes de presentar la solución dialéctica.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "antinomy"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el inicio mal formado de esta cláusula concesiva.",
+    "content": {
+      "incorrect_sentence": "Although much historians try to reconcile the diaries, stark gaps remain.",
+      "hint": "Reemplaza 'Although much' por la fórmula idiomática correcta."
+    },
+    "answer": "Much as historians try to reconcile the diaries, stark gaps remain.",
+    "accepted_answers": [
+      "Much though historians try to reconcile the diaries, stark gaps remain."
+    ],
+    "explanation_md": "Nunca se antepone *Although much*; la construcción culta es **Much as / Much though + sujeto + verbo**.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "reconcile"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario ensayístico y marca la transcripción exacta.",
+    "content": {
+      "audio_text": "Paradoxical though the juxtaposition may be, it yields an illuminating corollary.",
+      "options": [
+        "Paradoxical though the juxtaposition may be, it yields an illuminating corollary.",
+        "Paradoxical although the juxtaposition may be, it yields an illuminating corollary.",
+        "Paradoxical much the juxtaposition may be, it yields an illuminating corollary."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Paradoxical though the juxtaposition may be, it yields an illuminating corollary.",
+    "accepted_answers": [],
+    "explanation_md": "**Paradoxical though... may be** combina anteposición adjetival con modal epistémico concesivo.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "juxtaposition"
+  },
+  {
+    "lesson_slug": "c1-u9-l2",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'Much as...' y el sustantivo 'hermeneutics'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por mucho que respetemos la hermenéutica clásica, debemos superar este dilema."
+    },
+    "answer": "Much as we respect classical hermeneutics, we must surmount this dilemma.",
+    "accepted_answers": [
+      "Much though we respect classical hermeneutics, we must surmount this dilemma.",
+      "Much as we respect classical hermeneutics, we must overcome this dilemma."
+    ],
+    "explanation_md": "**Much as we respect...** concede autoridad a la tradición antes de afirmar la necesidad de avanzar.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "hermeneutics"
+  },
   {
     "lesson_slug": "c1-u9-l3",
     "position": 1,
@@ -270,23 +611,715 @@
   {
     "lesson_slug": "c1-u9-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un ensayo argumentativo CAE (120-200 palabras) sobre si el crecimiento económico y la preservación ecológica son irreconciliables o complementarios. Incluye al menos dos conectores formales ('albeit', 'notwithstanding', 'whereas', 'inasmuch as') y una concesiva invertida ('Adj + though/as', 'Much as', 'Try as').",
+    "type": "rephrase",
+    "prompt": "Antepón el adjetivo en estructura concesiva invertida usando la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Uso impecable de 'albeit' (sin verbo finito) y 'notwithstanding' o 'inasmuch as'",
-        "Inclusión de al menos una concesiva con anteposición ('Compelling though...', 'Much as...')",
-        "Estructura contraargumentativa equilibrada que supere una falsa dicotomía"
-      ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "Framing ecological stewardship and economic prosperity as mutually exclusive rests on an outdated dichotomy. Compelling though degrowth critiques of extractive industries may be, historical experience demonstrates that rising living standards need not hinge on resource depletion.\n\nIn nineteenth-century industrial centers, output expanded through coal combustion, whereas contemporary productivity gains increasingly stem from grid electrification, circular materials, and software optimization. Critics rightly point out that green transitions entail formidable upfront investment; even proponents must concede that displaced mining regions face stark adjustment costs, albeit temporary ones if retraining is well funded.\n\nNotwithstanding short-term fiscal pressures, delaying decarbonization proves far costlier inasmuch as climate disruption destroys agricultural and coastal capital alike. Much as vested interests resist regulatory reform, clean innovation remains our most viable engine of durable growth."
+      "original_sentence": "Although the contrast between both models was stark, the committee sought common ground.",
+      "keyword": "THOUGH"
+    },
+    "answer": "Stark though the contrast between both models was, the committee sought common ground.",
+    "accepted_answers": [
+      "Stark though the contrast between both models may have been, the committee sought common ground."
+    ],
+    "explanation_md": "**Stark though + sujeto + verbo** destaca la magnitud de la diferencia antes de introducir el intento de consenso.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "stark"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto argumentativo o doctrinal con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "dogma", "es": "dogma" },
+        { "en": "heuristic", "es": "regla heurística" },
+        { "en": "sophistry", "es": "sofistería" },
+        { "en": "tenet", "es": "principio doctrinal" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El ensayo integra *Compelling though... may be*, *whereas*, *concede*, *albeit temporary ones*, *Notwithstanding*, *inasmuch as* y *Much as*.",
+    "explanation_md": "Léxico clave para evaluar la solidez, el método o el sesgo falaz de un argumento.",
+    "grammar": null,
+    "vocab": "dogma"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el conector concesivo que introduce un participio sin sujeto ni verbo conjugado.",
+    "content": {
+      "sentence": "The panel remained agnostic on long-term forecasts, ___ recognizing urgent short-term risks.",
+      "hint": "'si bien / aunque' ante participio (-ing)",
+      "options": ["albeit", "whereas", "notwithstanding", "inasmuch as"]
+    },
+    "answer": "albeit",
+    "accepted_answers": [],
+    "explanation_md": "**albeit recognizing** introduce una cláusula participial no finita que matiza la postura agnóstica del panel.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "agnostic"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras formando una concesiva antepuesta con 'though'.",
+    "content": {
+      "words": ["sounded", "channels", "Categorical", "open", "refusal", "kept", "their", "informal", "though", "diplomats"],
+      "translation": "Por categórico que sonara su rechazo, los diplomáticos mantuvieron abiertos los canales informales."
+    },
+    "answer": "Categorical though their refusal sounded, diplomats kept informal channels open.",
+    "accepted_answers": ["Categorical though their refusal sounded diplomats kept informal channels open"],
+    "explanation_md": "**Categorical though their refusal sounded** antepone el adjetivo calificativo antes de introducir el contrapunto diplomático.",
     "grammar": "c1-inverted-fronted-concession",
-    "vocab": "stark"
+    "vocab": "categorical"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento de debate académico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "She rebutted every dogma calmly, notwithstanding relentless interruptions from the floor.",
+      "options": [
+        "She rebutted every dogma calmly, notwithstanding relentless interruptions from the floor.",
+        "She rebutted every dogma calmly, albeit relentless interruptions from the floor.",
+        "She rebutted every dogma calmly, inasmuch as relentless interruptions from the floor."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "She rebutted every dogma calmly, notwithstanding relentless interruptions from the floor.",
+    "accepted_answers": [],
+    "explanation_md": "**notwithstanding** rige directamente el sintagma nominal *relentless interruptions* con valor concesivo ('pese a').",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "rebut"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 10,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración concesiva sobre la utilidad de una heurística.",
+    "content": {
+      "audio_text": "Useful as that heuristic may be, it cannot replace empirical testing.",
+      "audio_asset_id": null,
+      "hint": "Adjetivo inicial + as + that heuristic may be"
+    },
+    "answer": "Useful as that heuristic may be, it cannot replace empirical testing.",
+    "accepted_answers": ["Useful as that heuristic may be it cannot replace empirical testing"],
+    "explanation_md": "**Useful as that heuristic may be** reconoce la utilidad parcial de la regla antes de fijar su límite.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "heuristic"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Selecciona la preposición formal que encabeza correctamente esta concesión.",
+    "content": {
+      "sentence": "___ the speaker's polished sophistry, reviewers spotted three factual errors.",
+      "hint": "preposición formal equivalente a 'pese a'",
+      "options": ["Notwithstanding", "Whereas", "Albeit", "Inasmuch as"]
+    },
+    "answer": "Notwithstanding",
+    "accepted_answers": [],
+    "explanation_md": "**Notwithstanding + sintagma nominal** equivale en registro culto a *Despite* o *In spite of*.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "sophistry"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una concesiva con 'Much as'.",
+    "content": {
+      "words": ["supports", "tenet", "critics", "Much", "data", "that", "as", "it", "empirical", "question"],
+      "translation": "Por mucho que los críticos cuestionen ese principio doctrinal, los datos empíricos lo respaldan."
+    },
+    "answer": "Much as critics question that tenet, empirical data supports it.",
+    "accepted_answers": ["Much as critics question that tenet empirical data supports it"],
+    "explanation_md": "**Much as critics question...** concede la existencia de objeciones antes de presentar el respaldo empírico.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "tenet"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo que acompaña a 'might' en la construcción concesiva con 'Try as'.",
+    "content": {
+      "incorrect_sentence": "Try as he might rebutted the heuristic, the professor failed to persuade skeptics.",
+      "hint": "Después de 'Try as he might', el verbo siguiente va en infinitivo con 'to'."
+    },
+    "answer": "Try as he might to rebut the heuristic, the professor failed to persuade skeptics.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo principal antepuesto (**Try**) agota la forma finita con *might*; el propósito posterior exige **to rebut**.",
+    "grammar": "c1-inverted-fronted-concession",
+    "vocab": "rebut"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste de posturas y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Advocates made a categorical promise, whereas economists urged a more agnostic stance.",
+      "options": [
+        "Advocates made a categorical promise, whereas economists urged a more agnostic stance.",
+        "Advocates made a categorical promise, albeit economists urged a more agnostic stance.",
+        "Advocates made a categorical promise, notwithstanding economists urged a more agnostic stance."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Advocates made a categorical promise, whereas economists urged a more agnostic stance.",
+    "accepted_answers": [],
+    "explanation_md": "**whereas** contrapone dos cláusulas completas con sujetos distintos (**Advocates** frente a **economists**).",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "categorical"
+  },
+  {
+    "lesson_slug": "c1-u9-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración académica con 'inasmuch as'.",
+    "content": {
+      "audio_text": "Their critique rejects blind dogma, inasmuch as every tenet demands scrutiny.",
+      "audio_asset_id": null,
+      "hint": "rejects blind dogma, inasmuch as..."
+    },
+    "answer": "Their critique rejects blind dogma, inasmuch as every tenet demands scrutiny.",
+    "accepted_answers": ["Their critique rejects blind dogma inasmuch as every tenet demands scrutiny"],
+    "explanation_md": "**inasmuch as** justifica el rechazo del dogma precisando el principio de escrutinio.",
+    "grammar": "c1-formal-concessive-prepositions-conjunctions",
+    "vocab": "dogma"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la concesiva universal de grado antes del adjetivo 'subtle'.",
+    "content": {
+      "sentence": "___ subtle the aporia may appear, ethicists must reach a practical verdict.",
+      "hint": "'Por muy sutil que...'",
+      "options": ["However", "Whatever", "Although", "Despite"]
+    },
+    "answer": "However",
+    "accepted_answers": [],
+    "explanation_md": "Delante de un adjetivo o adverbio (**subtle**), 'por muy... que' se construye con **However + adjetivo + sujeto + verbo** (sin coma tras *However*).",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "aporia"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe la concesiva usando 'No matter how' y la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Even if hard determinism seems inexorable, moral law still assumes agency.",
+      "keyword": "MATTER"
+    },
+    "answer": "No matter how inexorable hard determinism seems, moral law still assumes agency.",
+    "accepted_answers": [
+      "No matter how inexorable hard determinism may seem, moral law still assumes agency."
+    ],
+    "explanation_md": "**No matter how + adjetivo + sujeto + verbo** expresa concesión universal de grado equivalente a *However + adjetivo*.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "determinism"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una concesiva con 'However + adverbio'.",
+    "content": {
+      "words": ["mind-body", "intuition", "However", "question", "dualism", "separation", "deeply", "shapes", "neuroscientists"],
+      "translation": "Por profundamente que el dualismo moldee la intuición, los neurocientíficos cuestionan la separación mente-cuerpo."
+    },
+    "answer": "However deeply dualism shapes intuition, neuroscientists question mind-body separation.",
+    "accepted_answers": ["However deeply dualism shapes intuition neuroscientists question mind-body separation"],
+    "explanation_md": "**However deeply** modifica al adverbio de grado y encabeza la cláusula sin coma intermedia.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "dualism"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis filosófico-político y elige la oración exacta.",
+    "content": {
+      "audio_text": "No matter how inexorable demographic decline appears, policy can still reshape outcomes.",
+      "options": [
+        "No matter how inexorable demographic decline appears, policy can still reshape outcomes.",
+        "No matter what inexorable demographic decline appears, policy can still reshape outcomes.",
+        "No matter how does demographic decline appear inexorable, policy can still reshape outcomes."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "No matter how inexorable demographic decline appears, policy can still reshape outcomes.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **No matter how + adjetivo**, el sujeto y el verbo conservan orden afirmativo normal (**demographic decline appears**).",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "inexorable"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto filosófico de nivel C1 con su equivalente en español.",
+    "content": {
+      "pairs": [
+        { "en": "ontology", "es": "ontología" },
+        { "en": "relativism", "es": "relativismo" },
+        { "en": "tautology", "es": "tautología" },
+        { "en": "teleology", "es": "teleología" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos esenciales de filosofía analítica, ética y teoría del conocimiento.",
+    "grammar": null,
+    "vocab": "ontology"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Elimina el error de puntuación que cambia el sentido concesivo de 'However'.",
+    "content": {
+      "incorrect_sentence": "However, irreconcilable their premises sound, both ethicists oppose censorship.",
+      "hint": "Cuando 'However' significa 'por muy... que', NO lleva coma inmediatamente después."
+    },
+    "answer": "However irreconcilable their premises sound, both ethicists oppose censorship.",
+    "accepted_answers": [],
+    "explanation_md": "El conector adversativo *However,* lleva coma; en cambio, **However + adjetivo** ('por muy irreconciliables que...') nunca lleva coma tras *However*.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "irreconcilable"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'However + adjetivo' y el sustantivo 'stoicism'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por muy austero que parezca el estoicismo, ofrece serenidad en la adversidad."
+    },
+    "answer": "However austere stoicism may seem, it offers serenity in adversity.",
+    "accepted_answers": [
+      "However austere stoicism seems, it offers serenity in adversity.",
+      "However severe stoicism may seem, it offers serenity in adversity."
+    ],
+    "explanation_md": "**However austere stoicism may seem** traduce exactamente 'por muy austero que parezca'.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "stoicism"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre el límite explicativo de la tautología.",
+    "content": {
+      "audio_text": "No matter how clever the phrasing sounds, a tautology explains nothing.",
+      "audio_asset_id": null,
+      "hint": "No matter how clever..."
+    },
+    "answer": "No matter how clever the phrasing sounds, a tautology explains nothing.",
+    "accepted_answers": ["No matter how clever the phrasing sounds a tautology explains nothing"],
+    "explanation_md": "**No matter how clever...** enfatiza la irrelevancia del adorno verbal frente a una tautología.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "tautology"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el determinante concesivo adecuado ante el sustantivo 'formulation'.",
+    "content": {
+      "sentence": "___ formulation of teleology you defend, accidental outcomes still matter.",
+      "hint": "'Cualquiera que sea la formulación que...'",
+      "options": ["Whichever", "However", "No matter", "Albeit"]
+    },
+    "answer": "Whichever",
+    "accepted_answers": [],
+    "explanation_md": "Ante un sustantivo contable con un conjunto acotado de variantes (**formulation of teleology**), usamos **Whichever** (o *Whatever*).",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "teleology"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Condensa la concesiva usando la palabra clave sin coma detrás.",
+    "content": {
+      "original_sentence": "Regardless of how tempting cultural relativism may be, universal rights need clear baselines.",
+      "keyword": "HOWEVER"
+    },
+    "answer": "However tempting cultural relativism may be, universal rights need clear baselines.",
+    "accepted_answers": [],
+    "explanation_md": "**However tempting... may be** reemplaza con mayor concisión a *Regardless of how tempting...*.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "relativism"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una concesiva universal con 'Whatever'.",
+    "content": {
+      "words": ["remain", "scholars", "physical", "Whatever", "measurements", "ontology", "consistent", "adopt"],
+      "translation": "Sea cual sea la ontología que adopten los académicos, las mediciones físicas permanecen coherentes."
+    },
+    "answer": "Whatever ontology scholars adopt, physical measurements remain consistent.",
+    "accepted_answers": ["Whatever ontology scholars adopt physical measurements remain consistent"],
+    "explanation_md": "**Whatever + sustantivo + sujeto + verbo** introduce una concesión abierta sin restringir el conjunto previo.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "ontology"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el enunciado lógico y selecciona la versión exacta.",
+    "content": {
+      "audio_text": "No matter how carefully we classify this aporia, formal logic reaches a limit.",
+      "options": [
+        "No matter how carefully we classify this aporia, formal logic reaches a limit.",
+        "No matter what carefully we classify this aporia, formal logic reaches a limit.",
+        "However carefully do we classify this aporia, formal logic reaches a limit."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "No matter how carefully we classify this aporia, formal logic reaches a limit.",
+    "accepted_answers": [],
+    "explanation_md": "**No matter how + adverbio** mantiene el orden normal sujeto + verbo (**we classify**) sin inversión auxiliar.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "aporia"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el orden verbal erróneo dentro de la cláusula con 'No matter how'.",
+    "content": {
+      "incorrect_sentence": "No matter how rigidly does determinism frame choice, citizens feel responsible.",
+      "hint": "Elimina el auxiliar interrogativo 'does' y conjuga 'frame' en tercera persona singular."
+    },
+    "answer": "No matter how rigidly determinism frames choice, citizens feel responsible.",
+    "accepted_answers": [],
+    "explanation_md": "Las cláusulas concesivas con *No matter how* y *However* no invierten auxiliar: **determinism frames**.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "determinism"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'However irreconcilable...' y el sustantivo 'ontology'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por irreconciliables que parezcan ambas ontologías, comparten inquietudes éticas."
+    },
+    "answer": "However irreconcilable both ontologies may appear, they share ethical concerns.",
+    "accepted_answers": [
+      "However irreconcilable both ontologies appear, they share ethical concerns.",
+      "No matter how irreconcilable both ontologies may appear, they share ethical concerns."
+    ],
+    "explanation_md": "**However irreconcilable** va inmediatamente seguido de **both ontologies may appear**.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "irreconcilable"
+  },
+  {
+    "lesson_slug": "c1-u9-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración concesiva con 'Whichever'.",
+    "content": {
+      "audio_text": "Whichever branch of stoicism one studies, self-discipline remains central.",
+      "audio_asset_id": null,
+      "hint": "Whichever branch of stoicism..."
+    },
+    "answer": "Whichever branch of stoicism one studies, self-discipline remains central.",
+    "accepted_answers": ["Whichever branch of stoicism one studies self-discipline remains central"],
+    "explanation_md": "**Whichever branch** remite a una elección entre las distintas escuelas del estoicismo (*early, middle, late*).",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "stoicism"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el marcador que refuta la afirmación negativa previa y plantea exactamente lo opuesto.",
+    "content": {
+      "sentence": "Pure abstraction does not clarify ethics; ___, it often obscures lived dilemmas.",
+      "hint": "refutación directa tras negación ('al contrario / antes bien')",
+      "options": ["on the contrary", "in contrast", "by the same token", "nonetheless"]
+    },
+    "answer": "on the contrary",
+    "accepted_answers": [],
+    "explanation_md": "Tras una proposición negativa que rechazamos (*does not clarify*), **on the contrary** introduce la realidad opuesta (*it often obscures*).",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "abstraction"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe usando una concesiva universal de grado con la palabra clave.",
+    "content": {
+      "original_sentence": "Regardless of how subtle the speaker's equivocation was, listeners caught the contradiction.",
+      "keyword": "HOWEVER"
+    },
+    "answer": "However subtle the speaker's equivocation was, listeners caught the contradiction.",
+    "accepted_answers": [],
+    "explanation_md": "**However subtle** sustituye de forma elegante a *Regardless of how subtle*.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "equivocation"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras formando una yuxtaposición simétrica con 'conversely'.",
+    "content": {
+      "words": ["sensory", "empiricists", "Rationalists", "conversely", "innate", "trust", "reason", "data", "prioritize"],
+      "translation": "Los racionalistas priorizan la razón innata; a la inversa, los empiristas confían en los datos sensoriales."
+    },
+    "answer": "Rationalists prioritize innate reason; conversely, empiricists trust sensory data.",
+    "accepted_answers": ["Rationalists prioritize innate reason conversely empiricists trust sensory data"],
+    "explanation_md": "**conversely** yuxtapone dos enfoques contrapuestos sin negar la validez o existencia del primero.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "conversely"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la réplica dialéctica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "No matter how forceful that counterargument sounds, it misreads the author's premise.",
+      "options": [
+        "No matter how forceful that counterargument sounds, it misreads the author's premise.",
+        "No matter what forceful that counterargument sounds, it misreads the author's premise.",
+        "No matter how forcefully that counterargument sounds, it misreads the author's premise."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "No matter how forceful that counterargument sounds, it misreads the author's premise.",
+    "accepted_answers": [],
+    "explanation_md": "El verbo copulativo *sounds* exige el adjetivo **forceful**, nunca el adverbio *forcefully*.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "counterargument"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Vincula cada concepto metafísico o argumentativo con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "metaphysics", "es": "metafísica" },
+        { "en": "solipsism", "es": "solipsismo" },
+        { "en": "equivocation", "es": "equivocidad deliberada" },
+        { "en": "synthesis", "es": "síntesis" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos centrales en ensayos filosóficos y argumentación dialéctica de nivel C1.",
+    "grammar": null,
+    "vocab": "metaphysics"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el marcador de refutación tras la negación inicial.",
+    "content": {
+      "incorrect_sentence": "The treaty did not weaken oversight; in contrast, it doubled inspection powers.",
+      "hint": "Cuando refutas una afirmación negativa como falsa, usa 'on the contrary' en lugar de 'in contrast'."
+    },
+    "answer": "The treaty did not weaken oversight; on the contrary, it doubled inspection powers.",
+    "accepted_answers": [],
+    "explanation_md": "*In contrast* compara dos entidades distintas; **on the contrary** corrige y revierte directamente la negación previa (*did not weaken* -> *doubled*).",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "on the contrary"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando 'posit', 'solipsism' y 'on the contrary'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El autor no postula el solipsismo; al contrario, defiende la experiencia compartida."
+    },
+    "answer": "The author does not posit solipsism; on the contrary, she defends shared experience.",
+    "accepted_answers": [
+      "The author does not posit solipsism; on the contrary, he defends shared experience.",
+      "The author doesn't posit solipsism; on the contrary, she defends shared experience."
+    ],
+    "explanation_md": "**on the contrary** es obligatorio tras la cláusula negativa *does not posit solipsism* para afirmar lo opuesto.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "posit"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la reflexión hermenéutica con 'However + adverbio'.",
+    "content": {
+      "audio_text": "However carefully we infer motives from texts, certainty remains elusive.",
+      "audio_asset_id": null,
+      "hint": "However carefully we infer..."
+    },
+    "answer": "However carefully we infer motives from texts, certainty remains elusive.",
+    "accepted_answers": ["However carefully we infer motives from texts certainty remains elusive"],
+    "explanation_md": "**However carefully** enfatiza que ningún grado de cuidado al inferir garantiza certeza absoluta.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "infer"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona el marcador que yuxtapone dos posturas opuestas sin refutar la primera.",
+    "content": {
+      "sentence": "Empiricism grounds knowledge in external tests; ___, solipsism doubts any reality beyond the self.",
+      "hint": "a la inversa / en cambio (yuxtaposición)",
+      "options": ["conversely", "on the contrary", "by the same token", "therefore"]
+    },
+    "answer": "conversely",
+    "accepted_answers": [],
+    "explanation_md": "Aquí no negamos que el empirismo haga eso; simplemente yuxtaponemos la postura inversa mediante **conversely**.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "solipsism"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Transforma la concesiva usando 'However' delante del adjetivo.",
+    "content": {
+      "original_sentence": "Even though the synthesis appears ambitious, it bridges rival traditions.",
+      "keyword": "HOWEVER"
+    },
+    "answer": "However ambitious the synthesis appears, it bridges rival traditions.",
+    "accepted_answers": [
+      "However ambitious the synthesis may appear, it bridges rival traditions."
+    ],
+    "explanation_md": "**However ambitious** condensa la concesión de grado con elegancia ensayística.",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "synthesis"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para vincular dos disciplinas filosóficas con 'by the same token'.",
+    "content": {
+      "words": ["how", "asks", "same", "epistemology", "we", "by", "Metaphysics", "the", "exists", "asks", "know", "token", "what"],
+      "translation": "La metafísica pregunta qué existe; la epistemología, por la misma razón, pregunta cómo sabemos."
+    },
+    "answer": "Metaphysics asks what exists; epistemology, by the same token, asks how we know.",
+    "accepted_answers": ["Metaphysics asks what exists epistemology by the same token asks how we know"],
+    "explanation_md": "**by the same token** aplica el mismo principio metodológico paralelo a la disciplina hermana.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "metaphysics"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el contraste teórico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Early critics posited rigid dualism; conversely, contemporary theorists seek an integrative synthesis.",
+      "options": [
+        "Early critics posited rigid dualism; conversely, contemporary theorists seek an integrative synthesis.",
+        "Early critics posited rigid dualism; on the contrary, contemporary theorists seek an integrative synthesis.",
+        "Early critics posited rigid dualism; by the same token, contemporary theorists seek an integrative synthesis."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Early critics posited rigid dualism; conversely, contemporary theorists seek an integrative synthesis.",
+    "accepted_answers": [],
+    "explanation_md": "Como la primera cláusula es afirmativa y describe una postura histórica real, el marcador de contraste correcto es **conversely**.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "posit"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el orden de sujeto y verbo en la cláusula concesiva con 'No matter how'.",
+    "content": {
+      "incorrect_sentence": "No matter how elegant is the abstraction, policy analysts need concrete metrics.",
+      "hint": "Coloca el verbo 'is' después del sujeto 'the abstraction'."
+    },
+    "answer": "No matter how elegant the abstraction is, policy analysts need concrete metrics.",
+    "accepted_answers": [],
+    "explanation_md": "En subordinadas concesivas con *No matter how*, se mantiene el orden declarativo **sujeto + verbo** (**the abstraction is**).",
+    "grammar": "c1-however-no-matter-concession",
+    "vocab": "abstraction"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés combinando 'However', 'counterargument' y 'on the contrary'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Por sólido que sea el contraargumento, no refuta la tesis central; al contrario, la aclara."
+    },
+    "answer": "However sound the counterargument may be, it does not refute the core thesis; on the contrary, it clarifies it.",
+    "accepted_answers": [
+      "However solid the counterargument may be, it does not refute the core thesis; on the contrary, it clarifies it.",
+      "However sound the counterargument is, it does not refute the central thesis; on the contrary, it clarifies it."
+    ],
+    "explanation_md": "**However sound** concede solidez al **counterargument**, mientras **on the contrary** revierte la negación *does not refute*.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "counterargument"
+  },
+  {
+    "lesson_slug": "c1-u9-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo filosófico sobre conocimiento y realidad compartida y responde las preguntas.",
+    "content": {
+      "passage_md": "Modern metaphysics often oscillates between excessive abstraction and skeptical retreat. Some theorists posit radical solipsism, claiming we can never infer an external world with certainty; conversely, pragmatic thinkers insist that shared language already presupposes public norms. However persuasive a skeptical counterargument may sound in seminar rooms, it does not paralyze scientific inquiry; on the contrary, uncertainty motivates stricter verification. No matter how tempting strategic equivocation might be when defending weak claims, durable philosophical synthesis demands conceptual clarity rather than rhetorical ambiguity.",
+      "questions": [
+        {
+          "prompt": "What contrast does the author draw using 'conversely'?",
+          "options": [
+            "Between theorists who posit solipsism and pragmatists who rely on shared public norms",
+            "Between scientific verification and seminar-room debates",
+            "Between strategic equivocation and weak claims"
+          ],
+          "answer": "Between theorists who posit solipsism and pragmatists who rely on shared public norms"
+        },
+        {
+          "prompt": "According to the passage, how does uncertainty affect scientific inquiry?",
+          "options": [
+            "Far from paralyzing inquiry, it motivates stricter verification",
+            "It forces researchers to adopt radical solipsism",
+            "It prevents scholars from formulating any counterargument"
+          ],
+          "answer": "Far from paralyzing inquiry, it motivates stricter verification"
+        },
+        {
+          "prompt": "What does durable philosophical synthesis require according to the final sentence?",
+          "options": [
+            "Conceptual clarity instead of strategic equivocation",
+            "Rhetorical ambiguity to defend weak claims",
+            "A complete rejection of pragmatic language norms"
+          ],
+          "answer": "Conceptual clarity instead of strategic equivocation"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje articula **conversely**, **However persuasive**, **on the contrary** y **No matter how** con precisión filosófica.",
+    "grammar": "c1-balancing-nuance-discourse-markers",
+    "vocab": "synthesis"
   }
 ]

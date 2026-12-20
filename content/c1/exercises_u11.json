@@ -22,7 +22,12 @@
     "content": {
       "sentence": "Several clinical logs appear ___ fabricated months before the inspection.",
       "hint": "infinitivo perfecto en voz pasiva",
-      "options": ["to have been", "to be been", "having been", "that were"]
+      "options": [
+        "to have been",
+        "to be been",
+        "having been",
+        "that were"
+      ]
     },
     "answer": "to have been",
     "accepted_answers": [],
@@ -84,7 +89,217 @@
     "grammar": "c1-passive-reporting-perfect-infinitives",
     "vocab": "collusion"
   },
-
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 6,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una imputación reportativa con infinitivo perfecto.",
+    "content": {
+      "words": [
+        "have",
+        "Two",
+        "to",
+        "are",
+        "bribery",
+        "officials",
+        "facilitated",
+        "suspected"
+      ],
+      "translation": "Se sospecha que dos funcionarios facilitaron sobornos."
+    },
+    "answer": "Two officials are suspected to have facilitated bribery.",
+    "accepted_answers": [
+      "Two officials are suspected to have facilitated bribery"
+    ],
+    "explanation_md": "**Are suspected to have + participio** atribuye una conducta previa sin dar por probada la culpabilidad.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "bribery"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre cuentas reservadas en el extranjero.",
+    "content": {
+      "audio_text": "The holding firm is believed to have operated clandestine offshore accounts.",
+      "audio_asset_id": null,
+      "hint": "Incluye el adjetivo \"clandestine\" e infinitivo perfecto"
+    },
+    "answer": "The holding firm is believed to have operated clandestine offshore accounts.",
+    "accepted_answers": [
+      "The holding firm is believed to have operated clandestine offshore accounts"
+    ],
+    "explanation_md": "**Is believed to have operated** sitúa la operación clandestina antes del momento de la información periodística.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "clandestine"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la pasiva reportativa sobre la comparecencia ante el juez.",
+    "content": {
+      "sentence": "Federal magistrates are reported ___ four executives for falsifying manifests.",
+      "hint": "infinitivo perfecto tras verbo de reporte",
+      "options": [
+        "to have arraigned",
+        "to arraign",
+        "having arraigned",
+        "that arraigned"
+      ]
+    },
+    "answer": "to have arraigned",
+    "accepted_answers": [],
+    "explanation_md": "**Arraign** (*imputar formalmente ante un juez*) aparece en pasiva reportativa como **are reported to have arraigned** cuando el acto ya ocurrió.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "arraign"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Transforma la noticia a pasiva reportativa personal usando la palabra clave.",
+    "content": {
+      "original_sentence": "Sources allege that an internal advisor leaked confidential audit drafts to lobbyists.",
+      "keyword": "LEAKED"
+    },
+    "answer": "An internal advisor is alleged to have leaked confidential audit drafts to lobbyists.",
+    "accepted_answers": [
+      "It is alleged that an internal advisor leaked confidential audit drafts to lobbyists."
+    ],
+    "explanation_md": "Al pasar el sujeto *an internal advisor* al frente, el verbo *leaked* se convierte en infinitivo perfecto **to have leaked**.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "leak"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la forma del infinitivo pasivo perfecto.",
+    "content": {
+      "incorrect_sentence": "Emergency relief funds are thought to have misappropriated by the former director.",
+      "hint": "Como 'funds' recibe la acción, falta 'been' en el infinitivo perfecto pasivo."
+    },
+    "answer": "Emergency relief funds are thought to have been misappropriated by the former director.",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto paciente (*funds*), el infinitivo perfecto pasivo requiere **to have been + participio** (*to have been misappropriated*).",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "misappropriate"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"is understood to have obtained\" y \"affidavit\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Se entiende que los fiscales obtuvieron una declaración jurada de un exauditor."
+    },
+    "answer": "Prosecutors are understood to have obtained an affidavit from a former auditor.",
+    "accepted_answers": [
+      "The prosecutors are understood to have obtained an affidavit from a former auditor.",
+      "Prosecutors are understood to have obtained a sworn affidavit from a former auditor."
+    ],
+    "explanation_md": "**Are understood to have obtained** refleja conocimiento periodístico bien fundado pero aún no formalizado en juicio.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "affidavit"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 12,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término jurídico-periodístico con su equivalente exacto en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "bribery",
+          "es": "soborno / cohecho"
+        },
+        {
+          "en": "arraign",
+          "es": "imputar formalmente ante juez"
+        },
+        {
+          "en": "misappropriate",
+          "es": "apropiarse indebidamente"
+        },
+        {
+          "en": "affidavit",
+          "es": "declaración jurada por escrito"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario técnico esencial para leer y redactar crónicas judiciales de nivel C1.",
+    "grammar": null,
+    "vocab": "bribery"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para atribuir una declaración jurada en proceso de verificación.",
+    "content": {
+      "words": [
+        "have",
+        "signed",
+        "witnesses",
+        "to",
+        "affidavit",
+        "Three",
+        "the",
+        "thought",
+        "are"
+      ],
+      "translation": "Se cree que tres testigos firmaron la declaración jurada."
+    },
+    "answer": "Three witnesses are thought to have signed the affidavit.",
+    "accepted_answers": [
+      "Three witnesses are thought to have signed the affidavit"
+    ],
+    "explanation_md": "La estructura **Sujeto + are thought + to have + participio** mantiene rigor sintáctico y cautela probatoria.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "affidavit"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el despacho judicial y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "A former bursar is alleged to have misappropriated grants earmarked for rural clinics.",
+      "options": [
+        "A former bursar is alleged to have misappropriated grants earmarked for rural clinics.",
+        "A former bursar is alleged to misappropriate grants earmarked for rural clinics.",
+        "A former bursar is allegedly to have misappropriated grants earmarked for rural clinics."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "A former bursar is alleged to have misappropriated grants earmarked for rural clinics.",
+    "accepted_answers": [],
+    "explanation_md": "Con el verbo en pasiva (*is alleged*), no se usa el adverbio *allegedly* sino el participio pasivo seguido de **to have + participio**.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "misappropriate"
+  },
+  {
+    "lesson_slug": "c1-u11-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la noticia sobre imputación corporativa.",
+    "content": {
+      "audio_text": "Four senior brokers were reported to have been arraigned before dawn.",
+      "audio_asset_id": null,
+      "hint": "Incluye infinitivo perfecto pasivo \"to have been arraigned\""
+    },
+    "answer": "Four senior brokers were reported to have been arraigned before dawn.",
+    "accepted_answers": [
+      "Four senior brokers were reported to have been arraigned before dawn"
+    ],
+    "explanation_md": "La combinación **were reported to have been arraigned** sitúa la imputación en un momento anterior al propio reporte pasado.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "arraign"
+  },
   {
     "lesson_slug": "c1-u11-l2",
     "position": 1,
@@ -93,7 +308,12 @@
     "content": {
       "sentence": "The agency reorganized regional offices ___ to improve service, yet cut oversight budgets.",
       "hint": "'aparentemente / bajo el pretexto oficial de'",
-      "options": ["ostensibly", "allegedly", "hitherto", "likewise"]
+      "options": [
+        "ostensibly",
+        "allegedly",
+        "hitherto",
+        "likewise"
+      ]
     },
     "answer": "ostensibly",
     "accepted_answers": [],
@@ -107,11 +327,21 @@
     "type": "word_order",
     "prompt": "Ordena los fragmentos para expresar escepticismo sobre la autenticidad de un documento.",
     "content": {
-      "words": ["examined", "Historians", "letters", "by", "purportedly", "signed", "Bolivar"],
+      "words": [
+        "examined",
+        "Historians",
+        "letters",
+        "by",
+        "purportedly",
+        "signed",
+        "Bolivar"
+      ],
       "translation": "Los historiadores examinaron cartas supuestamente firmadas por Bolívar."
     },
     "answer": "Historians examined letters purportedly signed by Bolivar.",
-    "accepted_answers": ["Historians examined letters purportedly signed by Bolivar"],
+    "accepted_answers": [
+      "Historians examined letters purportedly signed by Bolivar"
+    ],
     "explanation_md": "**Purportedly** cuestiona si algo es realmente lo que pretende ser (*purportedly signed / written / independent*).",
     "grammar": "c1-evidential-adverbials-impersonal-frames",
     "vocab": "purportedly"
@@ -144,7 +374,9 @@
       "hint": "Termina con el sustantivo jurídico 'hearsay'"
     },
     "answer": "Appellate judges dismissed the testimony because it rested on hearsay.",
-    "accepted_answers": ["Appellate judges dismissed the testimony because it rested on hearsay"],
+    "accepted_answers": [
+      "Appellate judges dismissed the testimony because it rested on hearsay"
+    ],
     "explanation_md": "**Hearsay** (*testimonio de oídas / rumores*) es incontable y nunca lleva artículo indefinido *a*.",
     "grammar": "c1-evidential-adverbials-impersonal-frames",
     "vocab": "hearsay"
@@ -156,10 +388,22 @@
     "prompt": "Conecta cada término de distanciamiento probatorio con su matiz exacto en español.",
     "content": {
       "pairs": [
-        { "en": "allegedly", "es": "presuntamente" },
-        { "en": "purportedly", "es": "según se pretende" },
-        { "en": "ostensibly", "es": "bajo el pretexto aparente de" },
-        { "en": "hearsay", "es": "testimonio de oídas" }
+        {
+          "en": "allegedly",
+          "es": "presuntamente"
+        },
+        {
+          "en": "purportedly",
+          "es": "según se pretende"
+        },
+        {
+          "en": "ostensibly",
+          "es": "bajo el pretexto aparente de"
+        },
+        {
+          "en": "hearsay",
+          "es": "testimonio de oídas"
+        }
       ]
     },
     "answer": null,
@@ -168,7 +412,196 @@
     "grammar": null,
     "vocab": "purportedly"
   },
-
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el criterio editorial sobre fuentes reservadas y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Responsible editors rely on anonymous sources only when independent records corroborate claims.",
+      "options": [
+        "Responsible editors rely on anonymous sources only when independent records corroborate claims.",
+        "Responsible editors rely on unverified sources only when anonymous records corroborate claims.",
+        "Responsible editors rely in anonymous sources only when independent records corroborate claims."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Responsible editors rely on anonymous sources only when independent records corroborate claims.",
+    "accepted_answers": [],
+    "explanation_md": "**Rely on anonymous sources** combina el verbo preposicional correcto con la colocación estándar del periodismo de investigación.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "anonymous"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión preposicional en este principio editorial sobre atribución.",
+    "content": {
+      "incorrect_sentence": "Clear source attribution distinguishes verified testimony over anonymous hearsay.",
+      "hint": "El verbo 'distinguish' se construye con 'from' (distinguir A de B), no con 'over'."
+    },
+    "answer": "Clear source attribution distinguishes verified testimony from anonymous hearsay.",
+    "accepted_answers": [],
+    "explanation_md": "**Distinguish X from Y** es el régimen preposicional obligatorio en inglés formal.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "attribution"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"defamation\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La verificación rigurosa protege al periódico frente a demandas por difamación."
+    },
+    "answer": "Rigorous fact-checking shields the newspaper against defamation lawsuits.",
+    "accepted_answers": [
+      "Rigorous fact-checking protects the newspaper against defamation lawsuits.",
+      "Rigorous verification shields the newspaper from defamation lawsuits."
+    ],
+    "explanation_md": "**Defamation lawsuits** (*demandas por difamación*) es la colocación jurídica exacta.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "defamation"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Selecciona el término legal específico para la difamación impresa o escrita.",
+    "content": {
+      "sentence": "Sub-editors scrutinize every headline before publication to avoid ___ exposure.",
+      "hint": "'difamación escrita / libelo'",
+      "options": [
+        "libel",
+        "hearsay",
+        "attribution",
+        "allegedly"
+      ]
+    },
+    "answer": "libel",
+    "accepted_answers": [],
+    "explanation_md": "En derecho anglosajón, **libel** designa la difamación en soporte escrito o publicado (frente a *slander*, oral).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "libel"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una nota de agencia con distanciamiento evidencial.",
+    "content": {
+      "words": [
+        "have",
+        "assets",
+        "frozen",
+        "Regulators",
+        "tied",
+        "to",
+        "reportedly",
+        "the",
+        "brokerage"
+      ],
+      "translation": "Según se informa, los reguladores han congelado activos vinculados a la corredora."
+    },
+    "answer": "Regulators have reportedly frozen assets tied to the brokerage.",
+    "accepted_answers": [
+      "Regulators have reportedly frozen assets tied to the brokerage"
+    ],
+    "explanation_md": "**Reportedly** suele colocarse entre el auxiliar (*have*) y el participio (*frozen*) para mantener elegancia rítmica.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "reportedly"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Condensa la advertencia editorial usando el adjetivo de la palabra clave.",
+    "content": {
+      "original_sentence": "Responsible outlets refuse to amplify tips that have not yet been verified.",
+      "keyword": "UNVERIFIED"
+    },
+    "answer": "Responsible outlets refuse to amplify unverified tips.",
+    "accepted_answers": [
+      "Responsible media outlets refuse to amplify unverified tips."
+    ],
+    "explanation_md": "**Unverified tips / claims** concentra en un solo adjetivo la cautela frente a filtraciones sin confirmar.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "unverified"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el despacho financiero y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Three municipal treasuries reportedly suspended transfers pending an external forensic review.",
+      "options": [
+        "Three municipal treasuries reportedly suspended transfers pending an external forensic review.",
+        "Three municipal treasuries purportedly suspended transfers pending an external forensic review.",
+        "Three municipal treasuries ostensibly suspended transfers pending an external forensic review."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Three municipal treasuries reportedly suspended transfers pending an external forensic review.",
+    "accepted_answers": [],
+    "explanation_md": "**Reportedly** atribuye el hecho a informes periodísticos o fuentes externas sin insinuar engaño (*ostensibly*) ni falsedad (*purportedly*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "reportedly"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre el adverbio evidencial y la pasiva reportativa.",
+    "content": {
+      "incorrect_sentence": "The publisher was sued for defamation because the article was allegedly that he forged deeds.",
+      "hint": "Sustituye 'was allegedly that' por el participio verbal 'alleged' (o usa pasiva impersonal 'it was alleged that')."
+    },
+    "answer": "The publisher was sued for defamation because the article alleged that he forged deeds.",
+    "accepted_answers": [
+      "The publisher was sued for defamation because it was alleged that he forged deeds."
+    ],
+    "explanation_md": "No se debe confundir el adverbio **allegedly** con la forma verbal *alleged* (*afirmaba / alegaba*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "defamation"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"anonymous\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La fuente anónima proporcionó registros de embarque verificables."
+    },
+    "answer": "The anonymous source provided verifiable shipping records.",
+    "accepted_answers": [
+      "The anonymous source supplied verifiable shipping records."
+    ],
+    "explanation_md": "**An anonymous source** es la colocación periodística estándar para informantes cuya identidad permanece reservada.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "anonymous"
+  },
+  {
+    "lesson_slug": "c1-u11-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la regla sobre atribución transparente.",
+    "content": {
+      "audio_text": "Consistent source attribution helps audiences evaluate competing claims.",
+      "audio_asset_id": null,
+      "hint": "Incluye el sustantivo 'attribution'"
+    },
+    "answer": "Consistent source attribution helps audiences evaluate competing claims.",
+    "accepted_answers": [
+      "Consistent source attribution helps audiences evaluate competing claims"
+    ],
+    "explanation_md": "**Source attribution** (*atribución de fuentes*) es clave para distinguir hechos verificados de versiones interesadas.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "attribution"
+  },
   {
     "lesson_slug": "c1-u11-l3",
     "position": 1,
@@ -268,23 +701,860 @@
   {
     "lesson_slug": "c1-u11-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un informe preliminar de cumplimiento o nota periodística neutral (120-200 palabras) sobre una investigación en curso acerca de presuntas irregularidades en licitaciones municipales, dejando claro qué está probado y qué no. Usa al menos dos pasivas reportativas con infinitivo perfecto y dos adverbios evidenciales ('allegedly', 'purportedly', 'ostensibly').",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando pasiva reportativa con infinitivo perfecto y \"whistleblower\".",
     "content": {
-      "rubric_focus": [
-        "Dominio de pasivas reportativas personales ('is alleged to have...', 'appear to have been...')",
-        "Distinción semántica precisa entre 'allegedly', 'purportedly' y 'ostensibly'",
-        "Tono rigurosamente imparcial que separa hechos confirmados de alegaciones no corroboradas"
+      "direction": "es-en",
+      "source_text": "Se cree que un denunciante interno entregó archivos cifrados a los auditores."
+    },
+    "answer": "An internal whistleblower is thought to have handed encrypted files to auditors.",
+    "accepted_answers": [
+      "A whistleblower is thought to have handed encrypted files to auditors.",
+      "An internal whistleblower is believed to have handed encrypted files to auditors."
+    ],
+    "explanation_md": "**Is thought / believed to have handed** combina distanciamiento probatorio con precisión cronológica.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "whistleblower"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige el sustantivo culto que designa integridad ética en la función pública.",
+    "content": {
+      "sentence": "Independent journalism safeguards civic ___ by scrutinizing how ministries award contracts.",
+      "hint": "'probidad / rectitud ética'",
+      "options": [
+        "probity",
+        "hearsay",
+        "libel",
+        "sensationalism"
+      ]
+    },
+    "answer": "probity",
+    "accepted_answers": [],
+    "explanation_md": "**Civic / financial probity** (*probidad pública / financiera*) pertenece al registro formal jurídico y editorial.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "probity"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para analizar una forma encubierta de censura.",
+    "content": {
+      "words": [
+        "amount",
+        "Covert",
+        "censorship",
+        "pressure",
+        "to",
+        "financial",
+        "can"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "PRELIMINARY COMPLIANCE BRIEF: MUNICIPAL TRANSIT TENDERS\n\nOn Tuesday, regional auditors opened a formal inquiry into three paving contracts awarded last fiscal year. Two procurement officers are alleged to have disclosed confidential reserve prices to a favoured bidder prior to auction closure.\n\nInvestigators are currently examining invoices purportedly issued by an independent engineering consultancy; however, tax registries indicate that the firm was established ostensibly to provide landscaping advice and lacked certified civil engineers. Furthermore, bid timestamps appear to have been altered retroactively on municipal servers.\n\nTo safeguard institutional impartiality, city council has suspended payments pending forensic verification while stressing that all unsubstantiated hearsay must be excluded from disciplinary proceedings. Statutory protections remain in place for the internal whistleblower whose disclosures prompted the review."
+      "translation": "La presión financiera encubierta puede equivaler a censura."
+    },
+    "answer": "Covert financial pressure can amount to censorship.",
+    "accepted_answers": [
+      "Covert financial pressure can amount to censorship"
+    ],
+    "explanation_md": "**Amount to censorship** (*equivaler a censura*) es una colocación argumentativa frecuente en editoriales de prensa.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "censorship"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe sobre verificación digital y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Verification desks dissect viral falsehoods by cross-checking satellite imagery and flight logs.",
+      "options": [
+        "Verification desks dissect viral falsehoods by cross-checking satellite imagery and flight logs.",
+        "Verification desks dissect viral hearsay by cross-checking satellite imagery and flight logs.",
+        "Verification desks dissect viral retractions by cross-checking satellite imagery and flight logs."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Verification desks dissect viral falsehoods by cross-checking satellite imagery and flight logs.",
+    "accepted_answers": [],
+    "explanation_md": "**Falsehood** designa una afirmación objetivamente falsa o fabricada, más formal y preciso que *lie* en informes editoriales.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "falsehood"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la norma que separa información de opinión.",
+    "content": {
+      "audio_text": "Independent papers separate newsroom reporting from editorial opinion pages.",
+      "audio_asset_id": null,
+      "hint": "Contiene el término 'editorial'"
+    },
+    "answer": "Independent papers separate newsroom reporting from editorial opinion pages.",
+    "accepted_answers": [
+      "Independent papers separate newsroom reporting from editorial opinion pages"
+    ],
+    "explanation_md": "**Editorial** puede funcionar como adjetivo (*editorial opinion*) o sustantivo (*an editorial*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "editorial"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 10,
+    "type": "fill_blank",
+    "prompt": "Selecciona el sustantivo que expresa rigor imparcial basado en método y evidencia.",
+    "content": {
+      "sentence": "Journalistic ___ demands transparent methodology rather than false equivalence.",
+      "hint": "'objetividad'",
+      "options": [
+        "objectivity",
+        "sensationalism",
+        "collusion",
+        "censorship"
+      ]
+    },
+    "answer": "objectivity",
+    "accepted_answers": [],
+    "explanation_md": "**Journalistic objectivity** contrasta aquí con *false equivalence* (*falsa equivalencia entre hechos probados y conjeturas*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "objectivity"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige el error en la pasiva reportativa sobre titulares alarmistas.",
+    "content": {
+      "incorrect_sentence": "Chasing algorithmic clicks is thought to have fueled sensationalism during last year crisis.",
+      "hint": "Falta el genitivo sajón en 'last year's crisis'."
+    },
+    "answer": "Chasing algorithmic clicks is thought to have fueled sensationalism during last year's crisis.",
+    "accepted_answers": [
+      "Chasing algorithmic clicks is thought to have fuelled sensationalism during last year's crisis."
+    ],
+    "explanation_md": "Las expresiones temporales en inglés requieren genitivo (*last year's crisis*) cuando modifican un sustantivo posterior.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "sensationalism"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Eleva el adjetivo a sustantivo abstracto de alto registro usando la palabra clave.",
+    "content": {
+      "original_sentence": "The ombudsman praised the audit committee for acting with unquestionable moral integrity.",
+      "keyword": "PROBITY"
+    },
+    "answer": "The ombudsman praised the audit committee for its unquestionable probity.",
+    "accepted_answers": [
+      "The ombudsman praised the audit committee for demonstrating unquestionable probity."
+    ],
+    "explanation_md": "**Probity** sustituye con máxima concisión y elegancia a *moral integrity*.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "probity"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para señalar qué exige la objetividad periodística.",
+    "content": {
+      "words": [
+        "evidence",
+        "Objectivity",
+        "verifying",
+        "prior",
+        "to",
+        "requires",
+        "publication"
+      ],
+      "translation": "La objetividad exige verificar las pruebas antes de su publicación."
+    },
+    "answer": "Objectivity requires verifying evidence prior to publication.",
+    "accepted_answers": [
+      "Objectivity requires verifying evidence prior to publication"
+    ],
+    "explanation_md": "**Require + -ing** y **prior to publication** son construcciones formales de redacción editorial.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "objectivity"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la crítica al sensacionalismo y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Editors cautioned that unchecked sensationalism undermines public faith in investigative reporting.",
+      "options": [
+        "Editors cautioned that unchecked sensationalism undermines public faith in investigative reporting.",
+        "Editors cautioned that unchecked impartiality undermines public faith in investigative reporting.",
+        "Editors cautioned that unchecked objectivity undermines public faith in investigative reporting."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Editors cautioned that unchecked sensationalism undermines public faith in investigative reporting.",
+    "accepted_answers": [],
+    "explanation_md": "**Unchecked sensationalism** (*sensacionalismo desenfrenado*) suele emplearse en críticas a la prensa guiada por clics.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "sensationalism"
+  },
+  {
+    "lesson_slug": "c1-u11-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto de ética periodística con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "censorship",
+          "es": "censura"
+        },
+        {
+          "en": "falsehood",
+          "es": "falsedad deliberada"
+        },
+        {
+          "en": "probity",
+          "es": "probidad ética"
+        },
+        {
+          "en": "sensationalism",
+          "es": "sensacionalismo"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El texto ejemplifica el estándar C1 de distanciamiento probatorio: ni condena de antemano ni oculta los indicios bajo investigación.",
+    "explanation_md": "Términos clave para analizar estándares probatorios y deontología informativa.",
+    "grammar": null,
+    "vocab": "censorship"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbial de postura que concede una limitación real antes de argumentar.",
+    "content": {
+      "sentence": "___, cross-border financial leaks require months of painstaking authentication.",
+      "hint": "'hay que admitir que / ciertamente'",
+      "options": [
+        "Admittedly",
+        "Nominally",
+        "Ironically",
+        "Curiously"
+      ]
+    },
+    "answer": "Admittedly",
+    "accepted_answers": [],
+    "explanation_md": "**Admittedly** abre una concesión honesta del propio autor antes de introducir el punto central.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "admittedly"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar sinceridad autoral en una autocrítica editorial.",
+    "content": {
+      "words": [
+        "lacked",
+        "early",
+        "Speaking",
+        "coverage",
+        "candidly,",
+        "crucial",
+        "context"
+      ],
+      "translation": "Hablando con franqueza, la cobertura inicial careció de contexto crucial."
+    },
+    "answer": "Speaking candidly, early coverage lacked crucial context.",
+    "accepted_answers": [
+      "Speaking candidly early coverage lacked crucial context"
+    ],
+    "explanation_md": "**Speaking candidly** (*hablando con franqueza*) actúa como participio discursivo independiente del sujeto principal.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "candidly"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Introduce un matiz de extrañeza analítica utilizando el adverbio de la palabra clave.",
+    "content": {
+      "original_sentence": "It was striking that three pivotal procurement files vanished days before the audit began.",
+      "keyword": "CURIOUSLY"
+    },
+    "answer": "Curiously, three pivotal procurement files vanished days before the audit began.",
+    "accepted_answers": [
+      "Three pivotal procurement files, curiously, vanished days before the audit began."
+    ],
+    "explanation_md": "**Curiously** al inicio de la oración señala una coincidencia sospechosa sin acusar explícitamente.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "curiously"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la deducción forense y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Evidently, metadata timestamps contradicted the official chronology released Friday.",
+      "options": [
+        "Evidently, metadata timestamps contradicted the official chronology released Friday.",
+        "Nominally, metadata timestamps contradicted the official chronology released Friday.",
+        "Candidly, metadata timestamps contradicted the official chronology released Friday."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Evidently, metadata timestamps contradicted the official chronology released Friday.",
+    "accepted_answers": [],
+    "explanation_md": "**Evidently** indica que los indicios disponibles conducen claramente a esa conclusión (*según muestran los datos*).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "evidently"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada adverbial de postura con su función pragmática en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "manifestly",
+          "es": "de manera patente"
+        },
+        {
+          "en": "nominally",
+          "es": "solo de nombre"
+        },
+        {
+          "en": "admittedly",
+          "es": "hay que admitir que"
+        },
+        {
+          "en": "to all intents and purposes",
+          "es": "a todos los efectos prácticos"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Los adverbiales de postura permiten calibrar la voz autoral con precisión retórica y sobriedad.",
+    "grammar": null,
+    "vocab": "manifestly"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la puntuación y el adverbio de postura mal colocado en esta paradoja.",
+    "content": {
+      "incorrect_sentence": "Ironical, the secrecy clause triggered the very scrutiny officials sought to avoid.",
+      "hint": "Para evaluar toda la oración debe usarse el adverbio en '-ly': 'Ironically,'."
+    },
+    "answer": "Ironically, the secrecy clause triggered the very scrutiny officials sought to avoid.",
+    "accepted_answers": [],
+    "explanation_md": "Los marcadores evaluativos de toda la cláusula deben llevar forma adverbial: **Ironically,** (nunca el adjetivo *Ironical*).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "ironically"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"manifestly\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La declaración de intereses estaba manifiestamente incompleta según las normas éticas."
+    },
+    "answer": "The conflict disclosure was manifestly incomplete under ethics rules.",
+    "accepted_answers": [
+      "The disclosure of interests was manifestly incomplete under ethics rules.",
+      "The interest disclosure was manifestly incomplete under ethical rules."
+    ],
+    "explanation_md": "**Manifestly + adjetivo** (*manifestly incomplete / inadequate / false*) intensifica el juicio con registro jurídico-académico.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "manifestly"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre independencia aparente frente a dependencia real.",
+    "content": {
+      "audio_text": "Although nominally independent, the broadcaster relied wholly on state advertising.",
+      "audio_asset_id": null,
+      "hint": "Incluye el adverbio 'nominally'"
+    },
+    "answer": "Although nominally independent, the broadcaster relied wholly on state advertising.",
+    "accepted_answers": [
+      "Although nominally independent, the broadcaster relied wholly on state advertising"
+    ],
+    "explanation_md": "**Nominally independent** (*independiente solo sobre el papel*) contrasta el estatus formal con la realidad financiera.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "nominally"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige el adverbio jurídico que significa por presunción legal salvo prueba o excepción.",
+    "content": {
+      "sentence": "Public procurement records are ___ open unless narrow statutory exemptions apply.",
+      "hint": "'por presunción legal'",
+      "options": [
+        "presumptively",
+        "ironically",
+        "candidly",
+        "curiously"
+      ]
+    },
+    "answer": "presumptively",
+    "accepted_answers": [],
+    "explanation_md": "**Presumptively** señala que la regla general parte de una presunción favorable (aquí, de publicidad de los archivos).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "presumptively"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para destacar un hallazgo periodístico sorprendente.",
+    "content": {
+      "words": [
+        "public",
+        "network",
+        "Remarkably,",
+        "reporters",
+        "shell",
+        "uncovered",
+        "using",
+        "the",
+        "registries"
+      ],
+      "translation": "De modo sorprendente, los periodistas destaparon la red fantasma usando registros públicos."
+    },
+    "answer": "Remarkably, reporters uncovered the shell network using public registries.",
+    "accepted_answers": [
+      "Remarkably reporters uncovered the shell network using public registries"
+    ],
+    "explanation_md": "**Remarkably,** destaca un logro o contraste inesperado antes de exponer el hecho principal.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "remarkably"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Sustituye la expresión llana por la locución parentética C1 usando la palabra clave.",
+    "content": {
+      "original_sentence": "Delayed indefinitely, the transparency bill has practically been shelved.",
+      "keyword": "INTENTS"
+    },
+    "answer": "Delayed indefinitely, the transparency bill has, to all intents and purposes, been shelved.",
+    "accepted_answers": [
+      "Delayed indefinitely, the transparency bill has been shelved to all intents and purposes."
+    ],
+    "explanation_md": "**To all intents and purposes** (*a todos los efectos prácticos*) suele insertarse entre comas en posición parentética.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "to all intents and purposes"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis institucional y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Nominally self-regulated, the consortium nonetheless sought treasury guarantees during the liquidity crunch.",
+      "options": [
+        "Nominally self-regulated, the consortium nonetheless sought treasury guarantees during the liquidity crunch.",
+        "Manifestly self-regulated, the consortium nonetheless sought treasury guarantees during the liquidity crunch.",
+        "Presumptively self-regulated, the consortium nonetheless sought treasury guarantees during the liquidity crunch."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Nominally self-regulated, the consortium nonetheless sought treasury guarantees during the liquidity crunch.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el contraste entre **Nominally** (*solo de nombre*) y *nonetheless* (*no obstante*).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "nominally"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error preposicional y de plural en la locución parentética.",
+    "content": {
+      "incorrect_sentence": "For all intent and purpose, the oversight board ceased to hold hearings.",
+      "hint": "La fórmula fija lleva 'to', y tanto 'intents' como 'purposes' van en plural."
+    },
+    "answer": "To all intents and purposes, the oversight board ceased to hold hearings.",
+    "accepted_answers": [],
+    "explanation_md": "La forma canónica invariable es **to all intents and purposes** (siempre con *to* y ambos sustantivos en plural).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "to all intents and purposes"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés empezando con el adverbio de postura \"Ironically\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Irónicamente, la prohibición atrajo aún más atención sobre el manuscrito."
+    },
+    "answer": "Ironically, the ban drew even greater attention to the manuscript.",
+    "accepted_answers": [
+      "Ironically, the ban attracted even more attention to the manuscript."
+    ],
+    "explanation_md": "**Ironically,** separado por coma señala un desenlace contrario a la intención original.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "ironically"
+  },
+  {
+    "lesson_slug": "c1-u11-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración con el adverbial de postura inicial.",
+    "content": {
+      "audio_text": "Remarkably, not a single regional auditor flagged the duplicate invoices.",
+      "audio_asset_id": null,
+      "hint": "Empieza con 'Remarkably,' seguido de sujeto negativo enfático"
+    },
+    "answer": "Remarkably, not a single regional auditor flagged the duplicate invoices.",
+    "accepted_answers": [
+      "Remarkably not a single regional auditor flagged the duplicate invoices"
+    ],
+    "explanation_md": "**Remarkably,** combina valoración editorial con sobriedad informativa.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "remarkably"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la pasiva reportativa sobre la detección contable.",
+    "content": {
+      "sentence": "External ___ are said to have flagged duplicate invoices as early as 2022.",
+      "hint": "'auditores'",
+      "options": [
+        "auditors",
+        "watchdogs",
+        "broadsheets",
+        "depositions"
+      ]
+    },
+    "answer": "auditors",
+    "accepted_answers": [],
+    "explanation_md": "**External auditors are said to have flagged** atribuye el hallazgo sin afirmar certeza judicial definitiva.",
     "grammar": "c1-passive-reporting-perfect-infinitives",
-    "vocab": "whistleblower"
+    "vocab": "auditor"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 2,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir una investigación sincronizada de la prensa seria.",
+    "content": {
+      "words": [
+        "investigations",
+        "published",
+        "national",
+        "Two",
+        "synchronized",
+        "broadsheets",
+        "on",
+        "Monday"
+      ],
+      "translation": "Dos periódicos nacionales de referencia publicaron investigaciones sincronizadas el lunes."
+    },
+    "answer": "Two national broadsheets published synchronized investigations on Monday.",
+    "accepted_answers": [
+      "Two national broadsheets published synchronized investigations on Monday"
+    ],
+    "explanation_md": "**Broadsheet** designa en inglés un periódico serio de gran formato y periodismo analítico frente a los tabloides.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "broadsheet"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 3,
+    "type": "rephrase",
+    "prompt": "Reformula usando pasiva reportativa con el sustantivo jurídico de la palabra clave.",
+    "content": {
+      "original_sentence": "It appears that sworn statements before the court undermined the executive timeline.",
+      "keyword": "DEPOSITIONS"
+    },
+    "answer": "Sworn depositions appear to have undermined the executive timeline.",
+    "accepted_answers": [
+      "Sworn depositions appear to have undermined the executive's timeline."
+    ],
+    "explanation_md": "**Sworn depositions** (*declaraciones juradas ante tribunal*) permite sintetizar *sworn statements before the court* con precisión jurídica.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "deposition"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la alegación regulatoria y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Compliance clerks were alleged to have falsified inspection certificates prior to shipment.",
+      "options": [
+        "Compliance clerks were alleged to have falsified inspection certificates prior to shipment.",
+        "Compliance clerks were alleged to falsify inspection certificates prior to shipment.",
+        "Compliance clerks allegedly to have falsified inspection certificates prior to shipment."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Compliance clerks were alleged to have falsified inspection certificates prior to shipment.",
+    "accepted_answers": [],
+    "explanation_md": "**Were alleged to have falsified** marca que la presunta adulteración precedió al momento de la acusación.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "falsify"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de investigación judicial y prensa con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "malfeasance",
+          "es": "mala conducta oficial"
+        },
+        {
+          "en": "perjury",
+          "es": "perjurio / falso testimonio"
+        },
+        {
+          "en": "shield law",
+          "es": "ley de protección de fuentes"
+        },
+        {
+          "en": "watchdog",
+          "es": "organismo fiscalizador"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico fundamental de control institucional y periodismo de investigación.",
+    "grammar": null,
+    "vocab": "malfeasance"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la colocación preposicional incorrecta con el delito de falso testimonio.",
+    "content": {
+      "incorrect_sentence": "Intentional discrepancies under oath could expose witnesses for perjury charges.",
+      "hint": "El verbo 'expose' rige la preposición 'to', no 'for'."
+    },
+    "answer": "Intentional discrepancies under oath could expose witnesses to perjury charges.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura correcta es **expose someone to + riesgo/cargo** (*expose witnesses to perjury charges*).",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "perjury"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando un adverbial de postura y \"press corps\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Llamativamente, el cuerpo de prensa parlamentario exigió reglas de acceso más estrictas."
+    },
+    "answer": "Notably, the parliamentary press corps demanded stricter access rules.",
+    "accepted_answers": [
+      "Remarkably, the parliamentary press corps demanded stricter access rules.",
+      "Curiously, the parliamentary press corps demanded stricter access rules."
+    ],
+    "explanation_md": "**Press corps** (*cuerpo de prensa acreditado*) es invariable en escritura aunque puede concordar en singular como entidad colectiva.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "press corps"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre audiencia lectora y rigor investigativo.",
+    "content": {
+      "audio_text": "Long-form investigations expanded the broadsheet readership among younger citizens.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a 'readership'"
+    },
+    "answer": "Long-form investigations expanded the broadsheet readership among younger citizens.",
+    "accepted_answers": [
+      "Long-form investigations expanded the broadsheet readership among younger citizens"
+    ],
+    "explanation_md": "**Readership** designa colectivamente al público lector habitual de una publicación.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "readership"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración sobre protección legal de fuentes confidenciales.",
+    "content": {
+      "sentence": "Statutory ___ laws protect reporters from being compelled to disclose confidential informants.",
+      "hint": "'ley de protección de fuentes'",
+      "options": [
+        "shield",
+        "watchdog",
+        "perjury",
+        "broadsheet"
+      ]
+    },
+    "answer": "shield",
+    "accepted_answers": [],
+    "explanation_md": "**Shield law** (*ley escudo*) protege el secreto profesional de los periodistas frente a citaciones judiciales.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "shield law"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para describir la labor aparente de un organismo fiscalizador.",
+    "content": {
+      "words": [
+        "ostensibly",
+        "spending",
+        "watchdog",
+        "Civic",
+        "campaign",
+        "track",
+        "groups"
+      ],
+      "translation": "Los grupos fiscalizadores cívicos rastrean aparentemente el gasto de campaña."
+    },
+    "answer": "Civic watchdog groups ostensibly track campaign spending.",
+    "accepted_answers": [
+      "Civic watchdog groups ostensibly track campaign spending"
+    ],
+    "explanation_md": "**Ostensibly** introduce el propósito declarado públicamente, sugiriendo al lector cautela sobre la eficacia o motivo real.",
+    "grammar": "c1-evidential-adverbials-impersonal-frames",
+    "vocab": "watchdog"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Eleva el giro informal a registro jurídico-editorial usando la palabra clave.",
+    "content": {
+      "original_sentence": "Evidently, proof of official wrongdoing prompted calls for an independent prosecutor.",
+      "keyword": "MALFEASANCE"
+    },
+    "answer": "Evidently, evidence of official malfeasance prompted calls for an independent prosecutor.",
+    "accepted_answers": [
+      "Evidently, proof of official malfeasance prompted calls for an independent prosecutor."
+    ],
+    "explanation_md": "**Official malfeasance** (*mala conducta o prevaricación en cargo público*) sustituye con precisión jurídica a *wrongdoing*.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "malfeasance"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte judicial sobre testimonio bajo juramento y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Two executives are thought to have risked perjury charges during sworn congressional depositions.",
+      "options": [
+        "Two executives are thought to have risked perjury charges during sworn congressional depositions.",
+        "Two executives are thought to risk perjury charges during sworn congressional depositions.",
+        "Two executives are thought having risked perjury charges during sworn congressional depositions."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Two executives are thought to have risked perjury charges during sworn congressional depositions.",
+    "accepted_answers": [],
+    "explanation_md": "**Are thought to have risked** vincula la pasiva reportativa presente con un riesgo asumido en comparecencias pasadas.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "perjury"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura incorrecta tras el verbo reportativo.",
+    "content": {
+      "incorrect_sentence": "Subcontractors are rumored that they falsified safety logs prior to inspection.",
+      "hint": "Con sujeto personal ('Subcontractors') debe usarse infinitivo: 'are rumored to have falsified'."
+    },
+    "answer": "Subcontractors are rumored to have falsified safety logs prior to inspection.",
+    "accepted_answers": [
+      "Subcontractors are rumoured to have falsified safety logs prior to inspection."
+    ],
+    "explanation_md": "Nunca mezcles sujeto personal con cláusula *that*; di **Subcontractors are rumored to have falsified** o *It is rumored that subcontractors falsified*.",
+    "grammar": "c1-passive-reporting-perfect-infinitives",
+    "vocab": "falsify"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"shield law\" y un adverbial de postura.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hay que admitir que sin una ley de protección de fuentes, la prensa vigilante pierde eficacia."
+    },
+    "answer": "Admittedly, without a shield law, the watchdog press loses effectiveness.",
+    "accepted_answers": [
+      "Admittedly, without a shield law, watchdog journalism loses effectiveness."
+    ],
+    "explanation_md": "**Admittedly,** seguido de la condición negativa articula una concesión clara sobre el marco legal de la prensa.",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "shield law"
+  },
+  {
+    "lesson_slug": "c1-u11-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el análisis sobre rendición de cuentas y periodismo de investigación y responde las preguntas.",
+    "content": {
+      "passage_md": "When a regional broadsheet published leaked audit tables last autumn, the municipal press corps faced immediate legal threats. Admittedly, early coverage relied on sworn depositions whose full annexes remained sealed; yet external auditors were later understood to have flagged the same anomalies two years earlier. Ironically, officials who had ostensibly established an independent watchdog to deter procurement malfeasance sought to subpoena the newspaper's confidential sources. Under the province's statutory shield law, however, appellate judges ruled that public-interest reporting is presumptively protected unless prosecutors demonstrate imminent falsification or perjury. To all intents and purposes, the verdict expanded civic readership and reminded auditors that transparency cannot be silenced by procedural intimidation.",
+      "questions": [
+        {
+          "prompt": "What did external auditors reportedly do two years before the leak?",
+          "options": [
+            "They were understood to have flagged the same procurement anomalies",
+            "They sought to subpoena the newspaper's confidential sources",
+            "They sealed the sworn depositions permanently"
+          ],
+          "answer": "They were understood to have flagged the same procurement anomalies"
+        },
+        {
+          "prompt": "Why did the author describe the officials' actions as ironic?",
+          "options": [
+            "They tried to subpoena sources after ostensibly creating an independent watchdog",
+            "They expanded the broadsheet readership by cutting municipal budgets",
+            "They accused appellate judges of falsifying procurement tables"
+          ],
+          "answer": "They tried to subpoena sources after ostensibly creating an independent watchdog"
+        },
+        {
+          "prompt": "What protection did the province's shield law grant according to appellate judges?",
+          "options": [
+            "Public-interest reporting is presumptively protected absent proof of falsification or perjury",
+            "Auditors are exempt from testifying in procurement inquiries",
+            "Municipal press corps members cannot publish leaked depositions"
+          ],
+          "answer": "Public-interest reporting is presumptively protected absent proof of falsification or perjury"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra pasivas reportativas (*were understood to have flagged*), adverbiales evidenciales (*ostensibly*) y de postura (*Admittedly*, *Ironically*, *presumptively*, *To all intents and purposes*).",
+    "grammar": "c1-stance-adverbials-parentheticals",
+    "vocab": "watchdog"
   }
 ]

@@ -7,10 +7,17 @@
     "content": {
       "sentence": "___ several logistical drawbacks, the pilot program proved highly beneficial for rural clinics.",
       "hint": "va seguido directamente del sustantivo 'several logistical drawbacks'",
-      "options": ["Despite", "Although", "Even though", "Despite of"]
+      "options": [
+        "Despite",
+        "Although",
+        "Even though",
+        "Despite of"
+      ]
     },
     "answer": "Despite",
-    "accepted_answers": ["In spite of"],
+    "accepted_answers": [
+      "In spite of"
+    ],
     "explanation_md": "Ante un sustantivo o frase nominal usamos la preposición **Despite** (jamás *Despite of*) o **In spite of**; *Although* exigiría sujeto + verbo.",
     "grammar": "b2-concession-prepositions-clauses",
     "vocab": "despite"
@@ -38,11 +45,22 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para construir una concesión con gerundio.",
     "content": {
-      "words": ["drawbacks", "minor", "having", "beneficial", "plan", "is", "the", "Despite"],
+      "words": [
+        "drawbacks",
+        "minor",
+        "having",
+        "beneficial",
+        "plan",
+        "is",
+        "the",
+        "Despite"
+      ],
       "translation": "A pesar de tener inconvenientes menores, el plan es beneficioso."
     },
     "answer": "Despite having minor drawbacks the plan is beneficial",
-    "accepted_answers": ["The plan is beneficial despite having minor drawbacks"],
+    "accepted_answers": [
+      "The plan is beneficial despite having minor drawbacks"
+    ],
     "explanation_md": "**Despite + verbo-ing** (**Despite having...**) es una construcción limpia y académica cuando ambas partes comparten el mismo sujeto.",
     "grammar": "b2-concession-prepositions-clauses",
     "vocab": "drawback"
@@ -74,10 +92,22 @@
     "prompt": "Une cada término de evaluación argumentativa con su traducción.",
     "content": {
       "pairs": [
-        { "en": "despite", "es": "a pesar de" },
-        { "en": "drawback", "es": "desventaja o inconveniente" },
-        { "en": "beneficial", "es": "beneficioso o provechoso" },
-        { "en": "feasible", "es": "factible o viable" }
+        {
+          "en": "despite",
+          "es": "a pesar de"
+        },
+        {
+          "en": "drawback",
+          "es": "desventaja o inconveniente"
+        },
+        {
+          "en": "beneficial",
+          "es": "beneficioso o provechoso"
+        },
+        {
+          "en": "feasible",
+          "es": "factible o viable"
+        }
       ]
     },
     "answer": null,
@@ -86,7 +116,197 @@
     "grammar": null,
     "vocab": "feasible"
   },
-
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el error sintáctico al usar una conjunción concesiva antes de un grupo nominal.",
+    "content": {
+      "incorrect_sentence": "Although the remarkable biodiversity of the estuary, construction permits were approved.",
+      "hint": "'the remarkable biodiversity of the estuary' es un sintagma nominal sin verbo; sustituye 'Although' por una preposición."
+    },
+    "answer": "Despite the remarkable biodiversity of the estuary, construction permits were approved.",
+    "accepted_answers": [
+      "In spite of the remarkable biodiversity of the estuary, construction permits were approved."
+    ],
+    "explanation_md": "**Although** exige sujeto + verbo conjugado; frente a un sintagma nominal como *the remarkable biodiversity of the estuary*, debemos usar **Despite** o **In spite of**.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "biodiversity"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"even though\": Aunque el ecosistema costero era frágil, se recuperó tras la veda.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aunque el ecosistema costero era frágil, se recuperó tras la veda."
+    },
+    "answer": "Even though the coastal ecosystem was fragile, it recovered after the fishing ban.",
+    "accepted_answers": [
+      "Even though the coastal ecosystem was fragile, it recovered after the ban.",
+      "Although the coastal ecosystem was fragile, it recovered after the fishing ban.",
+      "Even though the coastal ecosystem was fragile it recovered after the ban."
+    ],
+    "explanation_md": "**Even though** introduce una cláusula completa con verbo (*the coastal ecosystem was fragile*) y aporta un contraste más enfático que *although*.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "ecosystem"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre conservación forestal.",
+    "content": {
+      "audio_text": "In spite of tight budgets, conservation rangers expanded night patrols.",
+      "audio_asset_id": null,
+      "hint": "In spite of + frase nominal + coma + cláusula principal"
+    },
+    "answer": "In spite of tight budgets, conservation rangers expanded night patrols.",
+    "accepted_answers": [
+      "In spite of tight budgets conservation rangers expanded night patrols."
+    ],
+    "explanation_md": "**In spite of** funciona igual que *despite* y va seguido del sustantivo plural *tight budgets* sin necesidad de verbo.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "conservation"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción gramaticalmente correcta para introducir una cláusula concesiva con verbo.",
+    "content": {
+      "sentence": "___ deforestation slowed slightly last year, satellite monitoring remains urgent.",
+      "hint": "seguido de sujeto 'deforestation' y verbo 'slowed'",
+      "options": [
+        "Even though",
+        "Despite",
+        "In spite of",
+        "Despite the fact"
+      ]
+    },
+    "answer": "Even though",
+    "accepted_answers": [],
+    "explanation_md": "Como aparece un verbo conjugado (*deforestation slowed*), necesitamos la conjunción **Even though** (o *Although*). *Despite the fact* está incompleto sin *that*.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "deforestation"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración concesiva sobre la cuenca hidrográfica.",
+    "content": {
+      "words": [
+        "Despite",
+        "storms",
+        "severe",
+        "filtered",
+        "the",
+        "watershed",
+        "cleanly",
+        "runoff"
+      ],
+      "translation": "A pesar de las tormentas severas, la cuenca filtró la escorrentía limpiamente."
+    },
+    "answer": "Despite severe storms the watershed filtered runoff cleanly",
+    "accepted_answers": [
+      "The watershed filtered runoff cleanly despite severe storms"
+    ],
+    "explanation_md": "La preposición **Despite** encabeza la frase nominal *severe storms* antes de la cláusula principal sobre *the watershed*.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "watershed"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la palabra clave en mayúsculas sin alterar el sentido (comienza con \"Despite...\"):",
+    "content": {
+      "original_sentence": "Although sorting waste takes effort, cities aim to reduce landfill volume.",
+      "keyword": "TAKING"
+    },
+    "answer": "Despite sorting waste taking effort, cities aim to reduce landfill volume.",
+    "accepted_answers": [
+      "Despite taking effort to sort waste, cities aim to reduce landfill volume."
+    ],
+    "explanation_md": "Con **Despite + sujeto/gerundio (`sorting waste taking effort`)** transformamos una cláusula de *although* en una estructura nominalizada propia del nivel B2.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "landfill"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe ambiental y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Though the wetland ecosystem looked fragile, native reeds stabilized the banks.",
+      "options": [
+        "Though the wetland ecosystem looked fragile, native reeds stabilized the banks.",
+        "Despite the wetland ecosystem looked fragile, native reeds stabilized the banks.",
+        "Though the wetland ecosystem was huge, native reeds damaged the banks."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Though the wetland ecosystem looked fragile, native reeds stabilized the banks.",
+    "accepted_answers": [],
+    "explanation_md": "**Though** equivale a *although* al inicio o mitad de frase y requiere sujeto + verbo (*the wetland ecosystem looked fragile*).",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "ecosystem"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la omisión en la estructura puente con \"despite\".",
+    "content": {
+      "incorrect_sentence": "Despite the fact conservation grants shrank, volunteers restored twenty hectares.",
+      "hint": "Falta la palabra de enlace obligatoria entre 'the fact' y la cláusula siguiente."
+    },
+    "answer": "Despite the fact that conservation grants shrank, volunteers restored twenty hectares.",
+    "accepted_answers": [
+      "In spite of the fact that conservation grants shrank, volunteers restored twenty hectares.",
+      "Although conservation grants shrank, volunteers restored twenty hectares."
+    ],
+    "explanation_md": "La locución fija completa es **despite the fact that** (o **in spite of the fact that**); nunca puede omitirse *that* si hay un verbo conjugado después.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "conservation"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: A pesar de la deforestación pasada, la reserva sigue siendo viable.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "A pesar de la deforestación pasada, la reserva sigue siendo viable."
+    },
+    "answer": "Despite past deforestation, the reserve remains feasible.",
+    "accepted_answers": [
+      "In spite of past deforestation, the reserve remains feasible.",
+      "Despite past deforestation, the reserve is still viable.",
+      "Despite past deforestation, the reserve remains viable."
+    ],
+    "explanation_md": "Ante el sustantivo *past deforestation* usamos **Despite** o **In spite of**, manteniendo el registro formal con *remains feasible*.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "deforestation"
+  },
+  {
+    "lesson_slug": "b2-u10-l1",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración concesiva sobre biodiversidad marina.",
+    "content": {
+      "audio_text": "Although coral biodiversity declined, strict marine parks helped reefs recover.",
+      "audio_asset_id": null,
+      "hint": "Although + cláusula en pasado + coma + cláusula principal"
+    },
+    "answer": "Although coral biodiversity declined, strict marine parks helped reefs recover.",
+    "accepted_answers": [],
+    "explanation_md": "**Although** introduce una concesión real en pasado (*coral biodiversity declined*) seguida de una coma antes del resultado positivo.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "biodiversity"
+  },
   {
     "lesson_slug": "b2-u10-l2",
     "position": 1,
@@ -166,15 +386,231 @@
     "content": {
       "sentence": "Senior staff favored gradual updates, ___ younger engineers pushed for a complete redesign.",
       "hint": "significa 'mientras que' entre dos cláusulas paralelas",
-      "options": ["whereas", "despite", "furthermore", "in spite of"]
+      "options": [
+        "whereas",
+        "despite",
+        "furthermore",
+        "in spite of"
+      ]
     },
     "answer": "whereas",
-    "accepted_answers": ["while"],
+    "accepted_answers": [
+      "while"
+    ],
     "explanation_md": "**Whereas** opone de manera equilibrada dos sujetos con posturas diferentes (*Senior staff ... whereas younger engineers...*).",
     "grammar": "b2-contrast-discourse-markers",
     "vocab": "whereas"
   },
-
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de política ambiental y fiscal con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "rebate",
+          "es": "reembolso o descuento fiscal"
+        },
+        {
+          "en": "incentive",
+          "es": "incentivo o estímulo"
+        },
+        {
+          "en": "compost",
+          "es": "abono orgánico o compost"
+        },
+        {
+          "en": "pollutant",
+          "es": "sustancia contaminante"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para redactar ensayos comparativos sobre transición ecológica e incentivos económicos.",
+    "grammar": null,
+    "vocab": "rebate"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para contrastar la falta de repuestos tras un incentivo.",
+    "content": {
+      "words": [
+        "repairs",
+        "encourage",
+        "Tax",
+        "incentives",
+        "nevertheless",
+        "parts",
+        "remain",
+        "scarce"
+      ],
+      "translation": "Los incentivos fiscales fomentan las reparaciones; no obstante, los repuestos siguen siendo escasos."
+    },
+    "answer": "Tax incentives encourage repairs nevertheless parts remain scarce",
+    "accepted_answers": [],
+    "explanation_md": "**Nevertheless** enlaza dos oraciones independientes (en prosa separadas por `;` y coma) para introducir un contraste inesperado.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "incentive"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el argumento sobre compostaje municipal y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Municipal compost cuts landfill methane; furthermore, it enriches urban soil.",
+      "options": [
+        "Municipal compost cuts landfill methane; furthermore, it enriches urban soil.",
+        "Municipal compost cuts landfill methane; nevertheless, it damages urban soil.",
+        "Municipal compost doubles landfill methane; furthermore, it pollutes urban soil."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Municipal compost cuts landfill methane; furthermore, it enriches urban soil.",
+    "accepted_answers": [],
+    "explanation_md": "**Furthermore** suma un segundo beneficio coherente en la misma línea argumentativa tras punto y coma.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "compost"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige la puntuación y el conector erróneo entre dos oraciones independientes.",
+    "content": {
+      "incorrect_sentence": "Green roofs alleviate summer heat, however they require sturdy structural support.",
+      "hint": "'however' entre dos oraciones independientes exige punto y coma (o punto) antes y una coma después."
+    },
+    "answer": "Green roofs alleviate summer heat; however, they require sturdy structural support.",
+    "accepted_answers": [
+      "Green roofs alleviate summer heat. However, they require sturdy structural support."
+    ],
+    "explanation_md": "Unir dos cláusulas independientes con coma + *however* produce un *comma splice*. Usa `; however,` o `. However,`.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "alleviate"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"whereas\": El agotamiento del suelo amenaza las cosechas, mientras que la rotación de cultivos restaura nutrientes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El agotamiento del suelo amenaza las cosechas, mientras que la rotación de cultivos restaura nutrientes."
+    },
+    "answer": "Soil depletion threatens harvests, whereas crop rotation restores nutrients.",
+    "accepted_answers": [
+      "Soil depletion threatens crops, whereas crop rotation restores nutrients.",
+      "Soil depletion threatens yields, whereas crop rotation restores nutrients."
+    ],
+    "explanation_md": "**Whereas** opone dos hechos simultáneos en una misma oración compuesta, precedido por una coma.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "depletion"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando el marcador en mayúsculas para sumar un argumento (comienza con \"Wetlands...\"):",
+    "content": {
+      "original_sentence": "Wetlands filter agricultural pollutants, and they also prevent flash floods.",
+      "keyword": "MOREOVER"
+    },
+    "answer": "Wetlands filter agricultural pollutants; moreover, they prevent flash floods.",
+    "accepted_answers": [
+      "Wetlands filter agricultural pollutants. Moreover, they prevent flash floods."
+    ],
+    "explanation_md": "**Moreover** (como *furthermore*) agrega un argumento adicional en tono académico tras `;` o punto y seguido de coma.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "pollutant"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 12,
+    "type": "fill_blank",
+    "prompt": "Completa el contraste formal entre dos políticas de subsidios.",
+    "content": {
+      "sentence": "Heat-pump buyers receive a state rebate, ___ oil boilers face an extra levy.",
+      "hint": "conector de contraste directo dentro de la misma oración",
+      "options": [
+        "whereas",
+        "nevertheless",
+        "furthermore",
+        "moreover"
+      ]
+    },
+    "answer": "whereas",
+    "accepted_answers": [],
+    "explanation_md": "Solo **whereas** (conjunción subordinante) une dos cláusulas contrastadas tras una coma simple; *nevertheless* y *furthermore* son adverbios conectores.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "rebate"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 13,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar un resultado positivo pese al costo.",
+    "content": {
+      "words": [
+        "parks",
+        "urban",
+        "heat",
+        "alleviate",
+        "yet",
+        "funding",
+        "remains",
+        "limited"
+      ],
+      "translation": "Los parques alivian el calor urbano; sin embargo, el financiamiento sigue siendo limitado."
+    },
+    "answer": "Urban parks alleviate heat yet funding remains limited",
+    "accepted_answers": [],
+    "explanation_md": "**Yet** introduce un giro contrastivo conciso entre dos cláusulas equilibradas (*Urban parks alleviate heat, yet funding remains limited*).",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "alleviate"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el diagnóstico sobre recursos hídricos y elige la opción exacta.",
+    "content": {
+      "audio_text": "Aquifer depletion is accelerating; nonetheless, irrigation tariffs remain unchanged.",
+      "options": [
+        "Aquifer depletion is accelerating; nonetheless, irrigation tariffs remain unchanged.",
+        "Aquifer depletion is slowing; furthermore, irrigation tariffs doubled yesterday.",
+        "Aquifer depletion is accelerating; whereas, irrigation tariffs remain unchanged."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Aquifer depletion is accelerating; nonetheless, irrigation tariffs remain unchanged.",
+    "accepted_answers": [],
+    "explanation_md": "**Nonetheless** es sinónimo formal de *nevertheless* y exige punto o `;` antes y coma después.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "depletion"
+  },
+  {
+    "lesson_slug": "b2-u10-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la frase con marcador aditivo sobre incentivos.",
+    "content": {
+      "audio_text": "Transit incentives cut commuter stress; furthermore, they curb city smog.",
+      "audio_asset_id": null,
+      "hint": "Cláusula + '; furthermore,' + segunda cláusula"
+    },
+    "answer": "Transit incentives cut commuter stress; furthermore, they curb city smog.",
+    "accepted_answers": [
+      "Transit incentives cut commuter stress. Furthermore, they curb city smog."
+    ],
+    "explanation_md": "Observa el uso correcto de `; furthermore,` para encadenar dos ventajas complementarias en un texto formal.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "incentive"
+  },
   {
     "lesson_slug": "b2-u10-l3",
     "position": 1,
@@ -239,11 +675,22 @@
     "type": "word_order",
     "prompt": "Ordena las palabras para exigir que se contemplen todos los factores.",
     "content": {
-      "words": ["account", "into", "must", "take", "concerns", "widespread", "Planners", "these"],
+      "words": [
+        "account",
+        "into",
+        "must",
+        "take",
+        "concerns",
+        "widespread",
+        "Planners",
+        "these"
+      ],
       "translation": "Los planificadores deben tener en cuenta estas preocupaciones generalizadas."
     },
     "answer": "Planners must take these widespread concerns into account",
-    "accepted_answers": ["Planners must take into account these widespread concerns"],
+    "accepted_answers": [
+      "Planners must take into account these widespread concerns"
+    ],
     "explanation_md": "La locución **take [something] into account** (o **take into account [something]**) es clave en ensayos formales B2.",
     "grammar": "b2-contrast-discourse-markers",
     "vocab": "take into account"
@@ -266,24 +713,847 @@
   {
     "lesson_slug": "b2-u10-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un mini-ensayo argumentativo de nivel B2 (80–140 palabras) evaluando ventajas y desventajas de una medida actual (por ejemplo: prohibir autos en el centro histórico, semana laboral de cuatro días o pasantías obligatorias universitarias) y cierra con una conclusión equilibrada.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"although\": Aunque las pasantías son obligatorias, muchos estudiantes las valoran.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de conectores de concesión y contraste (despite / in spite of, although, whereas, nevertheless, furthermore)",
-        "Integración natural de al menos otra estructura B2 del curso (cleft sentence, condicional, pasiva impersonal o cláusula de participio)",
-        "Vocabulario académico B2 (controversial, drawback, beneficial, outweigh, feasible, take into account, compromise)",
-        "Registro formal objetivo y cierre fundamentado"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "Restricting private cars in historic city centers remains a controversial proposal. Shopkeepers worry that fewer drivers might hurt sales, whereas urban planners point out that pedestrian streets attract far more visitors overall. Despite having logistical drawbacks at first, car-free zones have proved beneficial for air quality and public health across dozens of cities. Furthermore, it is estimated that noise levels drop by nearly half within months. Nevertheless, authorities must take elderly residents and delivery schedules into account; otherwise, resentment grows. What works best is a sensible compromise: keeping avenues open to electric shuttles while prioritizing safe space for people."
+      "direction": "es-en",
+      "source_text": "Aunque las pasantías son obligatorias, muchos estudiantes las valoran."
+    },
+    "answer": "Although internships are compulsory, many students value them.",
+    "accepted_answers": [
+      "Even though internships are compulsory, many students value them.",
+      "Though internships are compulsory, many students value them.",
+      "Although internships are mandatory, many students value them."
+    ],
+    "explanation_md": "**Although** encabeza una cláusula concesiva completa con verbo (*internships are compulsory*), seguida de la postura mayoritaria.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "compulsory"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto de acuerdos y sostenibilidad con su traducción.",
+    "content": {
+      "pairs": [
+        {
+          "en": "treaty",
+          "es": "tratado internacional"
+        },
+        {
+          "en": "biodegradable",
+          "es": "biodegradable"
+        },
+        {
+          "en": "mediator",
+          "es": "mediador"
+        },
+        {
+          "en": "deadlock",
+          "es": "punto muerto o estancamiento"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Síntesis digna de certificación B2: integra **whereas**, **Despite having**, **Furthermore**, **It is estimated that**, **Nevertheless**, **take ... into account**, **otherwise** y **What works best is a sensible compromise**.",
+    "explanation_md": "Términos esenciales en negociaciones internacionales, tratados climáticos y debates regulatorios.",
+    "grammar": null,
+    "vocab": "treaty"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige el conector adecuado para expresar un giro inesperado tras un acuerdo amplio.",
+    "content": {
+      "sentence": "The cleanup plan enjoyed widespread public backing; ___, regional funding stalled.",
+      "hint": "marcador adverbial de contraste tras punto y coma",
+      "options": [
+        "nevertheless",
+        "whereas",
+        "despite",
+        "in spite of"
+      ]
+    },
+    "answer": "nevertheless",
+    "accepted_answers": [],
+    "explanation_md": "Tras punto y coma y antes de coma, solo un adverbio conector como **nevertheless** (o *however*) es gramaticalmente válido.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "widespread"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha la comparación de materiales y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Biodegradable trays break down within weeks, whereas mixed plastics persist for centuries.",
+      "options": [
+        "Biodegradable trays break down within weeks, whereas mixed plastics persist for centuries.",
+        "Biodegradable trays break down within weeks; furthermore, mixed plastics persist for centuries.",
+        "Despite biodegradable trays break down within weeks, mixed plastics vanish fast."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Biodegradable trays break down within weeks, whereas mixed plastics persist for centuries.",
+    "accepted_answers": [],
+    "explanation_md": "**Whereas** marca un contraste directo entre la rapidez de los materiales *biodegradable* y la persistencia de los plásticos mixtos.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "biodegradable"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración concesiva sobre combustibles fósiles.",
+    "content": {
+      "audio_text": "Despite heavy fossil fuel subsidies, solar capacity doubled this year.",
+      "audio_asset_id": null,
+      "hint": "Despite + grupo nominal + coma + cláusula en pasado"
+    },
+    "answer": "Despite heavy fossil fuel subsidies, solar capacity doubled this year.",
+    "accepted_answers": [],
+    "explanation_md": "**Despite** precede directamente al sintagma nominal *heavy fossil fuel subsidies* sin verbo interno.",
     "grammar": "b2-concession-prepositions-clauses",
-    "vocab": "compulsory"
+    "vocab": "fossil fuel"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el uso incorrecto de la conjunción entre dos oraciones separadas por punto y coma.",
+    "content": {
+      "incorrect_sentence": "Both delegates mistrust each other; whereas, the mediator suggested private sessions.",
+      "hint": "'whereas' no funciona como conector adverbial tras punto y coma; usa 'nevertheless' o 'on the other hand' (aquí va un contraste/giro)."
+    },
+    "answer": "Both delegates mistrust each other; nevertheless, the mediator suggested private sessions.",
+    "accepted_answers": [
+      "Both delegates mistrust each other; however, the mediator suggested private sessions."
+    ],
+    "explanation_md": "**Whereas** solo une dos cláusulas dentro de la misma oración; después de punto y coma y seguido de coma usamos **nevertheless** o **however**.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "mediator"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe conectando las dos ideas con el marcador en mayúsculas (comienza con \"Talks...\"):",
+    "content": {
+      "original_sentence": "Talks nearly ended in deadlock, although both teams offered concessions.",
+      "keyword": "YET"
+    },
+    "answer": "Talks nearly ended in deadlock, yet both teams offered concessions.",
+    "accepted_answers": [],
+    "explanation_md": "**Yet** enlaza dos cláusulas tras una coma para resaltar que, pese al riesgo de *deadlock*, hubo concesiones.",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "deadlock"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una concesión formal sobre un tratado marino.",
+    "content": {
+      "words": [
+        "thirty",
+        "nations",
+        "signed",
+        "the",
+        "treaty",
+        "Despite",
+        "initial",
+        "friction"
+      ],
+      "translation": "A pesar de la fricción inicial, treinta naciones firmaron el tratado."
+    },
+    "answer": "Despite initial friction thirty nations signed the treaty",
+    "accepted_answers": [
+      "Thirty nations signed the treaty despite initial friction"
+    ],
+    "explanation_md": "La preposición **Despite** se combina con el sustantivo abstracto *initial friction* para abrir la oración de manera concisa.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "treaty"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Selecciona la estructura concesiva correcta antes de una cláusula completa.",
+    "content": {
+      "sentence": "___ fossil fuel demand remains high in winter, wind generation broke records.",
+      "hint": "se necesita una conjunción antes de sujeto + verbo",
+      "options": [
+        "Even though",
+        "In spite of",
+        "Despite",
+        "Nevertheless"
+      ]
+    },
+    "answer": "Even though",
+    "accepted_answers": [],
+    "explanation_md": "Dado que sigue sujeto + verbo (*fossil fuel demand remains high*), solo la conjunción **Even though** encaja en esa posición.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "fossil fuel"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte de la cumbre y elige la oración exacta.",
+    "content": {
+      "audio_text": "Negotiators faced a complete deadlock; nonetheless, the mediator kept talks alive.",
+      "options": [
+        "Negotiators faced a complete deadlock; nonetheless, the mediator kept talks alive.",
+        "Negotiators avoided a complete deadlock; whereas, the mediator ended the talks.",
+        "Despite negotiators faced a complete deadlock, the mediator kept talks alive."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Negotiators faced a complete deadlock; nonetheless, the mediator kept talks alive.",
+    "accepted_answers": [],
+    "explanation_md": "**Nonetheless** introduce un resultado sorprendente tras punto y coma pese al estancamiento (*deadlock*).",
+    "grammar": "b2-contrast-discourse-markers",
+    "vocab": "deadlock"
+  },
+  {
+    "lesson_slug": "b2-u10-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre envases biodegradables.",
+    "content": {
+      "audio_text": "In spite of higher unit costs, biodegradable cups cut park litter dramatically.",
+      "audio_asset_id": null,
+      "hint": "In spite of + grupo nominal + coma + cláusula principal"
+    },
+    "answer": "In spite of higher unit costs, biodegradable cups cut park litter dramatically.",
+    "accepted_answers": [],
+    "explanation_md": "**In spite of** introduce la desventaja económica (*higher unit costs*) sin verbo, contrastada con el beneficio ecológico.",
+    "grammar": "b2-concession-prepositions-clauses",
+    "vocab": "biodegradable"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la locución de propósito correcta antes de un infinitivo negativo.",
+    "content": {
+      "sentence": "Engineers sealed the drainage canal ___ allow toxic runoff into the marsh.",
+      "hint": "propósito negativo formal con infinitivo ('para no')",
+      "options": [
+        "so as not to",
+        "so that not",
+        "thereby not",
+        "in order not"
+      ]
+    },
+    "answer": "so as not to",
+    "accepted_answers": [],
+    "explanation_md": "Para expresar propósito negativo ante infinitivo usamos **so as not to + verbo base** o **in order not to + verbo base** (nunca *in order not* sin *to*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "so as to"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando la consecuencia con la palabra clave en mayúsculas seguida de gerundio (comienza con \"The city...\"):",
+    "content": {
+      "original_sentence": "The city banned single-use bottles, and as a result it halved park waste.",
+      "keyword": "THEREBY"
+    },
+    "answer": "The city banned single-use bottles, thereby halving park waste.",
+    "accepted_answers": [
+      "The city banned single-use bottles, thereby cutting park waste in half."
+    ],
+    "explanation_md": "**Thereby + verbo-ing** condensa en una sola cláusula elegante la consecuencia directa de una acción (*thereby halving...*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "thereby"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar precaución de privacidad con propósito negativo.",
+    "content": {
+      "words": [
+        "records",
+        "anonymize",
+        "We",
+        "so",
+        "as",
+        "not",
+        "to",
+        "identify",
+        "donors"
+      ],
+      "translation": "Anonimizamos los registros para no identificar a los donantes."
+    },
+    "answer": "We anonymize records so as not to identify donors",
+    "accepted_answers": [],
+    "explanation_md": "Observa el orden exacto de la negación en infinitivo de propósito: **so as not to + verbo base** (*so as not to identify*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "anonymize"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha la medida de control ambiental y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Plants installed ceramic filters in order that chemicals would not contaminate groundwater.",
+      "options": [
+        "Plants installed ceramic filters in order that chemicals would not contaminate groundwater.",
+        "Plants installed ceramic filters so as chemicals would not contaminate groundwater.",
+        "Plants removed ceramic filters so that chemicals could contaminate groundwater."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Plants installed ceramic filters in order that chemicals would not contaminate groundwater.",
+    "accepted_answers": [],
+    "explanation_md": "Cuando el sujeto cambia (*Plants* vs. *chemicals*), usamos **in order that / so that + sujeto + modal** (*would not contaminate*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "contaminate"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Une cada término de gestión ambiental con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "curb",
+          "es": "frenar o limitar"
+        },
+        {
+          "en": "erosion",
+          "es": "erosión del terreno"
+        },
+        {
+          "en": "sanitation",
+          "es": "saneamiento y salubridad"
+        },
+        {
+          "en": "hazardous",
+          "es": "peligroso o nocivo"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario técnico frecuente en propuestas de sostenibilidad e informes ambientales de nivel B2.",
+    "grammar": null,
+    "vocab": "curb"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la confusión entre \"so\" y \"such\" en una oración de resultado.",
+    "content": {
+      "incorrect_sentence": "Coastal waves caused a so severe erosion that three dunes collapsed.",
+      "hint": "Con sustantivo ('erosion') tras adjetivo, usa 'such' (y recuerda que 'erosion' es incontable, sin 'a')."
+    },
+    "answer": "Coastal waves caused such severe erosion that three dunes collapsed.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **such + (a/an) + adjetivo + sustantivo + that**; como *erosion* es incontable, decimos **such severe erosion that...** (nunca *a so severe*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "erosion"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"in order to\": El parque aplica horas de silencio para preservar las aves que anidan.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El parque aplica horas de silencio para preservar las aves que anidan."
+    },
+    "answer": "The park enforces quiet hours in order to preserve nesting birds.",
+    "accepted_answers": [
+      "The park enforces quiet hours so as to preserve nesting birds.",
+      "The park enforces quiet hours to preserve nesting birds."
+    ],
+    "explanation_md": "Cuando el sujeto coincide, **in order to** o **so as to + verbo base** expresan propósito con registro más formal que un simple *to*.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "preserve"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre saneamiento y consecuencias.",
+    "content": {
+      "audio_text": "Upgraded sanitation networks filtered wastewater, thereby lowering rural illness.",
+      "audio_asset_id": null,
+      "hint": "Cláusula + ', thereby' + verbo-ing"
+    },
+    "answer": "Upgraded sanitation networks filtered wastewater, thereby lowering rural illness.",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby lowering** señala el efecto directo e inmediato de mejorar las redes de saneamiento (*sanitation*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "sanitation"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula de resultado con la estructura correcta para adjetivo + sustantivo plural.",
+    "content": {
+      "sentence": "Reforestation grants had ___ broad support that neighboring valleys joined immediately.",
+      "hint": "acompaña a 'broad support' (adjetivo + sustantivo incontable)",
+      "options": [
+        "such",
+        "so",
+        "such a",
+        "too"
+      ]
+    },
+    "answer": "such",
+    "accepted_answers": [],
+    "explanation_md": "Con un sustantivo incontable (*support*) modificado por un adjetivo (*broad*), usamos **such** sin artículo (**such broad support that**).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "reforestation"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe combinando propósito negativo con la palabra clave en mayúsculas (comienza con \"Labels...\"):",
+    "content": {
+      "original_sentence": "Labels mark hazardous solvents clearly because workers must not mix them.",
+      "keyword": "SO"
+    },
+    "answer": "Labels mark hazardous solvents clearly so that workers will not mix them.",
+    "accepted_answers": [
+      "Labels mark hazardous solvents clearly so that workers do not mix them.",
+      "Labels mark hazardous solvents clearly so workers do not mix them."
+    ],
+    "explanation_md": "Al haber dos sujetos distintos (*Labels* y *workers*), empleamos **so that + sujeto + modal/presente** en forma negativa.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "hazardous"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una medida urbana que frena el tráfico.",
+    "content": {
+      "words": [
+        "Cities",
+        "added",
+        "bike",
+        "lanes",
+        "so",
+        "as",
+        "to",
+        "curb",
+        "emissions"
+      ],
+      "translation": "Las ciudades añadieron ciclovías con el fin de frenar las emisiones."
+    },
+    "answer": "Cities added bike lanes so as to curb emissions",
+    "accepted_answers": [],
+    "explanation_md": "**So as to + infinitivo** (*so as to curb*) indica la finalidad explícita de añadir carriles para bicicletas.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "curb"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe técnico y elige la oración exacta.",
+    "content": {
+      "audio_text": "Solar pumps replaced diesel units, thereby eliminating fuel leaks near wells.",
+      "options": [
+        "Solar pumps replaced diesel units, thereby eliminating fuel leaks near wells.",
+        "Solar pumps replaced diesel units so as to eliminating fuel leaks near wells.",
+        "Solar pumps replaced diesel units, thereby eliminate fuel leaks near wells."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Solar pumps replaced diesel units, thereby eliminating fuel leaks near wells.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **thereby** en cláusula participial de resultado, el verbo adopta la forma **-ing** (*thereby eliminating*).",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "thereby"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal incorrecta después de \"in order that\".",
+    "content": {
+      "incorrect_sentence": "Researchers anonymize transcripts so as to protect privacy and in order that participants feeling safe.",
+      "hint": "Tras 'in order that + sujeto', se necesita un verbo conjugado o modal (como 'feel' o 'can feel')."
+    },
+    "answer": "Researchers anonymize transcripts so as to protect privacy and in order that participants feel safe.",
+    "accepted_answers": [
+      "Researchers anonymize transcripts so as to protect privacy and in order that participants can feel safe.",
+      "Researchers anonymize transcripts so as to protect privacy and in order that participants may feel safe."
+    ],
+    "explanation_md": "**In order that** introduce una cláusula completa con sujeto + verbo conjugado o modal (*participants feel / can feel safe*), nunca un gerundio suelto.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "anonymize"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"so ... that\": El disolvente era tan peligroso que evacuaron el laboratorio.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El disolvente era tan peligroso que evacuaron el laboratorio."
+    },
+    "answer": "The solvent was so hazardous that they evacuated the lab.",
+    "accepted_answers": [
+      "The solvent was so hazardous that they evacuated the laboratory.",
+      "The solvent was so hazardous that the lab was evacuated."
+    ],
+    "explanation_md": "Con un adjetivo aislado (*hazardous*) sin sustantivo detrás, la estructura de resultado es **so + adjetivo + that**.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "hazardous"
+  },
+  {
+    "lesson_slug": "b2-u10-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre reforestación y control de erosión.",
+    "content": {
+      "audio_text": "Native shrubs anchored the slope so as to prevent soil erosion.",
+      "audio_asset_id": null,
+      "hint": "sujeto + verbo + objeto + 'so as to' + verbo base"
+    },
+    "answer": "Native shrubs anchored the slope so as to prevent soil erosion.",
+    "accepted_answers": [],
+    "explanation_md": "**So as to prevent** expresa el propósito concreto de plantar arbustos nativos en la ladera.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "erosion"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el conector causal preposicional que encaja antes de un sustantivo.",
+    "content": {
+      "sentence": "___ prolonged dry winds, wildfire alerts stayed active throughout August.",
+      "hint": "locución preposicional equivalente a 'debido a'",
+      "options": [
+        "Owing to",
+        "Given that",
+        "Seeing that",
+        "Since"
+      ]
+    },
+    "answer": "Owing to",
+    "accepted_answers": [],
+    "explanation_md": "Ante un grupo nominal (*prolonged dry winds*) sin verbo, usamos **Owing to** (o *Due to / On account of*); *Given that* y *Since* requieren cláusula con verbo.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "owing to"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe sustituyendo \"Because\" por la locución preposicional en mayúsculas (comienza con \"On account...\"):",
+    "content": {
+      "original_sentence": "Because zoning rules became stricter, factories moved outside the watershed.",
+      "keyword": "ACCOUNT"
+    },
+    "answer": "On account of stricter zoning rules, factories moved outside the watershed.",
+    "accepted_answers": [
+      "On account of the stricter zoning rules, factories moved outside the watershed."
+    ],
+    "explanation_md": "**On account of + frase nominal** transforma una cláusula causal con *because* en una apertura formal más compacta.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "on account of"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para introducir una causa conocida con \"Given that\".",
+    "content": {
+      "words": [
+        "Given",
+        "that",
+        "aquifers",
+        "recharge",
+        "slowly",
+        "rationing",
+        "remains",
+        "necessary"
+      ],
+      "translation": "Dado que los acuíferos se recargan lentamente, el racionamiento sigue siendo necesario."
+    },
+    "answer": "Given that aquifers recharge slowly rationing remains necessary",
+    "accepted_answers": [],
+    "explanation_md": "**Given that** (*dado que / puesto que*) introduce una premisa aceptada seguida de sujeto + verbo (*aquifers recharge slowly*).",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "given that"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte logístico y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "Due to port bottlenecks, recycled aluminum deliveries fell two weeks behind.",
+      "options": [
+        "Due to port bottlenecks, recycled aluminum deliveries fell two weeks behind.",
+        "Given that port bottlenecks, recycled aluminum deliveries fell two weeks behind.",
+        "Due to port bottlenecks, recycled aluminum deliveries arrived two weeks early."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Due to port bottlenecks, recycled aluminum deliveries fell two weeks behind.",
+    "accepted_answers": [],
+    "explanation_md": "**Due to** (igual que *owing to*) acompaña al sustantivo *port bottlenecks*; nunca usaríamos *Given that* sin un verbo.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "bottleneck"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de crisis climática con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "drought",
+          "es": "sequía prolongada"
+        },
+        {
+          "en": "scarcity",
+          "es": "escasez"
+        },
+        {
+          "en": "runoff",
+          "es": "escorrentía o agua de desagüe"
+        },
+        {
+          "en": "degradation",
+          "es": "degradación del entorno"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico fundamental de B2 para redactar informes sobre clima, recursos hídricos y riesgo ambiental.",
+    "grammar": null,
+    "vocab": "drought"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige la construcción causal incorrecta combinando \"owing to\" con verbo conjugado.",
+    "content": {
+      "incorrect_sentence": "Owing to water scarcity worsened in July, neighboring towns signed a sharing pact.",
+      "hint": "'Owing to' es preposición y no puede ir directo antes de una cláusula con verbo; cambia a 'Given that' o nominaliza."
+    },
+    "answer": "Given that water scarcity worsened in July, neighboring towns signed a sharing pact.",
+    "accepted_answers": [
+      "Seeing that water scarcity worsened in July, neighboring towns signed a sharing pact.",
+      "Owing to worsening water scarcity in July, neighboring towns signed a sharing pact.",
+      "Since water scarcity worsened in July, neighboring towns signed a sharing pact."
+    ],
+    "explanation_md": "**Owing to** exige sustantivo o gerundio; frente a una cláusula completa (*water scarcity worsened*) debemos emplear **Given that**, **Seeing that** o **Since**.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "scarcity"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"so as not to\": Construyeron barreras marinas para no desplazar a los pueblos costeros.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Construyeron barreras marinas para no desplazar a los pueblos costeros."
+    },
+    "answer": "They built sea barriers so as not to displace coastal towns.",
+    "accepted_answers": [
+      "They built sea barriers in order not to displace coastal towns.",
+      "They constructed sea barriers so as not to displace coastal towns."
+    ],
+    "explanation_md": "Integramos el vocabulario *displace* con la cláusula de propósito negativo **so as not to + verbo base**.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "displace"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre evacuación por inundaciones.",
+    "content": {
+      "audio_text": "Authorities opened floodgates early so that residents would not have to evacuate.",
+      "audio_asset_id": null,
+      "hint": "sujeto + verbo + 'so that' + nuevo sujeto + 'would not have to evacuate'"
+    },
+    "answer": "Authorities opened floodgates early so that residents would not have to evacuate.",
+    "accepted_answers": [],
+    "explanation_md": "**So that + nuevo sujeto + would not...** expresa el objetivo preventivo de una medida de emergencia.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "evacuate"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la opción que expresa correctamente una consecuencia con \"thereby\".",
+    "content": {
+      "sentence": "Permeable pavements absorb urban runoff, ___ urban creeks from sudden pollution.",
+      "hint": "thereby + participio presente (-ing)",
+      "options": [
+        "thereby shielding",
+        "thereby shield",
+        "so as to shielding",
+        "owing to shield"
+      ]
+    },
+    "answer": "thereby shielding",
+    "accepted_answers": [],
+    "explanation_md": "**Thereby + verbo-ing** (*thereby shielding*) enlaza la acción principal con su resultado inmediato.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "runoff"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe usando la palabra clave en mayúsculas para señalar la causa (comienza con \"Owing...\"):",
+    "content": {
+      "original_sentence": "Because soil degradation intensified, yields dropped across the valley.",
+      "keyword": "OWING"
+    },
+    "answer": "Owing to intensifying soil degradation, yields dropped across the valley.",
+    "accepted_answers": [
+      "Owing to the intensification of soil degradation, yields dropped across the valley."
+    ],
+    "explanation_md": "Convertimos la cláusula *Because soil degradation intensified* en una frase nominal encabezada por **Owing to**.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "degradation"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración de resultado con \"such ... that\".",
+    "content": {
+      "words": [
+        "The",
+        "drought",
+        "was",
+        "so",
+        "severe",
+        "that",
+        "reservoirs",
+        "ran",
+        "dry"
+      ],
+      "translation": "La sequía fue tan severa que los embalses se secaron."
+    },
+    "answer": "The drought was so severe that reservoirs ran dry",
+    "accepted_answers": [],
+    "explanation_md": "Repaso integrador: **so + adjetivo (`severe`) + that + consecuencia**.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "drought"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la justificación causal y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Seeing that freshwater scarcity affects three districts, councils merged their pipes.",
+      "options": [
+        "Seeing that freshwater scarcity affects three districts, councils merged their pipes.",
+        "Owing to freshwater scarcity affects three districts, councils merged their pipes.",
+        "Seeing that freshwater scarcity disappeared, councils cut off their pipes."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Seeing that freshwater scarcity affects three districts, councils merged their pipes.",
+    "accepted_answers": [],
+    "explanation_md": "**Seeing that** funciona como *given that* o *since*, precediendo siempre a una cláusula con verbo conjugado.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "scarcity"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la palabra faltante o errónea en la locución causal formal.",
+    "content": {
+      "incorrect_sentence": "Given what summer rainfall fell by forty percent, irrigation canals were rationed.",
+      "hint": "La conjunción causal correcta es 'Given that', no 'Given what'."
+    },
+    "answer": "Given that summer rainfall fell by forty percent, irrigation canals were rationed.",
+    "accepted_answers": [],
+    "explanation_md": "No confundas *what* con **that**: la conjunción causal es siempre **Given that** + cláusula completa.",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "given that"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"thereby\": Ampliaron el puerto, eliminando así el cuello de botella logístico.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ampliaron el puerto, eliminando así el cuello de botella logístico."
+    },
+    "answer": "They expanded the port, thereby eliminating the logistics bottleneck.",
+    "accepted_answers": [
+      "They expanded the port, thereby eliminating the logistical bottleneck.",
+      "They enlarged the port, thereby removing the logistics bottleneck."
+    ],
+    "explanation_md": "**Thereby + -ing** (*thereby eliminating*) traduce de forma natural *eliminando así...* tras una coma.",
+    "grammar": "b2-purpose-result-clauses-b2",
+    "vocab": "bottleneck"
+  },
+  {
+    "lesson_slug": "b2-u10-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el informe sobre adaptación climática regional y responde las preguntas.",
+    "content": {
+      "passage_md": "**Owing to** three consecutive years of **drought**, municipal planners faced severe water **scarcity** across the southern valley. **On account of** aging pipes and supply **bottlenecks**, nearly a quarter of treated water was lost before reaching taps. **Given that** traditional reservoirs alone could no longer cope, engineers built permeable parks to capture winter **runoff**, **thereby** recharging underground aquifers naturally. They also reinforced riverbanks **so as not to displace** riverside neighborhoods during sudden storms, halting rapid soil **degradation** before communities ever had to **evacuate**.",
+      "questions": [
+        {
+          "prompt": "What caused nearly a quarter of treated water to be lost?",
+          "options": [
+            "Aging pipes and supply bottlenecks.",
+            "Sudden winter storms displacing riverside parks.",
+            "Neighborhoods refusing to use underground aquifers."
+          ],
+          "answer": "Aging pipes and supply bottlenecks."
+        },
+        {
+          "prompt": "Why did engineers build permeable parks?",
+          "options": [
+            "To capture winter runoff and recharge underground aquifers.",
+            "To force riverside communities to evacuate quickly.",
+            "To replace municipal taps with outdoor fountains."
+          ],
+          "answer": "To capture winter runoff and recharge underground aquifers."
+        },
+        {
+          "prompt": "Why did engineers reinforce the riverbanks?",
+          "options": [
+            "To avoid displacing riverside neighborhoods during storms.",
+            "To speed up soil degradation along the valley.",
+            "To increase water scarcity in traditional reservoirs."
+          ],
+          "answer": "To avoid displacing riverside neighborhoods during storms."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra conectores causales (**owing to, on account of, given that**) con enlaces de propósito y resultado (**thereby, so as not to**).",
+    "grammar": "b2-reason-cause-participles-prepositions",
+    "vocab": "degradation"
   }
 ]

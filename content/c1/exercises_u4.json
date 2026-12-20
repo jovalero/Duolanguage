@@ -7,7 +7,12 @@
     "content": {
       "sentence": "Decentralized microgrids represent ___ the most resilient response to extreme weather events.",
       "hint": "'podría sostenerse que / posiblemente'",
-      "options": ["arguably", "utterly", "scarcely", "henceforth"]
+      "options": [
+        "arguably",
+        "utterly",
+        "scarcely",
+        "henceforth"
+      ]
     },
     "answer": "arguably",
     "accepted_answers": [],
@@ -56,11 +61,22 @@
     "type": "word_order",
     "prompt": "Ordena los fragmentos para expresar una conclusión científica provisional con salvedad.",
     "content": {
-      "words": ["findings", "remain", "crucial", "tentative", "with", "one", "These", "caveat"],
+      "words": [
+        "findings",
+        "remain",
+        "crucial",
+        "tentative",
+        "with",
+        "one",
+        "These",
+        "caveat"
+      ],
       "translation": "Estos hallazgos siguen siendo tentativos con una salvedad crucial."
     },
     "answer": "These findings remain tentative with one crucial caveat.",
-    "accepted_answers": ["These findings remain tentative with one crucial caveat"],
+    "accepted_answers": [
+      "These findings remain tentative with one crucial caveat"
+    ],
     "explanation_md": "**Remain tentative** y **crucial caveat** delimitan con honestidad metodológica el alcance de un estudio.",
     "grammar": "c1-academic-hedging-devices",
     "vocab": "caveat"
@@ -85,7 +101,211 @@
     "grammar": "c1-academic-hedging-devices",
     "vocab": "tentative"
   },
-
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Selecciona el adjetivo científico apropiado para completar la cautela metodológica.",
+    "content": {
+      "sentence": "Without ___ backing, even the most elegant theoretical model remains speculative.",
+      "hint": "basado en observación y datos verificables",
+      "options": [
+        "empirical",
+        "spurious",
+        "anecdotal",
+        "tenuous"
+      ]
+    },
+    "answer": "empirical",
+    "accepted_answers": [],
+    "explanation_md": "**Empirical backing** (*respaldo empírico*) es una colocación esencial para contrastar modelos teóricos con evidencia verificable.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "empirical"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés manteniendo un tono cauteloso con \"appear to\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La evidencia disponible parece respaldar una hipótesis tentativa, aunque persisten dudas."
+    },
+    "answer": "Available evidence appears to support a tentative hypothesis, though doubts remain.",
+    "accepted_answers": [
+      "The available evidence appears to support a tentative hypothesis, although doubts remain.",
+      "Available evidence seems to support a tentative hypothesis, though doubts remain.",
+      "Available evidence appears to corroborate a tentative hypothesis, though doubts remain."
+    ],
+    "explanation_md": "**Available evidence appears to support...** evita afirmar certeza absoluta mientras valida una **tentative hypothesis**.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "hypothesis"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 8,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una observación cautelosa de revisión académica.",
+    "content": {
+      "words": [
+        "in",
+        "identified",
+        "to",
+        "methodology",
+        "Reviewers",
+        "flaws",
+        "the",
+        "have",
+        "appear"
+      ],
+      "translation": "Los revisores parecen haber identificado fallos en la metodología."
+    },
+    "answer": "Reviewers appear to have identified flaws in the methodology.",
+    "accepted_answers": [
+      "Reviewers appear to have identified flaws in the methodology"
+    ],
+    "explanation_md": "**Appear to have + participio** atenúa la atribución de un hallazgo previo en la **methodology**.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "methodology"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración académica sobre una desviación de datos.",
+    "content": {
+      "audio_text": "The longitudinal dataset reveals an intriguing anomaly that warrants cautious interpretation.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"anomaly\" y \"cautious interpretation\""
+    },
+    "answer": "The longitudinal dataset reveals an intriguing anomaly that warrants cautious interpretation.",
+    "accepted_answers": [
+      "The longitudinal dataset reveals an intriguing anomaly that warrants cautious interpretation"
+    ],
+    "explanation_md": "Combinar **reveals an anomaly** con **warrants cautious interpretation** evita exagerar conclusiones ante un dato atípico.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "anomaly"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el régimen verbal incorrecto tras el verbo atenuador \"seem\".",
+    "content": {
+      "incorrect_sentence": "The preliminary paper seems corroborating several anomalies flagged during peer review.",
+      "hint": "En registros de atenuación, \"seem\" exige \"to + infinitivo\", no gerundio."
+    },
+    "answer": "The preliminary paper seems to corroborate several anomalies flagged during peer review.",
+    "accepted_answers": [],
+    "explanation_md": "Tanto **seem** como **appear** rigen **to-infinitivo** (*seems to corroborate*), nunca *-ing*.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "peer review"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Condensa la afirmación cautelosa utilizando el adverbio clave indicado.",
+    "content": {
+      "original_sentence": "Some scholars argue that the revised hypothesis probably accounts for the spectral shift.",
+      "keyword": "ARGUABLY"
+    },
+    "answer": "The revised hypothesis arguably accounts for the spectral shift.",
+    "accepted_answers": [
+      "Arguably, the revised hypothesis accounts for the spectral shift."
+    ],
+    "explanation_md": "**Arguably** inserta matiz argumentativo sin recurrir a cláusulas verbales largas como *Some scholars argue that...*.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "hypothesis"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la valoración sobre revisión académica y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Rigorous peer review tends to expose hidden caveats in experimental methodology.",
+      "options": [
+        "Rigorous peer review tends to expose hidden caveats in experimental methodology.",
+        "Rigorous peer review tends exposing hidden caveats in experimental methodology.",
+        "Rigorous peer review tends to expose hidden anomalies in experimental hypothesis."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Rigorous peer review tends to expose hidden caveats in experimental methodology.",
+    "accepted_answers": [],
+    "explanation_md": "**Tend to + infinitivo** expresa tendencia general comprobada sin caer en afirmaciones categóricas.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "peer review"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 13,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando el marco nominal cautelar \"There is reason to believe\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Hay motivos para creer que esa anomalía podría haberse debido a un error de calibración."
+    },
+    "answer": "There is reason to believe that this anomaly may have stemmed from a calibration error.",
+    "accepted_answers": [
+      "There is reason to believe that this anomaly might have been due to a calibration error.",
+      "There is reason to believe that anomaly could have resulted from a calibration error.",
+      "There is reason to believe that this anomaly could have been caused by a calibration error."
+    ],
+    "explanation_md": "**There is reason to believe that...** combinado con **may / might / could have** ofrece una doble atenuación elegante.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "anomaly"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la oración sobre alcance y prueba empírica.",
+    "content": {
+      "audio_text": "To a large extent, empirical data tend to corroborate our initial hypothesis.",
+      "audio_asset_id": null,
+      "hint": "Comienza con \"To a large extent\""
+    },
+    "answer": "To a large extent, empirical data tend to corroborate our initial hypothesis.",
+    "accepted_answers": [
+      "To a large extent empirical data tend to corroborate our initial hypothesis"
+    ],
+    "explanation_md": "**To a large extent** acota el alcance de la afirmación antes de introducir **tend to corroborate**.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "empirical"
+  },
+  {
+    "lesson_slug": "c1-u4-l1",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término metodológico de nivel C1 con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "empirical",
+          "es": "empírico"
+        },
+        {
+          "en": "hypothesis",
+          "es": "hipótesis científica"
+        },
+        {
+          "en": "methodology",
+          "es": "metodología de investigación"
+        },
+        {
+          "en": "peer review",
+          "es": "revisión por pares"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico fundamental para redactar revisiones bibliográficas y apartados de método en inglés académico.",
+    "grammar": null,
+    "vocab": "methodology"
+  },
   {
     "lesson_slug": "c1-u4-l2",
     "position": 1,
@@ -94,7 +314,12 @@
     "content": {
       "sentence": "Forecasts extrapolated from a single quarter are ___ to distort seasonal trends.",
       "hint": "significa 'propenso a (algo negativo)'",
-      "options": ["liable", "reluctant", "imperative", "stringent"]
+      "options": [
+        "liable",
+        "reluctant",
+        "imperative",
+        "stringent"
+      ]
     },
     "answer": "liable",
     "accepted_answers": [],
@@ -149,7 +374,9 @@
       "hint": "Contraste entre verosimilitud inicial y falta de pruebas"
     },
     "answer": "At first glance, their explanation seems plausible, yet empirical proof is lacking.",
-    "accepted_answers": ["At first glance their explanation seems plausible yet empirical proof is lacking"],
+    "accepted_answers": [
+      "At first glance their explanation seems plausible yet empirical proof is lacking"
+    ],
     "explanation_md": "**Seems plausible, yet...** concede verosimilitud aparente antes de señalar el déficit empírico.",
     "grammar": "c1-epistemic-modality-nuance",
     "vocab": "plausible"
@@ -161,10 +388,22 @@
     "prompt": "Asocia cada término epistémico de nivel C1 con su significado en español.",
     "content": {
       "pairs": [
-        { "en": "conceivably", "es": "concebiblemente" },
-        { "en": "plausible", "es": "verosímil" },
-        { "en": "conjecture", "es": "conjetura" },
-        { "en": "caveat", "es": "salvedad" }
+        {
+          "en": "conceivably",
+          "es": "concebiblemente"
+        },
+        {
+          "en": "plausible",
+          "es": "verosímil"
+        },
+        {
+          "en": "conjecture",
+          "es": "conjetura"
+        },
+        {
+          "en": "caveat",
+          "es": "salvedad"
+        }
       ]
     },
     "answer": null,
@@ -173,7 +412,208 @@
     "grammar": null,
     "vocab": "plausible"
   },
-
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige el adjetivo epistémico que expresa propensión habitual comprobada.",
+    "content": {
+      "sentence": "Analysts are ___ to confuse statistical correlation with direct causation when variables move in tandem.",
+      "hint": "significa \"propenso / inclinado por hábito a\"",
+      "options": [
+        "apt",
+        "exempt",
+        "impervious",
+        "averse"
+      ]
+    },
+    "answer": "apt",
+    "accepted_answers": [],
+    "explanation_md": "**Be apt to + infinitivo** señala una tendencia natural o frecuente en un grupo de observadores.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "causation"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular un hallazgo estadístico prudente.",
+    "content": {
+      "words": [
+        "recall",
+        "and",
+        "quality",
+        "a",
+        "between",
+        "findings",
+        "correlation",
+        "Early",
+        "strong",
+        "sleep",
+        "show"
+      ],
+      "translation": "Los primeros hallazgos muestran una fuerte correlación entre la calidad del sueño y la memoria."
+    },
+    "answer": "Early findings show a strong correlation between sleep quality and recall.",
+    "accepted_answers": [
+      "Early findings show a strong correlation between sleep quality and recall"
+    ],
+    "explanation_md": "**Correlation between X and Y** describe asociación estadística sin afirmar automáticamente causalidad.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "correlation"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la estructura modal que sigue al adjetivo de certeza deductiva \"bound\".",
+    "content": {
+      "incorrect_sentence": "Relying solely on anecdotal evidence is bound distorting clinical judgment.",
+      "hint": "\"be bound\" exige \"to + infinitivo\", nunca gerundio."
+    },
+    "answer": "Relying solely on anecdotal evidence is bound to distort clinical judgment.",
+    "accepted_answers": [],
+    "explanation_md": "**Be bound to + infinitivo** (*is bound to distort*) expresa inevitabilidad lógica ante una premisa deficiente.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "anecdotal"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha la advertencia analítica y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Economists are liable to miscalculate risk if they extrapolate from a single boom.",
+      "options": [
+        "Economists are liable to miscalculate risk if they extrapolate from a single boom.",
+        "Economists are liable for miscalculate risk if they extrapolate from a single boom.",
+        "Economists are bound to miscalculate risk if they ignore a single boom."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Economists are liable to miscalculate risk if they extrapolate from a single boom.",
+    "accepted_answers": [],
+    "explanation_md": "No confundas **be liable to + verbo** (*propenso a sufrir o cometer un fallo*) con *be liable for + sustantivo* (*legalmente responsable de*).",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "extrapolate"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Matiza la plausibilidad de la explicación utilizando el adverbio clave.",
+    "content": {
+      "original_sentence": "A calibration drift in the northern sensor could possibly explain the discrepancy.",
+      "keyword": "CONCEIVABLY"
+    },
+    "answer": "A calibration drift in the northern sensor could conceivably explain the discrepancy.",
+    "accepted_answers": [
+      "Conceivably, a calibration drift in the northern sensor could explain the discrepancy."
+    ],
+    "explanation_md": "**Could conceivably** sustituye con mayor precisión académica a *could possibly* al introducir una explicación factible.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "discrepancy"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"be bound to\" para expresar certeza práctica.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Es casi seguro que un estudio longitudinal revele discrepancias en los ingresos declarados."
+    },
+    "answer": "A longitudinal study is bound to reveal discrepancies in reported earnings.",
+    "accepted_answers": [
+      "A longitudinal study is bound to uncover discrepancies in reported income.",
+      "A longitudinal study is bound to reveal discrepancies in reported income.",
+      "A longitudinal study is bound to disclose discrepancies in declared earnings."
+    ],
+    "explanation_md": "**Is bound to reveal** traslada el matiz de certeza casi inevitable de *es casi seguro que revele*.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "longitudinal"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una advertencia metodológica sobre muestras limitadas.",
+    "content": {
+      "words": [
+        "limited",
+        "must",
+        "anecdotal",
+        "extrapolate",
+        "broad",
+        "from",
+        "not",
+        "claims",
+        "Researchers",
+        "samples"
+      ],
+      "translation": "Los investigadores no deben extrapolar afirmaciones amplias a partir de muestras anecdóticas limitadas."
+    },
+    "answer": "Researchers must not extrapolate broad claims from limited anecdotal samples.",
+    "accepted_answers": [
+      "Researchers must not extrapolate broad claims from limited anecdotal samples"
+    ],
+    "explanation_md": "**Extrapolate X from Y** es la construcción preposicional exacta para inferir más allá de los datos observados.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "extrapolate"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal incorrecta después de la expresión epistémica \"are apt\".",
+    "content": {
+      "incorrect_sentence": "Minor discrepancies in archival ledgers are apt misleading inexperienced historians.",
+      "hint": "\"be apt\" requiere \"to + infinitivo\"."
+    },
+    "answer": "Minor discrepancies in archival ledgers are apt to mislead inexperienced historians.",
+    "accepted_answers": [],
+    "explanation_md": "Al igual que *bound* y *liable*, **apt** se construye con **to-infinitivo** (*are apt to mislead*).",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "discrepancy"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la conclusión sobre seguimiento a largo plazo y elige la opción correcta.",
+    "content": {
+      "audio_text": "Without longitudinal tracking, causal claims remain little more than plausible conjecture.",
+      "options": [
+        "Without longitudinal tracking, causal claims remain little more than plausible conjecture.",
+        "Without longitudinal tracking, causal claims remain little more than anecdotal discrepancy.",
+        "With longitudinal tracking, causal claims remain little more than plausible conjecture."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Without longitudinal tracking, causal claims remain little more than plausible conjecture.",
+    "accepted_answers": [],
+    "explanation_md": "**Little more than plausible conjecture** degrada una tesis sin seguimiento temporal al plano de la hipótesis no probada.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "longitudinal"
+  },
+  {
+    "lesson_slug": "c1-u4-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe con exactitud la advertencia sobre correlación y causalidad.",
+    "content": {
+      "audio_text": "Statistical correlation alone is never bound to prove underlying causation.",
+      "audio_asset_id": null,
+      "hint": "Distingue \"correlation\" y \"causation\""
+    },
+    "answer": "Statistical correlation alone is never bound to prove underlying causation.",
+    "accepted_answers": [
+      "Statistical correlation alone is never bound to prove underlying causation"
+    ],
+    "explanation_md": "La oposición **correlation** frente a **underlying causation** es un eje clásico del análisis científico C1.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "causation"
+  },
   {
     "lesson_slug": "c1-u4-l3",
     "position": 1,
@@ -272,23 +712,876 @@
   {
     "lesson_slug": "c1-u4-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe un ensayo breve académico (120-200 palabras) evaluando si las herramientas de inteligencia artificial mejoran o empobrecen el pensamiento crítico universitario. Evita posturas absolutas mediante hedging y modalidad epistémica.",
+    "type": "rephrase",
+    "prompt": "Reformula la crítica argumentativa evitando el lenguaje coloquial mediante la palabra clave.",
     "content": {
-      "rubric_focus": [
-        "Empleo consistente de hedging (arguably, appear to, tend to, to some extent, caveat)",
-        "Uso preciso de modalidad epistémica (liable to, bound to, conceivably, plausible)",
-        "Argumentación matizada (nuanced) que rehúye falsas dicotomías"
+      "original_sentence": "Assuming that a popular policy automatically works well is a classic mistake in reasoning.",
+      "keyword": "FALLACY"
+    },
+    "answer": "Assuming that a popular policy automatically works well rests on a classic fallacy.",
+    "accepted_answers": [
+      "Assuming that a popular policy automatically works well is a classic fallacy.",
+      "Assuming a popular policy automatically works well rests on a classic fallacy."
+    ],
+    "explanation_md": "**Rest on a fallacy** o **be a classic fallacy** eleva *mistake in reasoning* al registro analítico C1.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "fallacy"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Selecciona el verbo preciso que indica desmentir una hipótesis con evidencia empírica.",
+    "content": {
+      "sentence": "Fresh radiocarbon dating appears to ___ the assumption that the monument predates bronze metallurgy.",
+      "hint": "desmentir / rebatir con pruebas",
+      "options": [
+        "refute",
+        "extrapolate",
+        "conjecture",
+        "perpetuate"
+      ]
+    },
+    "answer": "refute",
+    "accepted_answers": [],
+    "explanation_md": "**Appear to refute** combina la fuerza léxica de *refute* (*desmentir*) con la cautela académica de *appear to*.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "refute"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena los términos para enunciar el criterio popperiano de validez científica.",
+    "content": {
+      "words": [
+        "falsifiable",
+        "testing",
+        "scientific",
+        "Any",
+        "under",
+        "must",
+        "rigorous",
+        "claim",
+        "remain"
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "Claiming that generative artificial intelligence inevitably erodes university scholarship rests on a sweeping fallacy. Available evidence suggests a far more nuanced picture, albeit with several methodological caveats.\n\nWhen deployed uncritically as a shortcut for drafting essays, automated tools are undeniably liable to weaken students' analytical stamina. Novices who delegate literature synthesis entirely to algorithms tend to accept plausible prose without verifying primary sources. Nevertheless, early classroom trials appear to corroborate substantial benefits when AI is used as an interrogative sparring partner rather than an authorial substitute.\n\nIn seminars that require learners to critique machine-generated conjectures and substantiate counterarguments with archival data, technology could conceivably sharpen sceptical inquiry. Ultimately, educational outcomes are bound to depend less on the software itself than on assessment design."
+      "translation": "Toda afirmación científica debe seguir siendo falsable bajo pruebas rigurosas."
+    },
+    "answer": "Any scientific claim must remain falsifiable under rigorous testing.",
+    "accepted_answers": [
+      "Any scientific claim must remain falsifiable under rigorous testing"
+    ],
+    "explanation_md": "**Remain falsifiable under rigorous testing** expresa con concisión la condición de refutabilidad empírica.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "falsifiable"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre sesgos muestrales y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Selection bias can easily generate a spurious correlation that appears plausible at first.",
+      "options": [
+        "Selection bias can easily generate a spurious correlation that appears plausible at first.",
+        "Selection bias can easily generate a rigorous correlation that appears plausible at first.",
+        "Selection fallacy can easily generate a spurious correlation that appears plausible at first."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Selection bias can easily generate a spurious correlation that appears plausible at first.",
+    "accepted_answers": [],
+    "explanation_md": "**Selection bias** (*sesgo de selección*) y **spurious correlation** (*correlación espuria*) describen errores metodológicos frecuentes.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "bias"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa sobre variables de confusión.",
+    "content": {
+      "audio_text": "Unchecked confounding variables are liable to produce spurious results in observational studies.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"liable to\" y \"spurious results\""
+    },
+    "answer": "Unchecked confounding variables are liable to produce spurious results in observational studies.",
+    "accepted_answers": [
+      "Unchecked confounding variables are liable to produce spurious results in observational studies"
+    ],
+    "explanation_md": "**Are liable to produce spurious results** alerta sobre una consecuencia adversa probable en estudios observacionales.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "spurious"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el complemento verbal erróneo tras el modal léxico \"bound\".",
+    "content": {
+      "incorrect_sentence": "Even rigorous trials are bound failing if researchers overlook survivorship bias.",
+      "hint": "Usa \"to + infinitivo\" después de \"bound\"."
+    },
+    "answer": "Even rigorous trials are bound to fail if researchers overlook survivorship bias.",
+    "accepted_answers": [],
+    "explanation_md": "La estructura correcta de certeza deductiva es **be bound to + infinitivo** (*are bound to fail*).",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "rigorous"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 11,
+    "type": "fill_blank",
+    "prompt": "Completa el dictamen técnico con el adjetivo que denota falta de certeza definitiva.",
+    "content": {
+      "sentence": "Because attrition skewed the control cohort, the trial's primary findings remain ___.",
+      "hint": "no concluyente / indeterminado",
+      "options": [
+        "inconclusive",
+        "falsifiable",
+        "empirical",
+        "stringent"
+      ]
+    },
+    "answer": "inconclusive",
+    "accepted_answers": [],
+    "explanation_md": "**Remain inconclusive** describe resultados que ni confirman ni refutan definitivamente la hipótesis.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "inconclusive"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para introducir una salvedad sobre encuestas voluntarias.",
+    "content": {
+      "words": [
+        "sampling",
+        "caveat",
+        "volunteer",
+        "One",
+        "surveys",
+        "concerns",
+        "in",
+        "bias",
+        "crucial",
+        "potential"
+      ],
+      "translation": "Una salvedad crucial atañe al posible sesgo de muestreo en las encuestas voluntarias."
+    },
+    "answer": "One crucial caveat concerns potential sampling bias in volunteer surveys.",
+    "accepted_answers": [
+      "One crucial caveat concerns potential sampling bias in volunteer surveys"
+    ],
+    "explanation_md": "**One crucial caveat concerns...** abre una restricción metodológica precisa sobre **sampling bias**.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "bias"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la definición metodológica y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "A hypothesis that cannot conceivably be falsified lies outside empirical inquiry.",
+      "options": [
+        "A hypothesis that cannot conceivably be falsified lies outside empirical inquiry.",
+        "A hypothesis that cannot conceivably be falsified lays outside empirical inquiry.",
+        "A fallacy that cannot conceivably be falsified lies outside empirical inquiry."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "A hypothesis that cannot conceivably be falsified lies outside empirical inquiry.",
+    "accepted_answers": [],
+    "explanation_md": "Observa el verbo intransitivo **lies** (*yace / queda*) frente al transitivo *lays*, junto con **cannot conceivably be falsified**.",
+    "grammar": "c1-epistemic-modality-nuance",
+    "vocab": "falsifiable"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe el balance concesivo sobre una auditoría.",
+    "content": {
+      "audio_text": "While the committee welcomed the rigorous audit, the evidence proved inconclusive.",
+      "audio_asset_id": null,
+      "hint": "Contraste entre \"rigorous audit\" e \"inconclusive\""
+    },
+    "answer": "While the committee welcomed the rigorous audit, the evidence proved inconclusive.",
+    "accepted_answers": [
+      "While the committee welcomed the rigorous audit the evidence proved inconclusive"
+    ],
+    "explanation_md": "**Proved inconclusive** funciona como verbo copulativo culto equivalente a *turned out to be inconclusive*.",
+    "grammar": "c1-academic-hedging-devices",
+    "vocab": "inconclusive"
+  },
+  {
+    "lesson_slug": "c1-u4-l3",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Asocia cada concepto de evaluación crítica con su significado en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "refute",
+          "es": "refutar"
+        },
+        {
+          "en": "falsifiable",
+          "es": "falsable"
+        },
+        {
+          "en": "spurious",
+          "es": "espurio"
+        },
+        {
+          "en": "inconclusive",
+          "es": "no concluyente"
+        }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "El ensayo modelo demuestra cómo sostener una postura propia firme mientras se matizan alcances con *liable to*, *tend to*, *appear to corroborate* y *could conceivably*.",
-    "grammar": "c1-epistemic-modality-nuance",
-    "vocab": "fallacy"
+    "explanation_md": "Cuatro términos clave para valorar la solidez de estudios empíricos en ensayos académicos.",
+    "grammar": null,
+    "vocab": "spurious"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige el auxiliar epistémico que expresa deducción fundada sobre lo que el lector ya observó.",
+    "content": {
+      "sentence": "As readers ___ have noticed from the baseline chart, coastal temperatures climbed steadily.",
+      "hint": "auxiliar epistémico de deducción sobre el pasado",
+      "options": [
+        "will",
+        "shall",
+        "ought",
+        "dare"
+      ]
+    },
+    "answer": "will",
+    "accepted_answers": [],
+    "explanation_md": "**As readers will have noticed** expresa suposición casi segura sobre algo que la audiencia ya ha comprobado.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "baseline"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Transforma la suposición sobre una acción pasada usando el modal epistémico indicado.",
+    "content": {
+      "original_sentence": "I assume the laboratory team has already deduced the cause of the thermal drift.",
+      "keyword": "WILL"
+    },
+    "answer": "The laboratory team will have already deduced the cause of the thermal drift.",
+    "accepted_answers": [
+      "The laboratory team will already have deduced the cause of the thermal drift."
+    ],
+    "explanation_md": "**Will have + participio** reemplaza expresiones explícitas como *I assume... has already...* con gran economía formal.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "deduce"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal incorrecta tras \"will\" con valor deductivo en presente.",
+    "content": {
+      "incorrect_sentence": "That sudden spike in Sensor Four will being a statistical outlier rather than a trend.",
+      "hint": "Tras \"will\" epistémico va el infinitivo sin \"to\" (\"be\")."
+    },
+    "answer": "That sudden spike in Sensor Four will be a statistical outlier rather than a trend.",
+    "accepted_answers": [],
+    "explanation_md": "Para deducciones seguras sobre el presente inmediato empleamos **will + infinitivo base** (*will be*).",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "outlier"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una deducción retrospectiva sobre los evaluadores.",
+    "content": {
+      "words": [
+        "drawn",
+        "calibrated",
+        "from",
+        "have",
+        "inference",
+        "similar",
+        "Reviewers",
+        "the",
+        "a",
+        "will",
+        "dataset"
+      ],
+      "translation": "Los revisores habrán sacado una inferencia similar del conjunto de datos calibrado."
+    },
+    "answer": "Reviewers will have drawn a similar inference from the calibrated dataset.",
+    "accepted_answers": [
+      "Reviewers will have drawn a similar inference from the calibrated dataset"
+    ],
+    "explanation_md": "**Will have drawn an inference** combina modalidad epistémica retrospectiva con la colocación académica *draw an inference*.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "inference"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando \"will\" epistémico para deducir lo que ocurre ahora.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Ese zumbido constante debe de ser el espectrómetro calibrándose antes de la prueba."
+    },
+    "answer": "That constant humming will be the spectrometer calibrating before the test.",
+    "accepted_answers": [
+      "That constant hum will be the spectrometer calibrating before the test.",
+      "That constant humming will be the spectrometer calibrating prior to the test.",
+      "That constant hum will be the spectrometer calibrating prior to the test."
+    ],
+    "explanation_md": "El equivalente natural de *debe de ser* en una deducción casi segura sobre el presente en C1 es **will be**.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "calibrate"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre historia de la ciencia y elige la opción exacta.",
+    "content": {
+      "audio_text": "As historians of science will have observed, shifting an entrenched paradigm takes decades.",
+      "options": [
+        "As historians of science will have observed, shifting an entrenched paradigm takes decades.",
+        "As historians of science would have observed, shifting an entrenched paradigm took decades.",
+        "As historians of science will observed, shifting an entrenched paradigm takes decades."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "As historians of science will have observed, shifting an entrenched paradigm takes decades.",
+    "accepted_answers": [],
+    "explanation_md": "**Will have observed** da por hecho que los especialistas ya conocen esa pauta histórica sin implicar un condicional.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "paradigm"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la proposición filosófica sobre fundamentos del saber.",
+    "content": {
+      "audio_text": "Every formal epistemology rests upon at least one foundational axiom.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"epistemology\" y \"axiom\""
+    },
+    "answer": "Every formal epistemology rests upon at least one foundational axiom.",
+    "accepted_answers": [
+      "Every formal epistemology rests upon at least one foundational axiom"
+    ],
+    "explanation_md": "**Rest upon an axiom** (*apoyarse en un axioma*) es una colocación clásica en textos de filosofía de la ciencia.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "axiom"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el modal que expresa comportamiento típico o previsible.",
+    "content": {
+      "sentence": "Knowing his caution, the physicist ___ naturally postulate a conservative boundary condition.",
+      "hint": "modal para hábito típico o conducta esperada (\"sería propio de él...\")",
+      "options": [
+        "would",
+        "must",
+        "ought",
+        "had"
+      ]
+    },
+    "answer": "would",
+    "accepted_answers": [],
+    "explanation_md": "**Would** indica aquí que esa conducta resulta totalmente predecible dado el carácter del investigador.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "postulate"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Reescribe la presuposición sobre registros pasados empleando el auxiliar perfecto indicado.",
+    "content": {
+      "original_sentence": "Presumably, observers have documented this atmospheric phenomenon in earlier logs.",
+      "keyword": "HAVE"
+    },
+    "answer": "Observers will have documented this atmospheric phenomenon in earlier logs.",
+    "accepted_answers": [
+      "The observers will have documented this atmospheric phenomenon in earlier logs."
+    ],
+    "explanation_md": "**Will have documented** condensa el adverbio *presumably* y el tiempo pasado en una deducción elegante.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "phenomenon"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"will have deduced\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Como habrán deducido los estudiantes, la epistemología cuestiona cómo justificamos las inferencias."
+    },
+    "answer": "As students will have deduced, epistemology questions how we justify inferences.",
+    "accepted_answers": [
+      "As the students will have deduced, epistemology questions how we justify inferences.",
+      "As students will have deduced, epistemology examines how we justify inferences."
+    ],
+    "explanation_md": "**As students will have deduced** apela al conocimiento recién adquirido por el lector en prosa académica.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "epistemology"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 11,
+    "type": "error_correction",
+    "prompt": "Corrige la omisión en la estructura deductiva de pasado.",
+    "content": {
+      "incorrect_sentence": "As you will observed in appendix two, technicians failed to calibrate the baseline gauge.",
+      "hint": "El modal perfecto epistémico requiere \"will have + participio\"."
+    },
+    "answer": "As you will have observed in appendix two, technicians failed to calibrate the baseline gauge.",
+    "accepted_answers": [],
+    "explanation_md": "Nunca puede omitirse **have** entre *will* y el participio pasado en deducciones retrospectivas (**will have observed**).",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "calibrate"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para describir la conducta previsible de analistas rigurosos.",
+    "content": {
+      "words": [
+        "the",
+        "would",
+        "before",
+        "obvious",
+        "analysts",
+        "exclude",
+        "calibrating",
+        "an",
+        "baseline",
+        "Careful",
+        "outlier"
+      ],
+      "translation": "Los analistas cuidadosos excluirían un valor atípico obvio antes de calibrar la línea de base."
+    },
+    "answer": "Careful analysts would exclude an obvious outlier before calibrating the baseline.",
+    "accepted_answers": [
+      "Careful analysts would exclude an obvious outlier before calibrating the baseline"
+    ],
+    "explanation_md": "**Would exclude** expresa una pauta de comportamiento esperable en analistas rigurosos.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "outlier"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre el estilo habitual de una investigadora y elige la opción exacta.",
+    "content": {
+      "audio_text": "Well, she would postulate a simpler axiom to explain the phenomenon, wouldn't she?",
+      "options": [
+        "Well, she would postulate a simpler axiom to explain the phenomenon, wouldn't she?",
+        "Well, she will have postulated a simpler axiom to explain the phenomenon, wouldn't she?",
+        "Well, she would to postulate a simpler axiom to explain the phenomenon, wouldn't she?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Well, she would postulate a simpler axiom to explain the phenomenon, wouldn't she?",
+    "accepted_answers": [],
+    "explanation_md": "La estructura **She would + verbo..., wouldn't she?** ironiza o confirma una conducta típica previsible.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "deduce"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la referencia a las mediciones iniciales.",
+    "content": {
+      "audio_text": "As delegates will have noticed, every baseline measurement was recalibrated overnight.",
+      "audio_asset_id": null,
+      "hint": "Presta atención a \"will have noticed\" y \"recalibrated\""
+    },
+    "answer": "As delegates will have noticed, every baseline measurement was recalibrated overnight.",
+    "accepted_answers": [
+      "As delegates will have noticed every baseline measurement was recalibrated overnight"
+    ],
+    "explanation_md": "**Will have noticed** introduce un hecho previo en el informe antes de detallar la recalibración nocturna.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "baseline"
+  },
+  {
+    "lesson_slug": "c1-u4-l4",
+    "position": 15,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de teoría del conocimiento y estadística con su equivalente en español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "epistemology",
+          "es": "epistemología"
+        },
+        {
+          "en": "paradigm",
+          "es": "paradigma científico"
+        },
+        {
+          "en": "inference",
+          "es": "inferencia"
+        },
+        {
+          "en": "outlier",
+          "es": "valor atípico"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario técnico esencial para informes científicos y debates epistemológicos.",
+    "grammar": null,
+    "vocab": "epistemology"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la hipótesis retrospectiva con el modal adecuado para \"bien podría haber...\".",
+    "content": {
+      "sentence": "Without a proper control group, the apparent recovery ___ well have stemmed from a placebo effect.",
+      "hint": "modal que combina con \"well have\" para probabilidad retrospectiva notable",
+      "options": [
+        "could",
+        "shall",
+        "ought",
+        "would not"
+      ]
+    },
+    "answer": "could",
+    "accepted_answers": [],
+    "explanation_md": "**Could well have + participio** señala una causa pasada muy plausible cuando faltó un grupo de control.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "control group"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reformula la posibilidad abierta hacia el futuro usando el adverbio clave.",
+    "content": {
+      "original_sentence": "Despite early skepticism, independent labs still have a chance to replicate the trial.",
+      "keyword": "YET"
+    },
+    "answer": "Despite early skepticism, independent labs may yet replicate the trial.",
+    "accepted_answers": [
+      "Despite early skepticism, independent labs could yet replicate the trial."
+    ],
+    "explanation_md": "**May yet / could yet + infinitivo** indica que una posibilidad sigue abierta pese al escepticismo inicial.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "replicate"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige la forma verbal del auxiliar perfecto tras \"might not\".",
+    "content": {
+      "incorrect_sentence": "Earlier blood assays might not had disproved the hypothesis if sensitivity had been higher.",
+      "hint": "Después de un modal como \"might not\", el auxiliar de anterioridad debe ir en infinitivo (\"have\")."
+    },
+    "answer": "Earlier blood assays might not have disproved the hypothesis if sensitivity had been higher.",
+    "accepted_answers": [],
+    "explanation_md": "La forma correcta del modal perfecto negativo es siempre **might not have + participio**, nunca *might not had*.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "disprove"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para expresar una deducción sobre la lectura del informe.",
+    "content": {
+      "words": [
+        "margin",
+        "of",
+        "the",
+        "will",
+        "Readers",
+        "have",
+        "noted",
+        "error",
+        "wide"
+      ],
+      "translation": "Los lectores habrán notado el amplio margen de error."
+    },
+    "answer": "Readers will have noted the wide margin of error.",
+    "accepted_answers": [
+      "Readers will have noted the wide margin of error"
+    ],
+    "explanation_md": "**Will have noted** supone que la audiencia ya identificó el amplio **margin of error**.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "margin of error"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 5,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"could well have\".",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Los investigadores bien podrían haber subestimado la fuerza del efecto placebo."
+    },
+    "answer": "Researchers could well have underestimated the strength of the placebo effect.",
+    "accepted_answers": [
+      "The researchers could well have underestimated the strength of the placebo effect.",
+      "Researchers might well have underestimated the strength of the placebo effect.",
+      "The researchers might well have underestimated the strength of the placebo effect."
+    ],
+    "explanation_md": "**Could / might well have + participio** equivale con precisión a *bien podrían haber*.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "placebo"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha la síntesis de métodos mixtos y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Although quantitative metrics appeared flat, qualitative interviews may yet clarify the ambiguity.",
+      "options": [
+        "Although quantitative metrics appeared flat, qualitative interviews may yet clarify the ambiguity.",
+        "Although quantitative metrics appeared flat, qualitative interviews may have clarified the ambiguity.",
+        "Although qualitative metrics appeared flat, quantitative interviews may yet clarify the ambiguity."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Although quantitative metrics appeared flat, qualitative interviews may yet clarify the ambiguity.",
+    "accepted_answers": [],
+    "explanation_md": "**May yet clarify** mantiene abierta la expectativa de resolver la **ambiguity** mediante análisis cualitativo.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "quantitative"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la deducción sobre el proceso de evaluación.",
+    "content": {
+      "audio_text": "Peers will have scrutinized every qualitative assumption before endorsing the paper.",
+      "audio_asset_id": null,
+      "hint": "Incluye \"will have scrutinized\" y \"qualitative\""
+    },
+    "answer": "Peers will have scrutinized every qualitative assumption before endorsing the paper.",
+    "accepted_answers": [
+      "Peers will have scrutinized every qualitative assumption before endorsing the paper"
+    ],
+    "explanation_md": "**Will have scrutinized** expresa confianza lógica en que los pares revisaron el trabajo antes de avalarlo.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "scrutinize"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 8,
+    "type": "fill_blank",
+    "prompt": "Completa la frase calibrando una posibilidad modesta pero real ante el escepticismo.",
+    "content": {
+      "sentence": "Despite widespread skepticism, a double-blind study ___ just resolve the lingering ambiguity.",
+      "hint": "modal que forma \"___ just + infinitivo\" para posibilidad remota pero viable",
+      "options": [
+        "might",
+        "will have",
+        "bound",
+        "is liable"
+      ]
+    },
+    "answer": "might",
+    "accepted_answers": [],
+    "explanation_md": "**Might just / may just + infinitivo** concede que algo improbable aún podría funcionar.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "skepticism"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 9,
+    "type": "rephrase",
+    "prompt": "Reescribe la evaluación retrospectiva usando la palabra clave para calibrar la probabilidad.",
+    "content": {
+      "original_sentence": "It is quite probable that poor phrasing created the ambiguity in the survey.",
+      "keyword": "WELL"
+    },
+    "answer": "Poor phrasing could well have created the ambiguity in the survey.",
+    "accepted_answers": [
+      "Poor phrasing might well have created the ambiguity in the survey.",
+      "Poor phrasing may well have created the ambiguity in the survey."
+    ],
+    "explanation_md": "**Could / might / may well have + participio** sustituye *It is quite probable that...* en estilo C1 conciso.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "ambiguity"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal del modal epistémico en la referencia a la tabla.",
+    "content": {
+      "incorrect_sentence": "As statisticians will be noticing in table four, the quantitative margin of error narrowed sharply.",
+      "hint": "Para una deducción sobre algo ya visto por el lector usa \"will have + participio\"."
+    },
+    "answer": "As statisticians will have noticed in table four, the quantitative margin of error narrowed sharply.",
+    "accepted_answers": [],
+    "explanation_md": "En remisiones retrospectivas (*en la tabla cuatro*), la forma idiomática es **will have noticed**, no *will be noticing*.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "quantitative"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para destacar el valor retrospectivo de las entrevistas.",
+    "content": {
+      "words": [
+        "surveys",
+        "well",
+        "could",
+        "what",
+        "interviews",
+        "Qualitative",
+        "missed",
+        "have",
+        "uncovered"
+      ],
+      "translation": "Las entrevistas cualitativas bien podrían haber descubierto lo que las encuestas pasaron por alto."
+    },
+    "answer": "Qualitative interviews could well have uncovered what surveys missed.",
+    "accepted_answers": [
+      "Qualitative interviews could well have uncovered what surveys missed"
+    ],
+    "explanation_md": "**Could well have uncovered** sitúa el modificador *well* entre el modal y *have*.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "qualitative"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés utilizando \"may yet\" para mantener abierta una posibilidad.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El segundo experimento aún podría refutar la interpretación cualitativa inicial."
+    },
+    "answer": "The second experiment may yet disprove the initial qualitative interpretation.",
+    "accepted_answers": [
+      "The second experiment could yet disprove the initial qualitative interpretation.",
+      "The second experiment might yet disprove the initial qualitative interpretation."
+    ],
+    "explanation_md": "**May yet / could yet + infinitivo** refleja con precisión el matiz de *aún podría* pese a dudas previas.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "disprove"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la deducción sobre la revisión previa y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "Reviewers will have scrutinized the control group long before publication.",
+      "options": [
+        "Reviewers will have scrutinized the control group long before publication.",
+        "Reviewers may yet scrutinize the control group long before publication.",
+        "Reviewers will have scrutinized the placebo group long after publication."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Reviewers will have scrutinized the control group long before publication.",
+    "accepted_answers": [],
+    "explanation_md": "**Will have scrutinized** asume como prácticamente seguro un paso de control previo a la publicación.",
+    "grammar": "c1-future-modal-assumptions-past-deduction",
+    "vocab": "scrutinize"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 14,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término experimental de nivel C1 con su traducción al español.",
+    "content": {
+      "pairs": [
+        {
+          "en": "placebo",
+          "es": "placebo"
+        },
+        {
+          "en": "margin of error",
+          "es": "margen de error"
+        },
+        {
+          "en": "skepticism",
+          "es": "escepticismo científico"
+        },
+        {
+          "en": "ambiguity",
+          "es": "ambigüedad"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos clave para evaluar ensayos clínicos y experimentos controlados.",
+    "grammar": null,
+    "vocab": "placebo"
+  },
+  {
+    "lesson_slug": "c1-u4-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee la nota metodológica sobre ensayos clínicos de sueño y responde las preguntas.",
+    "content": {
+      "passage_md": "When an early sleep-supplement study reported sharp drops in insomnia, healthy skepticism led independent teams to scrutinize its design. As statisticians will have noticed from the appendix, the trial lacked a randomized control group and reported a wide margin of error. Consequently, the apparent gains could well have reflected a textbook placebo response rather than biochemical efficacy. While subsequent quantitative meta-analyses failed to replicate the original effect, researchers acknowledge that qualitative sleep diaries may yet clarify lingering ambiguity around bedtime habits—even if follow-up trials ultimately disprove the headline claim.",
+      "questions": [
+        {
+          "prompt": "Why did independent teams view the initial insomnia study with skepticism?",
+          "options": [
+            "Because it lacked a randomized control group and had a wide margin of error",
+            "Because its qualitative sleep diaries disproved biochemical efficacy",
+            "Because statisticians refused to publish the appendix"
+          ],
+          "answer": "Because it lacked a randomized control group and had a wide margin of error"
+        },
+        {
+          "prompt": "What could well have explained the apparent drop in insomnia according to the passage?",
+          "options": [
+            "A placebo response rather than biochemical efficacy",
+            "A deliberate fabrication in quantitative meta-analyses",
+            "Excessive randomization across multiple laboratories"
+          ],
+          "answer": "A placebo response rather than biochemical efficacy"
+        },
+        {
+          "prompt": "What potential value might qualitative sleep diaries still offer?",
+          "options": [
+            "They may yet clarify ambiguity surrounding bedtime habits",
+            "They are bound to replicate the original biochemical claims",
+            "They eliminate the need for any control group in future trials"
+          ],
+          "answer": "They may yet clarify ambiguity surrounding bedtime habits"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El pasaje integra modales epistémicos retrospectivos (*will have noticed*, *could well have reflected*) y prospectivos (*may yet clarify*) junto con léxico experimental.",
+    "grammar": "c1-stative-modals-could-have-might-have-contrast",
+    "vocab": "replicate"
   }
 ]

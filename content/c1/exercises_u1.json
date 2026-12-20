@@ -83,6 +83,181 @@
     "grammar": "c1-negative-adverbial-inversion",
     "vocab": "seldom"
   },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 6,
+    "type": "dictation",
+    "prompt": "Escucha con atención y transcribe la oración completa respetando la inversión tras 'Seldom'.",
+    "content": {
+      "audio_text": "Seldom has a single data breach exposed so many confidential defense files.",
+      "audio_asset_id": null,
+      "hint": "Seldom + has + sujeto + participio"
+    },
+    "answer": "Seldom has a single data breach exposed so many confidential defense files.",
+    "accepted_answers": ["Seldom has a single data breach exposed so many confidential defense files"],
+    "explanation_md": "Con un sujeto singular (*a single data breach*), la inversión de Present Perfect tras **Seldom** utiliza el auxiliar **has** delante del sujeto.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "breach"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Elige la forma invertida correcta tras la locución negativa 'By no means'.",
+    "content": {
+      "sentence": "By no means ___ digital sovereignty over its undersea cables.",
+      "hint": "auxiliar modal 'will' + sujeto + verbo en forma base",
+      "options": [
+        "will the republic surrender",
+        "the republic will surrender",
+        "surrenders the republic",
+        "does surrender the republic"
+      ]
+    },
+    "answer": "will the republic surrender",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **By no means** inicia la oración, el auxiliar modal **will** se antepone al sujeto **the republic**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "sovereignty"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión negativa formal con 'At no time'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En ningún momento reconocieron los funcionarios el programa encubierto."
+    },
+    "answer": "At no time did officials acknowledge the covert program.",
+    "accepted_answers": [
+      "At no time did the officials acknowledge the covert program.",
+      "At no time did officials admit the covert program."
+    ],
+    "explanation_md": "En pasado simple, **At no time** exige insertar **did** antes del sujeto y mantener el verbo principal (**acknowledge**) en forma base.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "at no time"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el orden del auxiliar modal tras 'On no account'.",
+    "content": {
+      "incorrect_sentence": "On no account unencrypted diplomatic cables should travel over public networks.",
+      "hint": "Sitúa el modal 'should' justo después de 'On no account'."
+    },
+    "answer": "On no account should unencrypted diplomatic cables travel over public networks.",
+    "accepted_answers": [],
+    "explanation_md": "**On no account** (*bajo ningún concepto*) es una locución negativa enfática que obliga a colocar **should** antes del sujeto.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "on no account"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formar una oración invertida con 'Little'.",
+    "content": {
+      "words": ["did", "suspect", "how", "deeply", "Little", "cyber", "espionage", "spread", "diplomats"],
+      "translation": "Poco sospechaban los diplomáticos cuán profundamente se extendió el espionaje cibernético."
+    },
+    "answer": "Little did diplomats suspect how deeply cyber espionage spread.",
+    "accepted_answers": ["Little did diplomats suspect how deeply cyber espionage spread"],
+    "explanation_md": "**Little** en posición inicial lleva inversión **did + sujeto + verbo base** (*Little did diplomats suspect*), mientras que la subordinada con *how deeply* mantiene el orden normal.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "espionage"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término de seguridad y registro formal con su traducción al español.",
+    "content": {
+      "pairs": [
+        { "en": "breach", "es": "brecha de seguridad" },
+        { "en": "sovereignty", "es": "soberanía" },
+        { "en": "espionage", "es": "espionaje" },
+        { "en": "at no time", "es": "en ningún momento" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario frecuente en informes de ciberseguridad, relaciones internacionales y auditorías de nivel C1.",
+    "grammar": null,
+    "vocab": "breach"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe la prohibición en registro normativo usando la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Confidential audit archives must never be uploaded to unverified servers.",
+      "keyword": "ACCOUNT"
+    },
+    "answer": "On no account must confidential audit archives be uploaded to unverified servers.",
+    "accepted_answers": [
+      "On no account should confidential audit archives be uploaded to unverified servers."
+    ],
+    "explanation_md": "**On no account** reemplaza a *never* en posición inicial y desencadena la inversión con el modal **must**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "on no account"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha la declaración oficial y elige la transcripción gramaticalmente correcta.",
+    "content": {
+      "audio_text": "At no time did the intelligence agency authorize warrantless wiretaps.",
+      "options": [
+        "At no time did the intelligence agency authorize warrantless wiretaps.",
+        "At no time the intelligence agency authorized warrantless wiretaps.",
+        "At no time did the intelligence agency authorized warrantless wiretaps."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "At no time did the intelligence agency authorize warrantless wiretaps.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **At no time** usamos **did + sujeto + infinitivo sin 'to'** (**authorize**, nunca *authorized*).",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "at no time"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la advertencia institucional respetando la inversión modal.",
+    "content": {
+      "audio_text": "Under no circumstances will parliament cede oversight of national sovereignty.",
+      "audio_asset_id": null,
+      "hint": "Under no circumstances + will + sujeto + verbo base"
+    },
+    "answer": "Under no circumstances will parliament cede oversight of national sovereignty.",
+    "accepted_answers": ["Under no circumstances will parliament cede oversight of national sovereignty"],
+    "explanation_md": "**Under no circumstances** al comienzo exige invertir el auxiliar **will** antes del sujeto **parliament**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "sovereignty"
+  },
+  {
+    "lesson_slug": "c1-u1-l1",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés iniciando la oración con 'Never before'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Nunca antes había enfrentado el ministerio un caso de espionaje tan grave."
+    },
+    "answer": "Never before had the ministry faced such a serious espionage case.",
+    "accepted_answers": [
+      "Never before had the ministry faced such a grave espionage case.",
+      "Never before had the ministry confronted such a serious espionage case."
+    ],
+    "explanation_md": "Con **Never before** y Past Perfect, anteponemos **had** al sujeto **the ministry** seguido del participio **faced**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "espionage"
+  },
 
   {
     "lesson_slug": "c1-u1-l2",
@@ -198,6 +373,167 @@
     "grammar": null,
     "vocab": "repercussion"
   },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Elige la conjunción correlativa exacta para completar la estructura con 'No sooner'.",
+    "content": {
+      "sentence": "No sooner had the treaty collapsed ___ diplomatic envoys were recalled.",
+      "hint": "comparativo 'sooner' exige su conjunción correspondiente",
+      "options": ["than", "when", "that", "then"]
+    },
+    "answer": "than",
+    "accepted_answers": [],
+    "explanation_md": "Porque **sooner** es un comparativo, la correlativa **No sooner...** se enlaza siempre con **than**, nunca con *when* ni *then*.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "no sooner"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para expresar condición restrictiva con 'Only by + -ing'.",
+    "content": {
+      "words": ["did", "encryption", "Only", "restoring", "protect", "by", "staff", "records"],
+      "translation": "Solo restaurando el cifrado protegió el personal los registros."
+    },
+    "answer": "Only by restoring encryption did staff protect records.",
+    "accepted_answers": ["Only by restoring encryption did staff protect records"],
+    "explanation_md": "Tras el sintagma **Only by restoring encryption**, la cláusula principal invierte el auxiliar: **did staff protect**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "encryption"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 8,
+    "type": "error_correction",
+    "prompt": "Corrige la falta de inversión en la cláusula principal tras 'Only after'.",
+    "content": {
+      "incorrect_sentence": "Only after the engineers patched the vulnerability the servers resumed normal traffic.",
+      "hint": "Inserta 'did' antes de 'the servers' y usa el infinitivo 'resume'."
+    },
+    "answer": "Only after the engineers patched the vulnerability did the servers resume normal traffic.",
+    "accepted_answers": [],
+    "explanation_md": "La subordinada tras **Only after** conserva el orden normal (*patched*), pero la cláusula principal exige inversión: **did the servers resume**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "vulnerability"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 9,
+    "type": "listen_choose",
+    "prompt": "Escucha el reporte diplomático y selecciona la oración escrita correctamente.",
+    "content": {
+      "audio_text": "Hardly had the embargo taken effect when the rival bloc threatened to retaliate.",
+      "options": [
+        "Hardly had the embargo taken effect when the rival bloc threatened to retaliate.",
+        "Hardly had the embargo taken effect than the rival bloc threatened to retaliate.",
+        "Hardly the embargo had taken effect when the rival bloc threatened to retaliate."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Hardly had the embargo taken effect when the rival bloc threatened to retaliate.",
+    "accepted_answers": [],
+    "explanation_md": "**Hardly** al principio invierte **had** antes del sujeto y exige **when** en la segunda cláusula.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "retaliate"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión en la cláusula principal tras 'Only when'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Solo cuando las sanciones internacionales afectaron las exportaciones reabrieron las negociaciones."
+    },
+    "answer": "Only when international sanctions affected exports did negotiations reopen.",
+    "accepted_answers": [
+      "Only when international sanctions hit exports did negotiations reopen.",
+      "Only when international sanctions impacted exports did the negotiations reopen."
+    ],
+    "explanation_md": "En **Only when + sujeto + verbo**, la inversión se produce en la segunda parte: **did negotiations reopen**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "sanction"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe usando 'Only by' al inicio de la oración y la palabra clave indicada.",
+    "content": {
+      "original_sentence": "The alliance achieved credible cyber deterrence by deploying joint attribution teams.",
+      "keyword": "ONLY"
+    },
+    "answer": "Only by deploying joint attribution teams did the alliance achieve credible cyber deterrence.",
+    "accepted_answers": [],
+    "explanation_md": "Al anteponer **Only by + -ing**, el verbo principal (*achieved*) se transforma en **did the alliance achieve**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "deterrence"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 12,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con precisión la oración con 'Only when'.",
+    "content": {
+      "audio_text": "Only when independent testers exposed the vulnerability did management fund urgent repairs.",
+      "audio_asset_id": null,
+      "hint": "Invierte la segunda cláusula con 'did management fund'"
+    },
+    "answer": "Only when independent testers exposed the vulnerability did management fund urgent repairs.",
+    "accepted_answers": ["Only when independent testers exposed the vulnerability did management fund urgent repairs"],
+    "explanation_md": "Recuerda que la inversión tras **Only when** afecta únicamente al verbo principal (**did management fund**), nunca al verbo subordinado (**exposed**).",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "vulnerability"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Selecciona el conector que empareja correctamente con 'Scarcely'.",
+    "content": {
+      "sentence": "Scarcely had the cyberattack concluded ___ the alliance resolved to retaliate.",
+      "hint": "correlativa de 'Scarcely / Hardly'",
+      "options": ["when", "than", "before", "that"]
+    },
+    "answer": "when",
+    "accepted_answers": [],
+    "explanation_md": "**Scarcely** y **Hardly** utilizan **when** como nexo temporal, a diferencia de *No sooner... than*.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "retaliate"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 14,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una oración restrictiva sobre disuasión.",
+    "content": {
+      "words": ["when", "did", "stabilize", "border", "Only", "deterrence", "talks", "worked"],
+      "translation": "Solo cuando la disuasión funcionó se estabilizaron las conversaciones fronterizas."
+    },
+    "answer": "Only when deterrence worked did border talks stabilize.",
+    "accepted_answers": ["Only when deterrence worked did border talks stabilize"],
+    "explanation_md": "Primero se completa la condición (*Only when deterrence worked*) y luego se invierte la proposición principal (*did border talks stabilize*).",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "deterrence"
+  },
+  {
+    "lesson_slug": "c1-u1-l2",
+    "position": 15,
+    "type": "error_correction",
+    "prompt": "Corrige el nexo correlativo incompatible con 'No sooner'.",
+    "content": {
+      "incorrect_sentence": "No sooner had analysts deployed end-to-end encryption when intrusion attempts dropped.",
+      "hint": "Sustituye 'when' por la conjunción comparativa correcta."
+    },
+    "answer": "No sooner had analysts deployed end-to-end encryption than intrusion attempts dropped.",
+    "accepted_answers": [],
+    "explanation_md": "La pareja obligatoria de **No sooner** es **than**, no *when*.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "encryption"
+  },
 
   {
     "lesson_slug": "c1-u1-l3",
@@ -274,23 +610,722 @@
   {
     "lesson_slug": "c1-u1-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Redacta un memorando ejecutivo (120-200 palabras) dirigido al consejo de administración analizando por qué el exceso de confianza tras un año récord puso en riesgo la ciberseguridad corporativa. Incluye al menos dos inversiones negativas o restrictivas.",
+    "type": "rephrase",
+    "prompt": "Reescribe la advertencia corporativa en registro formal usando la palabra clave indicada.",
     "content": {
-      "rubric_focus": [
-        "Uso preciso de al menos dos estructuras de inversión (p. ej. Seldom, Under no circumstances, Only after, Little did...)",
-        "Registro ejecutivo formal sin contracciones coloquiales",
-        "Incorporación pertinente de vocabulario C1 (complacency, scrutiny, jeopardize, shortcoming)"
+      "original_sentence": "Financial success must never breed operational complacency inside our technology division.",
+      "keyword": "MEANS"
+    },
+    "answer": "By no means should financial success breed operational complacency inside our technology division.",
+    "accepted_answers": [
+      "By no means must financial success breed operational complacency inside our technology division."
+    ],
+    "explanation_md": "**By no means** al principio de la oración exige invertir el auxiliar modal (**should / must**) delante del sujeto **financial success**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "complacency"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con el auxiliar adecuado para invertir el Present Perfect tras 'Never before'.",
+    "content": {
+      "sentence": "Never before ___ watchdogs demanded such rigorous institutional accountability.",
+      "hint": "auxiliar del Present Perfect en plural antes del sujeto",
+      "options": ["have", "watchdogs have", "did", "are"]
+    },
+    "answer": "have",
+    "accepted_answers": [],
+    "explanation_md": "Con el participio **demanded** y el sujeto plural **watchdogs**, la inversión tras **Never before** requiere **have**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "accountability"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formar una tesis institucional con inversión restrictiva.",
+    "content": {
+      "words": ["trust", "through", "can", "rebuild", "transparency", "Only", "agencies", "public"],
+      "translation": "Solo mediante la transparencia pueden las agencias reconstruir la confianza pública."
+    },
+    "answer": "Only through transparency can agencies rebuild public trust.",
+    "accepted_answers": ["Only through transparency can agencies rebuild public trust"],
+    "explanation_md": "La frase inicial **Only through transparency** obliga a colocar el modal **can** delante del sujeto **agencies**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "transparency"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el fragmento de auditoría y selecciona la opción exacta.",
+    "content": {
+      "audio_text": "By no means should opaque procurement procedures be tolerated during national emergencies.",
+      "options": [
+        "By no means should opaque procurement procedures be tolerated during national emergencies.",
+        "By no means opaque procurement procedures should be tolerated during national emergencies.",
+        "By no means should be tolerated opaque procurement procedures during national emergencies."
       ],
-      "min_words": 120,
-      "max_words": 200,
-      "target_level": "C1",
-      "sample_answer": "MEMORANDUM TO THE BOARD OF DIRECTORS\n\nSeldom has our organization celebrated stronger revenue growth than in the preceding fiscal year; however, by no means should financial success breed operational complacency. Little did senior management suspect last autumn that outdated authentication protocols would jeopardize client archives and invite intense regulatory scrutiny.\n\nOnly after external penetration testers simulated a ransomware breach did our technology division uncover critical shortcomings in third-party vendor access. Scarcely had their preliminary audit concluded when two unauthorized login attempts were intercepted on legacy servers.\n\nUnder no circumstances can we permit short-term cost cutting to compromise data integrity. Going forward, not only must quarterly security audits become mandatory across all subsidiaries, but executive bonuses should also reflect unequivocal compliance benchmarks."
+      "audio_asset_id": null
+    },
+    "answer": "By no means should opaque procurement procedures be tolerated during national emergencies.",
+    "accepted_answers": [],
+    "explanation_md": "La secuencia canónica tras **By no means** es **modal (should) + sujeto completo + be tolerated**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "opaque"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe con exactitud la declaración sobre negligencia administrativa.",
+    "content": {
+      "audio_text": "Little did the auditors expect to uncover such systematic administrative negligence.",
+      "audio_asset_id": null,
+      "hint": "Little + did + sujeto + verbo base"
+    },
+    "answer": "Little did the auditors expect to uncover such systematic administrative negligence.",
+    "accepted_answers": ["Little did the auditors expect to uncover such systematic administrative negligence"],
+    "explanation_md": "**Little** con sentido de desconocimiento (*Poco esperaban*) obliga a invertir con **did** antes de **the auditors**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "negligence"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 10,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión en la cláusula principal tras 'Only after'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Solo después de que testificaron los denunciantes investigó la junta la mala conducta ejecutiva."
+    },
+    "answer": "Only after whistleblowers testified did the board investigate executive misconduct.",
+    "accepted_answers": [
+      "Only after the whistleblowers testified did the board investigate executive misconduct."
+    ],
+    "explanation_md": "Tras **Only after whistleblowers testified**, invertimos el verbo principal en pasado simple: **did the board investigate**.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "misconduct"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 11,
+    "type": "match_pairs",
+    "prompt": "Empareja cada sustantivo clave de gobernanza y auditoría con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "accountability", "es": "rendición de cuentas" },
+        { "en": "transparency", "es": "transparencia institucional" },
+        { "en": "negligence", "es": "negligencia" },
+        { "en": "impunity", "es": "impunidad" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Un memorando C1 eficaz combina inversión enfática controlada con léxico institucional preciso y párrafos temáticamente nítidos.",
+    "explanation_md": "Sustantivos abstractos esenciales en ensayos argumentativos e informes de cumplimiento normativo.",
+    "grammar": null,
+    "vocab": "accountability"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 12,
+    "type": "error_correction",
+    "prompt": "Corrige la ausencia de auxiliar invertido tras 'Seldom'.",
+    "content": {
+      "incorrect_sentence": "Seldom institutional reform succeeds while senior officials operate with impunity.",
+      "hint": "En presente simple tras 'Seldom', introduce 'does' antes del sujeto y deja el verbo en forma base."
+    },
+    "answer": "Seldom does institutional reform succeed while senior officials operate with impunity.",
+    "accepted_answers": [],
+    "explanation_md": "En Present Simple sin auxiliar previo, **Seldom** requiere **does + sujeto + infinitivo sin -s** (**does institutional reform succeed**).",
     "grammar": "c1-negative-adverbial-inversion",
-    "vocab": "complacency"
+    "vocab": "impunity"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Reescribe la norma regulatoria utilizando la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "Regulators must never approve opaque bidding clauses in public contracts.",
+      "keyword": "CIRCUMSTANCES"
+    },
+    "answer": "Under no circumstances must regulators approve opaque bidding clauses in public contracts.",
+    "accepted_answers": [
+      "Under no circumstances should regulators approve opaque bidding clauses in public contracts."
+    ],
+    "explanation_md": "**Under no circumstances** al comienzo reemplaza a *never* e invierte **must** antes de **regulators**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "opaque"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 14,
+    "type": "fill_blank",
+    "prompt": "Completa la oración correlativa eligiendo la conjunción correcta.",
+    "content": {
+      "sentence": "No sooner had the leaked memo exposed executive misconduct ___ the chair resigned.",
+      "hint": "pareja obligatoria de 'No sooner'",
+      "options": ["than", "when", "that", "so"]
+    },
+    "answer": "than",
+    "accepted_answers": [],
+    "explanation_md": "**No sooner... than** expresa inmediatez absoluta entre la filtración y la renuncia.",
+    "grammar": "c1-restrictive-correlative-inversion",
+    "vocab": "misconduct"
+  },
+  {
+    "lesson_slug": "c1-u1-l3",
+    "position": 15,
+    "type": "word_order",
+    "prompt": "Ordena los elementos para formular un principio categórico con 'Never'.",
+    "content": {
+      "words": ["officials", "Never", "with", "should", "impunity", "govern"],
+      "translation": "Nunca deberían gobernar los funcionarios con impunidad."
+    },
+    "answer": "Never should officials govern with impunity.",
+    "accepted_answers": ["Never should officials govern with impunity"],
+    "explanation_md": "Tras **Never** en posición inicial, el modal **should** precede al sujeto **officials**.",
+    "grammar": "c1-negative-adverbial-inversion",
+    "vocab": "impunity"
+  },
+
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Completa la cláusula inicial con inversión tras 'Not only'.",
+    "content": {
+      "sentence": "Not only ___ hospital terminals, but the malicious code also corrupted offline backups.",
+      "hint": "auxiliar 'did' + sujeto + verbo base",
+      "options": [
+        "did it disable",
+        "it disabled",
+        "disabled it",
+        "did it disabled"
+      ]
+    },
+    "answer": "did it disable",
+    "accepted_answers": [],
+    "explanation_md": "Cuando **Not only** encabeza la oración, la primera cláusula adopta orden interrogativo (**did it disable**).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "malicious"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Une ambas ideas negativas usando inversión con la palabra clave indicada.",
+    "content": {
+      "original_sentence": "Hackers failed to infiltrate the core ledger, and they could not bypass authentication either.",
+      "keyword": "NOR"
+    },
+    "answer": "Hackers failed to infiltrate the core ledger, nor could they bypass authentication.",
+    "accepted_answers": [
+      "Hackers failed to infiltrate the core ledger nor could they bypass authentication."
+    ],
+    "explanation_md": "**nor** seguido de cláusula completa exige inversión sujeto-auxiliar: **nor could they bypass**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "infiltrate"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error de inversión en la primera cláusula tras 'Not only'.",
+    "content": {
+      "incorrect_sentence": "Not only ransomware halted municipal payrolls, but it also paralyzed transit ticketing.",
+      "hint": "Usa 'did ransomware halt' después de 'Not only'."
+    },
+    "answer": "Not only did ransomware halt municipal payrolls, but it also paralyzed transit ticketing.",
+    "accepted_answers": [],
+    "explanation_md": "En pasado simple, **Not only** inicial exige **did + sujeto + infinitivo** (**did ransomware halt**).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "ransomware"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para construir una oración aditiva sobre desinformación.",
+    "content": {
+      "words": ["fell", "spread", "only", "Not", "did", "disinformation", "rapidly", "but", "public", "trust", "also"],
+      "translation": "No solo se propagó rápidamente la desinformación, sino que también cayó la confianza pública."
+    },
+    "answer": "Not only did disinformation spread rapidly, but public trust also fell.",
+    "accepted_answers": ["Not only did disinformation spread rapidly but public trust also fell"],
+    "explanation_md": "La primera cláusula invierte (**Not only did disinformation spread**), mientras que **but public trust also fell** conserva el orden directo.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "disinformation"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario sobre derechos digitales y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Not only does mass surveillance chill political dissent, but it also erodes privacy rights.",
+      "options": [
+        "Not only does mass surveillance chill political dissent, but it also erodes privacy rights.",
+        "Not only mass surveillance chills political dissent, but it also erodes privacy rights.",
+        "Not only does mass surveillance chills political dissent, but it also erodes privacy rights."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Not only does mass surveillance chill political dissent, but it also erodes privacy rights.",
+    "accepted_answers": [],
+    "explanation_md": "Con sujeto singular en Present Simple, **Not only** requiere **does + sujeto + infinitivo sin -s** (**chill**).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "surveillance"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando inversión con 'nor' en la segunda cláusula.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Las conversaciones bilaterales no lograron un acuerdo vinculante, ni tampoco lo lograron las cumbres multilaterales."
+    },
+    "answer": "Bilateral talks did not achieve a binding accord, nor did multilateral summits.",
+    "accepted_answers": [
+      "Bilateral talks failed to achieve a binding accord, nor did multilateral summits.",
+      "Bilateral talks did not reach a binding accord, nor did multilateral summits."
+    ],
+    "explanation_md": "La adición elíptica negativa se expresa elegantemente con **nor did + sujeto** sin necesidad de repetir el verbo principal.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "multilateral"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la evaluación geopolítica respetando la inversión tras 'nor'.",
+    "content": {
+      "audio_text": "Analysts warned that regional hegemony could not stabilize trade, nor could it deter rivals.",
+      "audio_asset_id": null,
+      "hint": "nor + modal 'could' + sujeto + verbo"
+    },
+    "answer": "Analysts warned that regional hegemony could not stabilize trade, nor could it deter rivals.",
+    "accepted_answers": ["Analysts warned that regional hegemony could not stabilize trade nor could it deter rivals"],
+    "explanation_md": "Tras una proposición negativa, **nor** invierte el modal **could** delante del pronombre **it**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "hegemony"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Asocia cada término de ciberseguridad y geopolítica con su traducción precisa.",
+    "content": {
+      "pairs": [
+        { "en": "malicious", "es": "malicioso" },
+        { "en": "ransomware", "es": "secuestro de datos" },
+        { "en": "surveillance", "es": "vigilancia estatal" },
+        { "en": "hegemony", "es": "hegemonía" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico clave para analizar amenazas digitales y equilibrios de poder en textos C1.",
+    "grammar": null,
+    "vocab": "malicious"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Elige la forma auxiliar invertida correcta tras 'nor'.",
+    "content": {
+      "sentence": "Border tensions did not subside, nor ___ diplomatic channels reopen.",
+      "hint": "auxiliar de pasado simple antes de 'diplomatic channels'",
+      "options": ["did", "they did", "were", "have"]
+    },
+    "answer": "did",
+    "accepted_answers": [],
+    "explanation_md": "Dado que el verbo principal es **reopen** en infinitivo, la inversión tras **nor** requiere el auxiliar **did**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "escalate"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el orden tras 'nor' en este análisis de política exterior.",
+    "content": {
+      "incorrect_sentence": "Containment policies did not prevent cyber proxies, nor they stabilized neighboring states.",
+      "hint": "Inserta 'did' antes de 'they' y usa 'stabilize' en forma base."
+    },
+    "answer": "Containment policies did not prevent cyber proxies, nor did they stabilize neighboring states.",
+    "accepted_answers": [],
+    "explanation_md": "Después de **nor**, el inglés formal exige inversión obligatoria: **nor did they stabilize**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "containment"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando ambas consecuencias mediante la palabra clave en mayúsculas.",
+    "content": {
+      "original_sentence": "Rare-earth minerals carry geopolitical weight and dictate defense budgets.",
+      "keyword": "ONLY"
+    },
+    "answer": "Not only do rare-earth minerals carry geopolitical weight, but they also dictate defense budgets.",
+    "accepted_answers": [
+      "Not only do rare-earth minerals carry geopolitical weight but they also dictate defense budgets."
+    ],
+    "explanation_md": "En presente simple plural, **Not only** inicial se construye con **do + sujeto + verbo base** (**do rare-earth minerals carry**).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "geopolitical"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una doble negación invertida con 'Neither... nor'.",
+    "content": {
+      "words": ["could", "hackers", "infiltrate", "core", "systems", "nor", "could", "they", "bypass", "firewalls", "Neither"],
+      "translation": "Ni pudieron los hackers infiltrarse en los sistemas centrales, ni pudieron eludir los cortafuegos."
+    },
+    "answer": "Neither could hackers infiltrate core systems, nor could they bypass firewalls.",
+    "accepted_answers": ["Neither could hackers infiltrate core systems nor could they bypass firewalls"],
+    "explanation_md": "Cuando **Neither** y **nor** unen dos cláusulas completas, ambas invierten el auxiliar modal **could** delante del sujeto.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "infiltrate"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis estratégico y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Not only did containment policies strain budgets, but they also failed to deter cyber proxies.",
+      "options": [
+        "Not only did containment policies strain budgets, but they also failed to deter cyber proxies.",
+        "Not only containment policies strained budgets, but they also failed to deter cyber proxies.",
+        "Not only did containment policies strained budgets, but they also failed to deter cyber proxies."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Not only did containment policies strain budgets, but they also failed to deter cyber proxies.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **Not only did + sujeto**, el verbo principal debe ir en infinitivo sin *to* (**strain**, no *strained*).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "containment"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 14,
+    "type": "dictation",
+    "prompt": "Escucha con atención y escribe la oración completa con 'Not only... but also'.",
+    "content": {
+      "audio_text": "Not only did the conflict escalate swiftly, but regional trade routes also closed.",
+      "audio_asset_id": null,
+      "hint": "Not only + did + sujeto + escalate"
+    },
+    "answer": "Not only did the conflict escalate swiftly, but regional trade routes also closed.",
+    "accepted_answers": ["Not only did the conflict escalate swiftly but regional trade routes also closed"],
+    "explanation_md": "En **Not only... but ... also**, la inversión solo se aplica en la primera cláusula (**did the conflict escalate**).",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "escalate"
+  },
+  {
+    "lesson_slug": "c1-u1-l4",
+    "position": 15,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión con 'Not only' al inicio.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No solo tienen estas rutas peso geopolítico, sino que también moldean las alianzas comerciales."
+    },
+    "answer": "Not only do these routes carry geopolitical weight, but they also shape trade alliances.",
+    "accepted_answers": [
+      "Not only do these routes have geopolitical weight, but they also shape trade alliances."
+    ],
+    "explanation_md": "Al comenzar con **Not only** en Present Simple plural, insertamos **do** antes de **these routes**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "geopolitical"
+  },
+
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma verbal correcta en esta inversión locativa con sujeto plural.",
+    "content": {
+      "sentence": "Beyond national jurisdiction ___ international waters vulnerable to cable sabotage.",
+      "hint": "inversión completa del verbo con sujeto plural 'international waters'",
+      "options": ["lie", "lies", "do lie", "are lie"]
+    },
+    "answer": "lie",
+    "accepted_answers": [],
+    "explanation_md": "En la inversión locativa se invierte el verbo completo sin auxiliar *do*, concordando en plural con el sujeto pospuesto **international waters** (**lie**).",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "jurisdiction"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe anteponiendo el sintagma locativo mediante inversión completa y la palabra clave.",
+    "content": {
+      "original_sentence": "An oversight panel that few citizens know sits at the center of the security apparatus.",
+      "keyword": "CENTER"
+    },
+    "answer": "At the center of the security apparatus sits an oversight panel few citizens know.",
+    "accepted_answers": [
+      "At the center of the security apparatus sits an oversight panel that few citizens know."
+    ],
+    "explanation_md": "Al adelantar **At the center of the security apparatus**, el verbo intransitivo **sits** precede directamente al sintagma nominal sujeto.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "apparatus"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 3,
+    "type": "error_correction",
+    "prompt": "Corrige el error de inversión en la segunda cláusula introducida por 'nor'.",
+    "content": {
+      "incorrect_sentence": "Beneath the capital runs vital energy infrastructure, nor it is adequately shielded.",
+      "hint": "Invierte 'is' antes del pronombre 'it' tras 'nor'."
+    },
+    "answer": "Beneath the capital runs vital energy infrastructure, nor is it adequately shielded.",
+    "accepted_answers": [],
+    "explanation_md": "La primera parte usa inversión locativa (**runs vital energy infrastructure**), y la adición negativa con **nor** invierte **is** antes de **it**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "infrastructure"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 4,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una inversión locativa sobre administración pública.",
+    "content": {
+      "words": ["mandates", "Behind", "bureaucracy", "overlapping", "the", "bloated", "lurked"],
+      "translation": "Detrás de la burocracia inflada acechaban mandatos superpuestos."
+    },
+    "answer": "Behind the bloated bureaucracy lurked overlapping mandates.",
+    "accepted_answers": ["Behind the bloated bureaucracy lurked overlapping mandates"],
+    "explanation_md": "Tras la frase preposicional inicial **Behind the bloated bureaucracy**, el verbo **lurked** se coloca entero antes del sujeto **overlapping mandates**.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "bureaucracy"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 5,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis institucional y selecciona la transcripción correcta.",
+    "content": {
+      "audio_text": "Not only did emergency decrees entrench executive power, but they also sidelined parliament.",
+      "options": [
+        "Not only did emergency decrees entrench executive power, but they also sidelined parliament.",
+        "Not only emergency decrees entrenched executive power, but they also sidelined parliament.",
+        "Not only did emergency decrees entrenched executive power, but they also sidelined parliament."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Not only did emergency decrees entrench executive power, but they also sidelined parliament.",
+    "accepted_answers": [],
+    "explanation_md": "**Not only** inicial exige **did + sujeto + verbo base** (**entrench**), mientras que *but they also sidelined* mantiene el orden habitual.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "entrench"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 6,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión locativa con 'Herein lies'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Aquí radica el peligro: los nombramientos partidistas erosionan gradualmente la independencia judicial."
+    },
+    "answer": "Herein lies the danger: partisan appointments gradually erode judicial independence.",
+    "accepted_answers": [
+      "Herein lies the danger: partisan appointments erode judicial independence gradually."
+    ],
+    "explanation_md": "**Herein lies + sujeto singular** es una fórmula locativa culta muy usada en ensayos para señalar el punto crítico de un argumento.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "erode"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 7,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración combinando anteposición e inversión negativa.",
+    "content": {
+      "audio_text": "At stake is regulatory autonomy, nor can regional boards function without protected budgets.",
+      "audio_asset_id": null,
+      "hint": "At stake is... , nor can..."
+    },
+    "answer": "At stake is regulatory autonomy, nor can regional boards function without protected budgets.",
+    "accepted_answers": ["At stake is regulatory autonomy nor can regional boards function without protected budgets"],
+    "explanation_md": "**At stake is** antepone el sintagma preposicional (*En juego está...*), y **nor can regional boards function** invierte el modal tras *nor*.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "autonomy"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 8,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada concepto de crítica institucional con su traducción precisa.",
+    "content": {
+      "pairs": [
+        { "en": "jurisdiction", "es": "jurisdicción" },
+        { "en": "bureaucracy", "es": "burocracia" },
+        { "en": "autonomy", "es": "autonomía" },
+        { "en": "statecraft", "es": "arte de gobernar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos vertebradores del discurso jurídico, político y diplomático en nivel C1.",
+    "grammar": null,
+    "vocab": "jurisdiction"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la inversión locativa cuidando la concordancia con el sujeto pospuesto.",
+    "content": {
+      "sentence": "At the heart of effective statecraft ___ disciplined restraint rather than impulsive brinkmanship.",
+      "hint": "verbo en singular sin auxiliar 'does'",
+      "options": ["lies", "lie", "does lie", "is lie"]
+    },
+    "answer": "lies",
+    "accepted_answers": [],
+    "explanation_md": "En la inversión locativa no se inserta *does*; el verbo **lies** concuerda directamente con el núcleo singular **disciplined restraint**.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "statecraft"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el error de orden tras 'Not only' en este reporte electoral.",
+    "content": {
+      "incorrect_sentence": "Not only covert operatives attempted to subvert electoral rolls, but they also targeted local media.",
+      "hint": "Inserta 'did' tras 'Not only' y devuelve 'attempted' a forma base."
+    },
+    "answer": "Not only did covert operatives attempt to subvert electoral rolls, but they also targeted local media.",
+    "accepted_answers": [],
+    "explanation_md": "**Not only** inicial en pasado simple obliga a construir **did covert operatives attempt**.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "subvert"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena los fragmentos para formar una inversión preposicional con 'From'.",
+    "content": {
+      "words": ["came", "From", "those", "cuts", "a", "fierce", "civic", "backlash"],
+      "translation": "De aquellos recortes surgió una feroz reacción cívica adversa."
+    },
+    "answer": "From those cuts came a fierce civic backlash.",
+    "accepted_answers": ["From those cuts came a fierce civic backlash"],
+    "explanation_md": "Al adelantar el origen **From those cuts**, el verbo intransitivo **came** precede íntegramente al sujeto **a fierce civic backlash**.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "backlash"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe enfatizando ambas acciones mediante inversión con la palabra clave.",
+    "content": {
+      "original_sentence": "The decree entrenched centralized authority and weakened local courts.",
+      "keyword": "ONLY"
+    },
+    "answer": "Not only did the decree entrench centralized authority, but it also weakened local courts.",
+    "accepted_answers": [
+      "Not only did the decree entrench centralized authority but it also weakened local courts."
+    ],
+    "explanation_md": "Transformamos *X and Y* en **Not only did + sujeto + verbo base..., but it also...** para potenciar el énfasis crítico.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "entrench"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el comentario político y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Beneath the polished rhetoric lurked deep vulnerabilities that slowly erode public trust.",
+      "options": [
+        "Beneath the polished rhetoric lurked deep vulnerabilities that slowly erode public trust.",
+        "Beneath the polished rhetoric did deep vulnerabilities lurk that slowly erode public trust.",
+        "Beneath the polished rhetoric lurk did deep vulnerabilities that slowly erode public trust."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Beneath the polished rhetoric lurked deep vulnerabilities that slowly erode public trust.",
+    "accepted_answers": [],
+    "explanation_md": "La inversión tras un adverbial de lugar (**Beneath the polished rhetoric**) invierte el verbo léxico completo (**lurked**), jamás mediante *did*.",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "erode"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés aplicando inversión con 'Not only'.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No solo intentaron subvertir las normas electorales, sino que también intimidaron a periodistas."
+    },
+    "answer": "Not only did they attempt to subvert electoral rules, but they also intimidated journalists.",
+    "accepted_answers": [
+      "Not only did they try to subvert electoral rules, but they also intimidated journalists.",
+      "Not only did they attempt to subvert the electoral rules, but they also intimidated journalists."
+    ],
+    "explanation_md": "Con **Not only** al principio, invertimos **did they attempt** en la primera proposición.",
+    "grammar": "c1-not-only-but-also-neither-nor-inversion",
+    "vocab": "subvert"
+  },
+  {
+    "lesson_slug": "c1-u1-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el ensayo breve sobre arquitectura institucional y responde las preguntas de comprensión.",
+    "content": {
+      "passage_md": "At the center of resilient statecraft lies an independent civil service insulated from partisan interference. Behind the bloated bureaucracy of previous decades lurked overlapping mandates that neither accelerated infrastructure permits nor protected municipal autonomy. Not only did emergency decrees entrench centralized ministries, but they also eroded public confidence in regional oversight. Beyond national jurisdiction lie cross-border digital corridors where unchecked disinformation can subvert civic institutions. From repeated failures to reform outdated statutes came a broad civic backlash demanding clear accountability.",
+      "questions": [
+        {
+          "prompt": "What does the passage identify as central to resilient statecraft?",
+          "options": [
+            "An independent civil service shielded from partisan interference",
+            "Centralized ministries operating through emergency decrees",
+            "Overlapping bureaucratic mandates across regional boards"
+          ],
+          "answer": "An independent civil service shielded from partisan interference"
+        },
+        {
+          "prompt": "What was the consequence of emergency decrees according to the author?",
+          "options": [
+            "They entrenched central ministries and weakened trust in regional oversight",
+            "They eliminated overlapping mandates and expanded municipal autonomy",
+            "They prevented cross-border disinformation from reaching civic institutions"
+          ],
+          "answer": "They entrenched central ministries and weakened trust in regional oversight"
+        },
+        {
+          "prompt": "What triggered the broad civic backlash mentioned at the end?",
+          "options": [
+            "Repeated failures to reform outdated statutes",
+            "Excessive speed in approving infrastructure permits",
+            "Strict international regulation of digital corridors"
+          ],
+          "answer": "Repeated failures to reform outdated statutes"
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El texto integra inversión locativa (**At the center... lies**, **Behind... lurked**, **Beyond... lie**, **From... came**) con inversión aditiva y negativa (**neither... nor**, **Not only... but also**).",
+    "grammar": "c1-place-adverbial-locative-inversion",
+    "vocab": "backlash"
   }
 ]

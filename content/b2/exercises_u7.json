@@ -86,7 +86,176 @@
     "grammar": null,
     "vocab": "forecast"
   },
-
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 6,
+    "type": "fill_blank",
+    "prompt": "Completa la proyección sobre la red eléctrica en un horario futuro concreto.",
+    "content": {
+      "sentence": "At midnight tonight, automated substations ___ surplus wind energy into the regional grid.",
+      "hint": "acción en desarrollo a medianoche usando Future Continuous",
+      "options": ["will be feeding", "feed", "have fed", "were feeding"]
+    },
+    "answer": "will be feeding",
+    "accepted_answers": ["'ll be feeding"],
+    "explanation_md": "Con la referencia puntual **At midnight tonight**, el **Future Continuous** (**will be feeding**) describe la actividad en marcha en ese momento.",
+    "grammar": "b2-future-continuous",
+    "vocab": "grid"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 7,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar faltante en esta oración en Future Continuous.",
+    "content": {
+      "incorrect_sentence": "Next quarter, the new routing algorithm will running across all regional hubs.",
+      "hint": "Después de 'will', siempre necesitas el auxiliar 'be' antes del verbo en '-ing'."
+    },
+    "answer": "Next quarter, the new routing algorithm will be running across all regional hubs.",
+    "accepted_answers": [
+      "Next quarter, the new routing algorithm'll be running across all regional hubs."
+    ],
+    "explanation_md": "La estructura del **Future Continuous** es **will + be + verbo-ing** (**will be running**); omitir **be** es un error gramatical grave.",
+    "grammar": "b2-future-continuous",
+    "vocab": "algorithm"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 8,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés proyectando una acción en curso: La empresa estará desplegando sensores inteligentes por toda la planta el mes que viene.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La empresa estará desplegando sensores inteligentes por toda la planta el mes que viene."
+    },
+    "answer": "The company will be deploying smart sensors across the plant next month.",
+    "accepted_answers": [
+      "The company'll be deploying smart sensors across the plant next month.",
+      "The firm will be deploying smart sensors across the plant next month.",
+      "The company will be deploying smart sensors throughout the plant next month."
+    ],
+    "explanation_md": "Usamos **will be deploying** para expresar una operación planificada que estará en desarrollo durante el próximo mes.",
+    "grammar": "b2-future-continuous",
+    "vocab": "deploy"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 9,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la pregunta cortés sobre el uso del ancho de banda.",
+    "content": {
+      "audio_text": "Will the support team be monitoring network bandwidth during tonight's migration?",
+      "audio_asset_id": null,
+      "hint": "Pregunta en Future Continuous: Will + sujeto + be + monitoring..."
+    },
+    "answer": "Will the support team be monitoring network bandwidth during tonight's migration?",
+    "accepted_answers": [],
+    "explanation_md": "Las preguntas con **Will + sujeto + be + -ing** permiten consultar con cortesía qué tareas estarán en curso en un horario dado.",
+    "grammar": "b2-future-continuous",
+    "vocab": "bandwidth"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 10,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para describir el funcionamiento continuo de un sensor.",
+    "content": {
+      "words": ["gathering", "traffic", "be", "data", "will", "Sensors", "real-time"],
+      "translation": "Los sensores estarán recopilando datos de tráfico en tiempo real."
+    },
+    "answer": "Sensors will be gathering real-time traffic data",
+    "accepted_answers": [],
+    "explanation_md": "El orden natural en afirmativa es **sujeto + will be + verbo-ing + objeto** (**Sensors will be gathering...**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "sensor"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 11,
+    "type": "listen_choose",
+    "prompt": "Escucha el boletín meteorológico y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Weather buoys will be transmitting ocean readings every ten minutes throughout the storm.",
+      "options": [
+        "Weather buoys will be transmitting ocean readings every ten minutes throughout the storm.",
+        "Weather buoys had transmitted ocean readings every ten hours before the storm.",
+        "Weather buoys will transmit ocean readings only once after the storm."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Weather buoys will be transmitting ocean readings every ten minutes throughout the storm.",
+    "accepted_answers": [],
+    "explanation_md": "**Will be transmitting ... throughout the storm** describe una acción continua prevista durante todo un intervalo futuro.",
+    "grammar": "b2-future-continuous",
+    "vocab": "transmit"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 12,
+    "type": "rephrase",
+    "prompt": "Reescribe la pregunta con un tono más diplomático usando la palabra clave en mayúsculas (comienza con 'Will...'):",
+    "content": {
+      "original_sentence": "Do you plan to deploy the server update at midnight?",
+      "keyword": "BE"
+    },
+    "answer": "Will you be deploying the server update at midnight?",
+    "accepted_answers": [
+      "Will you be deploying the server update at midnight"
+    ],
+    "explanation_md": "Cambiar *Do you plan to deploy...?* por **Will you be deploying...? ** consulta los planes de forma cortés sin sonar exigente.",
+    "grammar": "b2-future-continuous",
+    "vocab": "deploy"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el error en esta pregunta cortés sobre planes inmediatos.",
+    "content": {
+      "incorrect_sentence": "Will you using the cutting-edge scanner when I arrive at two?",
+      "hint": "Falta el verbo 'be' después del sujeto 'you'."
+    },
+    "answer": "Will you be using the cutting-edge scanner when I arrive at two?",
+    "accepted_answers": [],
+    "explanation_md": "En preguntas en **Future Continuous**, el orden es **Will + sujeto + be + verbo-ing** (**Will you be using...?**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "cutting-edge"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No me llames a las tres; estaré probando la red eléctrica con los ingenieros.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No me llames a las tres; estaré probando la red eléctrica con los ingenieros."
+    },
+    "answer": "Don't call me at three; I will be testing the power grid with the engineers.",
+    "accepted_answers": [
+      "Do not call me at three; I will be testing the power grid with the engineers.",
+      "Don't call me at three; I'll be testing the power grid with the engineers.",
+      "Don't call me at 3; I will be testing the power grid with the engineers."
+    ],
+    "explanation_md": "Justificamos por qué no estaremos disponibles a una hora exacta usando **I will be testing** (**Future Continuous**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "grid"
+  },
+  {
+    "lesson_slug": "b2-u7-l1",
+    "position": 15,
+    "type": "fill_blank",
+    "prompt": "Elige la forma adecuada para preguntar con tacto sobre el uso futuro de una herramienta.",
+    "content": {
+      "sentence": "___ the lab's new algorithm later this afternoon, or can I run a simulation?",
+      "hint": "consulta cortés sobre planes ya previstos",
+      "options": ["Will you be using", "Have you used", "Did you use", "Are you used"]
+    },
+    "answer": "Will you be using",
+    "accepted_answers": [],
+    "explanation_md": "**Will you be using...?** es la fórmula estándar en inglés B2 para preguntar si alguien ocupará un recurso sin presionarlo.",
+    "grammar": "b2-future-continuous",
+    "vocab": "algorithm"
+  },
   {
     "lesson_slug": "b2-u7-l2",
     "position": 1,
@@ -171,7 +340,182 @@
     "grammar": "b2-future-perfect-simple-continuous",
     "vocab": "milestone"
   },
-
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Empareja cada término técnico de transición industrial con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "emission", "es": "emisión (de gases)" },
+        { "en": "retrofit", "es": "reacondicionar tecnológicamente" },
+        { "en": "decarbonize", "es": "descarbonizar" },
+        { "en": "prototype", "es": "prototipo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Vocabulario clave para describir metas de ingeniería, sostenibilidad e innovación.",
+    "grammar": null,
+    "vocab": "emission"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 7,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar una meta completada antes del viernes.",
+    "content": {
+      "words": ["prototypes", "Friday", "tested", "three", "will", "before", "Engineers", "have"],
+      "translation": "Los ingenieros habrán probado tres prototipos antes del viernes."
+    },
+    "answer": "Engineers will have tested three prototypes before Friday",
+    "accepted_answers": [],
+    "explanation_md": "**Will have + participio** (**will have tested**) expresa una cantidad o meta concluida antes de una fecha límite.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "prototype"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 8,
+    "type": "listen_choose",
+    "prompt": "Escucha el informe de producto y selecciona la oración exacta.",
+    "content": {
+      "audio_text": "By the third quarter, the updated model will have exceeded every industry benchmark.",
+      "options": [
+        "By the third quarter, the updated model will have exceeded every industry benchmark.",
+        "In the third quarter, the updated model exceeded every industry benchmark.",
+        "By the third quarter, the updated model will be exceeding every industry benchmark."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "By the third quarter, the updated model will have exceeded every industry benchmark.",
+    "accepted_answers": [],
+    "explanation_md": "**By the third quarter** se combina naturalmente con **Future Perfect Simple** (**will have exceeded**) para destacar un logro cumplido.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "benchmark"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la oración con Future Perfect para expresar una puesta en servicio completada.",
+    "content": {
+      "sentence": "By next autumn, the port authority ___ two offshore wind arrays.",
+      "hint": "meta concluida antes del próximo otoño",
+      "options": ["will have commissioned", "is commissioning", "commissioned", "will be commission"]
+    },
+    "answer": "will have commissioned",
+    "accepted_answers": ["'ll have commissioned"],
+    "explanation_md": "**Commission** aquí significa poner en servicio una infraestructura; con **By next autumn**, corresponde **will have commissioned**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "commission"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el auxiliar faltante en el Future Perfect de esta oración.",
+    "content": {
+      "incorrect_sentence": "By the time the treaty takes effect, the region will decarbonized its steel mills.",
+      "hint": "Entre 'will' y el participio pasado falta 'have'."
+    },
+    "answer": "By the time the treaty takes effect, the region will have decarbonized its steel mills.",
+    "accepted_answers": [
+      "By the time the treaty takes effect, the region'll have decarbonized its steel mills."
+    ],
+    "explanation_md": "El **Future Perfect Simple** siempre requiere **will + have + participio** (**will have decarbonized**).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "decarbonize"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 11,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Para fin de año, habremos reacondicionado todas las escuelas del distrito.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Para fin de año, habremos reacondicionado todas las escuelas del distrito."
+    },
+    "answer": "By the end of the year, we will have retrofitted all the schools in the district.",
+    "accepted_answers": [
+      "By the end of the year, we'll have retrofitted all the schools in the district.",
+      "By year end, we will have retrofitted all the schools in the district.",
+      "By the end of the year we will have retrofitted every school in the district."
+    ],
+    "explanation_md": "**By the end of the year** introduce la fecha límite y **will have retrofitted** expresa la obra concluida para entonces.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "retrofit"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una meta ambiental con fecha límite.",
+    "content": {
+      "words": ["emissions", "2035", "will", "factories", "cut", "carbon", "have", "By"],
+      "translation": "Para 2035, las fábricas habrán reducido las emisiones de carbono."
+    },
+    "answer": "By 2035 factories will have cut carbon emissions",
+    "accepted_answers": ["By 2035, factories will have cut carbon emissions"],
+    "explanation_md": "El participio de *cut* es **cut**, formando **will have cut** tras la referencia temporal **By 2035**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "emission"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 13,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando el logro completado antes del plazo con la palabra clave en mayúsculas (comienza con 'The lab...'):",
+    "content": {
+      "original_sentence": "The lab intends to publish the new benchmark before Monday.",
+      "keyword": "BY"
+    },
+    "answer": "The lab will have published the new benchmark by Monday.",
+    "accepted_answers": [
+      "The lab'll have published the new benchmark by Monday."
+    ],
+    "explanation_md": "Sustituimos *intends to publish ... before Monday* por **will have published ... by Monday** para enfatizar el resultado terminado.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "benchmark"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha la pregunta sobre logística verde y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "How much heavy freight will the rail network have decarbonized by 2040?",
+      "options": [
+        "How much heavy freight will the rail network have decarbonized by 2040?",
+        "How many heavy freight did the rail network decarbonize in 2040?",
+        "How much heavy freight will the rail network be decarbonizing since 2040?"
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "How much heavy freight will the rail network have decarbonized by 2040?",
+    "accepted_answers": [],
+    "explanation_md": "Las preguntas con *How much...?* que consultan volumen completado antes de una fecha usan **will + sujeto + have + participio**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "decarbonize"
+  },
+  {
+    "lesson_slug": "b2-u7-l2",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración completa combinando 'by the time' y Future Perfect.",
+    "content": {
+      "audio_text": "By the time investors arrive, we will have built a working prototype.",
+      "audio_asset_id": null,
+      "hint": "Present Simple tras 'By the time', Future Perfect en la cláusula principal"
+    },
+    "answer": "By the time investors arrive, we will have built a working prototype.",
+    "accepted_answers": [
+      "By the time investors arrive, we'll have built a working prototype."
+    ],
+    "explanation_md": "Observa el contraste obligatorio: **arrive** (Present Simple en la cláusula temporal) y **will have built** (Future Perfect en la principal).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "prototype"
+  },
   {
     "lesson_slug": "b2-u7-l3",
     "position": 1,
@@ -268,24 +612,728 @@
   {
     "lesson_slug": "b2-u7-l3",
     "position": 5,
-    "type": "writing_prompt",
-    "prompt": "Escribe una columna de visión a diez años (80–140 palabras) sobre cómo cambiará tu profesión, tu ciudad o la educación para 2036: describe qué estará haciendo la gente día a día, qué metas se habrán cumplido y cuánto tiempo llevarás tú desarrollando alguna habilidad.",
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Para 2035, la energía solar habrá superado al carbón en la mayoría de las redes.",
     "content": {
-      "rubric_focus": [
-        "Contraste claro entre Future Continuous (will be doing), Future Perfect (will have done) y Future Perfect Continuous (will have been doing)",
-        "Uso correcto de 'by', 'within' o 'by the time + Present Simple'",
-        "Vocabulario B2 (milestone, phase out, obsolete, cutting-edge, surpass, in the long run)",
-        "Organización lógica y convincente"
-      ],
-      "min_words": 80,
-      "max_words": 140,
-      "target_level": "B2",
-      "sample_answer": "By 2036, urban mobility in my city will have undergone a remarkable transition. Municipal authorities will have phased out noisy diesel buses, and electric trams will have surpassed private cars on major avenues. Every morning, commuters will be using unified smart passes across trains, ferries, and shared bikes at a seamless pace. By the time that milestone arrives, many paper ticket machines will have become completely obsolete. On a personal level, by 2036 I will have been practicing English and working in sustainable architecture for over a decade, helping neighborhoods save energy in the long run."
+      "direction": "es-en",
+      "source_text": "Para 2035, la energía solar habrá superado al carbón en la mayoría de las redes."
+    },
+    "answer": "By 2035, solar power will have surpassed coal on most grids.",
+    "accepted_answers": [
+      "By 2035, solar energy will have surpassed coal on most grids.",
+      "By 2035, solar power will have surpassed coal in most grids.",
+      "By 2035 solar power'll have surpassed coal on most grids."
+    ],
+    "explanation_md": "Combinamos **By 2035** con **Future Perfect Simple** (**will have surpassed**) para marcar el hito alcanzado antes de esa fecha.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "surpass"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 6,
+    "type": "match_pairs",
+    "prompt": "Une cada concepto sobre recursos y almacenamiento energético con su traducción.",
+    "content": {
+      "pairs": [
+        { "en": "geothermal", "es": "geotérmico" },
+        { "en": "deplete", "es": "agotar un recurso" },
+        { "en": "capacity", "es": "capacidad" },
+        { "en": "storage", "es": "almacenamiento" }
+      ]
     },
     "answer": null,
     "accepted_answers": [],
-    "explanation_md": "Excelente despliegue de **will have undergone / phased out / surpassed / become**, **will be using** y **will have been practicing**.",
+    "explanation_md": "Vocabulario esencial para comparar fuentes renovables y proyecciones de infraestructura.",
+    "grammar": null,
+    "vocab": "geothermal"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 7,
+    "type": "fill_blank",
+    "prompt": "Completa la escena futura en desarrollo sobre energía eólica marina.",
+    "content": {
+      "sentence": "This time next summer, technicians ___ the new offshore turbines along the coast.",
+      "hint": "acción en pleno desarrollo en un punto futuro",
+      "options": ["will be installing", "will have installed", "install", "have installed"]
+    },
+    "answer": "will be installing",
+    "accepted_answers": ["'ll be installing"],
+    "explanation_md": "**This time next summer** enfoca la escena en progreso, por lo que corresponde **Future Continuous** (**will be installing**).",
+    "grammar": "b2-future-continuous",
+    "vocab": "turbine"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y transcribe la oración sobre energía geotérmica y duración acumulada.",
+    "content": {
+      "audio_text": "By December, Iceland will have been generating geothermal electricity for decades.",
+      "audio_asset_id": null,
+      "hint": "Future Perfect Continuous: will have been generating..."
+    },
+    "answer": "By December, Iceland will have been generating geothermal electricity for decades.",
+    "accepted_answers": [],
+    "explanation_md": "Usamos **will have been generating ... for decades** para subrayar la continuidad ininterrumpida hasta el punto futuro (*By December*).",
     "grammar": "b2-future-perfect-simple-continuous",
-    "vocab": "surpass"
+    "vocab": "geothermal"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 9,
+    "type": "error_correction",
+    "prompt": "Corrige el aspecto verbal: aquí importa el resultado final del agotamiento del recurso, no la duración.",
+    "content": {
+      "incorrect_sentence": "If waste continues, the region will have been depleting its deep aquifers by 2040.",
+      "hint": "Para un resultado terminado antes de 2040, usa Future Perfect Simple ('will have + participio')."
+    },
+    "answer": "If waste continues, the region will have depleted its deep aquifers by 2040.",
+    "accepted_answers": [],
+    "explanation_md": "Verbos de culminación total como **deplete** (agotar por completo) requieren **Future Perfect Simple** (**will have depleted**), no la forma continua.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "deplete"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 10,
+    "type": "listen_choose",
+    "prompt": "Escucha el análisis de demanda eléctrica y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "During peak summer afternoons, battery hubs will be supplying extra capacity to hospitals.",
+      "options": [
+        "During peak summer afternoons, battery hubs will be supplying extra capacity to hospitals.",
+        "During peak summer afternoons, battery hubs had supplied extra capacity to hospitals.",
+        "After peak summer afternoons, battery hubs will have depleted extra capacity."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "During peak summer afternoons, battery hubs will be supplying extra capacity to hospitals.",
+    "accepted_answers": [],
+    "explanation_md": "**Will be supplying** describe una operación habitual prevista en el futuro durante las tardes de mayor consumo.",
+    "grammar": "b2-future-continuous",
+    "vocab": "capacity"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para formular una predicción sobre el costo del almacenamiento.",
+    "content": {
+      "words": ["have", "sharply", "costs", "storage", "will", "fallen", "Grid"],
+      "translation": "Los costos de almacenamiento en red habrán caído drásticamente."
+    },
+    "answer": "Grid storage costs will have fallen sharply",
+    "accepted_answers": [],
+    "explanation_md": "**Will have fallen** expresa un descenso ya consolidado en un horizonte futuro próximo.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "storage"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 12,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: La próxima semana a esta hora, el equipo estará inspeccionando la turbina principal.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "La próxima semana a esta hora, el equipo estará inspeccionando la turbina principal."
+    },
+    "answer": "This time next week, the team will be inspecting the main turbine.",
+    "accepted_answers": [
+      "This time next week, the team'll be inspecting the main turbine.",
+      "Next week at this time, the team will be inspecting the main turbine."
+    ],
+    "explanation_md": "La expresión **This time next week** pide **Future Continuous** (**will be inspecting**) para situarnos dentro de la acción en curso.",
+    "grammar": "b2-future-continuous",
+    "vocab": "turbine"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 13,
+    "type": "fill_blank",
+    "prompt": "Elige el tiempo que enfatiza quince años seguidos de ampliación hasta 2030.",
+    "content": {
+      "sentence": "By 2030, our plant ___ its wind capacity for fifteen straight years.",
+      "hint": "duración acumulada hasta un límite futuro",
+      "options": ["will have been expanding", "will be expanding", "has been expanding", "expands"]
+    },
+    "answer": "will have been expanding",
+    "accepted_answers": ["'ll have been expanding"],
+    "explanation_md": "La combinación **By 2030 + for fifteen straight years** exige **Future Perfect Continuous** (**will have been expanding**).",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "capacity"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 14,
+    "type": "listen_choose",
+    "prompt": "Escucha el pronóstico comunitario y elige la frase exacta.",
+    "content": {
+      "audio_text": "Within five years, rural cooperatives will be operating their own renewable microgrids.",
+      "options": [
+        "Within five years, rural cooperatives will be operating their own renewable microgrids.",
+        "Within five years, rural cooperatives were operating their own renewable microgrids.",
+        "Five years ago, rural cooperatives will have operated their own renewable microgrids."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Within five years, rural cooperatives will be operating their own renewable microgrids.",
+    "accepted_answers": [],
+    "explanation_md": "**Will be operating** presenta esa realidad cotidiana como algo ya en funcionamiento dentro de cinco años.",
+    "grammar": "b2-future-continuous",
+    "vocab": "renewable"
+  },
+  {
+    "lesson_slug": "b2-u7-l3",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la conclusión sobre el almacenamiento energético a largo plazo.",
+    "content": {
+      "audio_text": "By the end of the decade, clean storage will have paid off in the long run.",
+      "audio_asset_id": null,
+      "hint": "Future Perfect Simple + 'in the long run'"
+    },
+    "answer": "By the end of the decade, clean storage will have paid off in the long run.",
+    "accepted_answers": [],
+    "explanation_md": "**Pay off** significa dar frutos o resultar rentable; con **By the end of the decade**, se emplea **will have paid off**.",
+    "grammar": "b2-future-perfect-simple-continuous",
+    "vocab": "in the long run"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la estructura adecuada para un lanzamiento espacial programado oficialmente.",
+    "content": {
+      "sentence": "The weather satellite ___ enter polar orbit early tomorrow morning.",
+      "hint": "evento previsto según calendario oficial",
+      "options": ["is due to", "is on the verge", "is about", "due to"]
+    },
+    "answer": "is due to",
+    "accepted_answers": [],
+    "explanation_md": "**Be due to + infinitivo** expresa que un evento está programado en agenda u horario oficial; *about* necesita *to* y *on the verge* necesita *of + -ing*.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "satellite"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 2,
+    "type": "rephrase",
+    "prompt": "Reescribe indicando inminencia inmediata con la palabra clave en mayúsculas (comienza con 'The observatory...'):",
+    "content": {
+      "original_sentence": "The observatory will publish its findings at any moment now.",
+      "keyword": "ABOUT"
+    },
+    "answer": "The observatory is about to publish its findings.",
+    "accepted_answers": [
+      "The observatory's about to publish its findings."
+    ],
+    "explanation_md": "**Be about to + infinitivo** equivale a *estar a punto de* realizar una acción de forma inmediata.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "observatory"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar un hito científico inminente.",
+    "content": {
+      "words": ["building", "verge", "Researchers", "quantum", "chip", "the", "are", "of", "on", "a"],
+      "translation": "Los investigadores están al borde de construir un chip cuántico."
+    },
+    "answer": "Researchers are on the verge of building a quantum chip",
+    "accepted_answers": [],
+    "explanation_md": "La expresión **be on the verge of + verbo-ing** indica que se está muy cerca de lograr un hito importante.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "quantum"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 4,
+    "type": "listen_choose",
+    "prompt": "Escucha el parte de control de vuelo y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Flight controllers are about to receive live telemetry from the descending probe.",
+      "options": [
+        "Flight controllers are about to receive live telemetry from the descending probe.",
+        "Flight controllers were due to cancel live telemetry from the descending probe.",
+        "Flight controllers are on the verge to receive telemetry next year."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Flight controllers are about to receive live telemetry from the descending probe.",
+    "accepted_answers": [],
+    "explanation_md": "**Are about to receive** destaca que la recepción de la telemetría ocurrirá en cuestión de segundos o minutos.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "telemetry"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Relaciona cada término aeroespacial y científico con su significado en español.",
+    "content": {
+      "pairs": [
+        { "en": "payload", "es": "carga útil" },
+        { "en": "propulsion", "es": "propulsión" },
+        { "en": "calibrate", "es": "calibrar" },
+        { "en": "orbit", "es": "órbita u orbitar" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Léxico técnico frecuente en artículos de divulgación espacial y física aplicada.",
+    "grammar": null,
+    "vocab": "payload"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 6,
+    "type": "error_correction",
+    "prompt": "Corrige el régimen preposicional después de 'on the verge'.",
+    "content": {
+      "incorrect_sentence": "The mountain observatory is on the verge to detect a rare gravitational wave.",
+      "hint": "'On the verge' siempre va seguido de 'of + verbo-ing', nunca de 'to + infinitivo'."
+    },
+    "answer": "The mountain observatory is on the verge of detecting a rare gravitational wave.",
+    "accepted_answers": [],
+    "explanation_md": "La forma correcta es **be on the verge of + -ing / sustantivo** (**on the verge of detecting**).",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "observatory"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: Está previsto que el nuevo motor de propulsión pase las pruebas de vacío el viernes.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "Está previsto que el nuevo motor de propulsión pase las pruebas de vacío el viernes."
+    },
+    "answer": "The new propulsion engine is due to pass vacuum tests on Friday.",
+    "accepted_answers": [
+      "The new propulsion engine is due to undergo vacuum tests on Friday.",
+      "The new propulsion motor is due to pass vacuum tests on Friday."
+    ],
+    "explanation_md": "Traducimos *Está previsto que...* (según calendario técnico) con **is due to + infinitivo** (**is due to pass**).",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "propulsion"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre una calibración inminente.",
+    "content": {
+      "audio_text": "Technicians are about to calibrate the optical sensors before sunset.",
+      "audio_asset_id": null,
+      "hint": "are about to + verbo base"
+    },
+    "answer": "Technicians are about to calibrate the optical sensors before sunset.",
+    "accepted_answers": [],
+    "explanation_md": "**Are about to calibrate** indica que los técnicos están por iniciar el ajuste en este preciso instante.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "calibrate"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa la proyección futura con 'be set + infinitivo'.",
+    "content": {
+      "sentence": "The rocket is set ___ its scientific payload into low orbit next month.",
+      "hint": "'be set to' exige infinitivo con 'to'",
+      "options": ["to deliver", "delivering", "of delivering", "deliver"]
+    },
+    "answer": "to deliver",
+    "accepted_answers": [],
+    "explanation_md": "**Be set to + infinitivo** (*estar listo/encaminado a*) es muy habitual en noticias científicas y económicas.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "payload"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 10,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando cercanía a un gran avance con la palabra clave en mayúsculas (comienza con 'Engineers...'):",
+    "content": {
+      "original_sentence": "Engineers are very close to simulating the lunar landing in real time.",
+      "keyword": "VERGE"
+    },
+    "answer": "Engineers are on the verge of simulating the lunar landing in real time.",
+    "accepted_answers": [],
+    "explanation_md": "*Be very close to + -ing* se eleva al registro B2 con **be on the verge of + -ing** (**on the verge of simulating**).",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "simulate"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 11,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar una maniobra orbital programada.",
+    "content": {
+      "words": ["due", "cargo", "leave", "to", "The", "capsule", "is", "orbit"],
+      "translation": "Está previsto que la cápsula de carga abandone la órbita."
+    },
+    "answer": "The cargo capsule is due to leave orbit",
+    "accepted_answers": [],
+    "explanation_md": "**Is due to leave orbit** sigue la pauta fija **sujeto + be due to + verbo base**.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "orbit"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 12,
+    "type": "listen_choose",
+    "prompt": "Escucha la alerta del observatorio y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "Because a solar flare is imminent, the observatory is about to switch to backup power.",
+      "options": [
+        "Because a solar flare is imminent, the observatory is about to switch to backup power.",
+        "Because a solar flare was imminent, the observatory switched off backup power.",
+        "Although a solar flare is imminent, the observatory refuses to switch power."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Because a solar flare is imminent, the observatory is about to switch to backup power.",
+    "accepted_answers": [],
+    "explanation_md": "El adjetivo **imminent** refuerza la urgencia de **is about to switch** (acción inmediata).",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "imminent"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 13,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo que sigue a 'is due'.",
+    "content": {
+      "incorrect_sentence": "The orbital relay is due transmitting encrypted telemetry at noon.",
+      "hint": "La expresión es 'be due to + infinitivo', no '-ing'."
+    },
+    "answer": "The orbital relay is due to transmit encrypted telemetry at noon.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **be due**, siempre usamos **to + infinitivo** (**is due to transmit**) para expresar horarios o turnos previstos.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "telemetry"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: El lanzamiento es inminente; la tripulación está a punto de cerrar la escotilla.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "El lanzamiento es inminente; la tripulación está a punto de cerrar la escotilla."
+    },
+    "answer": "The launch is imminent; the crew is about to close the hatch.",
+    "accepted_answers": [
+      "The launch is imminent; the crew are about to close the hatch.",
+      "The launch is imminent; the crew is about to shut the hatch."
+    ],
+    "explanation_md": "**Is about to close** traduce con exactitud *está a punto de cerrar* en un contexto de acción inminente.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "imminent"
+  },
+  {
+    "lesson_slug": "b2-u7-l4",
+    "position": 15,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración sobre un avance cuántico inminente.",
+    "content": {
+      "audio_text": "Our institute is on the verge of validating a new quantum encryption standard.",
+      "audio_asset_id": null,
+      "hint": "on the verge of + verbo-ing"
+    },
+    "answer": "Our institute is on the verge of validating a new quantum encryption standard.",
+    "accepted_answers": [],
+    "explanation_md": "Observa que **of** rige gerundio (**validating**) dentro de **on the verge of**.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "quantum"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 1,
+    "type": "fill_blank",
+    "prompt": "Elige la forma que recalca la finalización total antes de estabilizar el sistema.",
+    "content": {
+      "sentence": "Once the router ___ the latest firmware, connection speeds will stabilize.",
+      "hint": "Present Perfect en cláusula temporal futura",
+      "options": ["has installed", "will install", "will have installed", "installed"]
+    },
+    "answer": "has installed",
+    "accepted_answers": ["installs"],
+    "explanation_md": "Con **once + Present Perfect** (**has installed**), subrayamos que la instalación debe quedar terminada antes de que mejore la velocidad; nunca va *will* tras *once*.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "firmware"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 2,
+    "type": "error_correction",
+    "prompt": "Corrige el tiempo verbal dentro de la cláusula temporal introducida por 'until'.",
+    "content": {
+      "incorrect_sentence": "Do not restart the server until the automated backup will have finished.",
+      "hint": "Nunca uses 'will' después de 'until' en referencia futura; usa Present Perfect."
+    },
+    "answer": "Do not restart the server until the automated backup has finished.",
+    "accepted_answers": [
+      "Don't restart the server until the automated backup has finished.",
+      "Do not restart the server until the automated backup finishes."
+    ],
+    "explanation_md": "En cláusulas con **until, once, as soon as, when**, sustituimos el futuro por **Present Perfect** (**has finished**) para enfatizar finalización.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "backup"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 3,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para indicar qué sucederá apenas terminen los diagnósticos.",
+    "content": {
+      "words": ["resume", "soon", "have", "passed", "we", "As", "as", "diagnostics", "will"],
+      "translation": "Tan pronto como los diagnósticos hayan pasado, reanudaremos."
+    },
+    "answer": "As soon as diagnostics have passed we will resume",
+    "accepted_answers": ["As soon as diagnostics have passed, we will resume"],
+    "explanation_md": "**As soon as + Present Perfect** (**have passed**) + **will + base** marca una secuencia técnica estricta.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "diagnostic"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 4,
+    "type": "rephrase",
+    "prompt": "Une ambas ideas con una cláusula temporal en Present Perfect usando la palabra clave en mayúsculas (comienza con 'Once...'):",
+    "content": {
+      "original_sentence": "First we must test the security patch completely; then we will release it.",
+      "keyword": "ONCE"
+    },
+    "answer": "Once we have tested the security patch completely, we will release it.",
+    "accepted_answers": [
+      "Once we've tested the security patch completely, we will release it."
+    ],
+    "explanation_md": "**Once we have tested...** reemplaza la idea secuencial de *First we must test...; then...* en un solo periodo elegante.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "patch"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 5,
+    "type": "match_pairs",
+    "prompt": "Conecta cada término de soporte e infraestructura digital con su significado.",
+    "content": {
+      "pairs": [
+        { "en": "outage", "es": "apagón o corte de servicio" },
+        { "en": "latency", "es": "latencia o demora de red" },
+        { "en": "firmware", "es": "microprograma interno" },
+        { "en": "backup", "es": "copia de respaldo" }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "Términos indispensables en operaciones de sistemas, redes y ciberseguridad.",
+    "grammar": null,
+    "vocab": "outage"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 6,
+    "type": "listen_choose",
+    "prompt": "Escucha la previsión de red y selecciona la transcripción exacta.",
+    "content": {
+      "audio_text": "After the undersea cable is repaired, regional latency is set to drop dramatically.",
+      "options": [
+        "After the undersea cable is repaired, regional latency is set to drop dramatically.",
+        "Before the undersea cable is repaired, regional latency dropped dramatically.",
+        "After the undersea cable will be repaired, regional latency is due to rise."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "After the undersea cable is repaired, regional latency is set to drop dramatically.",
+    "accepted_answers": [],
+    "explanation_md": "**Is set to drop** expresa una consecuencia futura altamente probable según las previsiones técnicas.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "latency"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 7,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés usando Present Perfect en la cláusula temporal: En cuanto el sistema haya autenticado tu identidad, podrás descargar los registros.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "En cuanto el sistema haya autenticado tu identidad, podrás descargar los registros."
+    },
+    "answer": "As soon as the system has authenticated your identity, you will be able to download the logs.",
+    "accepted_answers": [
+      "As soon as the system has authenticated your identity, you can download the logs.",
+      "As soon as the system has authenticated your identity, you'll be able to download the logs.",
+      "As soon as the system has authenticated your identity, you will be able to download the records."
+    ],
+    "explanation_md": "**As soon as + has authenticated** exige completar la verificación antes de habilitar la descarga.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "authenticate"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 8,
+    "type": "dictation",
+    "prompt": "Escucha y escribe la oración con 'after + Present Perfect'.",
+    "content": {
+      "audio_text": "After engineers have reconfigured the firewall, traffic will route normally.",
+      "audio_asset_id": null,
+      "hint": "After + sujeto + have reconfigured..."
+    },
+    "answer": "After engineers have reconfigured the firewall, traffic will route normally.",
+    "accepted_answers": [],
+    "explanation_md": "Tras **After**, usar **have reconfigured** recalca que el cambio debe estar terminado por completo antes de reanudar el tráfico.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "reconfigure"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 9,
+    "type": "fill_blank",
+    "prompt": "Completa el comunicado de restablecimiento de servicio programado.",
+    "content": {
+      "sentence": "Following the morning outage, the billing portal ___ go back online at four.",
+      "hint": "horario previsto oficialmente",
+      "options": ["is due to", "has been due", "is on the verge", "will due to"]
+    },
+    "answer": "is due to",
+    "accepted_answers": [],
+    "explanation_md": "**Is due to go back online at four** comunica la hora oficial programada para restablecer el portal.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "outage"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 10,
+    "type": "error_correction",
+    "prompt": "Corrige el verbo en la cláusula temporal introducida por 'until'.",
+    "content": {
+      "incorrect_sentence": "We won't unlock the vault until the audit script will validate every signature.",
+      "hint": "Cambia 'will validate' por Present Perfect ('has validated')."
+    },
+    "answer": "We won't unlock the vault until the audit script has validated every signature.",
+    "accepted_answers": [
+      "We will not unlock the vault until the audit script has validated every signature.",
+      "We won't unlock the vault until the audit script validates every signature."
+    ],
+    "explanation_md": "Después de **until**, no empleamos *will*; usamos **has validated** para subrayar la condición previa cumplida al 100%.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "validate"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 11,
+    "type": "rephrase",
+    "prompt": "Reescribe expresando que la acción ocurrirá en cuestión de segundos con la palabra clave en mayúsculas (comienza con 'Analysts...'):",
+    "content": {
+      "original_sentence": "Analysts will finish decoding the intercepted telemetry any second now.",
+      "keyword": "ABOUT"
+    },
+    "answer": "Analysts are about to finish decoding the intercepted telemetry.",
+    "accepted_answers": [],
+    "explanation_md": "**Are about to finish decoding** condensa *will finish ... any second now* con total naturalidad.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "decode"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 12,
+    "type": "word_order",
+    "prompt": "Ordena las palabras para anunciar el lanzamiento programado de un parche.",
+    "content": {
+      "words": ["patch", "tonight", "deploy", "to", "is", "emergency", "set", "The"],
+      "translation": "El parche de emergencia está programado para desplegarse esta noche."
+    },
+    "answer": "The emergency patch is set to deploy tonight",
+    "accepted_answers": [],
+    "explanation_md": "**Is set to deploy** funciona como equivalente formal de *is ready/expected to deploy* en avisos técnicos.",
+    "grammar": "b2-be-due-to-about-to-on-the-verge",
+    "vocab": "patch"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 13,
+    "type": "listen_choose",
+    "prompt": "Escucha el protocolo de recuperación y elige la transcripción exacta.",
+    "content": {
+      "audio_text": "Once the remote diagnostic has cleared the fault, technicians will restore power.",
+      "options": [
+        "Once the remote diagnostic has cleared the fault, technicians will restore power.",
+        "Once the remote diagnostic will clear the fault, technicians restored power.",
+        "Until the remote diagnostic cleared the fault, technicians restore power."
+      ],
+      "audio_asset_id": null
+    },
+    "answer": "Once the remote diagnostic has cleared the fault, technicians will restore power.",
+    "accepted_answers": [],
+    "explanation_md": "**Once ... has cleared** garantiza que el diagnóstico haya concluido antes de restablecer el suministro.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "diagnostic"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 14,
+    "type": "translate_write",
+    "prompt": "Traduce al inglés: No apagues la terminal hasta que el script haya validado la copia de respaldo.",
+    "content": {
+      "direction": "es-en",
+      "source_text": "No apagues la terminal hasta que el script haya validado la copia de respaldo."
+    },
+    "answer": "Don't turn off the terminal until the script has validated the backup.",
+    "accepted_answers": [
+      "Do not turn off the terminal until the script has validated the backup.",
+      "Don't shut down the terminal until the script has validated the backup.",
+      "Do not shut down the terminal until the script has validated the backup."
+    ],
+    "explanation_md": "**Until + the script has validated** refleja fielmente el subjuntivo español *hasta que haya validado* sin usar *will*.",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "validate"
+  },
+  {
+    "lesson_slug": "b2-u7-l5",
+    "position": 15,
+    "type": "reading_comprehension",
+    "prompt": "Lee el reporte de incidentes de un centro de datos y responde las preguntas.",
+    "content": {
+      "passage_md": "At 03:14 UTC, a regional power **outage** forced our primary cloud cluster offline. Within ten minutes, engineers started running a full **diagnostic** and began to **decode** error logs from the storage nodes. According to the operations chief, the cluster **is due to** resume normal traffic at 07:00, though engineers **are on the verge of** isolating a subtle **firmware** bug that spiked network **latency** earlier this week. Meanwhile, clients should keep emergency mode active **until** the team **has reconfigured** the load balancers and **has validated** every encrypted **backup**. **Once** the security **patch** **has passed** final testing, administrators will **authenticate** user sessions smoothly again.",
+      "questions": [
+        {
+          "prompt": "When can clients safely turn off emergency mode?",
+          "options": [
+            "Only after the team finishes reconfiguring load balancers and validating every backup.",
+            "Immediately at 03:14 UTC before any diagnostic begins.",
+            "As soon as the firmware bug increases network latency."
+          ],
+          "answer": "Only after the team finishes reconfiguring load balancers and validating every backup."
+        },
+        {
+          "prompt": "Why does the operations chief say the cluster 'is due to resume normal traffic at 07:00'?",
+          "options": [
+            "Because 07:00 is the officially scheduled target time for restoration.",
+            "Because traffic resumed yesterday at 07:00.",
+            "Because no outage actually occurred."
+          ],
+          "answer": "Because 07:00 is the officially scheduled target time for restoration."
+        },
+        {
+          "prompt": "What tense follows 'Once' in the final sentence, and why?",
+          "options": [
+            "Present Perfect ('has passed'), to stress that testing must be fully completed first.",
+            "Future Simple ('will pass'), because the event is in the future.",
+            "Past Continuous ('was passing'), to describe an interrupted action."
+          ],
+          "answer": "Present Perfect ('has passed'), to stress that testing must be fully completed first."
+        }
+      ]
+    },
+    "answer": null,
+    "accepted_answers": [],
+    "explanation_md": "El reporte integra **until / once + Present Perfect** (**has reconfigured, has validated, has passed**) con futuro programado e inminente (**is due to, are on the verge of**).",
+    "grammar": "b2-future-time-clauses-present-perfect",
+    "vocab": "decode"
   }
 ]
