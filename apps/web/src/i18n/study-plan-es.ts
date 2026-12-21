@@ -1,0 +1,83 @@
+export const studyPlanEs = {
+  pageTitle: 'Plan de estudio',
+  pageSubtitle:
+    'Elige tus días, tu horario de recordatorio y cuánto tiempo quieres estudiar con tu cronómetro.',
+  navButtonLabel: 'Plan de estudio y cronómetro',
+  summaryPill: (minutes: number, daysSummary: string) =>
+    `${daysSummary} · ${minutes} min`,
+  daysQuestion: '¿En qué días de la semana te gustaría estudiar?',
+  dayPresets: {
+    all: 'Todos los días',
+    weekdays: 'Lun a vie',
+    weekends: 'Fines de semana',
+  },
+  timeQuestion: '¿A qué hora del día quieres estudiar?',
+  hourLabel: 'Hora',
+  minuteLabel: 'Minutos',
+  increaseHour: 'Subir una hora',
+  decreaseHour: 'Bajar una hora',
+  increaseMinute: 'Subir 5 minutos',
+  decreaseMinute: 'Bajar 5 minutos',
+  timeInfoLabel: 'Información sobre la hora y zona horaria',
+  timeInfoBody: (timezone: string) =>
+    `Usaremos tu zona horaria (${timezone}) para enviar el recordatorio en un margen de hasta 15 minutos desde la hora elegida.`,
+  durationQuestion: '¿Cuánto tiempo quieres estudiar en cada sesión?',
+  durationHelper:
+    'Este tiempo configura tu cronómetro personal de estudio en toda la app.',
+  durationCustomLabel: 'Minutos personalizados (5 a 180)',
+  durationMinutesSuffix: 'min',
+  timezoneLabel: 'Zona horaria',
+  notificationsCard: {
+    title: 'Notificaciones',
+    description: 'Recibir notificaciones para recordarme cuándo estudiar',
+    statusActive: 'Activadas en este dispositivo',
+    statusPaused: 'Desactivadas',
+    statusBlocked: 'Permiso bloqueado en el navegador',
+    statusUnsupported: 'No compatible en este navegador',
+    statusMissingVapid: 'Falta configurar claves push en el servidor',
+    statusIosInstall: 'Requiere instalar la app en tu iPhone',
+    testButton: 'Probar notificación en este dispositivo',
+    testingButton: 'Enviando prueba...',
+    iosHint:
+      'En iPhone/iPad: abre Compartir → «Agregar a inicio» y entra desde el icono instalado para recibir avisos.',
+  },
+  guestBanner: {
+    title: 'Tu cronómetro ya funciona en este dispositivo',
+    description:
+      'Inicia sesión para guardar tu plan en la nube y recibir recordatorios push en tu celular.',
+    cta: 'Iniciar sesión',
+  },
+  savePlanCta: 'Guardar plan de estudio',
+  savingPlanCta: 'Guardando plan...',
+  savePlanSuccess: 'Plan de estudio guardado.',
+  savePlanLocalOnly: 'Plan guardado en este dispositivo.',
+  validationNoDays:
+    'Elige al menos un día para recibir recordatorios o desactiva las notificaciones.',
+  timer: {
+    title: 'Cronómetro de estudio',
+    subtitleCountdown: 'Cuenta regresiva según tu plan de estudio',
+    subtitleStopwatch: 'Cronómetro progresivo con meta diaria',
+    modeCountdown: 'Cuenta regresiva',
+    modeStopwatch: 'Cronómetro libre',
+    statusIdle: 'Listo para empezar',
+    statusRunning: 'Estudiando ahora',
+    statusPaused: 'En pausa',
+    statusCompleted: '¡Meta completada!',
+    goalLabel: (minutes: number) => `Meta de sesión: ${minutes} min`,
+    studiedTodayLabel: (minutes: number) => `Hoy acumulaste: ${minutes} min`,
+    start: 'Iniciar',
+    resume: 'Reanudar',
+    pause: 'Pausar',
+    reset: 'Reiniciar',
+    pinFloating: 'Mostrar barra flotante',
+    hideFloating: 'Ocultar barra flotante',
+    openPlan: 'Abrir plan',
+    syncPlanDuration: (minutes: number) => `Usar ${minutes} min del plan`,
+    completedTitle: '¡Cumpliste tu meta de tiempo!',
+    completedBody: (minutes: number) =>
+      `Completaste ${minutes} minutos de estudio enfocado. Puedes reiniciar o seguir practicando.`,
+    pushDoneTitle: '¡Tiempo de estudio cumplido!',
+    pushDoneBody: (minutes: number) =>
+      `Completaste tu sesión de ${minutes} min en Duolanguage.`,
+  },
+} as const;

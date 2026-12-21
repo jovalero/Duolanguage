@@ -17,6 +17,7 @@ import {
   NotebookPen,
   Settings,
   Ticket,
+  Timer,
   User,
   UserPlus,
   type LucideIcon,
@@ -466,9 +467,27 @@ export function AppNavigation({
                       dailyGoalPct
                     )}
                   </p>
+                  <Link
+                    href="/plan"
+                    onClick={() => setGoalPopoverOpen(false)}
+                    className="mt-3 inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                  >
+                    <Timer aria-hidden="true" className="h-4 w-4" />
+                    <span>Plan de estudio y cronómetro</span>
+                  </Link>
                 </div>
               ) : null}
             </div>
+
+            {/* Quick Study Plan & Timer link */}
+            <Link
+              href="/plan"
+              aria-label="Plan de estudio y cronómetro"
+              title="Plan de estudio y cronómetro"
+              className="hidden h-11 w-11 items-center justify-center rounded-xl text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 sm:inline-flex"
+            >
+              <Timer aria-hidden="true" className="h-5 w-5" />
+            </Link>
 
             {/* Dark/Light Theme Quick Toggle */}
             <ThemeToggleButton />
@@ -534,6 +553,19 @@ export function AppNavigation({
                       >
                         <User aria-hidden="true" className="h-4 w-4 text-slate-500" />
                         <span>{accountEs.menu.profile}</span>
+                      </Link>
+
+                      <Link
+                        role="menuitem"
+                        href="/plan"
+                        onClick={() => setAccountMenuOpen(false)}
+                        className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-emerald-600"
+                      >
+                        <Timer
+                          aria-hidden="true"
+                          className="h-4 w-4 text-slate-500"
+                        />
+                        <span>Plan de estudio</span>
                       </Link>
 
                       <Link

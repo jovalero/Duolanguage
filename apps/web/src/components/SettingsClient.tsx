@@ -22,6 +22,10 @@ import {
 import { LEVEL_CODES, type LevelCode } from '@duolanguage/shared';
 import { createClient } from '@/lib/supabase/client';
 import { testEnglishVoice } from '@/lib/audio';
+import {
+  subscribeToStudyPush,
+  unsubscribeFromStudyPush,
+} from '@/lib/push-notifications';
 import { clearUserLocalData } from '@/lib/account';
 import {
   applyAccessibilityPreferences,
@@ -795,6 +799,23 @@ export function SettingsClient(props: SettingsClientProps) {
                 </div>
 
                 <div className="rounded-2xl border border-slate-200 p-4 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2.5">
+                    <div className="min-w-0">
+                      <p className="text-xs font-extrabold text-emerald-900">
+                        Plan de estudio, días y cronómetro
+                      </p>
+                      <p className="text-[11px] text-emerald-800">
+                        Elige tus días de la semana, minuto exacto, notificaciones push en el celular y duración del cronómetro.
+                      </p>
+                    </div>
+                    <Link
+                      href="/plan"
+                      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl bg-emerald-600 px-3 py-2 text-xs font-bold text-white transition hover:bg-emerald-700"
+                    >
+                      Abrir Plan de estudio
+                    </Link>
+                  </div>
+
                   <label className="flex min-h-11 cursor-pointer items-center justify-between gap-3">
                     <div>
                       <span className="flex items-center gap-1.5 text-sm font-bold text-slate-800">
@@ -808,7 +829,25 @@ export function SettingsClient(props: SettingsClientProps) {
                     <input
                       type="checkbox"
                       checked={reminderEnabled}
-                      onChange={(e) => setReminderEnabled(e.target.checked)}
+                      onChange={(e) => {
+                        const next = e.target.checked;
+                        if (next) {
+                          void subscribeToStudyPush().then((res) => {
+                            if (res.ok) {
+                              setReminderEnabled(true);
+                            } else {
+                              setReminderEnabled(false);
+                              setStatusMsg({
+                                type: 'err',
+                                text: res.message,
+                              });
+                            }
+                          });
+                        } else {
+                          setReminderEnabled(false);
+                          void unsubscribeFromStudyPush();
+                        }
+                      }}
                       className="h-5 w-5 rounded accent-emerald-600"
                     />
                   </label>

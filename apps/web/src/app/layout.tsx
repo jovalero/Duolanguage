@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { GlobalStudyRuntime } from '@/components/GlobalStudyRuntime';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -64,6 +65,7 @@ export default function RootLayout({
       <body className="min-h-dvh bg-slate-50 font-sans text-slate-900 antialiased selection:bg-emerald-100 selection:text-emerald-900 dark:bg-slate-950 dark:text-slate-100 dark:selection:bg-emerald-900 dark:selection:text-emerald-100">
         <script dangerouslySetInnerHTML={{ __html: PREFS_BOOTSTRAP_SCRIPT }} />
         {children}
+        <GlobalStudyRuntime />
       </body>
     </html>
   );

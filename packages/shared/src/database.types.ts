@@ -1,4 +1,4 @@
-export type Json =
+﻿export type Json =
   | string
   | number
   | boolean
@@ -664,6 +664,7 @@ export type Database = {
           display_name: string | null
           expo_push_token: string | null
           last_activity_date: string | null
+          last_reminder_sent_date: string | null
           learning_goal: string | null
           longest_streak: number
           max_reviews_per_day: number
@@ -674,9 +675,12 @@ export type Database = {
           push_subscription: Json | null
           reminder_enabled: boolean
           reminder_hour: number
+          reminder_minute: number
           reverse_cards_enabled: boolean
           show_example_front: boolean
           streak_count: number
+          study_days: number[]
+          study_duration_minutes: number
           timezone: string
           updated_at: string
           user_id: string
@@ -693,6 +697,7 @@ export type Database = {
           display_name?: string | null
           expo_push_token?: string | null
           last_activity_date?: string | null
+          last_reminder_sent_date?: string | null
           learning_goal?: string | null
           longest_streak?: number
           max_reviews_per_day?: number
@@ -703,9 +708,12 @@ export type Database = {
           push_subscription?: Json | null
           reminder_enabled?: boolean
           reminder_hour?: number
+          reminder_minute?: number
           reverse_cards_enabled?: boolean
           show_example_front?: boolean
           streak_count?: number
+          study_days?: number[]
+          study_duration_minutes?: number
           timezone?: string
           updated_at?: string
           user_id: string
@@ -721,6 +729,7 @@ export type Database = {
           display_name?: string | null
           expo_push_token?: string | null
           last_activity_date?: string | null
+          last_reminder_sent_date?: string | null
           learning_goal?: string | null
           longest_streak?: number
           max_reviews_per_day?: number
@@ -731,9 +740,12 @@ export type Database = {
           push_subscription?: Json | null
           reminder_enabled?: boolean
           reminder_hour?: number
+          reminder_minute?: number
           reverse_cards_enabled?: boolean
           show_example_front?: boolean
           streak_count?: number
+          study_days?: number[]
+          study_duration_minutes?: number
           timezone?: string
           updated_at?: string
           user_id?: string
@@ -1158,3 +1170,4 @@ export const Constants = {
     },
   },
 } as const
+
